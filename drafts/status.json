@@ -1,11 +1,12 @@
 {
   "current": {
     "slug": "1620-ram-classic-abs-forgets-brake-pedal",
-    "phase": "CRITIQUE",
+    "phase": "SHIP_BLOCKED",
     "journalist": "Mia Crumplezone",
     "started": "2026-11-29T14:30:00-08:00",
     "number": 1620,
-    "round": 0
+    "round": 0,
+    "ship_date": "2028-12-18"
   },
   "last_check_note": "2026-11-29 12:30 run complete: no publish (1/day slot consumed today by Publish #863, ff4fa136, 00:30 run); earliest-due #865 (ship 2026-11-29, hero-ready JPEG in drafts/) held for first run after midnight; #866 due 2026-11-30. Current #1619 SHIP_BLOCKED (ship 2028-12-17). 828 queue entries.",
   "last_checked": "2026-11-29T12:30:00-08:00",
@@ -30720,6 +30721,48 @@
       "ship_date": "2028-12-17",
       "slug": "1619-waymo-two-recalls-one-fix-done-one-missing",
       "title": "Waymo Filed Two Recalls on the Same Day. One Fix Is Done. The Other Doesn't Exist Yet."
+    },
+    {
+      "avg_critic": 8.9,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1620-ram-classic-abs-forgets-brake-pedal-critic-panel-r0.md",
+        "hero": "drafts/1620-ram-classic-abs-forgets-brake-pedal.jpg",
+        "research": "drafts/1620-ram-classic-abs-forgets-brake-pedal-research.md",
+        "story": "drafts/1620-ram-classic-abs-forgets-brake-pedal.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1280",
+        "hero_hash": "193d2386",
+        "hero_jpeg": true,
+        "rhythm_long_pct": 55.4,
+        "rhythm_pass": true,
+        "rhythm_short_pct": 10.7,
+        "rhythm_variance": 2098.1,
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 1537
+      },
+      "journalist": "Mia Crumplezone",
+      "kicker": "Investigation",
+      "note": "2026-11-29 14:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1620 (Ram 1500 Classic 26V756 ABS software misreads brake pedal, 82,843 trucks, 100% defect estimate; Mia Crumplezone, round-0 8.90, queued 2028-12-18). Panel caught and fixed one orphaned reference (669 Mopar ABS modules now cited inline) and one rhythm fix (short 26.9% -> 10.7%). Killed angles: Honda Takata 26V765 (#1550, #1583), motorcycles 2024 (#1455), Intoxalock DP26014 (#1571), AEB mandate delay (#1608), PACCAR 26V744 (#1542), bicyclists 2024 (#1453), EA26007 start-stop (#1604), speeding 2024 (#1448), Rivian EDV 25V816 (2025 filing).",
+      "number": 1620,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 9.0,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.8,
+        "legal_accuracy": 8.8,
+        "research_rigor": 8.9,
+        "social_shareability": 8.8,
+        "voice_coach": 9.0
+      },
+      "ship_date": "2028-12-18",
+      "slug": "1620-ram-classic-abs-forgets-brake-pedal",
+      "title": "82,843 Rams Recalled Because the ABS Computer Can't Find the Brake Pedal"
     }
   ]
 }
