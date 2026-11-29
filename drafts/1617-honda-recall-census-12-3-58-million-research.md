@@ -74,7 +74,7 @@ Honda filed **12 safety recall campaigns in 2026** covering **3,666,740 recall a
 | Sept 28, 2026 | NHTSA denies petition DP26-005 (2011-2017 Odysseys) |
 
 - 130 warranty claims and 25 injury reports as of Apr 2, 2026; no deaths. The defect: incorrect SRS deployment parameters let a pothole or speed bump read as a side collision.
-- Nine years from first knowledge to recall. Four years from Honda's own "not a safety concern" conclusion to the recall NHTSA's investigation forced.
+- Nine years from first knowledge to recall. Five years from Honda's own "not a safety concern" conclusion to the recall NHTSA's investigation forced.
 
 ### Census-series context
 
@@ -88,6 +88,8 @@ Honda filed **12 safety recall campaigns in 2026** covering **3,666,740 recall a
 3. **The amended-population correction.** The census uses the current NHTSA record figures (26V365 965,561; 26V366 1,049,883), not the original June filing figures (880,514; 1,048,613) that the acknowledgment letters and most press coverage quote. The 26V366 amendment is in the June 10 acknowledgment letter itself (RCAK-26V366-5759); the 26V365 amendment is in NHTSA's current campaign record as read by four independent aggregators. Using filing figures would undercount the census by 86,317 actions.
 4. **The recall-of-recall mechanism.** 26V663's 4,804 is 0.46% of 26V366's 1,049,883 — and the filing says why: the supplier shipped old nozzles as the fix. Plus the per-model split (2,745 / 2,058 / 1) and the July 3 dealer report that caught it.
 5. **The tire kit's injury count.** The Part 573 recorded 53 warranty claims and 8 injuries, no deaths, through May 28, 2026 — the census's second-largest injury count, attached to its largest campaign, which most coverage describes as a harmless paperwork recall.
+6. **The Odyssey nine-year timeline.** Assembled from the Part 573 chronology, the PE25-018 record, and the Carr docket: first knowledge 2017, internal dismissal 2021, NHTSA investigation 2025, recall 2026, lawsuit pending.
+7. **The June 4 double.** Two campaigns filed the same day totaling 2,015,444 actions — 55.0% of the year's census in a single day.
 
 ## Limitations
 

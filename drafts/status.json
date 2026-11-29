@@ -1,11 +1,12 @@
 {
   "current": {
     "slug": "1617-honda-recall-census-12-3-58-million",
-    "phase": "CRITIQUE",
+    "phase": "SHIP_BLOCKED",
     "journalist": "Rex Driverton",
     "started": "2026-11-28T18:30:00-08:00",
     "number": 1617,
-    "round": 0
+    "round": 0,
+    "ship_date": "2028-12-15"
   },
   "last_check_note": "2026-11-28 16:30 run complete: 1/day slot already consumed today (#862 published 00:30, commits d87b41ee + fa7b4706); no publish this run. #863 (ship 2026-11-28, Clara Rollover, hero JPEG verified present in drafts/ 863-ncap-pedestrian-delay.jpg 301KB) is next due and publishes next run (earliest-due SHIP_BLOCKED). Current #1616 queued 2028-12-14; no new article work needed. 825 entries in queue.",
   "last_checked": "2026-11-28T16:30:00-08:00",
@@ -17,8 +18,8 @@
   "last_published_slug": "862-young-riders-surge",
   "last_qa_date": "2026-11-28",
   "last_qa_note": "QA 2026-11-28 00:30 run: #862 live verified - story 200 (via 308 extensionless redirect, site-normal, same as #861), hero JPEG 200 (1d25d734, image/jpeg), og:title + og:description + og:image (?v=1d25d734) present in deployed file, index card first in grid, sitemap entry live (2026-11-28).",
-  "last_worker_run": "2026-11-28T16:30:00-08:00",
-  "next": 1617,
+  "last_worker_run": "2026-11-28T18:30:00-08:00",
+  "next": 1618,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -30592,6 +30593,48 @@
       "ship_date": "2028-12-14",
       "slug": "1616-safest-cars-barely-existed",
       "title": "The Safest Car in America Didn't Exist for Six of the Ten Years It Was Measured"
+    },
+    {
+      "avg_critic": 8.87,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1617-honda-recall-census-12-3-58-million-critic-panel-r0.md",
+        "hero": "drafts/1617-honda-recall-census-12-3-58-million.jpg",
+        "research": "drafts/1617-honda-recall-census-12-3-58-million-research.md",
+        "story": "drafts/1617-honda-recall-census-12-3-58-million.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1280",
+        "hero_hash": "7bb2bf5e",
+        "hero_jpeg": true,
+        "rhythm_long_pct": 39.5,
+        "rhythm_pass": true,
+        "rhythm_short_pct": 11.8,
+        "rhythm_variance": 855.1,
+        "style_css": true,
+        "the_starters_pct": 2.9,
+        "word_count": 1522
+      },
+      "journalist": "Rex Driverton",
+      "kicker": "Investigation",
+      "note": "2026-11-28 18:30 run: full pipeline #1617 (Honda 2026 recall census: 12 campaigns, 3,666,740 actions, 2.83x Honda 2025 US sales of 1,297,144; tire-kit re-recall, TEK shipped old nozzles as the fix; Odyssey 9-year timeline 2017-2026, 25 injuries; amended populations 26V365 965,561 / 26V366 1,049,883; S2000 catch via aggregator cross-check; avg 8.87, round 0), queued 2028-12-15.",
+      "number": 1617,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.9,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.8,
+        "legal_accuracy": 9.0,
+        "research_rigor": 8.9,
+        "social_shareability": 8.8,
+        "voice_coach": 8.7
+      },
+      "ship_date": "2028-12-15",
+      "slug": "1617-honda-recall-census-12-3-58-million",
+      "title": "Honda Filed 12 Recalls in 2026. The Biggest Was a Bottle of Tire Sealant."
     }
   ]
 }
