@@ -1,11 +1,12 @@
 {
   "current": {
     "slug": "1622-iihs-75-safest-cars-cheapest-22290",
-    "phase": "CRITIQUE",
+    "phase": "SHIP_BLOCKED",
     "journalist": "Clara Rollover",
     "started": "2026-11-29T20:30:00-08:00",
     "number": 1622,
-    "round": 0
+    "round": 0,
+    "ship_date": "2028-12-20"
   },
   "last_check_note": "2026-11-29 16:30 run complete: no new article (current #1620 already SHIP_BLOCKED, queued 2028-12-18; two new articles shipped today, #1619 + #1620, queue 829 entries to 2028-12-18). PUBLISH-QUEUE: 1/day slot consumed today by Publish #863 (ff4fa136, 00:30 run); earliest-due #865 (ship 2026-11-29, hero-ready real JPEG 1920x1280 in drafts/) held for first run after midnight; #866 due 2026-11-30 (hero file present in drafts/). No publish this run.",
   "last_checked": "2026-11-29T16:30:00-08:00",
@@ -30805,6 +30806,49 @@
         "critic_panel": "drafts/1621-cybertruck-safest-pickup-tesla-killing-it-critic-panel-r0.md"
       },
       "note": "2026-11-29 18:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1621 (Cybertruck IIHS Top Safety Pick+ only large pickup, Musk wind-down announced Nov 6 2026; Vin Wreckage, round-0 8.90, queued 2028-12-19). Novel: 135 days award-to-wind-down; 55.0% of Cybertrucks sold thru Sep 2026 predate Apr 2025 rated structure; 2-of-6 class Good in all three tests while F-150/Silverado fail; 2025 sales 8.1% of Musk 250k forecast. Pre-panel rhythm fix (short 21.6% -> 0.0%). Killed angles: RAV4 PHEV 26V659 (#1166, #1233), Ioniq 9 26V588 (#933), Toyota Takata 26V748 (#1493), Honda Takata 26V765 (#1583), Ram 26V756 (#1620), Explorer PI 26V726 (#1466), Tundra camshaft 26V750 (#1507), Rivian placard 26V761 (#1581), IIHS small-SUV back-seat awards (#1592, #1607), Waymo RQ26006 (#1599, #1619), November census (#1591, #1605). No publish: 1/day slot consumed by #863; #865 due today, hero-ready, holds for next run."
+    },
+    {
+      "number": 1622,
+      "slug": "1622-iihs-75-safest-cars-cheapest-22290",
+      "title": "The Safest New Car in America Costs $22,290. The Average One Costs $51,109.",
+      "journalist": "Clara Rollover",
+      "kicker": "The Gap",
+      "phase": "SHIP_BLOCKED",
+      "ship_date": "2028-12-20",
+      "started": "2026-11-29T20:30:00-08:00",
+      "critique_round": 0,
+      "avg_critic": 8.89,
+      "scores": {
+        "general_editor": 8.7,
+        "voice_coach": 9.0,
+        "ethics_reviewer": 9.0,
+        "social_shareability": 8.8,
+        "legal_accuracy": 8.8,
+        "research_rigor": 9.0,
+        "data_presentation": 8.9
+      },
+      "hard_gates": {
+        "em_dashes": 0,
+        "banned_phrases": 0,
+        "the_starters_pct": 2.8,
+        "css_class": true,
+        "style_css": true,
+        "hero_jpeg": true,
+        "hero_dim": "1920x1280",
+        "hero_hash": "f434975d",
+        "rhythm_pass": true,
+        "rhythm_variance": 1338.9,
+        "rhythm_short_pct": 4.5,
+        "rhythm_long_pct": 59.7,
+        "word_count": 1820
+      },
+      "files": {
+        "research": "drafts/1622-iihs-75-safest-cars-cheapest-22290-research.md",
+        "story": "drafts/1622-iihs-75-safest-cars-cheapest-22290.html",
+        "hero": "drafts/1622-iihs-75-safest-cars-cheapest-22290.jpg",
+        "critic_panel": "drafts/1622-iihs-75-safest-cars-cheapest-22290-critic-panel-r0.md"
+      },
+      "note": "2026-11-29 20:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1622 (IIHS 75 safest cars of 2026, cheapest TSP+ K4 $22,290 vs $51,109 average; Clara Rollover, round-0 8.89, queued 2028-12-20). Novel: $28,819 gap, 43.6% share, 56% list growth 48->75, Mazda 9-for-9 sweep, Ioniq 5/GV60 regression pair, six build-date asterisks. Pre-panel fixes: sedan/SUV count 5/1/7 (not 4/8), used-car $27k cited, March-vintage price caveat added, The-starters 25.6% -> 2.8%. No publish: 1/day slot consumed by #863; #865 due today, hero-ready, holds for next run."
     }
   ]
 }
