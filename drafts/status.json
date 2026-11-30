@@ -8,8 +8,8 @@
     "round": 0,
     "ship_date": "2028-12-21"
   },
-  "last_check_note": "2026-11-30 00:30 run: published #865 (ship 2026-11-29, 8.79 avg, hero-ready). 1/day slot consumed. #866 (ship 2026-11-30) is next due, publishes on the first run after midnight. No new article this run: kill-test sweep found every candidate angle already covered (Takata 26V765 #1550, state alcohol #1601, speeding #1448, H1 2026 #1598, Honda EA26007 #1604, tox extremes #868/#1065/#1007/#1115/#1013, GM 26V718 #1391, Mack 26V747 #1544, Rivian toe-link PE26004, Rivian 26V597 #977, Ranger 26V605 #994/#1075, Waymo #1599/#1619, IIHS safest list #1622, NSC Thanksgiving 428 #1553; JLR 26V599 uncovered but fails kill test on its own). Current #1623 SHIP_BLOCKED (ship 2028-12-21).",
-  "last_checked": "2026-11-29T22:30:00-08:00",
+  "last_check_note": "2026-11-30 02:30 run complete: no new article (current #1623 already SHIP_BLOCKED, queued 2028-12-21; kill-test sweep re-checked ~20 candidate angles — Takata Nov 2026 (#1493/#1550), BMW water pump 26V733 (#1490), H1 2026 stall (#1494), Tundra camshaft 26V750 (#1507), Explorer PE26008 (#1447), Waymo RQ26006 (#1445/#1461/#1523/#1599), Chicco PE26009 (#1572), Intoxalock DP26014 (#1571), Palisade DP26013 (#1538), F-150 fuel tank 26V578 (#1045), Sienna 26V690 (#1292), VW steering screw (#992/#1071), Honda S2000 26V749 (#1545), Harley gear indicator (#1462), BorgWarner RQ26005 (#1386), Maverick RQ26004 (#1311), Sierra RQ26003 (#1149), Tesla Robotaxi DP26010 (#1145), Great Dane DP26012 (#1310), Ford 7.3L DP26011 (#1295), Veloster/Land Cruiser rates (published), FARS toxicology extremes (#805/#868/#928/#1065) — all already queued/published; no novel angle found, same finding as the 00:30 run). PUBLISH-QUEUE: 1/day slot consumed today by Publish #865 (eaa006b7, 00:39 PST); earliest-due #866 (ship 2026-11-30, hero-ready JPEG in drafts/) held for first run after midnight. No publish this run. Queue 832 entries to 2028-12-21.",
+  "last_checked": "2026-11-30T02:30:00-08:00",
   "last_completed": "2026-11-28T00:30:00-08:00",
   "last_completed_date": "2026-11-28",
   "last_journalist": "Axle McScatter",
@@ -18,7 +18,7 @@
   "last_published_slug": "865-jeep-spring-recall-three-strikes",
   "last_qa_date": "2026-11-30",
   "last_qa_note": "QA 2026-11-30 00:30 run: #865 live verified - story 200, hero JPEG 200 (431e527c, image/jpeg, 1920x1280), og:title + og:description + og:image (?v=431e527c) present in deployed file, index card first in grid, sitemap entry live (2026-11-30).",
-  "last_worker_run": "2026-11-30T00:30:00-08:00",
+  "last_worker_run": "2026-11-30T02:30:00-08:00",
   "next": 1624,
   "queue": [
     {
