@@ -1,24 +1,25 @@
 {
   "current": {
     "slug": "1623-camaro-zl1-elantra-two-most-stolen-cars",
-    "phase": "CRITIQUE",
+    "phase": "SHIP_BLOCKED",
     "journalist": "Axle McScatter",
     "started": "2026-11-29T22:30:00-08:00",
     "number": 1623,
-    "round": 0
+    "round": 0,
+    "ship_date": "2028-12-21"
   },
-  "last_check_note": "2026-11-29 22:30 run in progress: #1623 draft filed (hero JPEG 1920x1280 ?v=651b12da); gates pre-checked: em 0, banned 0, The-starters 0.0%, rhythm PASS; critic panel next.",
+  "last_check_note": "2026-11-29 22:30 run: #1623 shipped (2028-12-21), round-0 8.89, Axle McScatter (HLDI ZL1 3,949 vs NICB Elantra 21,732). PUBLISH-QUEUE: 1/day slot consumed today by Publish #863 (ff4fa136, 00:29 PT); earliest-due #865 (ship 2026-11-29, hero-ready) holds for next run. Queue 832 entries to 2028-12-21.",
   "last_checked": "2026-11-29T22:30:00-08:00",
   "last_completed": "2026-11-28T00:30:00-08:00",
   "last_completed_date": "2026-11-28",
-  "last_journalist": "Clara Rollover",
+  "last_journalist": "Axle McScatter",
   "last_published": "2026-11-29T00:30:00-08:00",
   "last_published_date": "2026-11-29",
   "last_published_slug": "863-ncap-pedestrian-delay",
   "last_qa_date": "2026-11-29",
   "last_qa_note": "QA 2026-11-29 00:30 run: #863 live verified - story 200, hero JPEG 200 (91213e58, image/jpeg, 1920x1280), og:title + og:description + og:image (?v=91213e58) present in deployed file, index card first in grid, sitemap entry live (2026-11-29).",
   "last_worker_run": "2026-11-29T22:30:00-08:00",
-  "next": 1623,
+  "next": 1624,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -30848,6 +30849,49 @@
         "critic_panel": "drafts/1622-iihs-75-safest-cars-cheapest-22290-critic-panel-r0.md"
       },
       "note": "2026-11-29 20:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1622 (IIHS 75 safest cars of 2026, cheapest TSP+ K4 $22,290 vs $51,109 average; Clara Rollover, round-0 8.89, queued 2028-12-20). Novel: $28,819 gap, 43.6% share, 56% list growth 48->75, Mazda 9-for-9 sweep, Ioniq 5/GV60 regression pair, six build-date asterisks. Pre-panel fixes: sedan/SUV count 5/1/7 (not 4/8), used-car $27k cited, March-vintage price caveat added, The-starters 25.6% -> 2.8%. No publish: 1/day slot consumed by #863; #865 due today, hero-ready, holds for next run."
+    },
+    {
+      "number": 1623,
+      "slug": "1623-camaro-zl1-elantra-two-most-stolen-cars",
+      "title": "The Most Stolen Car in America Is the Elantra. The Most Stolen Car in America Is the Camaro ZL1.",
+      "journalist": "Axle McScatter",
+      "kicker": "By The Numbers",
+      "phase": "SHIP_BLOCKED",
+      "ship_date": "2028-12-21",
+      "started": "2026-11-29T22:30:00-08:00",
+      "critique_round": 0,
+      "avg_critic": 8.89,
+      "scores": {
+        "general_editor": 8.7,
+        "voice_coach": 9.0,
+        "ethics_reviewer": 9.0,
+        "social_shareability": 8.8,
+        "legal_accuracy": 8.8,
+        "research_rigor": 9.0,
+        "data_presentation": 8.9
+      },
+      "hard_gates": {
+        "em_dashes": 0,
+        "banned_phrases": 0,
+        "the_starters_pct": 0.0,
+        "css_class": true,
+        "style_css": true,
+        "hero_jpeg": true,
+        "hero_dim": "1920x1280",
+        "hero_hash": "651b12da",
+        "rhythm_pass": true,
+        "rhythm_variance": 3319.7,
+        "rhythm_short_pct": 7.9,
+        "rhythm_long_pct": 69.8,
+        "word_count": 2093
+      },
+      "files": {
+        "research": "drafts/1623-camaro-zl1-elantra-two-most-stolen-cars-research.md",
+        "story": "drafts/1623-camaro-zl1-elantra-two-most-stolen-cars.html",
+        "hero": "drafts/1623-camaro-zl1-elantra-two-most-stolen-cars.jpg",
+        "critic_panel": "drafts/1623-camaro-zl1-elantra-two-most-stolen-cars-critic-panel-r0.md"
+      },
+      "note": "2026-11-29 22:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1623 (HLDI rate list vs NICB volume list: Camaro ZL1 3,949 vs Elantra 21,732 thefts; Axle McScatter, round-0 8.89, queued 2028-12-21). Novel: ZL1 17.8/1,000 absolute rate (1 in 56/yr, 8.6% over 5 yrs), $1,383/yr theft loss, 3,949-to-1 gap vs Model 3, 171x volume gap, Hyundai/Kia fix 52% fewer whole-vehicle claims, Camaro 2016 keyless break 14x. Pre-panel fixes: unsourced Elantra/ZL1 prices cut, chop-shops overstatement replaced with sourced NICB figures. No publish: 1/day slot consumed by #863; #865 due today, hero-ready, holds for next run."
     }
   ]
 }
