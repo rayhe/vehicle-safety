@@ -1,11 +1,12 @@
 {
   "current": {
     "slug": "1621-cybertruck-safest-pickup-tesla-killing-it",
-    "phase": "DRAFT",
+    "phase": "SHIP_BLOCKED",
     "journalist": "Vin Wreckage",
     "started": "2026-11-29T18:30:00-08:00",
     "number": 1621,
-    "round": 0
+    "round": 0,
+    "ship_date": "2028-12-19"
   },
   "last_check_note": "2026-11-29 16:30 run complete: no new article (current #1620 already SHIP_BLOCKED, queued 2028-12-18; two new articles shipped today, #1619 + #1620, queue 829 entries to 2028-12-18). PUBLISH-QUEUE: 1/day slot consumed today by Publish #863 (ff4fa136, 00:30 run); earliest-due #865 (ship 2026-11-29, hero-ready real JPEG 1920x1280 in drafts/) held for first run after midnight; #866 due 2026-11-30 (hero file present in drafts/). No publish this run.",
   "last_checked": "2026-11-29T16:30:00-08:00",
@@ -30762,6 +30763,49 @@
       "ship_date": "2028-12-18",
       "slug": "1620-ram-classic-abs-forgets-brake-pedal",
       "title": "82,843 Rams Recalled Because the ABS Computer Can't Find the Brake Pedal"
+    },
+    {
+      "number": 1621,
+      "slug": "1621-cybertruck-safest-pickup-tesla-killing-it",
+      "title": "The Safest Large Pickup in America Is the One Tesla Is About to Kill",
+      "journalist": "Vin Wreckage",
+      "kicker": "Existential Dread",
+      "phase": "SHIP_BLOCKED",
+      "ship_date": "2028-12-19",
+      "started": "2026-11-29T18:30:00-08:00",
+      "critique_round": 0,
+      "critic_avg": 8.9,
+      "scores": {
+        "general_editor": 8.8,
+        "voice_coach": 9.0,
+        "ethics_reviewer": 9.0,
+        "social_shareability": 8.8,
+        "legal_accuracy": 8.8,
+        "research_rigor": 9.0,
+        "data_presentation": 9.0
+      },
+      "hard_gates": {
+        "em_dashes": 0,
+        "banned_phrases": 0,
+        "the_starters_pct": 4.3,
+        "css_class": true,
+        "style_css": true,
+        "hero_jpeg": true,
+        "hero_dim": "1920x1280",
+        "hero_hash": "1dbb0390",
+        "rhythm_pass": true,
+        "rhythm_variance": 3996.3,
+        "rhythm_short_pct": 0.0,
+        "rhythm_long_pct": 57.6,
+        "word_count": 1556
+      },
+      "files": {
+        "research": "drafts/1621-cybertruck-safest-pickup-tesla-killing-it-research.md",
+        "story": "drafts/1621-cybertruck-safest-pickup-tesla-killing-it.html",
+        "hero": "drafts/1621-cybertruck-safest-pickup-tesla-killing-it.jpg",
+        "critic_panel": "drafts/1621-cybertruck-safest-pickup-tesla-killing-it-critic-panel-r0.md"
+      },
+      "note": "2026-11-29 18:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1621 (Cybertruck IIHS Top Safety Pick+ only large pickup, Musk wind-down announced Nov 6 2026; Vin Wreckage, round-0 8.90, queued 2028-12-19). Novel: 135 days award-to-wind-down; 55.0% of Cybertrucks sold thru Sep 2026 predate Apr 2025 rated structure; 2-of-6 class Good in all three tests while F-150/Silverado fail; 2025 sales 8.1% of Musk 250k forecast. Pre-panel rhythm fix (short 21.6% -> 0.0%). Killed angles: RAV4 PHEV 26V659 (#1166, #1233), Ioniq 9 26V588 (#933), Toyota Takata 26V748 (#1493), Honda Takata 26V765 (#1583), Ram 26V756 (#1620), Explorer PI 26V726 (#1466), Tundra camshaft 26V750 (#1507), Rivian placard 26V761 (#1581), IIHS small-SUV back-seat awards (#1592, #1607), Waymo RQ26006 (#1599, #1619), November census (#1591, #1605). No publish: 1/day slot consumed by #863; #865 due today, hero-ready, holds for next run."
     }
   ]
 }
