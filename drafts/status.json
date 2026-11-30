@@ -8,17 +8,17 @@
     "round": 0,
     "ship_date": "2028-12-21"
   },
-  "last_check_note": "2026-11-29 22:30 run complete: #1623 shipped (2028-12-21), round-0 8.89, Axle McScatter (HLDI ZL1 3,949 vs NICB Elantra 21,732 thefts). PUBLISH-QUEUE: 1/day slot consumed today by Publish #863 (ff4fa136, 00:29 PT); earliest-due #865 (ship 2026-11-29, hero-ready, JPEG 1920x1280 verified) holds for next run. Queue 832 entries to 2028-12-21.",
+  "last_check_note": "2026-11-30 00:30 run: published #865 (ship 2026-11-29, 8.79 avg, hero-ready). 1/day slot consumed. #866 (ship 2026-11-30) is next due, publishes on the first run after midnight. No new article this run: kill-test sweep found every candidate angle already covered (Takata 26V765 #1550, state alcohol #1601, speeding #1448, H1 2026 #1598, Honda EA26007 #1604, tox extremes #868/#1065/#1007/#1115/#1013, GM 26V718 #1391, Mack 26V747 #1544, Rivian toe-link PE26004, Rivian 26V597 #977, Ranger 26V605 #994/#1075, Waymo #1599/#1619, IIHS safest list #1622, NSC Thanksgiving 428 #1553; JLR 26V599 uncovered but fails kill test on its own). Current #1623 SHIP_BLOCKED (ship 2028-12-21).",
   "last_checked": "2026-11-29T22:30:00-08:00",
   "last_completed": "2026-11-28T00:30:00-08:00",
   "last_completed_date": "2026-11-28",
   "last_journalist": "Axle McScatter",
-  "last_published": "2026-11-29T00:30:00-08:00",
-  "last_published_date": "2026-11-29",
-  "last_published_slug": "863-ncap-pedestrian-delay",
+  "last_published": "2026-11-30T00:30:00-08:00",
+  "last_published_date": "2026-11-30",
+  "last_published_slug": "865-jeep-spring-recall-three-strikes",
   "last_qa_date": "2026-11-29",
   "last_qa_note": "QA 2026-11-29 00:30 run: #863 live verified - story 200, hero JPEG 200 (91213e58, image/jpeg, 1920x1280), og:title + og:description + og:image (?v=91213e58) present in deployed file, index card first in grid, sitemap entry live (2026-11-29).",
-  "last_worker_run": "2026-11-29T22:30:00-08:00",
+  "last_worker_run": "2026-11-30T00:30:00-08:00",
   "next": 1624,
   "queue": [
     {
@@ -2611,8 +2611,9 @@
       "files": {
         "critic_panel": "drafts/865-jeep-spring-recall-three-strikes-critique.md",
         "draft": "drafts/865-jeep-spring-recall-three-strikes.html",
-        "hero": "drafts/865-jeep-spring-recall-three-strikes.jpg",
-        "research": "drafts/865-jeep-spring-recall-three-strikes-research.md"
+        "hero": "images/865-jeep-spring-recall-three-strikes.jpg",
+        "research": "drafts/865-jeep-spring-recall-three-strikes-research.md",
+        "story": "stories/865-jeep-spring-recall-three-strikes.html"
       },
       "hard_gates": {
         "banned_phrases": 0,
@@ -2632,9 +2633,9 @@
       },
       "journalist": "Mia Crumplezone",
       "kicker": "Investigation",
-      "note": "Third NHTSA campaign for Grand Cherokee rear coil spring detachments (26V562/89D, 328,381 vehicles, Sep 2026). Novel: campaign genealogy 23V413 -> 26V051 -> 26V562 with 4.07x population growth and remedy change from inspect to blanket isolator replacement; FARS paradox (GC rate 0.51 vs Explorer 1.54). Zero injuries; 0.1% est. defect rate (~328 vehicles). Rhythm gate needed one in-draft fragment-merge revision before round 0.",
+      "note": "Third NHTSA campaign for Grand Cherokee rear coil spring detachments (26V562/89D, 328,381 vehicles, Sep 2026). Novel: campaign genealogy 23V413 -> 26V051 -> 26V562 with 4.07x population growth and remedy change from inspect to blanket isolator replacement; FARS paradox (GC rate 0.51 vs Explorer 1.54). Zero injuries; 0.1% est. defect rate (~328 vehicles). Rhythm gate needed one in-draft fragment-merge revision before round 0. | 2026-11-30 00:30 run: published as #865 (1/day slot; 0 prior publishes today). Earliest due (ship 2026-11-29), hero-ready; no HTML edits needed at publish (og:image + hero already carry ?v=431e527c).",
       "number": 865,
-      "phase": "SHIP_BLOCKED",
+      "phase": "PUBLISHED",
       "scores": {
         "data_presentation": 8.5,
         "ethics_reviewer": 9.0,
