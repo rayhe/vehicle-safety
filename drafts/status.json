@@ -1,11 +1,12 @@
 {
   "current": {
     "slug": "1625-gm-express-savana-steering-recall-redo-26v718",
-    "phase": "CRITIQUE",
+    "phase": "SHIP_BLOCKED",
     "journalist": "Rex Driverton",
     "started": "2026-12-01T02:30:00-08:00",
     "number": 1625,
-    "round": 0
+    "round": 0,
+    "ship_date": "2028-12-23"
   },
   "last_check_note": "2026-12-01 00:30 run: published #866 (ship 2026-11-30, 8.79 avg, hero-ready JPEG 2352x1008). 1/day slot consumed. Next due #867 (ship 2026-12-01) publishes on the first run after midnight Dec 2. No new article this run: current #1624 already SHIP_BLOCKED (queued 2028-12-22); kill-test sweep done 2026-11-30 00:30 found no uncovered angle. Queue 833 entries to 2028-12-22. QA live verified #866 (story 200 clean URL, hero JPEG 200, og tags present, index card first, sitemap live).",
   "last_checked": "2026-12-01T00:30:00-08:00",
@@ -30936,6 +30937,49 @@
       "slug": "1624-bmw-x3-pedestrian-perfect-glc-q5",
       "started": "2026-11-30T18:30:00-08:00",
       "title": "The BMW X3 Stopped for Every Pedestrian Dummy While Its Two German Rivals Did Not"
+    },
+    {
+      "avg_critic": 8.89,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1625-gm-express-savana-steering-recall-redo-26v718-critic-panel-r0.md",
+        "hero": "drafts/1625-gm-express-savana-steering-recall-redo-26v718.jpg",
+        "research": "drafts/1625-gm-express-savana-steering-recall-redo-26v718-research.md",
+        "story": "drafts/1625-gm-express-savana-steering-recall-redo-26v718.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1280",
+        "hero_hash": "84cd2659",
+        "hero_jpeg": true,
+        "rhythm_long_pct": 60.4,
+        "rhythm_pass": true,
+        "rhythm_short_pct": 8.3,
+        "rhythm_variance": 6546.1,
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 1124
+      },
+      "journalist": "Rex Driverton",
+      "kicker": "Investigation",
+      "note": "2026-12-01 02:30 run: RESEARCH->DRAFT->CRITIQUE->SHIP complete in one run. Round-0 panel VERDICT SHIP (avg 8.89, 7/7 >= 8.5; gates: em 0, banned 0, The 0.0%, rhythm PASS var 6546.1/short 8.3%, hero JPEG 1920x1280 hash 84cd2659). Novel: missed-list ratio 108 vs 51 covered (2.1x); redo share 12,715/26,541 = 47.9%; ~127 vans actually defective (1%); dealer-found loose nut in a cleared 2025 Express, Sept 2026. Killed: Honda 26V721, ZDX 26V735, Navigator 26V691, ProMaster 26V621, Mack 26V747, IIHS back-seat round \u2014 all already queued. Queued SHIP_BLOCKED 2028-12-23 (1 day after latest).",
+      "number": 1625,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.9,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.8,
+        "legal_accuracy": 9.0,
+        "research_rigor": 8.8,
+        "social_shareability": 8.7,
+        "voice_coach": 9.0
+      },
+      "ship_date": "2028-12-23",
+      "slug": "1625-gm-express-savana-steering-recall-redo-26v718",
+      "started": "2026-12-01T02:30:00-08:00",
+      "title": "GM\u2019s Steering Recall Failed Its Own Inspection. Now 12,715 Vans Go Back."
     }
   ]
 }
