@@ -1,14 +1,15 @@
 {
   "current": {
     "slug": "1627-jeep-compass-faster-than-its-tires-26v772",
-    "phase": "CRITIQUE",
+    "phase": "SHIP_BLOCKED",
     "journalist": "Rex Driverton",
     "started": "2026-12-01T08:30:00-08:00",
     "number": 1627,
-    "round": 0
+    "round": 0,
+    "ship_date": "2028-12-25"
   },
-  "last_check_note": "2026-12-01 00:30 run: published #866 (ship 2026-11-30, 8.79 avg, hero-ready JPEG 2352x1008). 1/day slot consumed. Next due #867 (ship 2026-12-01) publishes on the first run after midnight Dec 2. No new article this run: current #1624 already SHIP_BLOCKED (queued 2028-12-22); kill-test sweep done 2026-11-30 00:30 found no uncovered angle. Queue 833 entries to 2028-12-22. QA live verified #866 (story 200 clean URL, hero JPEG 200, og tags present, index card first, sitemap live).",
-  "last_checked": "2026-12-01T00:30:00-08:00",
+  "last_check_note": "2026-12-01 08:30 run: shipped #1627 to queue (2028-12-25, avg 8.86, hero-ready JPEG 1920x1280). No publish: 1/day slot consumed by #866 at 00:30. Next due #867 (ship 2026-12-01) publishes on the first run after midnight Dec 2. Queue 836 entries to 2028-12-25.",
+  "last_checked": "2026-12-01T08:30:00-08:00",
   "last_completed": "2026-11-28T00:30:00-08:00",
   "last_completed_date": "2026-11-28",
   "last_journalist": "Clara Rollover",
@@ -17,7 +18,7 @@
   "last_published_slug": "866-id4-battery-fire-two-year-gap",
   "last_qa_date": "2026-12-01",
   "last_qa_note": "QA 2026-12-01 00:30 run: #866 live verified - story 200 via clean URL (308 .html -> extensionless), hero JPEG 200 (05534ba5, image/jpeg, 2352x1008), og:title + og:description + og:image (?v=05534ba5) present in deployed file, index card first in grid, sitemap entry live (2026-12-01).",
-  "last_worker_run": "2026-12-01T00:30:00-08:00",
+  "last_worker_run": "2026-12-01T08:30:00-08:00",
   "next": 1628,
   "queue": [
     {
@@ -31022,6 +31023,49 @@
       "slug": "1626-volvo-mack-steering-knuckle-one-broken-tool-896-trucks",
       "started": "2026-12-01T04:30:00-08:00",
       "title": "One Broken Tool at a Supplier Took the Steering Out of 896 Brand-New Volvos and Macks"
+    },
+    {
+      "avg_critic": 8.86,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1627-jeep-compass-faster-than-its-tires-26v772-critic-panel-r0.md",
+        "hero": "drafts/1627-jeep-compass-faster-than-its-tires-26v772.jpg",
+        "research": "drafts/1627-jeep-compass-faster-than-its-tires-26v772-research.md",
+        "story": "drafts/1627-jeep-compass-faster-than-its-tires-26v772.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1280",
+        "hero_hash": "74a0ee68",
+        "hero_jpeg": true,
+        "rhythm_long_pct": 66.7,
+        "rhythm_pass": true,
+        "rhythm_short_pct": 6.7,
+        "rhythm_variance": 2098.0,
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 969
+      },
+      "journalist": "Rex Driverton",
+      "kicker": "Investigation",
+      "note": "2026-12-01 08:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP complete in one run. Round-0 panel VERDICT SHIP (avg 8.86, 7/7 >= 8.5; gates: em 0, banned 0, The 0.0%, rhythm PASS var 2098.0/short 6.7%, hero JPEG 1920x1280 hash 74a0ee68). Novel: per-trim overshoot math (Trailhawk S-rated 112 mph vs ~120 mph top speed = ~8 mph), November software cluster 164,384 FCA vehicles in 5 days (Ram 26V756 + Compass 26V772), 49-day VIN-to-letter gap (Dec 3 to Jan 21). Killed: BMW 26V733 (#1490/#1548/#1595), Honda 26V721 (#1457), Navigator 26V691 (#1423), Atlas 26V732 (#1540), ZDX 26V735 (#1521), Rosenbauer 26V740 (passed over twice), Genesis GV80 26V766 (188 cars, too soon after #1626 tool-failure story), Ram 26V756 (#1620), Durango 26V760 (#1603), Honda Takata 26V765 (#1550/#1583), Rivian 26V761 (#1581), Volvo/Mack 26V758/26V759 (#1626), Explorer PI 26V726 (#1466). Queued SHIP_BLOCKED 2028-12-25 (1 day after latest).",
+      "number": 1627,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.8,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.8,
+        "legal_accuracy": 9.0,
+        "research_rigor": 8.7,
+        "social_shareability": 8.7,
+        "voice_coach": 9.0
+      },
+      "ship_date": "2028-12-25",
+      "slug": "1627-jeep-compass-faster-than-its-tires-26v772",
+      "started": "2026-12-01T08:30:00-08:00",
+      "title": "The Jeep Compass Can Outrun Its Own Tires"
     }
   ]
 }
