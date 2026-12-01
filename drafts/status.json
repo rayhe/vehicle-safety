@@ -1,12 +1,11 @@
 {
   "current": {
-    "slug": "1626-volvo-mack-steering-knuckle-one-broken-tool-896-trucks",
-    "phase": "SHIP_BLOCKED",
-    "journalist": "Mia Crumplezone",
-    "started": "2026-12-01T04:30:00-08:00",
-    "number": 1626,
-    "round": 0,
-    "ship_date": "2028-12-24"
+    "slug": "1627-jeep-compass-faster-than-its-tires-26v772",
+    "phase": "DRAFT",
+    "journalist": "Rex Driverton",
+    "started": "2026-12-01T08:30:00-08:00",
+    "number": 1627,
+    "round": 0
   },
   "last_check_note": "2026-12-01 00:30 run: published #866 (ship 2026-11-30, 8.79 avg, hero-ready JPEG 2352x1008). 1/day slot consumed. Next due #867 (ship 2026-12-01) publishes on the first run after midnight Dec 2. No new article this run: current #1624 already SHIP_BLOCKED (queued 2028-12-22); kill-test sweep done 2026-11-30 00:30 found no uncovered angle. Queue 833 entries to 2028-12-22. QA live verified #866 (story 200 clean URL, hero JPEG 200, og tags present, index card first, sitemap live).",
   "last_checked": "2026-12-01T00:30:00-08:00",
@@ -19,7 +18,7 @@
   "last_qa_date": "2026-12-01",
   "last_qa_note": "QA 2026-12-01 00:30 run: #866 live verified - story 200 via clean URL (308 .html -> extensionless), hero JPEG 200 (05534ba5, image/jpeg, 2352x1008), og:title + og:description + og:image (?v=05534ba5) present in deployed file, index card first in grid, sitemap entry live (2026-12-01).",
   "last_worker_run": "2026-12-01T00:30:00-08:00",
-  "next": 1625,
+  "next": 1628,
   "queue": [
     {
       "journalist": "Rex Driverton",
