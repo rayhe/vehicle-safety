@@ -1,13 +1,14 @@
 {
   "current": {
     "slug": "1629-iihs-work-trucks-fail-crash-prevention",
-    "phase": "CRITIQUE",
+    "phase": "SHIP_BLOCKED",
     "journalist": "Clara Rollover",
     "started": "2026-12-01T14:30:00-08:00",
     "number": 1629,
-    "round": 0
+    "round": 1,
+    "ship_date": "2028-12-27"
   },
-  "last_check_note": "2026-12-01 14:30 run: DRAFT #1629 written (1383 body words, hero JPEG 1920x1280 ?v=5cdcd145). Gates pre-checked: em 0, banned 0, The 4.9%, rhythm PASS (var 1264.5). No publish this run: 1/day slot consumed by #866 at 00:30; #867 held for first run after midnight Dec 2.",
+  "last_check_note": "2026-12-01 14:30 run: #1629 shipped to queue (2028-12-27, avg 8.76, round-1 SHIP, hero-ready JPEG 1920x1280). No publish: 1/day slot consumed by #866 at 00:30. Only due entry #867 (ship 2026-12-01, Dale Impactor III, avg 8.79) held for first run after midnight Dec 2; hero re-verified ready (real JPEG 2352x1008, 556KB, gates pass). Queue 838 entries to 2028-12-27.",
   "last_checked": "2026-12-01T12:30:00-08:00",
   "last_completed": "2026-11-28T00:30:00-08:00",
   "last_completed_date": "2026-11-28",
@@ -18,7 +19,7 @@
   "last_qa_date": "2026-12-01",
   "last_qa_note": "QA 2026-12-01 00:30 run: #866 live verified - story 200 via clean URL (308 .html -> extensionless), hero JPEG 200 (05534ba5, image/jpeg, 2352x1008), og:title + og:description + og:image (?v=05534ba5) present in deployed file, index card first in grid, sitemap entry live (2026-12-01).",
   "last_worker_run": "2026-12-01T14:30:00-08:00",
-  "next": 1629,
+  "next": 1630,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -31108,6 +31109,49 @@
       "slug": "1628-zero-xb-xe-cruise-control-adds-power",
       "started": "2026-12-01T12:30:00-08:00",
       "title": "The Cruise Control on These Dirt Bikes Hits the Gas By Itself"
+    },
+    {
+      "avg_critic": 8.76,
+      "critique_round": 1,
+      "files": {
+        "critic_panel": "drafts/1629-iihs-work-trucks-fail-crash-prevention-critic-panel-r1.md",
+        "hero": "drafts/1629-iihs-work-trucks-fail-crash-prevention.jpg",
+        "research": "drafts/1629-iihs-work-trucks-fail-crash-prevention-research.md",
+        "story": "drafts/1629-iihs-work-trucks-fail-crash-prevention.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1280",
+        "hero_hash": "5cdcd145",
+        "hero_jpeg": true,
+        "rhythm_long_pct": 58.5,
+        "rhythm_pass": true,
+        "rhythm_short_pct": 11.3,
+        "rhythm_variance": 1256.9,
+        "style_css": true,
+        "the_starters_pct": 4.9,
+        "word_count": 1393
+      },
+      "journalist": "Clara Rollover",
+      "kicker": "The Gap",
+      "note": "2026-12-01 14:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP complete in one run. Round-0 panel VERDICT REVISE (avg 8.66; Data Presentation 8.4 \u2014 ratings paragraph mislabeled Ram 3500 as a van; '14,000-pound truck' conflated GVWR with curb weight). Round-1 panel VERDICT SHIP (avg 8.76, 7/7 >= 8.5; gates: em 0, banned 0, The 4.9%, rhythm PASS var 1256.9/short 11.3%, hero JPEG 1920x1280 hash 5cdcd145). Novel: first IIHS commercial-vehicle crash-avoidance ratings on site; 7/11 Poor V2V, 0/4 pickups Good in either test; FMVSS 127 10,000-lb cutoff vs Class 3 starting at 10,001 lbs; BrightDrop only van with no weak score, GM stopped building it Oct 2025; Express/Savana 1996 design with no AEB, tie-in to #1625 steering recall 26V718. Killed: Navigator 26V691 (#1423), ZDX 26V735 (#1521/#1585), Atlas 26V732 (#1540/#1577), Takata 26V765/26V748 (#1550/#1493/#1563), Hyundai ACU 26V728 (#1400/#1435), Waymo 26E086/26E087 (#1619), Ram ABS 26V756 (#1620), Tundra camshaft 26V750 (#1507), Explorer PE26008 (#1590), Chicco PE26009 (#1572), GM EV brakes 26V717 (#1387), Palisade/Prius TSP+ (May 14 2026 release, not November), Genesis GV80 26V766 (188 cars, too small), Gillig 26V755 (held as alternate). Queued SHIP_BLOCKED 2028-12-27 (1 day after latest).",
+      "number": 1629,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.8,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.6,
+        "legal_accuracy": 8.8,
+        "research_rigor": 8.7,
+        "social_shareability": 8.6,
+        "voice_coach": 8.8
+      },
+      "ship_date": "2028-12-27",
+      "slug": "1629-iihs-work-trucks-fail-crash-prevention",
+      "started": "2026-12-01T14:30:00-08:00",
+      "title": "The Trucks That Hit You Can't Stop Themselves"
     }
   ]
 }
