@@ -1,11 +1,12 @@
 {
   "current": {
     "slug": "1628-zero-xb-xe-cruise-control-adds-power",
-    "phase": "CRITIQUE",
+    "phase": "SHIP_BLOCKED",
     "journalist": "Mia Crumplezone",
     "started": "2026-12-01T12:30:00-08:00",
     "number": 1628,
-    "round": 0
+    "round": 0,
+    "ship_date": "2028-12-26"
   },
   "last_check_note": "2026-12-01 10:30 run: no publish - 1/day slot consumed by #866 (Publish 6180e6d3, 00:30). Only due entry #867 (ship 2026-12-01, Dale Impactor III, avg 8.79) held for first run after midnight Dec 2; hero re-verified ready (real JPEG 2352x1008, 556KB, gates pass). Current #1627 queued to 2028-12-25. Queue 836 entries (755 SHIP_BLOCKED).",
   "last_checked": "2026-12-01T10:30:00-08:00",
@@ -31065,6 +31066,49 @@
       "slug": "1627-jeep-compass-faster-than-its-tires-26v772",
       "started": "2026-12-01T08:30:00-08:00",
       "title": "The Jeep Compass Can Outrun Its Own Tires"
+    },
+    {
+      "avg_critic": 8.79,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1628-zero-xb-xe-cruise-control-adds-power-critic-panel-r0.md",
+        "hero": "drafts/1628-zero-xb-xe-cruise-control-adds-power.jpg",
+        "research": "drafts/1628-zero-xb-xe-cruise-control-adds-power-research.md",
+        "story": "drafts/1628-zero-xb-xe-cruise-control-adds-power.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1280",
+        "hero_hash": "e6f7624d",
+        "hero_jpeg": true,
+        "rhythm_long_pct": 50.0,
+        "rhythm_pass": true,
+        "rhythm_short_pct": 13.0,
+        "rhythm_variance": 512.8,
+        "style_css": true,
+        "the_starters_pct": 1.9,
+        "word_count": 925
+      },
+      "journalist": "Mia Crumplezone",
+      "kicker": "Investigation",
+      "note": "2026-12-01 12:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP complete in one run. Round-0 panel VERDICT SHIP (avg 8.79, 7/7 >= 8.5; gates: em 0, banned 0, The 1.9%, rhythm PASS var 512.8/short 13.0%, hero JPEG 1920x1280 hash e6f7624d). Novel: first CPSC (not NHTSA) recall on site, first dirt-bike recall, first cruise-control-as-defect story; 50-day escalation (Zero Oct 6 narrow notice, white bikes + stop using cruise control, to CPSC Nov 25 stop-riding order, all colors); 0.17% report ratio with explicit not-a-rate caveat; XE power-to-weight 1 hp per 11.1 lb vs Civic ~1 per 18.6 lb. Killed: Waymo 26E086/26E087 (#1619), Hyundai ACU 26V728 (#1400/#1429/#1435/#1444), Honda/Toyota Takata 26V765/26V748 (#1550/#1583/#1493/#1563), Ram ProMaster 26V621 (#1148/#1599), BMW 26V757 (83 cars, too small), Genesis GV80 26V766 (188 cars, passed over twice), Gillig 26V755 (held as alternate). Queued SHIP_BLOCKED 2028-12-26 (1 day after latest).",
+      "number": 1628,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.7,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.8,
+        "legal_accuracy": 8.9,
+        "research_rigor": 8.7,
+        "social_shareability": 8.6,
+        "voice_coach": 8.8
+      },
+      "ship_date": "2028-12-26",
+      "slug": "1628-zero-xb-xe-cruise-control-adds-power",
+      "started": "2026-12-01T12:30:00-08:00",
+      "title": "The Cruise Control on These Dirt Bikes Hits the Gas By Itself"
     }
   ]
 }
