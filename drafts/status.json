@@ -1,13 +1,14 @@
 {
   "current": {
     "slug": "1631-ford-escape-bronco-sport-carbon-monoxide-catalyst-crack",
-    "phase": "CRITIQUE",
+    "phase": "SHIP_BLOCKED",
     "journalist": "Dale Impactor III",
     "started": "2026-12-02T04:30:00-08:00",
     "number": 1631,
-    "round": 0
+    "round": 0,
+    "ship_date": "2028-12-29"
   },
-  "last_check_note": "2026-12-02 04:30 run: DRAFT #1631 complete (hero JPEG 1920x1280 ?v=4145514e; gates pre-check: em 0, banned 0, The 4.0%, rhythm PASS var 1012.6/short 2.1%).",
+  "last_check_note": "2026-12-02 04:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1631 complete in one run. Round-0 panel VERDICT SHIP (avg 8.89, 7/7 >= 8.5; gates: em 0, banned 0, The 4.0%, rhythm PASS var 1012.6/short 2.1%, hero JPEG 1920x1280 hash 4145514e). Queued SHIP_BLOCKED 2028-12-29 (1 day after latest).",
   "last_checked": "2026-12-02T04:30:00-08:00",
   "last_completed": "2026-11-28T00:30:00-08:00",
   "last_completed_date": "2026-11-28",
@@ -31196,6 +31197,50 @@
       "slug": "1630-gillig-electric-bus-neutral-drop-four-hv-recalls",
       "started": "2026-12-01T18:35:00-08:00",
       "title": "1,323 Electric City Buses Can Drop Into Neutral With No Warning"
+    },
+    {
+      "avg_critic": 8.89,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1631-ford-escape-bronco-sport-carbon-monoxide-catalyst-crack-critic-panel-r0.md",
+        "hero": "drafts/1631-ford-escape-bronco-sport-carbon-monoxide-catalyst-crack.jpg",
+        "research": "drafts/1631-ford-escape-bronco-sport-carbon-monoxide-catalyst-crack-research.md",
+        "story": "drafts/1631-ford-escape-bronco-sport-carbon-monoxide-catalyst-crack.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1280",
+        "hero_hash": "4145514e",
+        "hero_jpeg": true,
+        "rhythm": {
+          "long_pct": 55.3,
+          "short_pct": 2.1,
+          "variance": 1012.6
+        },
+        "style_css": true,
+        "the_starters_pct": 4.0,
+        "word_count": 1199
+      },
+      "journalist": "Dale Impactor III",
+      "kicker": "Investigation",
+      "note": "2026-12-02 04:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1631 (Ford 26V782 CO leak, 704,152 Escapes/Bronco Sports, round-0 8.89, queued 2028-12-29). Novel: 1.5L crack lineage census (6 campaigns, 4 parts, 1,705 days); 9,881 population delta vs 25V467; 501 days between filings; Explorer EA17002 irony (cracked mani-cats examined, closed 2023 without recall). Pre-panel fixes: rhythm short 20.3% -> 2.1% (6 fragment merges), lede eight-months precision, rival->Explorer wording. Killed: Honda stop-start (#1527), RAV4 PHEV 26V659 (#1233), Ioniq 9 26V588 (#933), Rivian camera 26V597 (#977), Tiguan 26V587 (#951), JLR 26V599 (#1352), ProMaster steering (#1104/#1148), Durango 26V760 (#1603), Durango tail lights (#1329), Ranger camera 26V605 (#994/#1128), F-150 tailgate (#1297), Compass 26V772 (#1627), BMW 26V733 (#1490), Honda Takata 26V765 (#1550), Explorer PE26008 (#1590), Lincoln neutral shift (#1321/#1356), Genesis GV80 26V766 (188 cars, too small). Backup held: Porsche 26V762 airbag fires on its own (14,345, Nov 19).",
+      "number": 1631,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.8,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.8,
+        "legal_accuracy": 9.0,
+        "research_rigor": 8.8,
+        "social_shareability": 8.8,
+        "voice_coach": 9.0
+      },
+      "ship_date": "2028-12-29",
+      "slug": "1631-ford-escape-bronco-sport-carbon-monoxide-catalyst-crack",
+      "started": "2026-12-02T04:30:00-08:00",
+      "title": "The 704,000 Fords That Could Catch Fire Have a New Problem: Carbon Monoxide in the Cabin"
     }
   ]
 }
