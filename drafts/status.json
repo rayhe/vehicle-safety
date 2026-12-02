@@ -1,11 +1,12 @@
 {
   "current": {
     "slug": "1632-genesis-gv80-loose-ball-joint-november-torque-pattern",
-    "phase": "CRITIQUE",
+    "phase": "SHIP_BLOCKED",
     "journalist": "Clara Rollover",
     "started": "2026-12-02T06:30:00-08:00",
     "number": 1632,
-    "round": 0
+    "round": 0,
+    "ship_date": "2028-12-30"
   },
   "last_check_note": "2026-12-02 04:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1631 complete in one run (round-0 8.89, queued 2028-12-29). No publish: 1/day slot consumed by #867 at 00:28 PST. Only due entry #868 (ship 2026-12-02, Dale Impactor III, The Druggiest Drivers in America Drive a Buick) held for Dec 3 1/day slot; hero re-verified ready (real JPEG 1920x1280, md5 f8edf526, 0 em dashes, gates pass). Queue 840 entries, 758 SHIP_BLOCKED.",
   "last_checked": "2026-12-02T04:30:00-08:00",
@@ -31240,6 +31241,48 @@
       "slug": "1631-ford-escape-bronco-sport-carbon-monoxide-catalyst-crack",
       "started": "2026-12-02T04:30:00-08:00",
       "title": "The 704,000 Fords That Could Catch Fire Have a New Problem: Carbon Monoxide in the Cabin"
+    },
+    {
+      "number": 1632,
+      "slug": "1632-genesis-gv80-loose-ball-joint-november-torque-pattern",
+      "title": "Genesis Recalled 188 Luxury SUVs Over a Loose Ball Joint. It Was November’s Fourth Untightened Bolt",
+      "journalist": "Clara Rollover",
+      "kicker": "Investigation",
+      "phase": "SHIP_BLOCKED",
+      "ship_date": "2028-12-30",
+      "avg_critic": 8.83,
+      "critique_round": 0,
+      "scores": {
+        "general_editor": 8.7,
+        "voice_coach": 9.0,
+        "ethics_reviewer": 9.0,
+        "social_shareability": 8.8,
+        "legal_accuracy": 8.7,
+        "research_rigor": 8.8,
+        "data_presentation": 8.8
+      },
+      "hard_gates": {
+        "em_dashes": 0,
+        "banned_phrases": 0,
+        "the_starters_pct": 2.0,
+        "css_class": true,
+        "style_css": true,
+        "hero_jpeg": true,
+        "hero_dim": "1920x1280",
+        "hero_hash": "4733db4c",
+        "rhythm_pass": true,
+        "rhythm_variance": 603.3,
+        "rhythm_short_pct": 13.0,
+        "rhythm_long_pct": 39.1,
+        "word_count": 786
+      },
+      "files": {
+        "research": "drafts/1632-genesis-gv80-loose-ball-joint-november-torque-pattern-research.md",
+        "story": "drafts/1632-genesis-gv80-loose-ball-joint-november-torque-pattern.html",
+        "hero": "drafts/1632-genesis-gv80-loose-ball-joint-november-torque-pattern.jpg",
+        "critic_panel": "drafts/1632-genesis-gv80-loose-ball-joint-november-torque-pattern-critic-panel-r0.md"
+      },
+      "note": "2026-12-02 06:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.83)/SHIP complete; queued 2028-12-30 (1 day after latest SHIP_BLOCKED 2028-12-29). Angle: Genesis GV80 26V766 (188 cars, ball-joint nut under-tightened after nut-runner cable fault) as lead for November torque pattern: GM 26V718 12,715 + Altec 26V753 161 + BMW 26V775 3 = 13,067 vehicles, 4 campaigns, one root cause. Original math: 188x1%=1.88 defective, 55-day letter gap (VINs Nov 24, letters Jan 18), 7-day post-fix build window, GM 97.3% of pattern. Legal fix: NASO expansion removed. Hero JPEG verified."
     }
   ]
 }
