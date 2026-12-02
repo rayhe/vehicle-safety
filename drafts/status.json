@@ -8,7 +8,7 @@
     "round": 0,
     "ship_date": "2028-12-28"
   },
-  "last_check_note": "2026-12-02 00:30 run: #867 published (earliest-due, ship 2026-12-01). Next due: #868 (ship 2026-12-02) held for Dec 3 1/day slot. #1630 still queued (2028-12-28). Queue 839 entries.",
+  "last_check_note": "2026-12-02 00:30 run: #867 published + QA-verified live. Next due: #868 (ship 2026-12-02) held for Dec 3 1/day slot. #1630 still queued (2028-12-28). Queue 839 entries.",
   "last_checked": "2026-12-01T22:30:00-08:00",
   "last_completed": "2026-11-28T00:30:00-08:00",
   "last_completed_date": "2026-11-28",
@@ -16,8 +16,8 @@
   "last_published": "2026-12-02T00:30:00-08:00",
   "last_published_date": "2026-12-02",
   "last_published_slug": "867-motorcycle-drunkest-operators",
-  "last_qa_date": "2026-12-01",
-  "last_qa_note": "QA 2026-12-01 00:30 run: #866 live verified - story 200 via clean URL (308 .html -> extensionless), hero JPEG 200 (05534ba5, image/jpeg, 2352x1008), og:title + og:description + og:image (?v=05534ba5) present in deployed file, index card first in grid, sitemap entry live (2026-12-01).",
+  "last_qa_date": "2026-12-02",
+  "last_qa_note": "QA 2026-12-02 00:30 run: #867 live verified - story 200 via clean URL (308 .html -> extensionless), hero JPEG 200 (93747e56, image/jpeg, 2352x1008), og:title + og:description + og:image (?v=93747e56) present in deployed file, index card first in grid, sitemap entry live (2026-12-02).",
   "last_worker_run": "2026-12-02T00:30:00-08:00",
   "next": 1630,
   "queue": [
