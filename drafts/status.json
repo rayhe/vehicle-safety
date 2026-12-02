@@ -1,11 +1,12 @@
 {
   "current": {
     "slug": "1630-gillig-electric-bus-neutral-drop-four-hv-recalls",
-    "phase": "CRITIQUE",
+    "phase": "SHIP_BLOCKED",
     "journalist": "Axle McScatter",
     "started": "2026-12-01T18:35:00-08:00",
     "number": 1630,
-    "round": 0
+    "round": 0,
+    "ship_date": "2028-12-28"
   },
   "last_check_note": "2026-12-01 16:30 run: #1629 already queued (2028-12-27). No publish: 1/day slot consumed by #866 at 00:30. Only due entry #867 (ship 2026-12-01, Dale Impactor III, avg 8.79) held for first run after midnight Dec 2; hero re-verified ready (real JPEG 2352x1008, 556KB, gates pass). Queue 838 entries to 2028-12-27.",
   "last_checked": "2026-12-01T16:30:00-08:00",
@@ -31151,6 +31152,49 @@
       "slug": "1629-iihs-work-trucks-fail-crash-prevention",
       "started": "2026-12-01T14:30:00-08:00",
       "title": "The Trucks That Hit You Can't Stop Themselves"
+    },
+    {
+      "avg_critic": 8.89,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1630-gillig-electric-bus-neutral-drop-four-hv-recalls-critic-panel-r0.md",
+        "hero": "drafts/1630-gillig-electric-bus-neutral-drop-four-hv-recalls.jpg",
+        "research": "drafts/1630-gillig-electric-bus-neutral-drop-four-hv-recalls-research.md",
+        "story": "drafts/1630-gillig-electric-bus-neutral-drop-four-hv-recalls.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1280",
+        "hero_hash": "87719b53",
+        "hero_jpeg": true,
+        "rhythm_long_pct": 55.0,
+        "rhythm_pass": true,
+        "rhythm_short_pct": 15.0,
+        "rhythm_variance": 488.1,
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 1402
+      },
+      "journalist": "Axle McScatter",
+      "kicker": "By The Numbers",
+      "note": "2026-12-01 18:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP complete in one run. Round-0 panel VERDICT SHIP (avg 8.89, 7/7 >= 8.5; gates: em 0, banned 0, The 0.0%, rhythm PASS var 488.1/short 15.0%, hero JPEG 1920x1280 hash 87719b53). Novel: first electric-transit-bus census on site; Gillig 26V755 resolver neutral drop (1,323 buses); 4 HV recalls in 698 days on one platform; 5 Low Floor recalls in 251 days in 2026; 3 of 5 list fire. Pre-panel fix: merged lede fragments to clear rhythm short-sentence gate (16.4% -> 15.0%). Killed: Rosenbauer 26V740 (passed over twice), BMW 26V733 (#1490/#1548), Honda Takata 26V765 (#1550/#1583), Toyota Takata 26V748 (#1493/#1563), Honda steering 26V721 (#1593), Ram ABS 26V756 (#1620), Explorer PE26008 (#1590), Chicco PE26009 (#1572), Rivian placard 26V761 (#1581), Explorer map lights 26V726 (#1466), BMW mirror 26V757 (83 cars), IIHS driver death rates (Jul 30 2026 release, already #985/#993), AEB delay NPRM (#1608), 2024 FARS overview (mined out: #1413/#1611/#1399/#1609/#1618/#1448). Queued SHIP_BLOCKED 2028-12-28 (1 day after latest).",
+      "number": 1630,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.8,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.8,
+        "legal_accuracy": 9.0,
+        "research_rigor": 8.8,
+        "social_shareability": 8.8,
+        "voice_coach": 9.0
+      },
+      "ship_date": "2028-12-28",
+      "slug": "1630-gillig-electric-bus-neutral-drop-four-hv-recalls",
+      "started": "2026-12-01T18:35:00-08:00",
+      "title": "1,323 Electric City Buses Can Drop Into Neutral With No Warning"
     }
   ]
 }
