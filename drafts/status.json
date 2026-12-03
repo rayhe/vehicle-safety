@@ -1,6 +1,11 @@
 {
-  "current": null,
-  "last_check_note": "2026-12-03 00:30 run: published #868 (due 2026-12-02, hero-ready); #869 due today but hero-less, skipped; #1635 already queued 2029-01-02, current cleared; next due hero-ready entry after #869 is in the 2028+ backlog.",
+  "current": {
+    "slug": "1636-safest-cars-are-just-the-newest-cars",
+    "phase": "DRAFT",
+    "journalist": "Vin Wreckage",
+    "started": "2026-12-03T02:30:00-08:00"
+  },
+  "last_check_note": "2026-12-03 02:30 run: RESEARCH done for #1636 (Vin Wreckage, exposure-window cross-tab); 1/day gate already consumed today by #868, #869 due today but hero-less (skipped again).",
   "last_checked": "2026-12-03T00:30:00-08:00",
   "last_completed": "2026-12-03T00:30:00-08:00",
   "last_completed_date": "2026-12-03",
@@ -10,7 +15,7 @@
   "last_published_slug": "868-buick-park-avenue-druggiest-drivers",
   "last_qa_date": "2026-12-03",
   "last_qa_note": "QA 2026-12-03 00:30 run: #868 live verified - story 200 via clean URL, hero JPEG 200 (f8edf526, image/jpeg, 407277B, 1920x1280), og:title + og:description + og:image (?v=f8edf526) present in deployed file, index card first in grid, sitemap entry live (2026-12-03).",
-  "last_worker_run": "2026-12-03T00:30:00-08:00",
+  "last_worker_run": "2026-12-03T02:30:00-08:00",
   "next": 1636,
   "queue": [
     {
