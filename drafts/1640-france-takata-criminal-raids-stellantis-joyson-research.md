@@ -61,9 +61,9 @@ exposure follows it. Rex Driverton's beat (investigations) fits exactly.
    attributed to ruptured Takata airbags. (CrimeSite/Philenews, Nov 28, 2026)
 9. **U.S. contrast:** NHTSA confirms 28 U.S. deaths and 400+ injuries from Takata
    inflators. Takata itself pleaded guilty in the U.S. in 2017 (wire fraud, $1B
-   settlement) and no longer exists. No U.S. carmaker has faced a criminal
-   investigation over its handling of Takata recalls. (MotorBiscuit, Nov 25, 2026,
-   citing NHTSA; Schmidt & Clark)
+   settlement) and no longer exists. The U.S. DOJ criminal case was against Takata;
+   the carmakers' U.S. exposure was civil (MDL settlements). (MotorBiscuit, Nov 25,
+   2026, citing NHTSA; Schmidt & Clark)
 
 ## Original contribution
 - **The humidity map, again:** 20 of 23 French deaths in overseas territories

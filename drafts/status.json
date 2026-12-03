@@ -1,14 +1,8 @@
 {
-  "current": {
-    "slug": "1640-france-takata-criminal-raids-stellantis-joyson",
-    "phase": "CRITIQUE",
-    "journalist": "Rex Driverton",
-    "started": "2026-12-03T11:30:00-08:00",
-    "round": 0
-  },
+  "current": null,
   "last_check_note": "2026-12-03 10:30 run: #1640 Honda desiccated Takata KILLED as duplicate - #1550 (SHIP_BLOCKED 2028-10-10) and #1583 already cover 26V765/810,592/desiccant angle. Draft+research deleted, status reset, next=1640. Duplicate check must grep research filenames WITHOUT head truncation.",
   "last_checked": "2026-12-03T08:30:00-08:00",
-  "last_completed": "2026-12-03T08:30:00-08:00",
+  "last_completed": "2026-12-03T12:00:00-08:00",
   "last_completed_date": "2026-12-03",
   "last_journalist": "Rex Driverton",
   "last_published": "2026-12-03T00:30:00-08:00",
@@ -16,7 +10,7 @@
   "last_published_slug": "868-buick-park-avenue-druggiest-drivers",
   "last_qa_date": "2026-12-03",
   "last_qa_note": "QA 2026-12-03 00:30 run: #868 live verified - story 200 via clean URL, hero JPEG 200 (f8edf526, image/jpeg, 407277B, 1920x1280), og:title + og:description + og:image (?v=f8edf526) present in deployed file, index card first in grid, sitemap entry live (2026-12-03).",
-  "last_worker_run": "2026-12-03T11:45:00-08:00",
+  "last_worker_run": "2026-12-03T12:00:00-08:00",
   "next": 1641,
   "queue": [
     {
@@ -31562,6 +31556,44 @@
         "critic_panel": "drafts/1639-jeep-grand-cherokee-brake-booster-petition-critic-panel-r0.md"
       },
       "note": "2026-12-03 08:30 run: RESEARCH->DRAFT->CRITIQUE(r0 avg 8.81, 7/7 >= 8.5, all hard gates)->SHIP in one run. Novel: NHTSA defect petition opened today Dec 3, 2026, 261,685 MY2023 Grand Cherokee/L over electric brake booster (displaced pedal position sensor); same-day NHTSA complaints-API archaeology, 5 verified exact-mechanism complaints ODI 11523878/11603787/11626761/11693418/11754867, 1,290-day trail; 21-campaign recall census incl. 3 coil-spring recalls; FARS paradox (Grand Cherokee 0.51 vs 0.54 median). Panel caught 2 factual errors pre-SHIP: 3->4 calendar years, 59->74 brake-tagged complaints. Queued 2029-01-06 (1 day after latest SHIP_BLOCKED 2029-01-05)."
+    },
+    {
+      "number": 1640,
+      "slug": "1640-france-takata-criminal-raids-stellantis-joyson",
+      "title": "France Raided Stellantis Over Takata, and the Criminal Case Is About the Recall, Not the Airbag",
+      "journalist": "Rex Driverton",
+      "kicker": "Investigation",
+      "phase": "SHIP_BLOCKED",
+      "ship_date": "2029-01-07",
+      "scores": {
+        "general_editor": 8.5,
+        "voice_coach": 9.0,
+        "ethics_reviewer": 8.5,
+        "social_shareability": 8.5,
+        "legal_accuracy": 9.0,
+        "research_rigor": 9.0,
+        "data_presentation": 8.5
+      },
+      "avg_critic": 8.71,
+      "critique_round": 0,
+      "hard_gates": {
+        "em_dashes": 0,
+        "banned_phrases": 0,
+        "the_starters_pct": 3.8,
+        "css_class": true,
+        "style_css": true,
+        "hero_jpeg": true,
+        "hero_dim": "1920x1280",
+        "hero_hash": "65ebca9a",
+        "word_count": 832
+      },
+      "files": {
+        "research": "drafts/1640-france-takata-criminal-raids-stellantis-joyson-research.md",
+        "story": "drafts/1640-france-takata-criminal-raids-stellantis-joyson.html",
+        "hero": "drafts/1640-france-takata-criminal-raids-stellantis-joyson.jpg",
+        "critic_panel": "drafts/1640-france-takata-criminal-raids-stellantis-joyson-critic-panel-r0.md"
+      },
+      "note": "2026-12-03 10:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. First #1640 attempt (Honda desiccated Takata) killed as duplicate of #1550/#1583; replacement angle: France criminal Takata raids (Paris prosecutor Nov 26, 2026). Round-0 panel VERDICT: SHIP (avg 8.71). Pre-panel fixes: lede search timing (Stellantis 2025, Joyson Nov 9), U.S. criminal absolute softened. Ship_date 2029-01-07 = 1 day after latest SHIP_BLOCKED (2029-01-06, #1639)."
     }
   ]
 }
