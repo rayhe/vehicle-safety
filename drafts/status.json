@@ -1,11 +1,6 @@
 {
-  "current": {
-    "slug": "1640-honda-desiccated-takata-recall",
-    "phase": "DRAFT",
-    "journalist": "Vin Wreckage",
-    "started": "2026-12-03T10:30:00-08:00"
-  },
-  "last_check_note": "Publish-queue: 1/day gate consumed by #868 (00:30 run); #869 due 2026-12-03 but hero-less, skipped; #870 due 2026-12-04. No publish this run. #1639 shipped to queue 2029-01-06.",
+  "current": null,
+  "last_check_note": "2026-12-03 10:30 run: #1640 Honda desiccated Takata KILLED as duplicate - #1550 (SHIP_BLOCKED 2028-10-10) and #1583 already cover 26V765/810,592/desiccant angle. Draft+research deleted, status reset, next=1640. Duplicate check must grep research filenames WITHOUT head truncation.",
   "last_checked": "2026-12-03T08:30:00-08:00",
   "last_completed": "2026-12-03T08:30:00-08:00",
   "last_completed_date": "2026-12-03",
@@ -16,7 +11,7 @@
   "last_qa_date": "2026-12-03",
   "last_qa_note": "QA 2026-12-03 00:30 run: #868 live verified - story 200 via clean URL, hero JPEG 200 (f8edf526, image/jpeg, 407277B, 1920x1280), og:title + og:description + og:image (?v=f8edf526) present in deployed file, index card first in grid, sitemap entry live (2026-12-03).",
   "last_worker_run": "2026-12-03T10:30:00-08:00",
-  "next": 1641,
+  "next": 1640,
   "queue": [
     {
       "journalist": "Rex Driverton",
