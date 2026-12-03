@@ -1,23 +1,17 @@
 {
-  "current": {
-    "journalist": "Clara Rollover",
-    "phase": "CRITIQUE",
-    "round": 0,
-    "slug": "1641-nissan-leaf-seat-belt-child-seat-consumer-reports",
-    "started": "2026-12-03T12:30:00-08:00"
-  },
-  "last_check_note": "2026-12-03 10:30 run: #1640 shipped to queue 2029-01-07 (France criminal Takata raids, Rex, avg 8.71). Publish-queue: 1/day gate consumed by #868 (00:30 run); #869 due 2026-12-03 but hero-less, skipped; #870 due 2026-12-04. No publish this run. First #1640 attempt (Honda desiccated Takata) killed as duplicate of #1550/#1583.",
-  "last_checked": "2026-12-03T12:30:00-08:00",
-  "last_completed": "2026-12-03T12:00:00-08:00",
+  "current": null,
+  "last_check_note": "2026-12-03 12:30 run: #1641 shipped to queue 2029-01-08 (Leaf seat belt / CR found it, Clara, avg 8.76). Publish-queue: 1/day gate consumed by #868 (00:30 run); #869 due 2026-12-03 but hero-less, skipped; #870 due 2026-12-04. No publish this run. Killed angles this run: Ford CO recall 26V782 (#1631), Honda 26V765 desiccated Takata (#1550/#1583), Porsche 26V762 airbag (#1633), Waymo RQ26006 (#1523), Explorer PE26008 (#1447), Chicco Fit360 (#1572), Intoxalock (#1571), H1 2026 fatality estimates (#1458/#1494/#1598), GM EV brake 26V717 (#1387), Ram 26V756 (#1547/#1568), Honda divide-by-zero 26V721 (#1457/#1533), Dodge wrong-engine Durango (#1603), Tesla 26V445 (#1576), Stellantis rearview 848,511 (#1479), Jeep 4xe (#1349).",
+  "last_checked": "2026-12-03T12:33:00-08:00",
+  "last_completed": "2026-12-03T12:33:00-08:00",
   "last_completed_date": "2026-12-03",
-  "last_journalist": "Rex Driverton",
+  "last_journalist": "Clara Rollover",
   "last_published": "2026-12-03T00:30:00-08:00",
   "last_published_date": "2026-12-03",
   "last_published_slug": "868-buick-park-avenue-druggiest-drivers",
   "last_qa_date": "2026-12-03",
   "last_qa_note": "QA 2026-12-03 00:30 run: #868 live verified - story 200 via clean URL, hero JPEG 200 (f8edf526, image/jpeg, 407277B, 1920x1280), og:title + og:description + og:image (?v=f8edf526) present in deployed file, index card first in grid, sitemap entry live (2026-12-03).",
-  "last_worker_run": "2026-12-03T12:30:00-08:00",
-  "next": 1641,
+  "last_worker_run": "2026-12-03T12:33:00-08:00",
+  "next": 1642,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -31600,6 +31594,47 @@
         "critic_panel": "drafts/1640-france-takata-criminal-raids-stellantis-joyson-critic-panel-r0.md"
       },
       "note": "2026-12-03 10:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. First #1640 attempt (Honda desiccated Takata) killed as duplicate of #1550/#1583; replacement angle: France criminal Takata raids (Paris prosecutor Nov 26, 2026). Round-0 panel VERDICT: SHIP (avg 8.71). Pre-panel fixes: lede search timing (Stellantis 2025, Joyson Nov 9), U.S. criminal absolute softened. Ship_date 2029-01-07 = 1 day after latest SHIP_BLOCKED (2029-01-06, #1639)."
+    },
+    {
+      "number": 1641,
+      "slug": "1641-nissan-leaf-seat-belt-child-seat-consumer-reports",
+      "title": "The Leaf's Seat Belt Only Fails When a Child Seat Is Attached",
+      "journalist": "Clara Rollover",
+      "kicker": "Investigation",
+      "phase": "SHIP_BLOCKED",
+      "ship_date": "2029-01-08",
+      "scores": {
+        "general_editor": 8.7,
+        "voice_coach": 8.8,
+        "ethics_reviewer": 8.8,
+        "social_shareability": 8.6,
+        "legal_accuracy": 8.8,
+        "research_rigor": 8.9,
+        "data_presentation": 8.7
+      },
+      "avg_critic": 8.76,
+      "critique_round": 0,
+      "hard_gates": {
+        "em_dashes": 0,
+        "banned_phrases": 0,
+        "the_starters_pct": 0.0,
+        "css_class": true,
+        "style_css": true,
+        "hero_jpeg": true,
+        "hero_dim": "1920x1280",
+        "hero_hash": "6cdf9414",
+        "word_count": 811,
+        "rhythm_pass": true,
+        "rhythm_short_pct": 8.3,
+        "rhythm_variance": 2028.7
+      },
+      "files": {
+        "research": "drafts/1641-nissan-leaf-seat-belt-child-seat-consumer-reports-research.md",
+        "story": "drafts/1641-nissan-leaf-seat-belt-child-seat-consumer-reports.html",
+        "hero": "drafts/1641-nissan-leaf-seat-belt-child-seat-consumer-reports.jpg",
+        "critic_panel": "drafts/1641-nissan-leaf-seat-belt-child-seat-consumer-reports-critic-panel-r0.md"
+      },
+      "note": "2026-12-03 12:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.76)/SHIP in one run. Nissan 26V425 (R26A7): 3,788 MY2026 Leafs, rear outboard ALR deactivates early, child seat won't stay cinched; Consumer Reports caught it Apr 22, 2026 in routine testing, no crash or complaint flagged it. Original finding: pre-production webbing lengthened 2,700 to 2,985 mm (+10.6%), shifting the ALR trigger point. Timeline: CR flag Apr 22, recall decided Jun 24 (63 days), final letters Nov 6 (198 days). Panel nits: 'final letters' label inferred from NHTSA record date; FMVSS self-certification wording loose; 198-day framing counts past the Jul 17 interim LATCH warning. Queued 2029-01-08."
     }
   ]
 }
