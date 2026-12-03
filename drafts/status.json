@@ -1,7 +1,12 @@
 {
-  "current": null,
-  "last_check_note": "2026-12-03 12:30 run: #1641 shipped to queue 2029-01-08 (Leaf seat belt / CR found it, Clara, avg 8.76). Publish-queue: 1/day gate consumed by #868 (00:30 run); #869 due 2026-12-03 but hero-less, skipped; #870 due 2026-12-04. No publish this run. Killed angles this run: Ford CO recall 26V782 (#1631), Honda 26V765 desiccated Takata (#1550/#1583), Porsche 26V762 airbag (#1633), Waymo RQ26006 (#1523), Explorer PE26008 (#1447), Chicco Fit360 (#1572), Intoxalock (#1571), H1 2026 fatality estimates (#1458/#1494/#1598), GM EV brake 26V717 (#1387), Ram 26V756 (#1547/#1568), Honda divide-by-zero 26V721 (#1457/#1533), Dodge wrong-engine Durango (#1603), Tesla 26V445 (#1576), Stellantis rearview 848,511 (#1479), Jeep 4xe (#1349).",
-  "last_checked": "2026-12-03T12:33:00-08:00",
+  "current": {
+    "slug": "1642-quebec-winter-tire-mandate-us-gap",
+    "phase": "DRAFT",
+    "journalist": "Axle McScatter",
+    "started": "2026-12-03T14:45:00-08:00"
+  },
+  "last_check_note": "2026-12-03 14:30 run: #1642 RESEARCH done \u2014 Quebec winter-tire mandate (Dec 1 season open, 36% death/serious-injury cut, 10%-vs-38% all-season overrepresentation, ~280 US lives/yr arithmetic). Axle McScatter. Publish-queue: 1/day gate consumed by #868 (00:30 run); #869 due 2026-12-03 hero-less, skipped; #870 due 2026-12-04. No publish this run.",
+  "last_checked": "2026-12-03T14:45:00-08:00",
   "last_completed": "2026-12-03T12:33:00-08:00",
   "last_completed_date": "2026-12-03",
   "last_journalist": "Clara Rollover",
@@ -10,7 +15,7 @@
   "last_published_slug": "868-buick-park-avenue-druggiest-drivers",
   "last_qa_date": "2026-12-03",
   "last_qa_note": "QA 2026-12-03 00:30 run: #868 live verified - story 200 via clean URL, hero JPEG 200 (f8edf526, image/jpeg, 407277B, 1920x1280), og:title + og:description + og:image (?v=f8edf526) present in deployed file, index card first in grid, sitemap entry live (2026-12-03).",
-  "last_worker_run": "2026-12-03T12:33:00-08:00",
+  "last_worker_run": "2026-12-03T14:45:00-08:00",
   "next": 1642,
   "queue": [
     {
