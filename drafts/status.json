@@ -1,24 +1,25 @@
 {
   "current": {
     "slug": "1635-five-star-car-other-driver-death-rate",
-    "phase": "CRITIQUE",
+    "phase": "SHIP_BLOCKED",
     "journalist": "Rex Driverton",
     "started": "2026-12-02T22:45:00-08:00",
     "number": 1635,
-    "round": 0
+    "round": 0,
+    "ship_date": "2029-01-02"
   },
   "last_check_note": "2026-12-02 20:30 run: #1634 shipped to queue (2029-01-01); no publish - 1/day slot already consumed by #867 (Publish commit 19d00538, 00:28 PST). Only due entry #868 (ship 2026-12-02, Dale Impactor III, The Druggiest Drivers in America Drive a Buick) held for Dec 3 1/day slot; hero re-verified ready (real JPEG 1920x1280, 407277 bytes). Current #1634 remains SHIP_BLOCKED, queued 2029-01-01. Queue 843 entries, 761 SHIP_BLOCKED.",
   "last_checked": "2026-12-02T20:30:00-08:00",
   "last_completed": "2026-11-28T00:30:00-08:00",
   "last_completed_date": "2026-11-28",
-  "last_journalist": "Axle McScatter",
+  "last_journalist": "Rex Driverton",
   "last_published": "2026-12-02T00:30:00-08:00",
   "last_published_date": "2026-12-02",
   "last_published_slug": "867-motorcycle-drunkest-operators",
   "last_qa_date": "2026-12-02",
   "last_qa_note": "QA 2026-12-02 00:30 run: #867 live verified - story 200 via clean URL (308 .html -> extensionless), hero JPEG 200 (93747e56, image/jpeg, 2352x1008), og:title + og:description + og:image (?v=93747e56) present in deployed file, index card first in grid, sitemap entry live (2026-12-02).",
-  "last_worker_run": "2026-12-02T22:50:00-08:00",
-  "next": 1635,
+  "last_worker_run": "2026-12-02T22:55:00-08:00",
+  "next": 1636,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -31366,6 +31367,43 @@
       "ship_date": "2029-01-01",
       "slug": "1634-six-recalls-199-vehicles-ford-704152-week",
       "title": "Six Recalls Filed the Week Ford Recalled 704,152 SUVs. Together They Cover 199 Vehicles"
+    },
+    {
+      "avg_critic": 8.86,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1635-five-star-car-other-driver-death-rate-critic-panel-r0.md",
+        "hero": "drafts/1635-five-star-car-other-driver-death-rate.jpg",
+        "research": "drafts/1635-five-star-car-other-driver-death-rate-research.md",
+        "story": "drafts/1635-five-star-car-other-driver-death-rate.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "rhythm": {
+          "long_pct": 45.6,
+          "short_pct": 14.0,
+          "variance": 488.3
+        },
+        "the_starters_pct": 7.8
+      },
+      "journalist": "Rex Driverton",
+      "note": "2026-12-02 22:50 run: shipped to queue (2029-01-02); avg 8.86, round 0. Nomberg Dec 2 cross-tab of 188 versions: Atlas 2WD driver rate 5, other-driver 94; 35% of five-star cars at/above avg driver death rate; FARS cross-check (337 models, median 0.54) reproduces shortlist order; Camry/Malibu IIHS gap 15 vs 116 collapses to 2.03 vs 2.03 in pooled FARS.",
+      "number": 1635,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data": 8.8,
+        "ethics": 9.0,
+        "general": 8.6,
+        "legal": 9.0,
+        "rigor": 8.9,
+        "social": 8.8,
+        "voice": 8.9
+      },
+      "ship_date": "2029-01-02",
+      "slug": "1635-five-star-car-other-driver-death-rate",
+      "title": "The Safest Car on the List Has a Driver Death Rate of 5. Its Other-Driver Rate Is 94"
     }
   ]
 }
