@@ -1,23 +1,17 @@
 {
-  "current": {
-    "slug": "1638-korea-recall-week-94584-steering",
-    "phase": "CRITIQUE",
-    "journalist": "Axle McScatter",
-    "round": 0,
-    "started": "2026-12-03T06:30:00-08:00"
-  },
+  "current": null,
   "last_check_note": "2026-12-03 04:30 run: #1637 RESEARCH+DRAFT+CRITIQUE(r0 avg 8.59, Rigor 7.5)+REVISE+SHIP done (Clara Rollover, r1 avg 8.77, queued 2029-01-04). PUBLISH-QUEUE: 1/day gate already consumed today by #868 (00:30 run); #869 due today but still hero-less, skipped again; #870 due 2026-12-04 hero-ready, next publish candidate.",
   "last_checked": "2026-12-03T00:30:00-08:00",
-  "last_completed": "2026-12-03T04:30:00-08:00",
+  "last_completed": "2026-12-03T06:30:00-08:00",
   "last_completed_date": "2026-12-03",
-  "last_journalist": "Clara Rollover",
+  "last_journalist": "Axle McScatter",
   "last_published": "2026-12-03T00:30:00-08:00",
   "last_published_date": "2026-12-03",
   "last_published_slug": "868-buick-park-avenue-druggiest-drivers",
   "last_qa_date": "2026-12-03",
   "last_qa_note": "QA 2026-12-03 00:30 run: #868 live verified - story 200 via clean URL, hero JPEG 200 (f8edf526, image/jpeg, 407277B, 1920x1280), og:title + og:description + og:image (?v=f8edf526) present in deployed file, index card first in grid, sitemap entry live (2026-12-03).",
-  "last_worker_run": "2026-12-03T04:30:00-08:00",
-  "next": 1638,
+  "last_worker_run": "2026-12-03T06:30:00-08:00",
+  "next": 1639,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -31480,6 +31474,47 @@
         "critic_panel": "drafts/1637-body-on-frame-suv-death-gap-critic-panel-r1.md"
       },
       "note": "2026-12-03 04:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.59, Rigor 7.5)/REVISE(r1 avg 8.77)/SHIP in one run. FARS 2014-2023 BoF vs unibody cross-tab: BoF rate 1.25 vs 0.47 (2.7x), 9.6% of SUV fleet, 22.1% of SUV deaths; Tahoe 2.49 vs Traverse 0.20 (12.5x). Round-0 rigor catches fixed in r1: 'a fifth' -> 'a little over a third' (0.47/1.25=0.38), Wrangler+Bronco exclusion 1.35 -> 1.54, 'every brand' -> Chevy/Ford/Toyota + Jeep Cherokee 1.73 vs Wrangler 0.84 counterexample. IIHS July 2026: 2023 Tahoe 4WD at 0 driver deaths. Queued 2029-01-04."
+    },
+    {
+      "number": 1638,
+      "slug": "1638-korea-recall-week-94584-steering",
+      "title": "Korea Recalled 94,584 Cars in One Week. 86% of Them Can't Steer.",
+      "journalist": "Axle McScatter",
+      "kicker": "By The Numbers",
+      "ship_date": "2029-01-05",
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "general_editor": 8.7,
+        "voice_coach": 8.8,
+        "ethics_reviewer": 9.0,
+        "social_shareability": 8.5,
+        "legal_accuracy": 8.7,
+        "research_rigor": 8.8,
+        "data_presentation": 8.8
+      },
+      "avg_critic": 8.76,
+      "critique_round": 0,
+      "hard_gates": {
+        "em_dashes": 0,
+        "banned_phrases": 0,
+        "the_starters_pct": 9.4,
+        "css_class": true,
+        "style_css": true,
+        "hero_jpeg": true,
+        "hero_dim": "1920x1280",
+        "hero_hash": "e74f86e1",
+        "rhythm_variance": 692.0,
+        "rhythm_short_pct": 12.5,
+        "rhythm_long_pct": 47.9,
+        "word_count": 1062
+      },
+      "files": {
+        "research": "drafts/1638-korea-recall-week-94584-steering-research.md",
+        "story": "drafts/1638-korea-recall-week-94584-steering.html",
+        "hero": "drafts/1638-korea-recall-week-94584-steering.jpg",
+        "critic_panel": "drafts/1638-korea-recall-week-94584-steering-critic-panel-r0.md"
+      },
+      "note": "2026-12-03 06:30 run: RESEARCH->DRAFT->CRITIQUE(r0 avg 8.76, 7/7 >= 8.5, all hard gates)->SHIP in one run. Novel: Korea MOLIT Dec 3 batch census, 94,584 vehicles / 18 models / 5 automakers; steering defects 81,629 = 86.3%; EV work trucks 52,728 = 55.8%; US cross-checks via NHTSA API (Ford 25V455 850,318 same failure mode; 2024 Tiguan no steering campaign). Pre-panel fix: research-file KG start date corrected Dec 5 -> Dec 4 (Yonhap 'starting Friday'); draft itself clean. Queued 2029-01-05 (1 day after latest SHIP_BLOCKED 2029-01-04)."
     }
   ]
 }

@@ -40,7 +40,7 @@ South Korea's transport ministry announced a single recall batch covering 94,584
 - Five automakers, 94,584 vehicles, 18 models, per South Korea's Ministry of Land, Infrastructure and Transport.
 - Hyundai Porter II Electric: 30,906 trucks. Kia Bongo III EV: 21,822 trucks. Defect: inadequate moisture-ingress prevention in the electric power steering (MDPS); moisture or foreign substances entering the system can cause abnormal steering operation while driving. Recalls start Dec 4, 2026.
 - Volkswagen Group Korea: 28,901 vehicles across nine models, including Tiguan 2.0 TDI, recalling since Nov 20, 2026. Defect: insufficient corrosion resistance of the right fastening bolt in the steering gear; moisture can corrode and snap the bolt, causing loss of steering.
-- KG Mobility: 10,433 vehicles across three models, including the Musso pickup, starting Dec 5, 2026. Defect: loose wheel nuts that can cause wheels to come off while driving.
+- KG Mobility: 10,433 vehicles across three models, including the Musso pickup, starting Dec 4, 2026 ("starting Friday" in the Yonhap report; Dec 4, 2026 is a Friday). Defect: loose wheel nuts that can cause wheels to come off while driving.
 - Ford: 2,522 vehicles across four models, including the Explorer SUV, starting Dec 21, 2026. Defect: defective fuel pumps that can cause engines to stall while driving.
 
 ### The arithmetic (original)
