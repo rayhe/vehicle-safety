@@ -1,14 +1,8 @@
 {
-  "current": {
-    "slug": "1637-body-on-frame-suv-death-gap",
-    "phase": "CRITIQUE",
-    "journalist": "Clara Rollover",
-    "started": "2026-12-03T04:30:00-08:00",
-    "round": 0
-  },
-  "last_check_note": "2026-12-03 02:30 run: #1636 RESEARCH+DRAFT+CRITIQUE+SHIP done (Vin Wreckage, avg 8.80, queued 2029-01-03). PUBLISH-QUEUE: 1/day gate consumed by #868 (00:30 run); #869 due today but still hero-less (media upstream 503), skipped; #870 due 2026-12-04 hero-ready, next publish candidate.",
+  "current": null,
+  "last_check_note": "2026-12-03 04:30 run: #1637 RESEARCH+DRAFT+CRITIQUE(r0 avg 8.59, Rigor 7.5)+REVISE+SHIP done (Clara Rollover, r1 avg 8.77, queued 2029-01-04). PUBLISH-QUEUE: 1/day gate already consumed today by #868 (00:30 run); #869 due today but still hero-less, skipped again; #870 due 2026-12-04 hero-ready, next publish candidate.",
   "last_checked": "2026-12-03T00:30:00-08:00",
-  "last_completed": "2026-12-03T02:30:00-08:00",
+  "last_completed": "2026-12-03T04:30:00-08:00",
   "last_completed_date": "2026-12-03",
   "last_journalist": "Clara Rollover",
   "last_published": "2026-12-03T00:30:00-08:00",
@@ -16,8 +10,8 @@
   "last_published_slug": "868-buick-park-avenue-druggiest-drivers",
   "last_qa_date": "2026-12-03",
   "last_qa_note": "QA 2026-12-03 00:30 run: #868 live verified - story 200 via clean URL, hero JPEG 200 (f8edf526, image/jpeg, 407277B, 1920x1280), og:title + og:description + og:image (?v=f8edf526) present in deployed file, index card first in grid, sitemap entry live (2026-12-03).",
-  "last_worker_run": "2026-12-03T02:30:00-08:00",
-  "next": 1637,
+  "last_worker_run": "2026-12-03T04:30:00-08:00",
+  "next": 1638,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -31440,6 +31434,46 @@
         "critic_panel": "drafts/1636-safest-cars-are-just-the-newest-cars-critic-panel-r0.md"
       },
       "note": "2026-12-03 02:30 run: Round-0 panel VERDICT: SHIP (avg 8.80). Pre-panel fixes: rhythm fail 38.6% short merged to 2.8% PASS; 1 literal em dash in meta description removed; sedan within-class n=1 caveat added. Exposure-window cross-tab: 18x cohort gradient, SUV-only 11.6x, national rate +17% over window."
+    },
+    {
+      "number": 1637,
+      "slug": "1637-body-on-frame-suv-death-gap",
+      "title": "The Tahoe Kills at 12 Times the Rate of the Traverse. Same Badge, Same Dealer.",
+      "journalist": "Clara Rollover",
+      "kicker": "The Gap",
+      "phase": "SHIP_BLOCKED",
+      "ship_date": "2029-01-04",
+      "critique_round": 1,
+      "avg_critic": 8.77,
+      "scores": {
+        "general_editor": 8.6,
+        "voice_coach": 8.8,
+        "ethics_reviewer": 9.0,
+        "social_shareability": 8.5,
+        "legal_accuracy": 9.0,
+        "research_rigor": 8.8,
+        "data_presentation": 8.7
+      },
+      "hard_gates": {
+        "em_dashes": 0,
+        "banned_phrases": 0,
+        "the_starters_pct": 2.0,
+        "css_class": true,
+        "style_css": true,
+        "hero_jpeg": true,
+        "hero_dim": "1920x1280",
+        "hero_hash": "7e65499e",
+        "rhythm_variance": 849.4,
+        "rhythm_short_pct": 5.0,
+        "word_count": 1186
+      },
+      "files": {
+        "research": "drafts/1637-body-on-frame-suv-death-gap-research.md",
+        "story": "drafts/1637-body-on-frame-suv-death-gap.html",
+        "hero": "drafts/1637-body-on-frame-suv-death-gap.jpg",
+        "critic_panel": "drafts/1637-body-on-frame-suv-death-gap-critic-panel-r1.md"
+      },
+      "note": "2026-12-03 04:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.59, Rigor 7.5)/REVISE(r1 avg 8.77)/SHIP in one run. FARS 2014-2023 BoF vs unibody cross-tab: BoF rate 1.25 vs 0.47 (2.7x), 9.6% of SUV fleet, 22.1% of SUV deaths; Tahoe 2.49 vs Traverse 0.20 (12.5x). Round-0 rigor catches fixed in r1: 'a fifth' -> 'a little over a third' (0.47/1.25=0.38), Wrangler+Bronco exclusion 1.35 -> 1.54, 'every brand' -> Chevy/Ford/Toyota + Jeep Cherokee 1.73 vs Wrangler 0.84 counterexample. IIHS July 2026: 2023 Tahoe 4WD at 0 driver deaths. Queued 2029-01-04."
     }
   ]
 }
