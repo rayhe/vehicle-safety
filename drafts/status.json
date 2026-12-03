@@ -1,23 +1,17 @@
 {
-  "current": {
-    "slug": "1642-quebec-winter-tire-mandate-us-gap",
-    "phase": "CRITIQUE",
-    "journalist": "Axle McScatter",
-    "started": "2026-12-03T14:45:00-08:00",
-    "round": 0
-  },
-  "last_check_note": "2026-12-03 14:30 run: #1642 DRAFT done \u2014 Quebec winter-tire mandate, Axle McScatter, 730 words, hero JPEG 1920x1280 ?v=9023d559. Gates pre-checked: em 0, banned 0, The 2.4%, rhythm PASS (var 598.8, short 8.3%, long 58.3%). Publish-queue: 1/day gate consumed by #868; #869 due today hero-less, skipped; #870 due 2026-12-04. No publish this run.",
-  "last_checked": "2026-12-03T15:00:00-08:00",
-  "last_completed": "2026-12-03T12:33:00-08:00",
+  "current": null,
+  "last_check_note": "2026-12-03 14:30 run: #1642 shipped to queue 2029-01-09 (Quebec winter-tire mandate, Axle, avg 8.93). Publish-queue: 1/day gate consumed by #868 (00:30 run); #869 due 2026-12-03 hero-less, skipped; #870 due 2026-12-04. No publish this run. Killed angles this run: Ford CO 26V782 (#1631), Compass 26V772 (#1627), Porsche 26V762 (#1633), Jeep GC brake booster (#1639), BMW X3 pedestrian (#1624), Kicks IIHS (#1244/#1408), H1 2026 estimates, 2025 full-year deaths (published), bicyclist +4% 2025 (published), Forester rear-belt fix (#1557).",
+  "last_checked": "2026-12-03T15:10:00-08:00",
+  "last_completed": "2026-12-03T15:10:00-08:00",
   "last_completed_date": "2026-12-03",
-  "last_journalist": "Clara Rollover",
+  "last_journalist": "Axle McScatter",
   "last_published": "2026-12-03T00:30:00-08:00",
   "last_published_date": "2026-12-03",
   "last_published_slug": "868-buick-park-avenue-druggiest-drivers",
   "last_qa_date": "2026-12-03",
   "last_qa_note": "QA 2026-12-03 00:30 run: #868 live verified - story 200 via clean URL, hero JPEG 200 (f8edf526, image/jpeg, 407277B, 1920x1280), og:title + og:description + og:image (?v=f8edf526) present in deployed file, index card first in grid, sitemap entry live (2026-12-03).",
-  "last_worker_run": "2026-12-03T15:00:00-08:00",
-  "next": 1642,
+  "last_worker_run": "2026-12-03T15:10:00-08:00",
+  "next": 1643,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -31641,6 +31635,47 @@
         "critic_panel": "drafts/1641-nissan-leaf-seat-belt-child-seat-consumer-reports-critic-panel-r0.md"
       },
       "note": "2026-12-03 12:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.76)/SHIP in one run. Nissan 26V425 (R26A7): 3,788 MY2026 Leafs, rear outboard ALR deactivates early, child seat won't stay cinched; Consumer Reports caught it Apr 22, 2026 in routine testing, no crash or complaint flagged it. Original finding: pre-production webbing lengthened 2,700 to 2,985 mm (+10.6%), shifting the ALR trigger point. Timeline: CR flag Apr 22, recall decided Jun 24 (63 days), final letters Nov 6 (198 days). Panel nits: 'final letters' label inferred from NHTSA record date; FMVSS self-certification wording loose; 198-day framing counts past the Jul 17 interim LATCH warning. Queued 2029-01-08."
+    },
+    {
+      "number": 1642,
+      "slug": "1642-quebec-winter-tire-mandate-us-gap",
+      "title": "Quebec Made Winter Tires the Law. Severe Winter Crashes Fell 36%. America Still Trusts \"All-Season\".",
+      "journalist": "Axle McScatter",
+      "kicker": "By The Numbers",
+      "phase": "SHIP_BLOCKED",
+      "ship_date": "2029-01-09",
+      "scores": {
+        "general_editor": 9.0,
+        "voice_coach": 8.9,
+        "ethics_reviewer": 9.0,
+        "social_shareability": 8.8,
+        "legal_accuracy": 8.9,
+        "research_rigor": 8.9,
+        "data_presentation": 9.0
+      },
+      "avg_critic": 8.93,
+      "critique_round": 1,
+      "hard_gates": {
+        "em_dashes": 0,
+        "banned_phrases": 0,
+        "the_starters_pct": 2.8,
+        "css_class": true,
+        "style_css": true,
+        "hero_jpeg": true,
+        "hero_dim": "1920x1280",
+        "hero_hash": "9023d559",
+        "word_count": 732,
+        "rhythm_pass": true,
+        "rhythm_short_pct": 8.3,
+        "rhythm_variance": 601.1
+      },
+      "files": {
+        "research": "drafts/1642-quebec-winter-tire-mandate-us-gap-research.md",
+        "story": "drafts/1642-quebec-winter-tire-mandate-us-gap.html",
+        "hero": "drafts/1642-quebec-winter-tire-mandate-us-gap.jpg",
+        "critic_panel": "drafts/1642-quebec-winter-tire-mandate-us-gap-critic-panel-r1.md"
+      },
+      "note": "2026-12-03 14:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.79, r1 avg 8.93)/SHIP in one run. Quebec winter-tire mandate season opened Dec 1, 2026 (Dec 1-Mar 15, $200-$300 fine); no US state requires winter tires. Original findings: 10% of Quebec cars ran all-seasons but 38% of fatal/serious winter crashes involved one (3.8x overrepresentation, MTQ police data, winter 2004-05); applying Quebec 36% death/serious-injury crash cut to ~784 US winter-condition deaths/yr (FARS 2015-2024) yields ~282 lives/yr, labeled an illustration. Round-0 revision: headline Winter Deaths Fell 36% corrected to Severe Winter Crashes Fell 36% (36% = death-or-serious-injury crashes), uncited $600-$1,200 cost range softened, unverifiable never-in-print claim removed. Gates re-run after fixes: em 0, banned 0, The 2.8%, rhythm PASS. Publish-queue: 1/day gate consumed by #868 (00:30 run); #869 due 2026-12-03 hero-less, skipped; #870 due 2026-12-04. No publish this run. Killed angles this run: Ford CO recall 26V782 (#1631), Jeep Compass 26V772 (#1627), Porsche 26V762 (#1633), Jeep GC brake-booster petition (#1639), BMW X3 pedestrian perfect score (#1624), Nissan Kicks IIHS win (#1244/#1408), H1 2026 fatality estimates, 2025 full-year 36,640 deaths (already published), bicyclist deaths up 4% in 2025 (already published), Forester rear-belt fix (#1557)."
     }
   ]
 }
