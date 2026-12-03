@@ -8,8 +8,8 @@
     "slug": "1633-porsche-bmw-airbag-turns-on-its-owner",
     "started": "2026-12-02T08:30:00-08:00"
   },
-  "last_check_note": "2026-12-02 14:30 run: no publish - 1/day slot already consumed by #867 (Publish commit 19d00538, 00:28 PST). Only due entry #868 (ship 2026-12-02, Dale Impactor III, The Druggiest Drivers in America Drive a Buick) held for Dec 3 1/day slot; hero re-verified ready (real JPEG 1920x1280, 407277 bytes). Current #1633 remains SHIP_BLOCKED, queued 2028-12-31. Queue 842 entries, 760 SHIP_BLOCKED.",
-  "last_checked": "2026-12-02T14:30:00-08:00",
+  "last_check_note": "2026-12-02 16:30 run: no publish - 1/day slot already consumed by #867 (Publish commit 19d00538, 00:28 PST). Only due entry #868 (ship 2026-12-02, Dale Impactor III, The Druggiest Drivers in America Drive a Buick) held for Dec 3 1/day slot; hero re-verified ready (real JPEG 1920x1280, 407277 bytes). Current #1633 remains SHIP_BLOCKED, queued 2028-12-31. Queue 842 entries, 760 SHIP_BLOCKED.",
+  "last_checked": "2026-12-02T16:30:00-08:00",
   "last_completed": "2026-11-28T00:30:00-08:00",
   "last_completed_date": "2026-11-28",
   "last_journalist": "Mia Crumplezone",
@@ -18,7 +18,7 @@
   "last_published_slug": "867-motorcycle-drunkest-operators",
   "last_qa_date": "2026-12-02",
   "last_qa_note": "QA 2026-12-02 00:30 run: #867 live verified - story 200 via clean URL (308 .html -> extensionless), hero JPEG 200 (93747e56, image/jpeg, 2352x1008), og:title + og:description + og:image (?v=93747e56) present in deployed file, index card first in grid, sitemap entry live (2026-12-02).",
-  "last_worker_run": "2026-12-02T14:30:00-08:00",
+  "last_worker_run": "2026-12-02T16:30:00-08:00",
   "next": 1634,
   "queue": [
     {
@@ -2761,7 +2761,7 @@
       },
       "journalist": "Dale Impactor III",
       "kicker": "Sobriety Report",
-      "note": "2026-12-02 12:30 run: 1/day slot consumed by #867 (published 2026-12-02, live-verified 200); #868 due today (2026-12-02), hero re-verified real JPEG 1920x1280, held for Dec 3. Prior note: 2026-09-10 slot consumed by #864 (ship_date 2026-09-10); queued for next open date after #867 (2026-11-11)",
+      "note": "2026-12-02 16:30 run: 1/day slot consumed by #867 (published 2026-12-02, live-verified 200); #868 due today (2026-12-02), hero re-verified real JPEG 1920x1280, held for Dec 3. Prior note: 2026-09-10 slot consumed by #864 (ship_date 2026-09-10); queued for next open date after #867 (2026-11-11)",
       "number": 868,
       "phase": "SHIP_BLOCKED",
       "ship_date": "2026-12-02",
