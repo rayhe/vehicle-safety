@@ -1,23 +1,17 @@
 {
-  "current": {
-    "slug": "1636-safest-cars-are-just-the-newest-cars",
-    "phase": "CRITIQUE",
-    "journalist": "Vin Wreckage",
-    "started": "2026-12-03T02:30:00-08:00",
-    "round": 0
-  },
+  "current": null,
   "last_check_note": "2026-12-03 02:30 run: RESEARCH done for #1636 (Vin Wreckage, exposure-window cross-tab); 1/day gate already consumed today by #868, #869 due today but hero-less (skipped again).",
   "last_checked": "2026-12-03T00:30:00-08:00",
-  "last_completed": "2026-12-03T00:30:00-08:00",
+  "last_completed": "2026-12-03T02:30:00-08:00",
   "last_completed_date": "2026-12-03",
-  "last_journalist": "Rex Driverton",
+  "last_journalist": "Vin Wreckage",
   "last_published": "2026-12-03T00:30:00-08:00",
   "last_published_date": "2026-12-03",
   "last_published_slug": "868-buick-park-avenue-druggiest-drivers",
   "last_qa_date": "2026-12-03",
   "last_qa_note": "QA 2026-12-03 00:30 run: #868 live verified - story 200 via clean URL, hero JPEG 200 (f8edf526, image/jpeg, 407277B, 1920x1280), og:title + og:description + og:image (?v=f8edf526) present in deployed file, index card first in grid, sitemap entry live (2026-12-03).",
   "last_worker_run": "2026-12-03T02:30:00-08:00",
-  "next": 1636,
+  "next": 1637,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -31402,6 +31396,44 @@
       "ship_date": "2029-01-02",
       "slug": "1635-five-star-car-other-driver-death-rate",
       "title": "The Safest Car on the List Has a Driver Death Rate of 5. Its Other-Driver Rate Is 94"
+    },
+    {
+      "number": 1636,
+      "slug": "1636-safest-cars-are-just-the-newest-cars",
+      "title": "The Safest Cars in America Are Just the Newest Ones",
+      "journalist": "Vin Wreckage",
+      "kicker": "Existential Dread",
+      "phase": "SHIP_BLOCKED",
+      "ship_date": "2029-01-03",
+      "critique_round": 0,
+      "avg_critic": 8.8,
+      "scores": {
+        "general_editor": 8.6,
+        "voice_coach": 8.5,
+        "ethics_reviewer": 9.0,
+        "social_shareability": 8.5,
+        "legal_accuracy": 9.0,
+        "research_rigor": 8.5,
+        "data_presentation": 8.5
+      },
+      "hard_gates": {
+        "em_dashes": 0,
+        "banned_phrases": 0,
+        "the_starters_pct": 12.5,
+        "css_class": true,
+        "style_css": true,
+        "hero_jpeg": true,
+        "hero_dim": "1920x1280",
+        "hero_hash": "77c0a2d5",
+        "word_count": 763
+      },
+      "files": {
+        "research": "drafts/1636-safest-cars-are-just-the-newest-cars-research.md",
+        "story": "drafts/1636-safest-cars-are-just-the-newest-cars.html",
+        "hero": "drafts/1636-safest-cars-are-just-the-newest-cars.jpg",
+        "critic_panel": "drafts/1636-safest-cars-are-just-the-newest-cars-critic-panel-r0.md"
+      },
+      "note": "2026-12-03 02:30 run: Round-0 panel VERDICT: SHIP (avg 8.80). Pre-panel fixes: rhythm fail 38.6% short merged to 2.8% PASS; 1 literal em dash in meta description removed; sedan within-class n=1 caveat added. Exposure-window cross-tab: 18x cohort gradient, SUV-only 11.6x, national rate +17% over window."
     }
   ]
 }
