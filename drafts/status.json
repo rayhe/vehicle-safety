@@ -1,7 +1,7 @@
 {
   "current": null,
-  "last_check_note": "2026-12-04 12:30 run: RESEARCH kill-test FAIL, no new article. Fresh Dec 4 candidates re-checked: Ford CO 26V782 already #1631; Durango wrong-powertrain 26V760 already #1603 (SHIP_BLOCKED 2028-12-02); BMW X3 pedestrian-perfect already #1624 (SHIP_BLOCKED 2028-12-22); Ford IPC-blank 26V777 KILLED (1,130 vehicles, expansion of 19V076/26V372, software reprogram, no injuries, routine); IIHS 2026 Gladiator small-overlap ratings KILLED (routine ratings-page refresh, frame-rail reinforcement Oct 2025, driver G / passenger A, no press release or award angle); IIHS small-car rear-seat already published; commercial-van crash-avoidance already #1160. Publish-queue: 1/day slot already consumed by Publish #870 (2026-12-04). Earliest due #869 (2026-12-03) still hero-less, skipped per no-stall rule; #871 due 2026-12-05, hero-ready, next publish candidate.",
-  "last_checked": "2026-12-04T12:30:00-08:00",
+  "last_check_note": "2026-12-04 14:30 run: RESEARCH kill-test FAIL, no new article. Fresh Dec 4 candidates all covered or killed: Ford CO 26V782 already #1631; Porsche airbag 26V762 already #1633; Jeep Compass 26V772 already #1627; Durango 26V760 already #1603; Waymo 26E087 covered x4; Jeep Grand Cherokee brake-booster ODI (261,685, 3 incidents, no crashes/injuries) already #1639 petition deep-dive; DTN illegal-inflator Dec deaths update KILLED (2 more deaths, but story heavily covered #824 published / #957 PARKED / #958 / #1555, no new mechanism or enforcement action, alert's 8-killed count conflicts with site's 11-death tally - rehash); single fatal crashes (FM 1960 Houston, Staten Island officer, Owasso, Williamstown) KILLED (local single-crash news, no data angle); IIHS small-car rear-seat already published; commercial-van crash-avoidance already #1160. Publish-queue: 1/day slot already consumed by Publish #870 (2026-12-04). CORRECTION: #869 IS hero-ready (drafts/869-june-2026-rate-reversal.jpg, real JPEG 1920x1280, sha256 d3a66e84) - 12:30 'hero-less' note was wrong (checked images/ instead of drafts/); #869 due 2026-12-03 is earliest-due hero-ready, first candidate for Dec 5 slot; #871 due 2026-12-05 also hero-ready.",
+  "last_checked": "2026-12-04T14:30:00-08:00",
   "last_completed": "2026-12-04T04:30:00-08:00",
   "last_completed_date": "2026-12-03",
   "last_journalist": "Mia Crumplezone",
@@ -10,7 +10,7 @@
   "last_published_slug": "870-five-star-rating-1976-body-dummy-gap",
   "last_qa_date": "2026-12-04",
   "last_qa_note": "QA 2026-12-04 00:30 run: #870 live verified - story 200 via canonical redirect, hero JPEG 200 (235ce96c, image/jpeg, 553965B, 1920x1280), og:title + og:description + og:image (?v=235ce96c) present in deployed file, index card first in grid, sitemap entry live (2026-12-04).",
-  "last_worker_run": "2026-12-04T12:30:00-08:00",
+  "last_worker_run": "2026-12-04T14:30:00-08:00",
   "next": 1650,
   "queue": [
     {
@@ -2780,7 +2780,7 @@
       },
       "journalist": "Rex Driverton",
       "kicker": "Investigation",
-      "note": "7 critics all >=8.5 (avg 8.79). SHIP_BLOCKED: hero JPEG generation failed 2026-09-10 (media upstream 503 x3). Generate drafts/869-june-2026-rate-reversal.jpg, move to images/, add ?v= hash to og:image and hero img before ship. Queued for next open date after #868 (2026-11-12). | 2026-12-03 06:30 run: 1/day gate already consumed by #868 (00:30 run); #869 still hero-less, skipped again; #870 due 2026-12-04 hero-ready, next publish candidate. | 2026-12-03 08:30 run: 1/day gate already consumed today (#868, 00:30 run); #869 still hero-less, skipped again; #870 due 2026-12-04 hero-ready, next publish candidate. | 2026-12-04 06:30 run: 1/day slot consumed by #870; #869 still hero-less, skipped again. | 2026-12-04 08:30 run: hero generated (JPEG 1920x1280, hash f8d92129), ?v= added to og:image and hero img. Article is hero-ready for next publish run; NOT published today (1/day gate already used).",
+      "note": "7 critics all >=8.5 (avg 8.79). SHIP_BLOCKED: hero JPEG generation failed 2026-09-10 (media upstream 503 x3). Generate drafts/869-june-2026-rate-reversal.jpg, move to images/, add ?v= hash to og:image and hero img before ship. Queued for next open date after #868 (2026-11-12). | 2026-12-03 06:30 run: 1/day gate already consumed by #868 (00:30 run); #869 still hero-less, skipped again; #870 due 2026-12-04 hero-ready, next publish candidate. | 2026-12-03 08:30 run: 1/day gate already consumed today (#868, 00:30 run); #869 still hero-less, skipped again; #870 due 2026-12-04 hero-ready, next publish candidate. | 2026-12-04 06:30 run: 1/day slot consumed by #870; #869 still hero-less, skipped again. | 2026-12-04 08:30 run: hero generated (JPEG 1920x1280, hash f8d92129), ?v= added to og:image and hero img. Article is hero-ready for next publish run; NOT published today (1/day gate already used). | 2026-12-04 14:30 run: CORRECTION to 12:30 note - #869 is NOT hero-less. Hero verified in drafts/ (real JPEG 1920x1280, sha256 d3a66e84). 12:30 run apparently checked images/ (publish location); heroes live in drafts/ until publish. #869 is earliest-due (2026-12-03) and hero-ready - first publish candidate for next open 1/day slot (Dec 5). No publish today: slot already consumed by Publish #870.",
       "number": 869,
       "phase": "SHIP_BLOCKED",
       "ship_date": "2026-12-03",
