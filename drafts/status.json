@@ -1,23 +1,17 @@
 {
-  "current": {
-    "slug": "1644-fmvss-213a-car-seat-side-impact-standard-december-5",
-    "phase": "CRITIQUE",
-    "journalist": "Clara Rollover",
-    "started": "2026-12-03T18:30:00-08:00",
-    "round": 0
-  },
-  "last_check_note": "2026-12-03 16:30 run: #1643 shipped to queue 2029-01-10 (GM Lyriq brake software 26V717, Mia, avg 8.90). Publish-queue: 1/day gate consumed by #868 (00:30 run); #869 due 2026-12-03 hero-less, skipped; #870 due 2026-12-04. No publish this run. Killed angles this run: Ford CO 26V782 (#1631), Compass 26V772 (#1627), Porsche 26V762 (#1633), Jeep GC brake booster (#1639), BMW X3 pedestrian (#1624), Kicks IIHS (#1244/#1408), H1 2026 estimates, 2025 full-year deaths (published), bicyclist +4% 2025 (published), Forester rear-belt fix (#1557), Hyundai Kona knuckle 26V069 (Feb 2026 stale; knuckle theme #1011/#1036/#1163/#1405/#1626), Honda Takata 26V765 810,592 (#1550/#1583), Durango wrong powertrain 26V760 (#1603), Waymo school-bus query (#1177/#1445/#1461/#1523/#1599), F-150 tailgate cable 26V689 (#1297 theme), GM van steering nut 26V718 (#1625).",
+  "current": null,
+  "last_check_note": "2026-12-03 18:30 run: #1644 shipped to queue 2029-01-11 (FMVSS 213a car seat side-impact standard, Clara, avg 8.79). Publish-queue: 1/day gate consumed by #868 (00:30 run); #869 due 2026-12-03 hero-less, skipped; #870 due 2026-12-04. No publish this run. Killed angles this run: Ford CO 26V782 (#1631), Porsche 26V762 (#1633), Waymo 26E086 (#1619), Honda stop-start (#1527/#1604), Explorer PE26008 airbag burns (#1447/#1590), H1 2026 estimates, Kicks IIHS (#1244/#1408), Silverado vs Mazda3 IIHS (pickup-bestseller-iihs-shutout, #1126, #1199), Telluride TSP+ vs 4Runner (#874/#1209/#1376/#1519), BMW X3 pedestrian (#1624), Ram ProMaster 26V773 (88 units), BMW M3/M4 26V775 (3 units), Rivian 26V761 (#1581), Volvo/Mack knuckle 26V758/759 (#1626), Lincoln park pawl 26V402 (#1339), AEB delay (#1574/#1608), BMW park-outside (#1548).",
   "last_checked": "2026-12-03T15:10:00-08:00",
-  "last_completed": "2026-12-03T16:30:00-08:00",
+  "last_completed": "2026-12-03T18:30:00-08:00",
   "last_completed_date": "2026-12-03",
-  "last_journalist": "Mia Crumplezone",
+  "last_journalist": "Clara Rollover",
   "last_published": "2026-12-03T00:30:00-08:00",
   "last_published_date": "2026-12-03",
   "last_published_slug": "868-buick-park-avenue-druggiest-drivers",
   "last_qa_date": "2026-12-03",
   "last_qa_note": "QA 2026-12-03 00:30 run: #868 live verified - story 200 via clean URL, hero JPEG 200 (f8edf526, image/jpeg, 407277B, 1920x1280), og:title + og:description + og:image (?v=f8edf526) present in deployed file, index card first in grid, sitemap entry live (2026-12-03).",
   "last_worker_run": "2026-12-03T18:30:00-08:00",
-  "next": 1643,
+  "next": 1645,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -31723,6 +31717,47 @@
         "critic_panel": "drafts/1643-gm-lyriq-brake-software-recall-26v717-critic-panel-r1.md"
       },
       "note": "2026-12-03 16:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.74 REVISE, r1 avg 8.90 SHIP)/SHIP complete, queued SHIP_BLOCKED 2029-01-10. GM 26V717: 67,380 Lyriq/Blazer EV/Celestiq/Vistiq pAWD EVs, BSCM slip-calculation defect, temporary braking loss on light braking + sharp turn + bump (driveway lip); 24 complaints, 20 minor accidents, 2 minor injuries. Novel: 2024 Lyriq carrying the 24V589 remedy software hit a garage Apr 10 2026 (Speak Up for Safety); GM replicated it, production-line fix Sep 7 2026 predated Oct 22 recall decision; 2024 Lyriq alone (22,819) exceeds whole 2024 recall (21,469). Primary Part 573 PDF read in full. R0 fixes: weight two-and-a-half-ton to nearly three-ton, Celestiq price year-tagged, refs pointed at primary filing, complaints window + AWD-vs-pAWD disclosure added. Gates r1: em 0, banned 0, The 0.0%, rhythm PASS, hero JPEG 1920x1280 ?v=15b264ab."
+    },
+    {
+      "number": 1644,
+      "slug": "1644-fmvss-213a-car-seat-side-impact-standard-december-5",
+      "title": "The First Side-Impact Test for Car Seats Starts Saturday. It Arrived 17 Months Late",
+      "journalist": "Clara Rollover",
+      "kicker": "Investigation",
+      "phase": "SHIP_BLOCKED",
+      "ship_date": "2029-01-11",
+      "scores": {
+        "general_editor": 8.8,
+        "voice_coach": 8.9,
+        "ethics_reviewer": 9.0,
+        "social_shareability": 8.6,
+        "legal_accuracy": 8.8,
+        "research_rigor": 8.7,
+        "data_presentation": 8.7
+      },
+      "avg_critic": 8.79,
+      "critique_round": 0,
+      "hard_gates": {
+        "em_dashes": 0,
+        "banned_phrases": 0,
+        "the_starters_pct": 2.6,
+        "css_class": true,
+        "style_css": true,
+        "hero_jpeg": true,
+        "hero_dim": "1920x1280",
+        "hero_hash": "9d22c2a8",
+        "word_count": 723,
+        "rhythm_pass": true,
+        "rhythm_short_pct": 10.5,
+        "rhythm_variance": 1490.2
+      },
+      "files": {
+        "research": "drafts/1644-fmvss-213a-car-seat-side-impact-standard-december-5-research.md",
+        "story": "drafts/1644-fmvss-213a-car-seat-side-impact-standard-december-5.html",
+        "hero": "drafts/1644-fmvss-213a-car-seat-side-impact-standard-december-5.jpg",
+        "critic_panel": "drafts/1644-fmvss-213a-car-seat-side-impact-standard-december-5-critic-panel-r0.md"
+      },
+      "note": "2026-12-03 18:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.79 SHIP)/SHIP complete, queued SHIP_BLOCKED 2029-01-11. FMVSS 213a takes effect Dec 5, 2026: first US side-impact test for car seats (up to 40 lb), adopted June 2022 (FR 2022-13658, verified via FR API), compliance delayed 17 months from June 30, 2025 (FR 2026-18380). Novel: delay math 3.7 deaths/yr x 17.2 months = ~5.3 statistical child deaths; benefit is 0.55% of 677 child occupant deaths 2024; 4-to-7 group (deaths +15%) outside the test; Dorel/Graco opposed delay, already compliant. Gates r0: em 0, banned 0, The 2.6%, rhythm PASS, hero JPEG 1920x1280 ?v=9d22c2a8. Pre-panel fixes: removed unverified 'two biggest seat makers' and 'four decades', softened Dorel certified-since-2024 claim."
     }
   ]
 }
