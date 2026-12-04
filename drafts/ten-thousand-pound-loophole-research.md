@@ -1,19 +1,19 @@
 # Research: The Ten-Thousand-Pound Loophole
 
 ## Angle
-Heavy-duty pickup trucks (F-250, F-350, Ram 2500) exceed 8,500 lbs GVWR, placing them above the passenger vehicle regulatory threshold. They've been exempt from NCAP crash testing, full FMVSS 208 dual-airbag requirements, and CAFE fuel economy standards. FARS data shows these vehicles kill other road users at a 2:1 ratio. The F-250 was just added to NHTSA's MY2026 crash test list — the first time an HD truck has been selected.
+Heavy-duty pickup trucks (F-250, F-350, Ram 2500) exceed 8,500 lbs GVWR, placing them above the passenger vehicle regulatory threshold. They've been exempt from NCAP crash testing, full FMVSS 208 dual-airbag requirements, and CAFE fuel economy standards. FARS data shows their occupants die at about half the rate of sedan occupants (0.34 vs 0.65 deaths per vehicle involved in a fatal crash). CORRECTION Dec 3, 2026: an earlier version of this file claimed a 2:1 other-death ratio; that was derived by subtracting occupant deaths from vehicles involved, which is meaningless. FARS counts deaths inside the subject vehicle only, so no other-death ratio can be computed from it. The F-250 was just added to NHTSA's MY2026 crash test list — the first time an HD truck has been selected.
 
 ## Kill Test
 Is this genuinely newsworthy? YES. The 8,500 lb regulatory cliff is real federal law (49 CFR 585.31, 523.7). The FARS cross-tabulation of self-death vs other-death rate for HD trucks hasn't been run in this specific context. The F-250 being added to MY2026 NCAP is a timely news hook. 620 articles and no "GVWR exemption" article exists.
 
 ## Primary Sources
 1. **FARS 2014-2023** (NHTSA FARS database)
-   - HD trucks (F-250/F-350/Ram 2500/3500): 3,600 fatal crashes, 1,226 driver deaths (34.1%), 2,374 other deaths (65.9%)
-   - Ram 2500: 748 crashes, 153 driver deaths (20.5%), 595 other deaths (79.5%)
-   - F-250: 2,499 crashes, 909 driver deaths (36.4%), 1,590 other deaths (63.6%)
-   - Compare to sedans: 64.3% self-death rate (inverted)
-   - Compare to all pickups: 48.9% self-death rate
-   - Honda Civic for reference: 9,627 crashes, 6,553 deaths, 68.1% self-death rate
+   - HD trucks (F-250/F-350/Ram 2500/3500): 3,600 vehicles involved in fatal crashes, 1,226 occupant deaths inside those trucks (0.34 per involved vehicle). No other-death figure can be derived: FARS counts deaths inside the subject vehicle only.
+   - Ram 2500: 748 involvements, 153 occupant deaths (0.20 per involved vehicle; lowest of any model with 200+ involvements)
+   - F-250: 2,499 involvements, 909 occupant deaths (0.36 per involved vehicle)
+   - Compare to sedans: 138,154 involvements, 89,127 occupant deaths (0.65 per involved vehicle)
+   - Compare to all pickups: 85,128 involvements, 41,593 occupant deaths (0.49 per involved vehicle)
+   - Honda Civic for reference: 9,627 involvements, 6,553 occupant deaths (0.68 per involved vehicle)
 
 2. **49 CFR § 585.31** (Federal Register)
    - FMVSS 208 reporting requirements apply to vehicles with GVWR ≤ 8,500 lbs
