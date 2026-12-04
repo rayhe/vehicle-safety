@@ -5,9 +5,9 @@
   "last_completed": "2026-12-04T00:30:00-08:00",
   "last_completed_date": "2026-12-03",
   "last_journalist": "Vin Wreckage",
-  "last_published": "2026-12-03T00:30:00-08:00",
-  "last_published_date": "2026-12-03",
-  "last_published_slug": "868-buick-park-avenue-druggiest-drivers",
+  "last_published": "2026-12-04T00:30:00-08:00",
+  "last_published_date": "2026-12-04",
+  "last_published_slug": "870-five-star-rating-1976-body-dummy-gap",
   "last_qa_date": "2026-12-03",
   "last_qa_note": "QA 2026-12-03 00:30 run: #868 live verified - story 200 via clean URL, hero JPEG 200 (f8edf526, image/jpeg, 407277B, 1920x1280), og:title + og:description + og:image (?v=f8edf526) present in deployed file, index card first in grid, sitemap entry live (2026-12-03).",
   "last_worker_run": "2026-12-04T00:30:00-08:00",
@@ -2793,15 +2793,15 @@
       "critique_round": 0,
       "files": {
         "critic_panel": "drafts/870-five-star-rating-1976-body-dummy-gap-critique.md",
-        "draft": "drafts/870-five-star-rating-1976-body-dummy-gap.html",
-        "hero": "drafts/870-five-star-rating-1976-body-dummy-gap.jpg",
-        "research": "drafts/870-five-star-rating-1976-body-dummy-gap-research.md"
+        "hero": "images/870-five-star-rating-1976-body-dummy-gap.jpg",
+        "research": "drafts/870-five-star-rating-1976-body-dummy-gap-research.md",
+        "story": "stories/870-five-star-rating-1976-body-dummy-gap.html"
       },
       "hard_gates": {
         "banned_phrases": 0,
         "css_class": true,
         "em_dashes": 0,
-        "hero_hash": "9bf8d757",
+        "hero_hash": "235ce96c",
         "hero_jpeg": true,
         "sentence_rhythm": {
           "long_pct": 68.4,
@@ -2815,9 +2815,9 @@
       },
       "journalist": "Vin Wreckage",
       "kicker": "Existential Dread",
-      "note": "Fresh Free Press investigation (Sep 10, 2026) peg: Hybrid III dummy = 1976 median man (5ft9, 171 lbs) vs today 193 lbs; 40.3% obese; THOR delayed 2019->2029; Euro NCAP THOR since 2020. Uncovered angle (gender-gap piece covered women, May 2026). Research->draft->critique->hero all complete in the 09:30 run continuation; avg 8.79, all 7 critics >= 8.5. | 2026-09-22 01:30 run: 1/day slot consumed by #749; bumped ship_date to 2026-09-23.",
+      "note": "Fresh Free Press investigation (Sep 10, 2026) peg: Hybrid III dummy = 1976 median man (5ft9, 171 lbs) vs today 193 lbs; 40.3% obese; THOR delayed 2019->2029; Euro NCAP THOR since 2020. Uncovered angle (gender-gap piece covered women, May 2026). Research->draft->critique->hero all complete in the 09:30 run continuation; avg 8.79, all 7 critics >= 8.5. | 2026-09-22 01:30 run: 1/day slot consumed by #749; bumped ship_date to 2026-09-23. | 2026-12-04 00:30 run: PUBLISHED as #870 (earliest-due hero-ready SHIP_BLOCKED; #869 still hero-less, skipped per no-stall rule). Pre-ship: gates re-verified (em 0, banned 0, The 4.3%, class=story, style.css, hero JPEG 1920x1280 ?v=235ce96c); dateline set to ship_date Dec 4, 2026; twitter:card/twitter:image added.",
       "number": 870,
-      "phase": "SHIP_BLOCKED",
+      "phase": "PUBLISHED",
       "scores": {
         "data_presentation": 8.5,
         "ethics_reviewer": 9.0,
