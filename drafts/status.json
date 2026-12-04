@@ -1,23 +1,17 @@
 {
-  "current": {
-    "slug": "1645-ic-bus-evsb-four-recalls-one-year",
-    "phase": "CRITIQUE",
-    "journalist": "Mia Crumplezone",
-    "started": "2026-12-03T20:35:00-08:00",
-    "round": 0
-  },
-  "last_check_note": "2026-12-03 18:30 run: #1644 shipped to queue 2029-01-11 (FMVSS 213a car seat side-impact standard, Clara, avg 8.79). Publish-queue: 1/day gate consumed by #868 (00:30 run); #869 due 2026-12-03 hero-less, skipped; #870 due 2026-12-04. No publish this run. Killed angles this run: Ford CO 26V782 (#1631), Porsche 26V762 (#1633), Waymo 26E086 (#1619), Honda stop-start (#1527/#1604), Explorer PE26008 airbag burns (#1447/#1590), H1 2026 estimates, Kicks IIHS (#1244/#1408), Silverado vs Mazda3 IIHS (pickup-bestseller-iihs-shutout, #1126, #1199), Telluride TSP+ vs 4Runner (#874/#1209/#1376/#1519), BMW X3 pedestrian (#1624), Ram ProMaster 26V773 (88 units), BMW M3/M4 26V775 (3 units), Rivian 26V761 (#1581), Volvo/Mack knuckle 26V758/759 (#1626), Lincoln park pawl 26V402 (#1339), AEB delay (#1574/#1608), BMW park-outside (#1548).",
+  "current": null,
+  "last_check_note": "2026-12-03 20:30 run: #1645 shipped to queue 2029-01-12 (IC Bus EVSB electric school bus four recalls in one year, Mia, avg 8.79). Publish-queue: 1/day gate consumed by #868 (00:30 run); #869 due 2026-12-03 hero-less, skipped; #870 due 2026-12-04. No publish this run. Killed angles this run: Ford CO 26V782 (#1631, already covered), Porsche 26V762 (#1633, already covered), H1 2026 estimates (covered #1353/#1402/#1458/#1494/#1598), Honda 26V721 steering (#1457), Honda Takata 26V765 (#1550), Toyota Takata 26V748 (covered), Ram 26V756 (covered), Waymo 26E087 (#1619), Jeep Compass 26V772 (#1627), GM Lyriq 26V717 (#1643), BMW park-outside 26V733 (#1548).",
   "last_checked": "2026-12-03T15:10:00-08:00",
-  "last_completed": "2026-12-03T18:30:00-08:00",
+  "last_completed": "2026-12-03T20:55:00-08:00",
   "last_completed_date": "2026-12-03",
-  "last_journalist": "Clara Rollover",
+  "last_journalist": "Mia Crumplezone",
   "last_published": "2026-12-03T00:30:00-08:00",
   "last_published_date": "2026-12-03",
   "last_published_slug": "868-buick-park-avenue-druggiest-drivers",
   "last_qa_date": "2026-12-03",
   "last_qa_note": "QA 2026-12-03 00:30 run: #868 live verified - story 200 via clean URL, hero JPEG 200 (f8edf526, image/jpeg, 407277B, 1920x1280), og:title + og:description + og:image (?v=f8edf526) present in deployed file, index card first in grid, sitemap entry live (2026-12-03).",
-  "last_worker_run": "2026-12-03T20:50:00-08:00",
-  "next": 1645,
+  "last_worker_run": "2026-12-03T20:55:00-08:00",
+  "next": 1646,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -31764,6 +31758,44 @@
         "critic_panel": "drafts/1644-fmvss-213a-car-seat-side-impact-standard-december-5-critic-panel-r0.md"
       },
       "note": "2026-12-03 18:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.79 SHIP)/SHIP complete, queued SHIP_BLOCKED 2029-01-11. FMVSS 213a takes effect Dec 5, 2026: first US side-impact test for car seats (up to 40 lb), adopted June 2022 (FR 2022-13658, verified via FR API), compliance delayed 17 months from June 30, 2025 (FR 2026-18380). Novel: delay math 3.7 deaths/yr x 17.2 months = ~5.3 statistical child deaths; benefit is 0.55% of 677 child occupant deaths 2024; 4-to-7 group (deaths +15%) outside the test; Dorel/Graco opposed delay, already compliant. Gates r0: em 0, banned 0, The 2.6%, rhythm PASS, hero JPEG 1920x1280 ?v=9d22c2a8. Pre-panel fixes: removed unverified 'two biggest seat makers' and 'four decades', softened Dorel certified-since-2024 claim."
+    },
+    {
+      "number": 1645,
+      "slug": "1645-ic-bus-evsb-four-recalls-one-year",
+      "title": "The Electric School Bus Got Recalled Four Times in One Year. Kids Ride In It",
+      "journalist": "Mia Crumplezone",
+      "kicker": "Investigation",
+      "phase": "SHIP_BLOCKED",
+      "ship_date": "2029-01-12",
+      "scores": {
+        "general_editor": 8.5,
+        "voice_coach": 8.5,
+        "ethics_reviewer": 9.0,
+        "social_shareability": 8.5,
+        "legal_accuracy": 9.0,
+        "research_rigor": 9.0,
+        "data_presentation": 9.0
+      },
+      "avg_critic": 8.79,
+      "critique_round": 1,
+      "files": {
+        "research": "drafts/1645-ic-bus-evsb-four-recalls-one-year-research.md",
+        "story": "drafts/1645-ic-bus-evsb-four-recalls-one-year.html",
+        "hero": "drafts/1645-ic-bus-evsb-four-recalls-one-year.jpg",
+        "critic_panel": "drafts/1645-ic-bus-evsb-four-recalls-one-year-critic-panel-r0.md"
+      },
+      "hard_gates": {
+        "em_dashes": 0,
+        "banned_phrases": 0,
+        "the_starters_pct": 2.1,
+        "css_class": true,
+        "style_css": true,
+        "hero_jpeg": true,
+        "hero_hash": "13cbbb97",
+        "hero_dim": "1920x1280",
+        "word_count": 896
+      },
+      "note": "2026-12-03 20:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. IC Bus EVSB, four 2026 recalls (26V168/348/460/786). Round 0: Data Presentation 8.0 (weak pull stat 4); revised pull stat to 22,730, round 1 all 8.5+ (avg 8.79). Ship fix: none needed."
     }
   ]
 }
