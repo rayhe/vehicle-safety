@@ -1,14 +1,8 @@
 {
-  "current": {
-    "slug": "1646-autobrake-pledge-one-pound-short",
-    "phase": "CRITIQUE",
-    "journalist": "Rex Driverton",
-    "started": "2026-12-03T22:37:00-08:00",
-    "round": 0
-  },
-  "last_check_note": "2026-12-03 20:30 run: #1645 shipped to queue 2029-01-12 (IC Bus EVSB electric school bus four recalls in one year, Mia, avg 8.79). Publish-queue: 1/day gate consumed by #868 (00:30 run); #869 due 2026-12-03 hero-less, skipped; #870 due 2026-12-04. No publish this run. Killed angles this run: Ford CO 26V782 (#1631, already covered), Porsche 26V762 (#1633, already covered), H1 2026 estimates (covered #1353/#1402/#1458/#1494/#1598), Honda 26V721 steering (#1457), Honda Takata 26V765 (#1550), Toyota Takata 26V748 (covered), Ram 26V756 (covered), Waymo 26E087 (#1619), Jeep Compass 26V772 (#1627), GM Lyriq 26V717 (#1643), BMW park-outside 26V733 (#1548).",
-  "last_checked": "2026-12-03T23:10:00-08:00",
-  "last_completed": "2026-12-03T20:55:00-08:00",
+  "current": null,
+  "last_check_note": "2026-12-03 22:30 run: #1646 shipped to queue 2029-01-13 (IIHS Dec 2 autobrake pledge completion, Rex, avg 8.83). Publish-queue: 1/day gate consumed by #868 today; #869 due 2026-12-03 hero-less, skipped; #870 due 2026-12-04. No publish this run (see publish-queue check). Killed angles this run: Ford CO 26V782 (#1631), Porsche 26V762 (#1633), BMW 26V733 (#1548), Kalmar 26V648 (#1114), IC Bus 26V786 (#1645), DP26013 Palisade (#1538), PE26008 Explorer airbag burns (#1447), IIHS small-car rear-seat test (small-car-rear-seat-deathtrap), IIHS Blazer 48,352 lives (#988), Hendrickson 26E078 (#1562), H1 2026 estimates (covered), drug/alcohol toxicology leaderboards (#868/#1065/#1013), lethality cross-tabs (#936/#1449). FLAG: published ten-thousand-pound-loophole.html carries invalid 2:1 other-death derivation; needs correction run.",
+  "last_checked": "2026-12-03T22:42:05-08:00",
+  "last_completed": "2026-12-03T22:42:05-08:00",
   "last_completed_date": "2026-12-03",
   "last_journalist": "Rex Driverton",
   "last_published": "2026-12-03T00:30:00-08:00",
@@ -16,8 +10,8 @@
   "last_published_slug": "868-buick-park-avenue-druggiest-drivers",
   "last_qa_date": "2026-12-03",
   "last_qa_note": "QA 2026-12-03 00:30 run: #868 live verified - story 200 via clean URL, hero JPEG 200 (f8edf526, image/jpeg, 407277B, 1920x1280), og:title + og:description + og:image (?v=f8edf526) present in deployed file, index card first in grid, sitemap entry live (2026-12-03).",
-  "last_worker_run": "2026-12-03T20:55:00-08:00",
-  "next": 1646,
+  "last_worker_run": "2026-12-03T22:42:05-08:00",
+  "next": 1647,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -31802,6 +31796,44 @@
         "word_count": 896
       },
       "note": "2026-12-03 20:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. IC Bus EVSB, four 2026 recalls (26V168/348/460/786). Round 0: Data Presentation 8.0 (weak pull stat 4); revised pull stat to 22,730, round 1 all 8.5+ (avg 8.79). Ship fix: none needed."
+    },
+    {
+      "number": 1646,
+      "slug": "1646-autobrake-pledge-one-pound-short",
+      "title": "The Autobrake Pledge Is Complete. The Trucks That Can't Stop Start One Pound Heavier",
+      "journalist": "Rex Driverton",
+      "kicker": "Investigation",
+      "phase": "SHIP_BLOCKED",
+      "ship_date": "2029-01-13",
+      "scores": {
+        "general_editor": 8.6,
+        "voice_coach": 8.9,
+        "ethics_reviewer": 9.0,
+        "social_shareability": 8.7,
+        "legal_accuracy": 8.8,
+        "research_rigor": 9.0,
+        "data_presentation": 8.8
+      },
+      "avg_critic": 8.83,
+      "critique_round": 0,
+      "files": {
+        "research": "drafts/1646-autobrake-pledge-one-pound-short-research.md",
+        "story": "drafts/1646-autobrake-pledge-one-pound-short.html",
+        "hero": "drafts/1646-autobrake-pledge-one-pound-short.jpg",
+        "critic_panel": "drafts/1646-autobrake-pledge-one-pound-short-critic-panel-r0.md"
+      },
+      "hard_gates": {
+        "em_dashes": 0,
+        "banned_phrases": 0,
+        "the_starters_pct": 6.1,
+        "css_class": true,
+        "style_css": true,
+        "hero_jpeg": true,
+        "hero_hash": "43cf4cc2",
+        "hero_dim": "1920x1280",
+        "word_count": 1090
+      },
+      "note": "2026-12-03 22:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. IIHS Dec 2, 2026 autobrake pledge completion; one-pound boundary vs Class 3 trucks failing Oct 8 avoidance tests; FMVSS 127 delay to 2031. Round 0 all 8.5+ (avg 8.83). Pre-panel FARS correction: ten-thousand-pound-loophole 2:1 other-death derivation is invalid (crashes field = vehicles involved; deaths = occupant deaths); article uses occupant lethality 0.34 vs 0.65. Published loophole article still carries the error; correction run flagged."
     }
   ]
 }
