@@ -1,14 +1,8 @@
 {
-  "current": {
-    "slug": "1649-slate-truck-24950-no-crash-test",
-    "phase": "SHIP_BLOCKED",
-    "journalist": "Clara Rollover",
-    "started": "2026-12-04T04:30:00-08:00",
-    "round": 0
-  },
-  "last_check_note": "2026-12-04 02:30 run: #1648 shipped to queue 2029-01-15 (Honda 26V721 EPS failsafe via Driver Attention Monitor, Mia, avg 8.79). Publish-queue: 1/day slot already consumed today by #870 (2026-12-04 00:30 run); #869 due 2026-12-03 still hero-less, skipped per no-stall rule; #871 due 2026-12-05. Killed angles this run: Kicks/Q3/RAV4 IIHS round (covered #1244/#1278/#1346/#1408/#1484/#1567/#1607), 2024 FARS divergence (#1053/#1154/#1374/#1455), Sienna seatback #1332, Land Cruiser fuel #1248/#1340, eBoost #979/#1050, Vistiq #1606, Takata #1493/#1563, Durango #1603, Ram ProMaster EPS 26V621 (passed over, still available).",
+  "current": null,
+  "last_check_note": "2026-12-04 04:30 run: #1649 SHIP_BLOCKED ship_date 2029-01-16 (avg 8.83). Publish-queue: 1/day slot already consumed by Publish #870 (bfbf946a, 2026-12-04) \u2014 no publish this run. Earliest due #869 (2026-12-03) hero-less, skipped per no-stall rule; #871 due 2026-12-05, hero-ready, not due yet.",
   "last_checked": "2026-12-03T22:42:05-08:00",
-  "last_completed": "2026-12-04T00:30:00-08:00",
+  "last_completed": "2026-12-04T04:30:00-08:00",
   "last_completed_date": "2026-12-03",
   "last_journalist": "Mia Crumplezone",
   "last_published": "2026-12-04T00:30:00-08:00",
@@ -17,7 +11,7 @@
   "last_qa_date": "2026-12-04",
   "last_qa_note": "QA 2026-12-04 00:30 run: #870 live verified - story 200 via canonical redirect, hero JPEG 200 (235ce96c, image/jpeg, 553965B, 1920x1280), og:title + og:description + og:image (?v=235ce96c) present in deployed file, index card first in grid, sitemap entry live (2026-12-04).",
   "last_worker_run": "2026-12-04T02:30:00-08:00",
-  "next": 1649,
+  "next": 1650,
   "queue": [
     {
       "journalist": "Rex Driverton",
