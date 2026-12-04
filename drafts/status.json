@@ -1,5 +1,11 @@
 {
-  "current": null,
+  "current": {
+    "slug": "1649-slate-truck-24950-no-crash-test",
+    "phase": "CRITIQUE",
+    "journalist": "Clara Rollover",
+    "started": "2026-12-04T04:30:00-08:00",
+    "round": 0
+  },
   "last_check_note": "2026-12-04 02:30 run: #1648 shipped to queue 2029-01-15 (Honda 26V721 EPS failsafe via Driver Attention Monitor, Mia, avg 8.79). Publish-queue: 1/day slot already consumed today by #870 (2026-12-04 00:30 run); #869 due 2026-12-03 still hero-less, skipped per no-stall rule; #871 due 2026-12-05. Killed angles this run: Kicks/Q3/RAV4 IIHS round (covered #1244/#1278/#1346/#1408/#1484/#1567/#1607), 2024 FARS divergence (#1053/#1154/#1374/#1455), Sienna seatback #1332, Land Cruiser fuel #1248/#1340, eBoost #979/#1050, Vistiq #1606, Takata #1493/#1563, Durango #1603, Ram ProMaster EPS 26V621 (passed over, still available).",
   "last_checked": "2026-12-03T22:42:05-08:00",
   "last_completed": "2026-12-04T00:30:00-08:00",
