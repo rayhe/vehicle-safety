@@ -1,5 +1,10 @@
 {
-  "current": null,
+  "current": {
+    "slug": "1645-ic-bus-evsb-four-recalls-one-year",
+    "phase": "DRAFT",
+    "journalist": "Mia Crumplezone",
+    "started": "2026-12-03T20:35:00-08:00"
+  },
   "last_check_note": "2026-12-03 18:30 run: #1644 shipped to queue 2029-01-11 (FMVSS 213a car seat side-impact standard, Clara, avg 8.79). Publish-queue: 1/day gate consumed by #868 (00:30 run); #869 due 2026-12-03 hero-less, skipped; #870 due 2026-12-04. No publish this run. Killed angles this run: Ford CO 26V782 (#1631), Porsche 26V762 (#1633), Waymo 26E086 (#1619), Honda stop-start (#1527/#1604), Explorer PE26008 airbag burns (#1447/#1590), H1 2026 estimates, Kicks IIHS (#1244/#1408), Silverado vs Mazda3 IIHS (pickup-bestseller-iihs-shutout, #1126, #1199), Telluride TSP+ vs 4Runner (#874/#1209/#1376/#1519), BMW X3 pedestrian (#1624), Ram ProMaster 26V773 (88 units), BMW M3/M4 26V775 (3 units), Rivian 26V761 (#1581), Volvo/Mack knuckle 26V758/759 (#1626), Lincoln park pawl 26V402 (#1339), AEB delay (#1574/#1608), BMW park-outside (#1548).",
   "last_checked": "2026-12-03T15:10:00-08:00",
   "last_completed": "2026-12-03T18:30:00-08:00",
@@ -10,7 +15,7 @@
   "last_published_slug": "868-buick-park-avenue-druggiest-drivers",
   "last_qa_date": "2026-12-03",
   "last_qa_note": "QA 2026-12-03 00:30 run: #868 live verified - story 200 via clean URL, hero JPEG 200 (f8edf526, image/jpeg, 407277B, 1920x1280), og:title + og:description + og:image (?v=f8edf526) present in deployed file, index card first in grid, sitemap entry live (2026-12-03).",
-  "last_worker_run": "2026-12-03T18:30:00-08:00",
+  "last_worker_run": "2026-12-03T20:35:00-08:00",
   "next": 1645,
   "queue": [
     {
