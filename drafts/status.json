@@ -1,23 +1,17 @@
 {
-  "current": {
-    "slug": "1648-honda-driver-monitor-kills-steering",
-    "phase": "CRITIQUE",
-    "journalist": "Mia Crumplezone",
-    "started": "2026-12-04T02:30:00-08:00",
-    "round": 0
-  },
-  "last_check_note": "2026-12-04 00:30 run: #1647 shipped to queue 2029-01-14 (IIHS 2026 Silverado vs Mazda3 ratings inversion, Vin, avg 8.79). Publish-queue: #870 published + QA live-verified (commit bfbf946a); #869 due 2026-12-03 still hero-less, skipped per no-stall rule; #871 due 2026-12-05. Killed angles this run: Ford CO 26V782 (#1631), Porsche 26V762 (#1633), BMW 26V775 (3 cars), Ram ProMaster 26V773 (88), Jeep Compass 26V772 (already #1627), IIHS small-car rear-seat test, BMW X3 pedestrian test, 2027 Telluride vs 4Runner.",
+  "current": null,
+  "last_check_note": "2026-12-04 02:30 run: #1648 shipped to queue 2029-01-15 (Honda 26V721 EPS failsafe via Driver Attention Monitor, Mia, avg 8.79). Publish-queue: 1/day slot already consumed today by #870 (2026-12-04 00:30 run); #869 due 2026-12-03 still hero-less, skipped per no-stall rule; #871 due 2026-12-05. Killed angles this run: Kicks/Q3/RAV4 IIHS round (covered #1244/#1278/#1346/#1408/#1484/#1567/#1607), 2024 FARS divergence (#1053/#1154/#1374/#1455), Sienna seatback #1332, Land Cruiser fuel #1248/#1340, eBoost #979/#1050, Vistiq #1606, Takata #1493/#1563, Durango #1603, Ram ProMaster EPS 26V621 (passed over, still available).",
   "last_checked": "2026-12-03T22:42:05-08:00",
   "last_completed": "2026-12-04T00:30:00-08:00",
   "last_completed_date": "2026-12-03",
-  "last_journalist": "Vin Wreckage",
+  "last_journalist": "Mia Crumplezone",
   "last_published": "2026-12-04T00:30:00-08:00",
   "last_published_date": "2026-12-04",
   "last_published_slug": "870-five-star-rating-1976-body-dummy-gap",
   "last_qa_date": "2026-12-04",
   "last_qa_note": "QA 2026-12-04 00:30 run: #870 live verified - story 200 via canonical redirect, hero JPEG 200 (235ce96c, image/jpeg, 553965B, 1920x1280), og:title + og:description + og:image (?v=235ce96c) present in deployed file, index card first in grid, sitemap entry live (2026-12-04).",
   "last_worker_run": "2026-12-04T02:30:00-08:00",
-  "next": 1648,
+  "next": 1649,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -31882,6 +31876,44 @@
       "ship_date": "2029-01-14",
       "slug": "1647-silverado-1839-pounds-heavier-still-loses",
       "title": "1,839 Pounds Heavier. Still Loses Every Crash Test That Matters"
+    },
+    {
+      "avg_critic": 8.79,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1648-honda-driver-monitor-kills-steering-critic-panel-r0.md",
+        "hero": "drafts/1648-honda-driver-monitor-kills-steering.jpg",
+        "research": "drafts/1648-honda-driver-monitor-kills-steering-research.md",
+        "story": "drafts/1648-honda-driver-monitor-kills-steering.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_hash": "bcc4de9c",
+        "hero_jpeg": true,
+        "hero_dim": "1920x1280",
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 497
+      },
+      "journalist": "Mia Crumplezone",
+      "kicker": "Trend Watch",
+      "note": "2026-12-04 02:30 run: SHIP round 0, avg 8.79 (all 7 critics 8.5+). Gates: em 0, banned 0, The 0.0%, class=story, style.css, hero JPEG 1920x1280 ?v=bcc4de9c. NHTSA 26V721: 635,808 Pilot/MDX/TLX, EPS failsafe triggered via Driver Attention Monitor calculation; 146 claims, 1 injury, 0 deaths. Ship date 2029-01-15 (1 day after #1647).",
+      "number": 1648,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.5,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.5,
+        "legal_accuracy": 9.0,
+        "research_rigor": 9.0,
+        "social_shareability": 8.5,
+        "voice_coach": 9.0
+      },
+      "ship_date": "2029-01-15",
+      "slug": "1648-honda-driver-monitor-kills-steering",
+      "title": "Honda Recalled 635,808 Cars. The System Watching You Drive Is the Problem."
     }
   ]
 }
