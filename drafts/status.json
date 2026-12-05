@@ -1,5 +1,10 @@
 {
-  "current": null,
+  "current": {
+    "slug": "1654-zeekr-rt-ojai-brake-light-too-bright-26v784",
+    "phase": "DRAFT",
+    "journalist": "Vin Wreckage",
+    "started": "2026-12-05T02:30:00-08:00"
+  },
   "last_check_note": "2026-12-04 20:30 run: RESEARCH kill-test FAIL, no new article (3rd sweep today, same result as 14:30 and 16:30). Fresh Dec 4 candidates all covered: Ford CO 26V782 already #1631; Porsche airbag 26V762 already #1633; Durango 26V760 already #1603; BMW X3 pedestrian-perfect already #1624; Kicks/Q3/RAV4 rear-seat already #1244/#1278/#1314/#1346/#1408/#1484/#1567/#1607; commercial-van crash-avoidance already #1160/#1417; Thomas Built 26V702 already #1369; Ford IPC-blank 26V777 (new today, 1,130 units) thematically covered by digital-display-blank-epidemic, expansion of 19V076/26V372, software fix, no novel angle. FARS/NTSB sweep: only aviation crashes, no road-vehicle story. Publish-queue: 1/day slot already consumed by Publish #870 (2026-12-04). #869 due 2026-12-03 remains earliest-due hero-ready, first candidate for Dec 5 slot; #871 due 2026-12-05 also hero-ready.",
   "last_checked": "2026-12-05T00:30:00-08:00",
   "last_completed": "2026-12-05T00:30:00-08:00",
@@ -10,7 +15,7 @@
   "last_published_slug": "869-june-2026-rate-reversal",
   "last_qa_date": "2026-12-05",
   "last_qa_note": "QA 2026-12-05 00:30 run: #869 live verified - story 200 via clean URL (308 redirect from .html), hero JPEG 200 (f8d92129, image/jpeg, 665054B, 1920x1280), og:title + og:description + og:image (?v=f8d92129) present in deployed file, index card first in grid, sitemap entry live (2026-12-05).",
-  "last_worker_run": "2026-12-05T00:30:00-08:00",
+  "last_worker_run": "2026-12-05T02:30:00-08:00",
   "next": 1654,
   "queue": [
     {
