@@ -1,23 +1,17 @@
 {
-  "current": {
-    "slug": "1655-nhtsa-slouch-study-level-2-takeover",
-    "phase": "CRITIQUE",
-    "journalist": "Dale Impactor III",
-    "started": "2026-12-05T04:30:00-08:00",
-    "round": 0
-  },
-  "last_check_note": "2026-12-05 02:30 run: full pipeline #1654 done (RESEARCH/DRAFT/CRITIQUE r0 8.77 SHIP/SHIP_BLOCKED 2029-01-21). PUBLISH-QUEUE: 1/day gate already consumed today (1 Publish commit), so no publish this run. #871-blue-screen-safety-runs-on-radio (ship 2026-12-05, hero present) is due and publishable tomorrow.",
+  "current": null,
+  "last_check_note": "2026-12-05 04:30 run: full pipeline #1655 done (RESEARCH/DRAFT/CRITIQUE r0 8.79 SHIP/SHIP_BLOCKED 2029-01-22). PUBLISH-QUEUE: 1/day gate already consumed today (1 Publish commit), so no publish this run. #871-blue-screen-safety-runs-on-radio (ship 2026-12-05, hero present) is due and publishable tomorrow.",
   "last_checked": "2026-12-05T02:30:00-08:00",
-  "last_completed": "2026-12-05T02:30:00-08:00",
+  "last_completed": "2026-12-05T04:30:00-08:00",
   "last_completed_date": "2026-12-05",
-  "last_journalist": "Vin Wreckage",
+  "last_journalist": "Dale Impactor III",
   "last_published": "2026-12-05T00:30:00-08:00",
   "last_published_date": "2026-12-05",
   "last_published_slug": "869-june-2026-rate-reversal",
   "last_qa_date": "2026-12-05",
   "last_qa_note": "QA 2026-12-05 00:30 run: #869 live verified - story 200 via clean URL (308 redirect from .html), hero JPEG 200 (f8d92129, image/jpeg, 665054B, 1920x1280), og:title + og:description + og:image (?v=f8d92129) present in deployed file, index card first in grid, sitemap entry live (2026-12-05).",
   "last_worker_run": "2026-12-05T04:30:00-08:00",
-  "next": 1654,
+  "next": 1655,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -32148,6 +32142,47 @@
       "ship_date": "2029-01-21",
       "slug": "1654-zeekr-rt-ojai-brake-light-too-bright-26v784",
       "title": "Waymo's Robotaxi Got Recalled for Being Too Bright"
+    },
+    {
+      "avg_critic": 8.79,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1655-nhtsa-slouch-study-level-2-takeover-critic-panel-r0.md",
+        "hero": "images/1655-nhtsa-slouch-study-level-2-takeover.jpg",
+        "research": "drafts/1655-nhtsa-slouch-study-level-2-takeover-research.md",
+        "story": "drafts/1655-nhtsa-slouch-study-level-2-takeover.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_hash": "449e87fa",
+        "hero_jpeg": true,
+        "hero_dim": "1920x1280",
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 848,
+        "rhythm_variance": 539.4,
+        "rhythm_short_pct": 13.2,
+        "rhythm_long_pct": 65.8
+      },
+      "journalist": "Dale Impactor III",
+      "kicker": "Investigation",
+      "note": "2026-12-05 04:30 run: full pipeline #1655 done (RESEARCH/DRAFT/CRITIQUE r0 8.79 SHIP/SHIP_BLOCKED 2029-01-22). NHTSA L2 posture study (91 FR 76303); original arithmetic audit of notice (1,606 vs 1,608 hrs; 33 vs 6 hrs baseline; $210 vs $201 travel). Gates: em 0, banned 0, The 0.0%, rhythm PASS, hero JPEG 1920x1280 ?v=449e87fa. PUBLISH-QUEUE: 1/day gate already consumed today (Publish #869 at 00:30), so no publish this run; #871 (ship 2026-12-05, hero present) due and publishable tomorrow.",
+      "number": 1655,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.5,
+        "ethics_reviewer": 8.5,
+        "general_editor": 9.0,
+        "legal_accuracy": 9.0,
+        "research_rigor": 9.0,
+        "social_shareability": 8.5,
+        "voice_coach": 9.0
+      },
+      "ship_date": "2029-01-22",
+      "slug": "1655-nhtsa-slouch-study-level-2-takeover",
+      "title": "NHTSA Is Studying the Slouch. Its Own Notice Can't Add Up."
     }
   ]
 }
