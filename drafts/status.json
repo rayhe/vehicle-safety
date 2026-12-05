@@ -1,11 +1,5 @@
 {
-  "current": {
-    "slug": "1659-grand-design-reflection-trailer-brake-lockup-dp26-016",
-    "phase": "CRITIQUE",
-    "journalist": "Mia Crumplezone",
-    "started": "2026-12-05T12:30:00-08:00",
-    "round": 0
-  },
+  "current": null,
   "last_check_note": "2026-12-05 08:30 run: full pipeline #1657 done (RESEARCH/DRAFT/CRITIQUE r0 8.89 SHIP/SHIP_BLOCKED 2029-01-24). PUBLISH-QUEUE: 1/day gate already consumed today (Publish #869 at 00:30 run), so no publish this run. #871-blue-screen-safety-runs-on-radio (ship 2026-12-05, hero present) is due and publishable tomorrow.",
   "last_checked": "2026-12-05T02:30:00-08:00",
   "last_completed": "2026-12-05T10:30:00-08:00",
@@ -32302,6 +32296,51 @@
         "hero": "drafts/1658-tesla-sudden-acceleration-petition-denied-dp23-002.jpg"
       },
       "note": "2026-12-05 10:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1658 (NHTSA denied Tesla SUA petition DP23-002 on Dec 4, 2026, round-0 8.84). Novel: two-denial census (246 vs 336 complaints, +36.6%), 1,254-day review, 1 complaint per 6,548 vehicles, 74.4% crash share, 2,542 days since first petition, 1.08x the Autopilot recall population; epistemic counterargument (pedal logs are the car testifying about itself). All hard gates pass (0 em dashes, 0 banned phrases, 0.0% The-starters, rhythm PASS). Queued 2029-01-25."
+    },
+    {
+      "number": 1659,
+      "slug": "1659-grand-design-reflection-trailer-brake-lockup-dp26-016",
+      "title": "Your Trailer Can Lock Its Own Brakes. NHTSA Is Now Asking Why.",
+      "journalist": "Mia Crumplezone",
+      "kicker": "Investigation",
+      "phase": "SHIP_BLOCKED",
+      "ship_date": "2029-01-26",
+      "scores": {
+        "general_editor": 8.7,
+        "voice_coach": 8.8,
+        "ethics_reviewer": 8.9,
+        "social_shareability": 8.6,
+        "legal_accuracy": 8.7,
+        "research_rigor": 8.8,
+        "data_presentation": 8.8
+      },
+      "avg_critic": 8.76,
+      "critique_round": 0,
+      "created": "2026-12-05",
+      "hard_gates": {
+        "em_dashes": 0,
+        "banned_phrases": 0,
+        "the_starters_pct": 8.0,
+        "css_class": true,
+        "style_css": true,
+        "hero_jpeg": true,
+        "hero_hash": "3a9f761b",
+        "hero_dim": "1920x1280",
+        "word_count": 939,
+        "sentence_rhythm": {
+          "passed": true,
+          "variance": 517.5,
+          "short_pct": 13.2,
+          "long_pct": 47.2
+        }
+      },
+      "files": {
+        "research": "drafts/1659-grand-design-reflection-trailer-brake-lockup-dp26-016-research.md",
+        "story": "drafts/1659-grand-design-reflection-trailer-brake-lockup-dp26-016.html",
+        "critic_panel": "drafts/1659-grand-design-reflection-trailer-brake-lockup-dp26-016-critic-panel-r0.md",
+        "hero": "drafts/1659-grand-design-reflection-trailer-brake-lockup-dp26-016.jpg"
+      },
+      "note": "2026-12-05 12:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1659 (NHTSA defect petition DP26-016 opened Dec 1, 2026, 5,542 Grand Design Reflection trailers, LCI ABS uncommanded brake lockup; Mia Crumplezone, round-0 8.76). Novel: complaint-density inversion (1.80 vs 0.19 per 10k = 9.4x vs same-day Jeep DP26-015), pair math (267,227 combined, trailers 2.1%, Jeep 47.2x population), 68-day echo to same-line solar recall 26V616 (Sep 24, brakes/lights consequence), trailer regulatory gap (no crash tests, no FARS model rate, petition as only backstop). Three pre-panel fixes: second complaint noted in disclaimer, ten weeks to under ten weeks, DP26015 to DP26-015. Duplicate screen killed Ford 26V782 #1631, Porsche 26V762 #1633, Compass 26V772 #1627, Durango 26V760 #1603, Waymo 26E087 #1619, Jeep DP #1639, Explorer headlight #1652, Ford 26V781 #1657, Tesla SUA #1658, AEB pledge #1646, work-truck IIHS #1629, Recalls Next #1083, FMVSS 213a #1644, ADAS workshop #1535, FARS sober-paradox family, Q1 2026 estimate #814/#856, Genesis 26V664. Queued SHIP_BLOCKED 2029-01-26 (1 day after #1658 2029-01-25)."
     }
   ]
 }
