@@ -1,15 +1,10 @@
 {
-  "current": {
-    "slug": "1654-zeekr-rt-ojai-brake-light-too-bright-26v784",
-    "phase": "DRAFT",
-    "journalist": "Vin Wreckage",
-    "started": "2026-12-05T02:30:00-08:00"
-  },
+  "current": null,
   "last_check_note": "2026-12-04 20:30 run: RESEARCH kill-test FAIL, no new article (3rd sweep today, same result as 14:30 and 16:30). Fresh Dec 4 candidates all covered: Ford CO 26V782 already #1631; Porsche airbag 26V762 already #1633; Durango 26V760 already #1603; BMW X3 pedestrian-perfect already #1624; Kicks/Q3/RAV4 rear-seat already #1244/#1278/#1314/#1346/#1408/#1484/#1567/#1607; commercial-van crash-avoidance already #1160/#1417; Thomas Built 26V702 already #1369; Ford IPC-blank 26V777 (new today, 1,130 units) thematically covered by digital-display-blank-epidemic, expansion of 19V076/26V372, software fix, no novel angle. FARS/NTSB sweep: only aviation crashes, no road-vehicle story. Publish-queue: 1/day slot already consumed by Publish #870 (2026-12-04). #869 due 2026-12-03 remains earliest-due hero-ready, first candidate for Dec 5 slot; #871 due 2026-12-05 also hero-ready.",
   "last_checked": "2026-12-05T00:30:00-08:00",
-  "last_completed": "2026-12-05T00:30:00-08:00",
+  "last_completed": "2026-12-05T02:30:00-08:00",
   "last_completed_date": "2026-12-05",
-  "last_journalist": "Rex Driverton",
+  "last_journalist": "Vin Wreckage",
   "last_published": "2026-12-05T00:30:00-08:00",
   "last_published_date": "2026-12-05",
   "last_published_slug": "869-june-2026-rate-reversal",
@@ -32108,6 +32103,45 @@
         "word_count": 786
       },
       "note": "2026-12-05 00:30 run: full pipeline #1653 RESEARCH/DRAFT/CRITIQUE(r0 8.80 SHIP)/SHIP complete - queued SHIP_BLOCKED 2029-01-20. Novel: Ford 26V777 third recall of the same blank IPC defect (19V076 4,212 in Feb 2019; 26V372 4,151 in Jun 2026 because the 2019 fix was logged as done but never applied; 26V777 1,130 Nov 24, 2026); trilogy total 9,493 recall events; 26V372 only 26% repaired per quarterly data; Mustang FARS rate 6.02 context, explicitly non-causal. Duplicate check rejected Compass 26V772 (#1627), Waymo 26E087 (#1619), Porsche 26V762 (#1633), Ford 26V774 (#1652), Rivian 26V790 (#1651), Ranger 26V605 (#994), Lexus NX cluster (#1277/#1360)."
+    },
+    {
+      "avg_critic": 8.77,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1654-zeekr-rt-ojai-brake-light-too-bright-26v784-critic-panel-r0.md",
+        "hero": "drafts/1654-zeekr-rt-ojai-brake-light-too-bright-26v784.jpg",
+        "research": "drafts/1654-zeekr-rt-ojai-brake-light-too-bright-26v784-research.md",
+        "story": "drafts/1654-zeekr-rt-ojai-brake-light-too-bright-26v784.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1280",
+        "hero_hash": "e015b048",
+        "hero_jpeg": true,
+        "rhythm": "PASS var 1118.0/short 14.0%/long 58.0%",
+        "style_css": true,
+        "the_starters_pct": 4.3,
+        "word_count": 1014
+      },
+      "journalist": "Vin Wreckage",
+      "kicker": "Existential Dread",
+      "note": "2026-12-05 02:30 run: full pipeline #1654 (Vin Wreckage) - Zeekr RT (Waymo Ojai) 26V784: third brake light too bright, FMVSS 108, 2,577 units Nov 25, 2026; platform first recall 25V063 covered exactly 1 car (2,577x escalation); both recalls lighting failures; second Waymo-adjacent recall in 5 days after 26E087 hand-gesture recall (#1619); fleet math 2,577 vs ~300 in service (pipeline recall). Round-0 SHIP avg 8.77, 7/7 >= 8.5; gates: em 0, banned 0, The 4.3%, rhythm PASS, hero JPEG 1920x1280 ?v=e015b048. Queued SHIP_BLOCKED 2029-01-21 (1 day after #1653). 1/day slot already consumed today, so no publish this run; #871 (ship 2026-12-05) stays due for tomorrow.",
+      "number": 1654,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.7,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.7,
+        "legal_accuracy": 8.8,
+        "research_rigor": 8.9,
+        "social_shareability": 8.6,
+        "voice_coach": 8.7
+      },
+      "ship_date": "2029-01-21",
+      "slug": "1654-zeekr-rt-ojai-brake-light-too-bright-26v784",
+      "title": "Waymo's Robotaxi Got Recalled for Being Too Bright"
     }
   ]
 }
