@@ -1,5 +1,10 @@
 {
-  "current": null,
+  "current": {
+    "slug": "1658-tesla-sudden-acceleration-petition-denied-dp23-002",
+    "phase": "DRAFT",
+    "journalist": "Vin Wreckage",
+    "started": "2026-12-05T10:30:00-08:00"
+  },
   "last_check_note": "2026-12-05 08:30 run: full pipeline #1657 done (RESEARCH/DRAFT/CRITIQUE r0 8.89 SHIP/SHIP_BLOCKED 2029-01-24). PUBLISH-QUEUE: 1/day gate already consumed today (Publish #869 at 00:30 run), so no publish this run. #871-blue-screen-safety-runs-on-radio (ship 2026-12-05, hero present) is due and publishable tomorrow.",
   "last_checked": "2026-12-05T02:30:00-08:00",
   "last_completed": "2026-12-05T08:30:00-08:00",
@@ -10,7 +15,7 @@
   "last_published_slug": "869-june-2026-rate-reversal",
   "last_qa_date": "2026-12-05",
   "last_qa_note": "QA 2026-12-05 00:30 run: #869 live verified - story 200 via clean URL (308 redirect from .html), hero JPEG 200 (f8d92129, image/jpeg, 665054B, 1920x1280), og:title + og:description + og:image (?v=f8d92129) present in deployed file, index card first in grid, sitemap entry live (2026-12-05).",
-  "last_worker_run": "2026-12-05T08:30:00-08:00",
+  "last_worker_run": "2026-12-05T10:30:00-08:00",
   "next": 1658,
   "queue": [
     {
