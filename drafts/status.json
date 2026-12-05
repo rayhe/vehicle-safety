@@ -2,12 +2,12 @@
   "current": null,
   "last_check_note": "2026-12-04 20:30 run: RESEARCH kill-test FAIL, no new article (3rd sweep today, same result as 14:30 and 16:30). Fresh Dec 4 candidates all covered: Ford CO 26V782 already #1631; Porsche airbag 26V762 already #1633; Durango 26V760 already #1603; BMW X3 pedestrian-perfect already #1624; Kicks/Q3/RAV4 rear-seat already #1244/#1278/#1314/#1346/#1408/#1484/#1567/#1607; commercial-van crash-avoidance already #1160/#1417; Thomas Built 26V702 already #1369; Ford IPC-blank 26V777 (new today, 1,130 units) thematically covered by digital-display-blank-epidemic, expansion of 19V076/26V372, software fix, no novel angle. FARS/NTSB sweep: only aviation crashes, no road-vehicle story. Publish-queue: 1/day slot already consumed by Publish #870 (2026-12-04). #869 due 2026-12-03 remains earliest-due hero-ready, first candidate for Dec 5 slot; #871 due 2026-12-05 also hero-ready.",
   "last_checked": "2026-12-05T00:30:00-08:00",
-  "last_completed": "2026-12-04T22:45:00-08:00",
-  "last_completed_date": "2026-12-03",
+  "last_completed": "2026-12-05T00:30:00-08:00",
+  "last_completed_date": "2026-12-05",
   "last_journalist": "Rex Driverton",
-  "last_published": "2026-12-04T00:30:00-08:00",
-  "last_published_date": "2026-12-04",
-  "last_published_slug": "870-five-star-rating-1976-body-dummy-gap",
+  "last_published": "2026-12-05T00:30:00-08:00",
+  "last_published_date": "2026-12-05",
+  "last_published_slug": "869-june-2026-rate-reversal",
   "last_qa_date": "2026-12-04",
   "last_qa_note": "QA 2026-12-04 00:30 run: #870 live verified - story 200 via canonical redirect, hero JPEG 200 (235ce96c, image/jpeg, 553965B, 1920x1280), og:title + og:description + og:image (?v=235ce96c) present in deployed file, index card first in grid, sitemap entry live (2026-12-04).",
   "last_worker_run": "2026-12-05T00:30:00-08:00",
@@ -2767,9 +2767,10 @@
         "verdict": "PASS"
       },
       "files": [
-        "drafts/869-june-2026-rate-reversal.html",
+        "stories/869-june-2026-rate-reversal.html",
         "drafts/869-june-2026-rate-reversal-research.md",
-        "drafts/869-critic-panel-r0.md"
+        "drafts/869-critic-panel-r0.md",
+        "images/869-june-2026-rate-reversal.jpg"
       ],
       "gates": {
         "em_dashes": 0,
@@ -2780,9 +2781,9 @@
       },
       "journalist": "Rex Driverton",
       "kicker": "Investigation",
-      "note": "7 critics all >=8.5 (avg 8.79). SHIP_BLOCKED: hero JPEG generation failed 2026-09-10 (media upstream 503 x3). Generate drafts/869-june-2026-rate-reversal.jpg, move to images/, add ?v= hash to og:image and hero img before ship. Queued for next open date after #868 (2026-11-12). | 2026-12-03 06:30 run: 1/day gate already consumed by #868 (00:30 run); #869 still hero-less, skipped again; #870 due 2026-12-04 hero-ready, next publish candidate. | 2026-12-03 08:30 run: 1/day gate already consumed today (#868, 00:30 run); #869 still hero-less, skipped again; #870 due 2026-12-04 hero-ready, next publish candidate. | 2026-12-04 06:30 run: 1/day slot consumed by #870; #869 still hero-less, skipped again. | 2026-12-04 08:30 run: hero generated (JPEG 1920x1280, hash f8d92129), ?v= added to og:image and hero img. Article is hero-ready for next publish run; NOT published today (1/day gate already used). | 2026-12-04 14:30 run: CORRECTION to 12:30 note - #869 is NOT hero-less. Hero verified in drafts/ (real JPEG 1920x1280, sha256 d3a66e84). 12:30 run apparently checked images/ (publish location); heroes live in drafts/ until publish. #869 is earliest-due (2026-12-03) and hero-ready - first publish candidate for next open 1/day slot (Dec 5). No publish today: slot already consumed by Publish #870.",
+      "note": "7 critics all >=8.5 (avg 8.79). SHIP_BLOCKED: hero JPEG generation failed 2026-09-10 (media upstream 503 x3). Generate drafts/869-june-2026-rate-reversal.jpg, move to images/, add ?v= hash to og:image and hero img before ship. Queued for next open date after #868 (2026-11-12). | 2026-12-03 06:30 run: 1/day gate already consumed by #868 (00:30 run); #869 still hero-less, skipped again; #870 due 2026-12-04 hero-ready, next publish candidate. | 2026-12-03 08:30 run: 1/day gate already consumed today (#868, 00:30 run); #869 still hero-less, skipped again; #870 due 2026-12-04 hero-ready, next publish candidate. | 2026-12-04 06:30 run: 1/day slot consumed by #870; #869 still hero-less, skipped again. | 2026-12-04 08:30 run: hero generated (JPEG 1920x1280, hash f8d92129), ?v= added to og:image and hero img. Article is hero-ready for next publish run; NOT published today (1/day gate already used). | 2026-12-04 14:30 run: CORRECTION to 12:30 note - #869 is NOT hero-less. Hero verified in drafts/ (real JPEG 1920x1280, sha256 d3a66e84). 12:30 run apparently checked images/ (publish location); heroes live in drafts/ until publish. #869 is earliest-due (2026-12-03) and hero-ready - first publish candidate for next open 1/day slot (Dec 5). No publish today: slot already consumed by Publish #870. | 2026-12-05 00:30 run: PUBLISHED as #869 (earliest-due hero-ready SHIP_BLOCKED; 1/day slot open). Pre-ship: hero re-verified (real JPEG 1920x1280, md5 f8d92129, ?v=f8d92129 on og:image and hero img); dateline set to ship date Dec 5, 2026; twitter:card/twitter:image added.",
       "number": 869,
-      "phase": "SHIP_BLOCKED",
+      "phase": "PUBLISHED",
       "ship_date": "2026-12-03",
       "slug": "869-june-2026-rate-reversal",
       "title": "June Spoiled the Victory Lap"
