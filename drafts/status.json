@@ -1,23 +1,17 @@
 {
-  "current": {
-    "slug": "1657-ford-explorer-transit-connecting-rod-engine-block-breach-26v781",
-    "phase": "CRITIQUE",
-    "journalist": "Mia Crumplezone",
-    "started": "2026-12-05T08:30:00-08:00",
-    "round": 0
-  },
+  "current": null,
   "last_check_note": "2026-12-05 06:30 run: full pipeline #1656 done (RESEARCH/DRAFT/CRITIQUE r0 8.79 SHIP/SHIP_BLOCKED 2029-01-23). PUBLISH-QUEUE: 1/day gate already consumed today (1 Publish commit), so no publish this run. #871-blue-screen-safety-runs-on-radio (ship 2026-12-05, hero present) is due and publishable tomorrow.",
   "last_checked": "2026-12-05T02:30:00-08:00",
-  "last_completed": "2026-12-05T06:30:00-08:00",
+  "last_completed": "2026-12-05T08:30:00-08:00",
   "last_completed_date": "2026-12-05",
-  "last_journalist": "Vin Wreckage",
+  "last_journalist": "Mia Crumplezone",
   "last_published": "2026-12-05T00:30:00-08:00",
   "last_published_date": "2026-12-05",
   "last_published_slug": "869-june-2026-rate-reversal",
   "last_qa_date": "2026-12-05",
   "last_qa_note": "QA 2026-12-05 00:30 run: #869 live verified - story 200 via clean URL (308 redirect from .html), hero JPEG 200 (f8d92129, image/jpeg, 665054B, 1920x1280), og:title + og:description + og:image (?v=f8d92129) present in deployed file, index card first in grid, sitemap entry live (2026-12-05).",
   "last_worker_run": "2026-12-05T08:30:00-08:00",
-  "next": 1657,
+  "next": 1658,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -32226,6 +32220,44 @@
         "hero": "drafts/1656-medix-ambulance-screw-fire-park-outside.jpg"
       },
       "note": "2026-12-05 06:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1656 (Medix 26V783 ambulance screw fire, park outside; Nov 23 week fastener quartet, 844 vehicles; Vin Wreckage, round-0 8.79). Gates pass (em 0, banned 0, The 0.0%, css ok, rhythm variance 1790.3, hero JPEG 1920x1280 ?v=6501f8ce). Queued 2029-01-23."
+    },
+    {
+      "number": 1657,
+      "slug": "1657-ford-explorer-transit-connecting-rod-engine-block-breach-26v781",
+      "title": "Ford's Six-Car Engine Recall Grew to 56,384. The Rod Can Punch Through the Block.",
+      "journalist": "Mia Crumplezone",
+      "kicker": "Investigation",
+      "phase": "SHIP_BLOCKED",
+      "ship_date": "2029-01-24",
+      "scores": {
+        "general_editor": 8.8,
+        "voice_coach": 9.0,
+        "ethics_reviewer": 9.0,
+        "social_shareability": 8.7,
+        "legal_accuracy": 9.0,
+        "research_rigor": 9.0,
+        "data_presentation": 8.7
+      },
+      "avg_critic": 8.89,
+      "critique_round": 0,
+      "hard_gates": {
+        "em_dashes": 0,
+        "banned_phrases": 0,
+        "the_starters_pct": 0.0,
+        "css_class": true,
+        "style_css": true,
+        "hero_jpeg": true,
+        "hero_hash": "99569169",
+        "hero_dim": "1920x1280",
+        "word_count": 1044
+      },
+      "files": {
+        "research": "drafts/1657-ford-explorer-transit-connecting-rod-engine-block-breach-26v781-research.md",
+        "story": "drafts/1657-ford-explorer-transit-connecting-rod-engine-block-breach-26v781.html",
+        "critic_panel": "drafts/1657-ford-explorer-transit-connecting-rod-engine-block-breach-26v781-critic-panel-r0.md",
+        "hero": "drafts/1657-ford-explorer-transit-connecting-rod-engine-block-breach-26v781.jpg"
+      },
+      "note": "2026-12-05 08:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1657 (Ford 26V781 connecting-rod fracture, 56,384 Explorers/Transits, round-0 8.89). Novel: five-campaign internal-engine census (68,509 vehicles, one long-block remedy); 9,397x growth from Aug 26V532 six-car recall (103 days); split remedy (PCM software + long block for 2025-2027, remedy TBD + suspect-service-parts inspection for 2020-2024, final letters Apr 2027). One pre-panel fix: 9,397x figure added to lede, gates re-run. Queued 2029-01-24."
     }
   ]
 }
