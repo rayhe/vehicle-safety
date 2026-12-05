@@ -1,15 +1,10 @@
 {
-  "current": {
-    "slug": "1660-mazda-safest-brand-nine-top-safety-pick-plus",
-    "phase": "DRAFT",
-    "journalist": "Rex Driverton",
-    "started": "2026-12-05T14:30:00-08:00"
-  },
-  "last_check_note": "2026-12-05 08:30 run: full pipeline #1657 done (RESEARCH/DRAFT/CRITIQUE r0 8.89 SHIP/SHIP_BLOCKED 2029-01-24). PUBLISH-QUEUE: 1/day gate already consumed today (Publish #869 at 00:30 run), so no publish this run. #871-blue-screen-safety-runs-on-radio (ship 2026-12-05, hero present) is due and publishable tomorrow.",
-  "last_checked": "2026-12-05T02:30:00-08:00",
-  "last_completed": "2026-12-05T12:38:55-08:00",
+  "current": null,
+  "last_check_note": "2026-12-05 14:30 run: full pipeline #1660 done (RESEARCH/DRAFT/CRITIQUE r0 8.77 SHIP/SHIP_BLOCKED 2029-01-27). PUBLISH-QUEUE: 1/day gate already consumed today (Publish #869 at 00:30 run), so no publish this run. #871-blue-screen-safety-runs-on-radio (ship 2026-12-05, hero present) is due and publishable tomorrow.",
+  "last_checked": "2026-12-05T14:50:00-08:00",
+  "last_completed": "2026-12-05T14:50:00-08:00",
   "last_completed_date": "2026-12-05",
-  "last_journalist": "Vin Wreckage",
+  "last_journalist": "Rex Driverton",
   "last_published": "2026-12-05T00:30:00-08:00",
   "last_published_date": "2026-12-05",
   "last_published_slug": "869-june-2026-rate-reversal",
@@ -32346,6 +32341,51 @@
         "hero": "drafts/1659-grand-design-reflection-trailer-brake-lockup-dp26-016.jpg"
       },
       "note": "2026-12-05 12:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1659 (NHTSA defect petition DP26-016 opened Dec 1, 2026, 5,542 Grand Design Reflection trailers, LCI ABS uncommanded brake lockup; Mia Crumplezone, round-0 8.76). Novel: complaint-density inversion (1.80 vs 0.19 per 10k = 9.4x vs same-day Jeep DP26-015), pair math (267,227 combined, trailers 2.1%, Jeep 47.2x population), 68-day echo to same-line solar recall 26V616 (Sep 24, brakes/lights consequence), trailer regulatory gap (no crash tests, no FARS model rate, petition as only backstop). Three pre-panel fixes: second complaint noted in disclaimer, ten weeks to under ten weeks, DP26015 to DP26-015. Duplicate screen killed Ford 26V782 #1631, Porsche 26V762 #1633, Compass 26V772 #1627, Durango 26V760 #1603, Waymo 26E087 #1619, Jeep DP #1639, Explorer headlight #1652, Ford 26V781 #1657, Tesla SUA #1658, AEB pledge #1646, work-truck IIHS #1629, Recalls Next #1083, FMVSS 213a #1644, ADAS workshop #1535, FARS sober-paradox family, Q1 2026 estimate #814/#856, Genesis 26V664. Queued SHIP_BLOCKED 2029-01-26 (1 day after #1658 2029-01-25)."
+    },
+    {
+      "number": 1660,
+      "slug": "1660-mazda-safest-brand-nine-top-safety-pick-plus",
+      "title": "Mazda Is the Safest Brand in America. Toyota Didn't Even Make the Top Five.",
+      "journalist": "Rex Driverton",
+      "kicker": "The Gap",
+      "phase": "SHIP_BLOCKED",
+      "ship_date": "2029-01-27",
+      "scores": {
+        "general_editor": 8.7,
+        "voice_coach": 8.8,
+        "ethics_reviewer": 9.0,
+        "social_shareability": 8.7,
+        "legal_accuracy": 8.7,
+        "research_rigor": 8.9,
+        "data_presentation": 8.6
+      },
+      "avg_critic": 8.77,
+      "critique_round": 0,
+      "created": "2026-12-05",
+      "hard_gates": {
+        "em_dashes": 0,
+        "banned_phrases": 0,
+        "the_starters_pct": 0.0,
+        "css_class": true,
+        "style_css": true,
+        "hero_jpeg": true,
+        "hero_hash": "718ebf68",
+        "hero_dim": "1920x1280",
+        "word_count": 1117,
+        "sentence_rhythm": {
+          "passed": true,
+          "variance": 637.2,
+          "short_pct": 3.8,
+          "long_pct": 56.6
+        }
+      },
+      "files": {
+        "research": "drafts/1660-mazda-safest-brand-nine-top-safety-pick-plus-research.md",
+        "story": "drafts/1660-mazda-safest-brand-nine-top-safety-pick-plus.html",
+        "critic_panel": "drafts/1660-mazda-safest-brand-nine-top-safety-pick-plus-critic-panel-r0.md",
+        "hero": "drafts/1660-mazda-safest-brand-nine-top-safety-pick-plus.jpg"
+      },
+      "note": "2026-12-05 14:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1660 (IIHS 2026 Top Safety Pick+ brand ranking reported Dec 1, 2026: Mazda 9 of 53, Toyota 2; Rex Driverton, round-0 8.77). Novel: hit-rate inversion (Mazda ~100% of 7-nameplate testable lineup vs Toyota ~10% of ~20), awards per vehicle sold (1 per 45,594 Mazdas vs 1 per 1,000,000+ Toyotas, >20:1), FARS cross-check (Mazda aggregate 0.42 vs Toyota 0.95 vs overall 0.91; Mazda3 1.63 vs Camry 2.03 / Corolla 1.85 / Civic 2.25 / Accord 3.07), Korean trio 17/53 (32.1%). Pre-panel fix: merged 8 short fragments (rhythm short 21.5% -> 3.8%). Duplicate screen killed Ford 26V782 #1631, Porsche 26V762 #1633, Compass 26V772 #1627, Durango 26V760 #1603, Waymo 26E087 #1619, Jeep DP #1639, Explorer headlight #1652, Ford 26V781 #1657, Tesla SUA #1658, AEB pledge #1646, work-truck IIHS #1629, H1 2026 #1458/#1494/#1598, 2025 estimate/bicyclist #1299/#1469/#1053, BMW X3 pedestrian #1624, Q1 2026 #814/#856, FARS sober-paradox family. Queued SHIP_BLOCKED 2029-01-27 (1 day after #1659 2029-01-26)."
     }
   ]
 }
