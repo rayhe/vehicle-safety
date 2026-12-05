@@ -1,11 +1,5 @@
 {
-  "current": {
-    "slug": "1653-ford-blank-dashboard-third-recall-26v777",
-    "phase": "CRITIQUE",
-    "journalist": "Rex Driverton",
-    "started": "2026-12-05T00:30:00-08:00",
-    "round": 0
-  },
+  "current": null,
   "last_check_note": "2026-12-04 20:30 run: RESEARCH kill-test FAIL, no new article (3rd sweep today, same result as 14:30 and 16:30). Fresh Dec 4 candidates all covered: Ford CO 26V782 already #1631; Porsche airbag 26V762 already #1633; Durango 26V760 already #1603; BMW X3 pedestrian-perfect already #1624; Kicks/Q3/RAV4 rear-seat already #1244/#1278/#1314/#1346/#1408/#1484/#1567/#1607; commercial-van crash-avoidance already #1160/#1417; Thomas Built 26V702 already #1369; Ford IPC-blank 26V777 (new today, 1,130 units) thematically covered by digital-display-blank-epidemic, expansion of 19V076/26V372, software fix, no novel angle. FARS/NTSB sweep: only aviation crashes, no road-vehicle story. Publish-queue: 1/day slot already consumed by Publish #870 (2026-12-04). #869 due 2026-12-03 remains earliest-due hero-ready, first candidate for Dec 5 slot; #871 due 2026-12-05 also hero-ready.",
   "last_checked": "2026-12-05T00:30:00-08:00",
   "last_completed": "2026-12-04T22:45:00-08:00",
@@ -17,7 +11,7 @@
   "last_qa_date": "2026-12-04",
   "last_qa_note": "QA 2026-12-04 00:30 run: #870 live verified - story 200 via canonical redirect, hero JPEG 200 (235ce96c, image/jpeg, 553965B, 1920x1280), og:title + og:description + og:image (?v=235ce96c) present in deployed file, index card first in grid, sitemap entry live (2026-12-04).",
   "last_worker_run": "2026-12-05T00:30:00-08:00",
-  "next": 1653,
+  "next": 1654,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -32069,6 +32063,45 @@
       "ship_date": "2029-01-19",
       "slug": "1652-ford-explorer-headlight-heat-sink-recall",
       "title": "Ford's New Explorer Comes With a Headlight That Cooks Itself"
+    },
+    {
+      "number": 1653,
+      "slug": "1653-ford-blank-dashboard-third-recall-26v777",
+      "title": "Ford's Dashboard Went Dark in 2019. It's Still Going Dark in 2026.",
+      "journalist": "Rex Driverton",
+      "kicker": "Investigation",
+      "phase": "SHIP_BLOCKED",
+      "ship_date": "2029-01-20",
+      "critique_round": 0,
+      "avg_critic": 8.8,
+      "scores": {
+        "general_editor": 8.8,
+        "voice_coach": 8.7,
+        "ethics_reviewer": 9.0,
+        "social_shareability": 8.6,
+        "legal_accuracy": 8.8,
+        "research_rigor": 9.0,
+        "data_presentation": 8.7
+      },
+      "files": {
+        "research": "drafts/1653-ford-blank-dashboard-third-recall-26v777-research.md",
+        "story": "drafts/1653-ford-blank-dashboard-third-recall-26v777.html",
+        "hero": "drafts/1653-ford-blank-dashboard-third-recall-26v777.jpg",
+        "critic_panel": "drafts/1653-ford-blank-dashboard-third-recall-26v777-critic-panel-r0.md"
+      },
+      "hard_gates": {
+        "em_dashes": 0,
+        "banned_phrases": 0,
+        "the_starters_pct": 0.0,
+        "css_class": true,
+        "style_css": true,
+        "rhythm": "PASS var 1178.0/short 11.6%/long 55.8%",
+        "hero_jpeg": true,
+        "hero_dim": "1920x1280",
+        "hero_hash": "bcc14612",
+        "word_count": 786
+      },
+      "note": "2026-12-05 00:30 run: full pipeline #1653 RESEARCH/DRAFT/CRITIQUE(r0 8.80 SHIP)/SHIP complete - queued SHIP_BLOCKED 2029-01-20. Novel: Ford 26V777 third recall of the same blank IPC defect (19V076 4,212 in Feb 2019; 26V372 4,151 in Jun 2026 because the 2019 fix was logged as done but never applied; 26V777 1,130 Nov 24, 2026); trilogy total 9,493 recall events; 26V372 only 26% repaired per quarterly data; Mustang FARS rate 6.02 context, explicitly non-causal. Duplicate check rejected Compass 26V772 (#1627), Waymo 26E087 (#1619), Porsche 26V762 (#1633), Ford 26V774 (#1652), Rivian 26V790 (#1651), Ranger 26V605 (#994), Lexus NX cluster (#1277/#1360)."
     }
   ]
 }
