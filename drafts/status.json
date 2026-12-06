@@ -1,23 +1,17 @@
 {
-  "current": {
-    "slug": "1670-rivian-window-switch-opens-doors-26v790",
-    "phase": "CRITIQUE",
-    "round": 0,
-    "journalist": "Vin Wreckage",
-    "started": "2026-12-06T10:30:00-08:00"
-  },
+  "current": null,
   "last_check_note": "2026-12-06 08:30 run: full pipeline #1669 done (RESEARCH/DRAFT/CRITIQUE r0 8.79 SHIP/SHIP_BLOCKED 2029-02-05). PUBLISH-QUEUE: 1/day gate consumed by #871 today; #872 same-rate-two-autopsies (ship 2026-12-06) due but waits until tomorrow. Next due: #872 on 2026-12-07.",
   "last_checked": "2026-12-06T08:55:00-08:00",
   "last_completed": "2026-12-06T08:55:00-08:00",
   "last_completed_date": "2026-12-06",
-  "last_journalist": "Mia Crumplezone",
+  "last_journalist": "Vin Wreckage",
   "last_published": "2026-12-06T00:30:00-08:00",
   "last_published_date": "2026-12-06",
   "last_published_slug": "871-blue-screen-safety-runs-on-radio",
   "last_qa_date": "2026-12-06",
   "last_qa_note": "QA 2026-12-06 00:30 run: #871 live verified - story 200 (9095B), hero JPEG 200 (243621B, image/jpeg), og:title + og:description + og:image present, index card first in grid, sitemap entry live (2026-12-06).",
   "last_worker_run": "2026-12-06T08:55:00-08:00",
-  "next": 1670,
+  "next": 1671,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -32785,6 +32779,45 @@
       "ship_date": "2029-02-05",
       "slug": "1669-ford-co-idle-deaths-cracked-converter",
       "title": "Your Ford Can Kill You While It's Parked. Ford Has Known Since 2023."
+    },
+    {
+      "avg_critic": 8.84,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1670-rivian-window-switch-opens-doors-26v790-critic-panel-r0.md",
+        "hero": "drafts/1670-rivian-window-switch-opens-doors-26v790.jpg",
+        "research": "drafts/1670-rivian-window-switch-opens-doors-26v790-research.md",
+        "story": "drafts/1670-rivian-window-switch-opens-doors-26v790.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1280",
+        "hero_hash": "9dbcf109",
+        "hero_jpeg": true,
+        "rhythm_pass": true,
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 1159
+      },
+      "journalist": "Vin Wreckage",
+      "kicker": "Existential Dread",
+      "note": "2026-12-06 10:30 run: full pipeline #1670 done (RESEARCH/DRAFT/CRITIQUE r0 8.84 SHIP/SHIP_BLOCKED 2029-02-06). Novel: zonal single-point-of-failure reading (switches fine, latches fine, shared EZC ground broken); 50-day remedy-vs-VIN gap (remedy Dec 4, 2026, VIN lookup Jan 23, 2027); timeline contrast vs Ford 26V782 1,407 days; 0.016% scale arithmetic (114/704,152). Pre-panel fixes: 2 rhythm-merge lowercase artifacts, orphaned FARS ref removed, 'five and a half months' -> 'roughly five months'. Round-0 panel VERDICT: SHIP (avg 8.84).",
+      "number": 1670,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.7,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.8,
+        "legal_accuracy": 9.0,
+        "research_rigor": 8.9,
+        "social_shareability": 8.8,
+        "voice_coach": 8.7
+      },
+      "ship_date": "2029-02-06",
+      "slug": "1670-rivian-window-switch-opens-doors-26v790",
+      "title": "Roll Down the Window, Pop Open the Door: Rivian's 114 Cars That Mishear You"
     }
   ]
 }
