@@ -1,14 +1,8 @@
 {
-  "current": {
-    "slug": "1671-rivian-five-stars-wrong-truck-photo",
-    "phase": "CRITIQUE",
-    "journalist": "Rex Driverton",
-    "started": "2026-12-06T12:30:00-08:00",
-    "round": 0
-  },
+  "current": null,
   "last_check_note": "2026-12-06 10:30 run: full pipeline #1670 done (RESEARCH/DRAFT/CRITIQUE r0 8.84 SHIP/SHIP_BLOCKED 2029-02-06). PUBLISH-QUEUE: 1/day gate consumed by #871 today; #872 same-rate-two-autopsies (ship 2026-12-06) due and hero-ready but waits until tomorrow. Next due: #872 on 2026-12-07.",
   "last_checked": "2026-12-06T10:44:00-08:00",
-  "last_completed": "2026-12-06T10:44:00-08:00",
+  "last_completed": "2026-12-06T12:30:00-08:00",
   "last_completed_date": "2026-12-06",
   "last_journalist": "Vin Wreckage",
   "last_published": "2026-12-06T00:30:00-08:00",
@@ -17,7 +11,7 @@
   "last_qa_date": "2026-12-06",
   "last_qa_note": "QA 2026-12-06 00:30 run: #871 live verified - story 200 (9095B), hero JPEG 200 (243621B, image/jpeg), og:title + og:description + og:image present, index card first in grid, sitemap entry live (2026-12-06).",
   "last_worker_run": "2026-12-06T10:44:00-08:00",
-  "next": 1671,
+  "next": 1672,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -32824,6 +32818,51 @@
       "ship_date": "2029-02-06",
       "slug": "1670-rivian-window-switch-opens-doors-26v790",
       "title": "Roll Down the Window, Pop Open the Door: Rivian's 114 Cars That Mishear You"
+    },
+    {
+      "number": 1671,
+      "slug": "1671-rivian-five-stars-wrong-truck-photo",
+      "title": "Rivian's First Five Stars Came With a Photo of the Wrong Truck",
+      "journalist": "Rex Driverton",
+      "kicker": "Investigation",
+      "phase": "SHIP_BLOCKED",
+      "ship_date": "2029-02-07",
+      "created": "2026-12-06",
+      "critique_round": 0,
+      "avg_critic": 8.84,
+      "scores": {
+        "general_editor": 8.8,
+        "voice_coach": 8.8,
+        "ethics_reviewer": 9.0,
+        "social_shareability": 8.7,
+        "legal_accuracy": 9.0,
+        "research_rigor": 8.9,
+        "data_presentation": 8.7
+      },
+      "hard_gates": {
+        "em_dashes": 0,
+        "banned_phrases": 0,
+        "the_starters_pct": 2.9,
+        "css_class": true,
+        "style_css": true,
+        "hero_jpeg": true,
+        "hero_dim": "1920x1280",
+        "hero_hash": "b619a378",
+        "sentence_rhythm": {
+          "variance": 967.3,
+          "short_pct": 5.8,
+          "long_pct": 50.0,
+          "passed": true
+        },
+        "word_count": 1200
+      },
+      "files": {
+        "research": "drafts/1671-rivian-five-stars-wrong-truck-photo-research.md",
+        "story": "drafts/1671-rivian-five-stars-wrong-truck-photo.html",
+        "hero": "drafts/1671-rivian-five-stars-wrong-truck-photo.jpg",
+        "critic_panel": "drafts/1671-rivian-five-stars-wrong-truck-photo-critic-panel-r0.md"
+      },
+      "note": "2026-12-06 12:30 run: full pipeline #1671 done (RESEARCH/DRAFT/CRITIQUE r0 8.84 SHIP/SHIP_BLOCKED 2029-02-07). Novel: NHTSA first 5-star overall for R1T/R1S (Dec 4, 2026) with R1T frontal result illustrated by R1S photo, R1T absent from NHTSA 2026 test list, no named commissioner; rollover table (R1S 13.3% worst of 7 big EVs, Ioniq 9 best 9.9%, 34% relative gap); 250-lb rule vs ~3,500-lb gap (14x window); 165,200 deliveries over 5y3m before first star. Pre-panel fix: rhythm short_pct 22.0% -> 5.8% via 6 fragment merges. Queued SHIP_BLOCKED for 2029-02-07 (1 day after #1670, 2029-02-06)."
     }
   ]
 }
