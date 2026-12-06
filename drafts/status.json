@@ -1,5 +1,10 @@
 {
-  "current": null,
+  "current": {
+    "journalist": "Clara Rollover",
+    "phase": "DRAFT",
+    "slug": "1667-euro-ncap-five-stars-not-equal",
+    "started": "2026-12-06T04:30:00-08:00"
+  },
   "last_check_note": "2026-12-06 02:30 run: full pipeline #1666 done (RESEARCH/DRAFT/CRITIQUE r0 8.79 SHIP/SHIP_BLOCKED 2029-02-02). PUBLISH-QUEUE: 1/day gate consumed by #871 (d9c7ec05); #872 same-rate-two-autopsies (ship 2026-12-06) is due but waits until tomorrow. Next due: #872 on 2026-12-07.",
   "last_checked": "2026-12-05T14:37:00-08:00",
   "last_completed": "2026-12-06T02:55:00-08:00",
@@ -31399,442 +31404,442 @@
       "title": "The Safest Car on the List Has a Driver Death Rate of 5. Its Other-Driver Rate Is 94"
     },
     {
-      "number": 1636,
-      "slug": "1636-safest-cars-are-just-the-newest-cars",
-      "title": "The Safest Cars in America Are Just the Newest Ones",
-      "journalist": "Vin Wreckage",
-      "kicker": "Existential Dread",
-      "phase": "SHIP_BLOCKED",
-      "ship_date": "2029-01-03",
-      "critique_round": 0,
       "avg_critic": 8.8,
-      "scores": {
-        "general_editor": 8.6,
-        "voice_coach": 8.5,
-        "ethics_reviewer": 9.0,
-        "social_shareability": 8.5,
-        "legal_accuracy": 9.0,
-        "research_rigor": 8.5,
-        "data_presentation": 8.5
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1636-safest-cars-are-just-the-newest-cars-critic-panel-r0.md",
+        "hero": "drafts/1636-safest-cars-are-just-the-newest-cars.jpg",
+        "research": "drafts/1636-safest-cars-are-just-the-newest-cars-research.md",
+        "story": "drafts/1636-safest-cars-are-just-the-newest-cars.html"
       },
       "hard_gates": {
-        "em_dashes": 0,
         "banned_phrases": 0,
-        "the_starters_pct": 12.5,
         "css_class": true,
-        "style_css": true,
-        "hero_jpeg": true,
+        "em_dashes": 0,
         "hero_dim": "1920x1280",
         "hero_hash": "77c0a2d5",
+        "hero_jpeg": true,
+        "style_css": true,
+        "the_starters_pct": 12.5,
         "word_count": 763
       },
-      "files": {
-        "research": "drafts/1636-safest-cars-are-just-the-newest-cars-research.md",
-        "story": "drafts/1636-safest-cars-are-just-the-newest-cars.html",
-        "hero": "drafts/1636-safest-cars-are-just-the-newest-cars.jpg",
-        "critic_panel": "drafts/1636-safest-cars-are-just-the-newest-cars-critic-panel-r0.md"
+      "journalist": "Vin Wreckage",
+      "kicker": "Existential Dread",
+      "note": "2026-12-03 02:30 run: Round-0 panel VERDICT: SHIP (avg 8.80). Pre-panel fixes: rhythm fail 38.6% short merged to 2.8% PASS; 1 literal em dash in meta description removed; sedan within-class n=1 caveat added. Exposure-window cross-tab: 18x cohort gradient, SUV-only 11.6x, national rate +17% over window.",
+      "number": 1636,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.5,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.6,
+        "legal_accuracy": 9.0,
+        "research_rigor": 8.5,
+        "social_shareability": 8.5,
+        "voice_coach": 8.5
       },
-      "note": "2026-12-03 02:30 run: Round-0 panel VERDICT: SHIP (avg 8.80). Pre-panel fixes: rhythm fail 38.6% short merged to 2.8% PASS; 1 literal em dash in meta description removed; sedan within-class n=1 caveat added. Exposure-window cross-tab: 18x cohort gradient, SUV-only 11.6x, national rate +17% over window."
+      "ship_date": "2029-01-03",
+      "slug": "1636-safest-cars-are-just-the-newest-cars",
+      "title": "The Safest Cars in America Are Just the Newest Ones"
     },
     {
-      "number": 1637,
-      "slug": "1637-body-on-frame-suv-death-gap",
-      "title": "The Tahoe Kills at 12 Times the Rate of the Traverse. Same Badge, Same Dealer.",
-      "journalist": "Clara Rollover",
-      "kicker": "The Gap",
-      "phase": "SHIP_BLOCKED",
-      "ship_date": "2029-01-04",
-      "critique_round": 1,
       "avg_critic": 8.77,
-      "scores": {
-        "general_editor": 8.6,
-        "voice_coach": 8.8,
-        "ethics_reviewer": 9.0,
-        "social_shareability": 8.5,
-        "legal_accuracy": 9.0,
-        "research_rigor": 8.8,
-        "data_presentation": 8.7
+      "critique_round": 1,
+      "files": {
+        "critic_panel": "drafts/1637-body-on-frame-suv-death-gap-critic-panel-r1.md",
+        "hero": "drafts/1637-body-on-frame-suv-death-gap.jpg",
+        "research": "drafts/1637-body-on-frame-suv-death-gap-research.md",
+        "story": "drafts/1637-body-on-frame-suv-death-gap.html"
       },
       "hard_gates": {
-        "em_dashes": 0,
         "banned_phrases": 0,
-        "the_starters_pct": 2.0,
         "css_class": true,
-        "style_css": true,
-        "hero_jpeg": true,
+        "em_dashes": 0,
         "hero_dim": "1920x1280",
         "hero_hash": "7e65499e",
-        "rhythm_variance": 849.4,
+        "hero_jpeg": true,
         "rhythm_short_pct": 5.0,
+        "rhythm_variance": 849.4,
+        "style_css": true,
+        "the_starters_pct": 2.0,
         "word_count": 1186
       },
-      "files": {
-        "research": "drafts/1637-body-on-frame-suv-death-gap-research.md",
-        "story": "drafts/1637-body-on-frame-suv-death-gap.html",
-        "hero": "drafts/1637-body-on-frame-suv-death-gap.jpg",
-        "critic_panel": "drafts/1637-body-on-frame-suv-death-gap-critic-panel-r1.md"
-      },
-      "note": "2026-12-03 04:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.59, Rigor 7.5)/REVISE(r1 avg 8.77)/SHIP in one run. FARS 2014-2023 BoF vs unibody cross-tab: BoF rate 1.25 vs 0.47 (2.7x), 9.6% of SUV fleet, 22.1% of SUV deaths; Tahoe 2.49 vs Traverse 0.20 (12.5x). Round-0 rigor catches fixed in r1: 'a fifth' -> 'a little over a third' (0.47/1.25=0.38), Wrangler+Bronco exclusion 1.35 -> 1.54, 'every brand' -> Chevy/Ford/Toyota + Jeep Cherokee 1.73 vs Wrangler 0.84 counterexample. IIHS July 2026: 2023 Tahoe 4WD at 0 driver deaths. Queued 2029-01-04."
-    },
-    {
-      "number": 1638,
-      "slug": "1638-korea-recall-week-94584-steering",
-      "title": "Korea Recalled 94,584 Cars in One Week. 86% of Them Can't Steer.",
-      "journalist": "Axle McScatter",
-      "kicker": "By The Numbers",
-      "ship_date": "2029-01-05",
+      "journalist": "Clara Rollover",
+      "kicker": "The Gap",
+      "note": "2026-12-03 04:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.59, Rigor 7.5)/REVISE(r1 avg 8.77)/SHIP in one run. FARS 2014-2023 BoF vs unibody cross-tab: BoF rate 1.25 vs 0.47 (2.7x), 9.6% of SUV fleet, 22.1% of SUV deaths; Tahoe 2.49 vs Traverse 0.20 (12.5x). Round-0 rigor catches fixed in r1: 'a fifth' -> 'a little over a third' (0.47/1.25=0.38), Wrangler+Bronco exclusion 1.35 -> 1.54, 'every brand' -> Chevy/Ford/Toyota + Jeep Cherokee 1.73 vs Wrangler 0.84 counterexample. IIHS July 2026: 2023 Tahoe 4WD at 0 driver deaths. Queued 2029-01-04.",
+      "number": 1637,
       "phase": "SHIP_BLOCKED",
       "scores": {
-        "general_editor": 8.7,
-        "voice_coach": 8.8,
+        "data_presentation": 8.7,
         "ethics_reviewer": 9.0,
-        "social_shareability": 8.5,
-        "legal_accuracy": 8.7,
+        "general_editor": 8.6,
+        "legal_accuracy": 9.0,
         "research_rigor": 8.8,
-        "data_presentation": 8.8
+        "social_shareability": 8.5,
+        "voice_coach": 8.8
       },
+      "ship_date": "2029-01-04",
+      "slug": "1637-body-on-frame-suv-death-gap",
+      "title": "The Tahoe Kills at 12 Times the Rate of the Traverse. Same Badge, Same Dealer."
+    },
+    {
       "avg_critic": 8.76,
       "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1638-korea-recall-week-94584-steering-critic-panel-r0.md",
+        "hero": "drafts/1638-korea-recall-week-94584-steering.jpg",
+        "research": "drafts/1638-korea-recall-week-94584-steering-research.md",
+        "story": "drafts/1638-korea-recall-week-94584-steering.html"
+      },
       "hard_gates": {
-        "em_dashes": 0,
         "banned_phrases": 0,
-        "the_starters_pct": 9.4,
         "css_class": true,
-        "style_css": true,
-        "hero_jpeg": true,
+        "em_dashes": 0,
         "hero_dim": "1920x1280",
         "hero_hash": "e74f86e1",
-        "rhythm_variance": 692.0,
-        "rhythm_short_pct": 12.5,
+        "hero_jpeg": true,
         "rhythm_long_pct": 47.9,
+        "rhythm_short_pct": 12.5,
+        "rhythm_variance": 692.0,
+        "style_css": true,
+        "the_starters_pct": 9.4,
         "word_count": 1062
       },
-      "files": {
-        "research": "drafts/1638-korea-recall-week-94584-steering-research.md",
-        "story": "drafts/1638-korea-recall-week-94584-steering.html",
-        "hero": "drafts/1638-korea-recall-week-94584-steering.jpg",
-        "critic_panel": "drafts/1638-korea-recall-week-94584-steering-critic-panel-r0.md"
-      },
-      "note": "2026-12-03 06:30 run: RESEARCH->DRAFT->CRITIQUE(r0 avg 8.76, 7/7 >= 8.5, all hard gates)->SHIP in one run. Novel: Korea MOLIT Dec 3 batch census, 94,584 vehicles / 18 models / 5 automakers; steering defects 81,629 = 86.3%; EV work trucks 52,728 = 55.8%; US cross-checks via NHTSA API (Ford 25V455 850,318 same failure mode; 2024 Tiguan no steering campaign). Pre-panel fix: research-file KG start date corrected Dec 5 -> Dec 4 (Yonhap 'starting Friday'); draft itself clean. Queued 2029-01-05 (1 day after latest SHIP_BLOCKED 2029-01-04)."
-    },
-    {
-      "number": 1639,
-      "slug": "1639-jeep-grand-cherokee-brake-booster-petition",
-      "title": "Your Grand Cherokee's Brakes Didn't Break. They Just Stopped Helping.",
-      "journalist": "Mia Crumplezone",
-      "kicker": "Investigation",
-      "ship_date": "2029-01-06",
-      "phase": "SHIP_BLOCKED",
-      "scores": {
-        "general_editor": 8.7,
-        "voice_coach": 8.8,
-        "ethics_reviewer": 9.0,
-        "social_shareability": 8.7,
-        "legal_accuracy": 9.0,
-        "research_rigor": 8.9,
-        "data_presentation": 8.6
-      },
-      "avg_critic": 8.81,
-      "critique_round": 0,
-      "hard_gates": {
-        "em_dashes": 0,
-        "banned_phrases": 0,
-        "the_starters_pct": 1.8,
-        "css_class": true,
-        "style_css": true,
-        "hero_jpeg": true,
-        "hero_dim": "1920x1280",
-        "hero_hash": "ef03c3b1",
-        "rhythm_variance": 319.7,
-        "rhythm_short_pct": 12.3,
-        "rhythm_long_pct": 45.6,
-        "word_count": 1049
-      },
-      "files": {
-        "research": "drafts/1639-jeep-grand-cherokee-brake-booster-petition-research.md",
-        "story": "drafts/1639-jeep-grand-cherokee-brake-booster-petition.html",
-        "hero": "drafts/1639-jeep-grand-cherokee-brake-booster-petition.jpg",
-        "critic_panel": "drafts/1639-jeep-grand-cherokee-brake-booster-petition-critic-panel-r0.md"
-      },
-      "note": "2026-12-03 08:30 run: RESEARCH->DRAFT->CRITIQUE(r0 avg 8.81, 7/7 >= 8.5, all hard gates)->SHIP in one run. Novel: NHTSA defect petition opened today Dec 3, 2026, 261,685 MY2023 Grand Cherokee/L over electric brake booster (displaced pedal position sensor); same-day NHTSA complaints-API archaeology, 5 verified exact-mechanism complaints ODI 11523878/11603787/11626761/11693418/11754867, 1,290-day trail; 21-campaign recall census incl. 3 coil-spring recalls; FARS paradox (Grand Cherokee 0.51 vs 0.54 median). Panel caught 2 factual errors pre-SHIP: 3->4 calendar years, 59->74 brake-tagged complaints. Queued 2029-01-06 (1 day after latest SHIP_BLOCKED 2029-01-05)."
-    },
-    {
-      "number": 1640,
-      "slug": "1640-france-takata-criminal-raids-stellantis-joyson",
-      "title": "France Raided Stellantis Over Takata, and the Criminal Case Is About the Recall, Not the Airbag",
-      "journalist": "Rex Driverton",
-      "kicker": "Investigation",
-      "phase": "SHIP_BLOCKED",
-      "ship_date": "2029-01-07",
-      "scores": {
-        "general_editor": 8.5,
-        "voice_coach": 9.0,
-        "ethics_reviewer": 8.5,
-        "social_shareability": 8.5,
-        "legal_accuracy": 9.0,
-        "research_rigor": 9.0,
-        "data_presentation": 8.5
-      },
-      "avg_critic": 8.71,
-      "critique_round": 0,
-      "hard_gates": {
-        "em_dashes": 0,
-        "banned_phrases": 0,
-        "the_starters_pct": 3.8,
-        "css_class": true,
-        "style_css": true,
-        "hero_jpeg": true,
-        "hero_dim": "1920x1280",
-        "hero_hash": "65ebca9a",
-        "word_count": 832
-      },
-      "files": {
-        "research": "drafts/1640-france-takata-criminal-raids-stellantis-joyson-research.md",
-        "story": "drafts/1640-france-takata-criminal-raids-stellantis-joyson.html",
-        "hero": "drafts/1640-france-takata-criminal-raids-stellantis-joyson.jpg",
-        "critic_panel": "drafts/1640-france-takata-criminal-raids-stellantis-joyson-critic-panel-r0.md"
-      },
-      "note": "2026-12-03 10:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. First #1640 attempt (Honda desiccated Takata) killed as duplicate of #1550/#1583; replacement angle: France criminal Takata raids (Paris prosecutor Nov 26, 2026). Round-0 panel VERDICT: SHIP (avg 8.71). Pre-panel fixes: lede search timing (Stellantis 2025, Joyson Nov 9), U.S. criminal absolute softened. Ship_date 2029-01-07 = 1 day after latest SHIP_BLOCKED (2029-01-06, #1639)."
-    },
-    {
-      "number": 1641,
-      "slug": "1641-nissan-leaf-seat-belt-child-seat-consumer-reports",
-      "title": "The Leaf's Seat Belt Only Fails When a Child Seat Is Attached",
-      "journalist": "Clara Rollover",
-      "kicker": "Investigation",
-      "phase": "SHIP_BLOCKED",
-      "ship_date": "2029-01-08",
-      "scores": {
-        "general_editor": 8.7,
-        "voice_coach": 8.8,
-        "ethics_reviewer": 8.8,
-        "social_shareability": 8.6,
-        "legal_accuracy": 8.8,
-        "research_rigor": 8.9,
-        "data_presentation": 8.7
-      },
-      "avg_critic": 8.76,
-      "critique_round": 0,
-      "hard_gates": {
-        "em_dashes": 0,
-        "banned_phrases": 0,
-        "the_starters_pct": 0.0,
-        "css_class": true,
-        "style_css": true,
-        "hero_jpeg": true,
-        "hero_dim": "1920x1280",
-        "hero_hash": "6cdf9414",
-        "word_count": 811,
-        "rhythm_pass": true,
-        "rhythm_short_pct": 8.3,
-        "rhythm_variance": 2028.7
-      },
-      "files": {
-        "research": "drafts/1641-nissan-leaf-seat-belt-child-seat-consumer-reports-research.md",
-        "story": "drafts/1641-nissan-leaf-seat-belt-child-seat-consumer-reports.html",
-        "hero": "drafts/1641-nissan-leaf-seat-belt-child-seat-consumer-reports.jpg",
-        "critic_panel": "drafts/1641-nissan-leaf-seat-belt-child-seat-consumer-reports-critic-panel-r0.md"
-      },
-      "note": "2026-12-03 12:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.76)/SHIP in one run. Nissan 26V425 (R26A7): 3,788 MY2026 Leafs, rear outboard ALR deactivates early, child seat won't stay cinched; Consumer Reports caught it Apr 22, 2026 in routine testing, no crash or complaint flagged it. Original finding: pre-production webbing lengthened 2,700 to 2,985 mm (+10.6%), shifting the ALR trigger point. Timeline: CR flag Apr 22, recall decided Jun 24 (63 days), final letters Nov 6 (198 days). Panel nits: 'final letters' label inferred from NHTSA record date; FMVSS self-certification wording loose; 198-day framing counts past the Jul 17 interim LATCH warning. Queued 2029-01-08."
-    },
-    {
-      "number": 1642,
-      "slug": "1642-quebec-winter-tire-mandate-us-gap",
-      "title": "Quebec Made Winter Tires the Law. Severe Winter Crashes Fell 36%. America Still Trusts \"All-Season\".",
       "journalist": "Axle McScatter",
       "kicker": "By The Numbers",
+      "note": "2026-12-03 06:30 run: RESEARCH->DRAFT->CRITIQUE(r0 avg 8.76, 7/7 >= 8.5, all hard gates)->SHIP in one run. Novel: Korea MOLIT Dec 3 batch census, 94,584 vehicles / 18 models / 5 automakers; steering defects 81,629 = 86.3%; EV work trucks 52,728 = 55.8%; US cross-checks via NHTSA API (Ford 25V455 850,318 same failure mode; 2024 Tiguan no steering campaign). Pre-panel fix: research-file KG start date corrected Dec 5 -> Dec 4 (Yonhap 'starting Friday'); draft itself clean. Queued 2029-01-05 (1 day after latest SHIP_BLOCKED 2029-01-04).",
+      "number": 1638,
       "phase": "SHIP_BLOCKED",
-      "ship_date": "2029-01-09",
       "scores": {
-        "general_editor": 9.0,
-        "voice_coach": 8.9,
+        "data_presentation": 8.8,
         "ethics_reviewer": 9.0,
-        "social_shareability": 8.8,
-        "legal_accuracy": 8.9,
-        "research_rigor": 8.9,
-        "data_presentation": 9.0
-      },
-      "avg_critic": 8.93,
-      "critique_round": 1,
-      "hard_gates": {
-        "em_dashes": 0,
-        "banned_phrases": 0,
-        "the_starters_pct": 2.8,
-        "css_class": true,
-        "style_css": true,
-        "hero_jpeg": true,
-        "hero_dim": "1920x1280",
-        "hero_hash": "9023d559",
-        "word_count": 732,
-        "rhythm_pass": true,
-        "rhythm_short_pct": 8.3,
-        "rhythm_variance": 601.1
-      },
-      "files": {
-        "research": "drafts/1642-quebec-winter-tire-mandate-us-gap-research.md",
-        "story": "drafts/1642-quebec-winter-tire-mandate-us-gap.html",
-        "hero": "drafts/1642-quebec-winter-tire-mandate-us-gap.jpg",
-        "critic_panel": "drafts/1642-quebec-winter-tire-mandate-us-gap-critic-panel-r1.md"
-      },
-      "note": "2026-12-03 14:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.79, r1 avg 8.93)/SHIP in one run. Quebec winter-tire mandate season opened Dec 1, 2026 (Dec 1-Mar 15, $200-$300 fine); no US state requires winter tires. Original findings: 10% of Quebec cars ran all-seasons but 38% of fatal/serious winter crashes involved one (3.8x overrepresentation, MTQ police data, winter 2004-05); applying Quebec 36% death/serious-injury crash cut to ~784 US winter-condition deaths/yr (FARS 2015-2024) yields ~282 lives/yr, labeled an illustration. Round-0 revision: headline Winter Deaths Fell 36% corrected to Severe Winter Crashes Fell 36% (36% = death-or-serious-injury crashes), uncited $600-$1,200 cost range softened, unverifiable never-in-print claim removed. Gates re-run after fixes: em 0, banned 0, The 2.8%, rhythm PASS. Publish-queue: 1/day gate consumed by #868 (00:30 run); #869 due 2026-12-03 hero-less, skipped; #870 due 2026-12-04. No publish this run. Killed angles this run: Ford CO recall 26V782 (#1631), Jeep Compass 26V772 (#1627), Porsche 26V762 (#1633), Jeep GC brake-booster petition (#1639), BMW X3 pedestrian perfect score (#1624), Nissan Kicks IIHS win (#1244/#1408), H1 2026 fatality estimates, 2025 full-year 36,640 deaths (already published), bicyclist deaths up 4% in 2025 (already published), Forester rear-belt fix (#1557)."
-    },
-    {
-      "number": 1643,
-      "slug": "1643-gm-lyriq-brake-software-recall-26v717",
-      "title": "GM Fixed the Lyriq's Brakes in 2024. They Can Still Quit at the End of Your Driveway",
-      "journalist": "Mia Crumplezone",
-      "kicker": "Investigation",
-      "phase": "SHIP_BLOCKED",
-      "ship_date": "2029-01-10",
-      "scores": {
-        "general_editor": 8.9,
-        "voice_coach": 8.9,
-        "ethics_reviewer": 9.0,
-        "social_shareability": 8.6,
-        "legal_accuracy": 9.0,
-        "research_rigor": 9.0,
-        "data_presentation": 8.9
-      },
-      "avg_critic": 8.9,
-      "critique_round": 1,
-      "hard_gates": {
-        "em_dashes": 0,
-        "banned_phrases": 0,
-        "the_starters_pct": 0.0,
-        "css_class": true,
-        "style_css": true,
-        "hero_jpeg": true,
-        "hero_dim": "1920x1280",
-        "hero_hash": "15b264ab",
-        "word_count": 983,
-        "rhythm_pass": true,
-        "rhythm_short_pct": 2.3,
-        "rhythm_variance": 1724.3
-      },
-      "files": {
-        "research": "drafts/1643-gm-lyriq-brake-software-recall-26v717-research.md",
-        "story": "drafts/1643-gm-lyriq-brake-software-recall-26v717.html",
-        "hero": "drafts/1643-gm-lyriq-brake-software-recall-26v717.jpg",
-        "critic_panel": "drafts/1643-gm-lyriq-brake-software-recall-26v717-critic-panel-r1.md"
-      },
-      "note": "2026-12-03 16:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.74 REVISE, r1 avg 8.90 SHIP)/SHIP complete, queued SHIP_BLOCKED 2029-01-10. GM 26V717: 67,380 Lyriq/Blazer EV/Celestiq/Vistiq pAWD EVs, BSCM slip-calculation defect, temporary braking loss on light braking + sharp turn + bump (driveway lip); 24 complaints, 20 minor accidents, 2 minor injuries. Novel: 2024 Lyriq carrying the 24V589 remedy software hit a garage Apr 10 2026 (Speak Up for Safety); GM replicated it, production-line fix Sep 7 2026 predated Oct 22 recall decision; 2024 Lyriq alone (22,819) exceeds whole 2024 recall (21,469). Primary Part 573 PDF read in full. R0 fixes: weight two-and-a-half-ton to nearly three-ton, Celestiq price year-tagged, refs pointed at primary filing, complaints window + AWD-vs-pAWD disclosure added. Gates r1: em 0, banned 0, The 0.0%, rhythm PASS, hero JPEG 1920x1280 ?v=15b264ab."
-    },
-    {
-      "number": 1644,
-      "slug": "1644-fmvss-213a-car-seat-side-impact-standard-december-5",
-      "title": "The First Side-Impact Test for Car Seats Starts Saturday. It Arrived 17 Months Late",
-      "journalist": "Clara Rollover",
-      "kicker": "Investigation",
-      "phase": "SHIP_BLOCKED",
-      "ship_date": "2029-01-11",
-      "scores": {
-        "general_editor": 8.8,
-        "voice_coach": 8.9,
-        "ethics_reviewer": 9.0,
-        "social_shareability": 8.6,
-        "legal_accuracy": 8.8,
-        "research_rigor": 8.7,
-        "data_presentation": 8.7
-      },
-      "avg_critic": 8.79,
-      "critique_round": 0,
-      "hard_gates": {
-        "em_dashes": 0,
-        "banned_phrases": 0,
-        "the_starters_pct": 2.6,
-        "css_class": true,
-        "style_css": true,
-        "hero_jpeg": true,
-        "hero_dim": "1920x1280",
-        "hero_hash": "9d22c2a8",
-        "word_count": 723,
-        "rhythm_pass": true,
-        "rhythm_short_pct": 10.5,
-        "rhythm_variance": 1490.2
-      },
-      "files": {
-        "research": "drafts/1644-fmvss-213a-car-seat-side-impact-standard-december-5-research.md",
-        "story": "drafts/1644-fmvss-213a-car-seat-side-impact-standard-december-5.html",
-        "hero": "drafts/1644-fmvss-213a-car-seat-side-impact-standard-december-5.jpg",
-        "critic_panel": "drafts/1644-fmvss-213a-car-seat-side-impact-standard-december-5-critic-panel-r0.md"
-      },
-      "note": "2026-12-03 18:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.79 SHIP)/SHIP complete, queued SHIP_BLOCKED 2029-01-11. FMVSS 213a takes effect Dec 5, 2026: first US side-impact test for car seats (up to 40 lb), adopted June 2022 (FR 2022-13658, verified via FR API), compliance delayed 17 months from June 30, 2025 (FR 2026-18380). Novel: delay math 3.7 deaths/yr x 17.2 months = ~5.3 statistical child deaths; benefit is 0.55% of 677 child occupant deaths 2024; 4-to-7 group (deaths +15%) outside the test; Dorel/Graco opposed delay, already compliant. Gates r0: em 0, banned 0, The 2.6%, rhythm PASS, hero JPEG 1920x1280 ?v=9d22c2a8. Pre-panel fixes: removed unverified 'two biggest seat makers' and 'four decades', softened Dorel certified-since-2024 claim."
-    },
-    {
-      "number": 1645,
-      "slug": "1645-ic-bus-evsb-four-recalls-one-year",
-      "title": "The Electric School Bus Got Recalled Four Times in One Year. Kids Ride In It",
-      "journalist": "Mia Crumplezone",
-      "kicker": "Investigation",
-      "phase": "SHIP_BLOCKED",
-      "ship_date": "2029-01-12",
-      "scores": {
-        "general_editor": 8.5,
-        "voice_coach": 8.5,
-        "ethics_reviewer": 9.0,
+        "general_editor": 8.7,
+        "legal_accuracy": 8.7,
+        "research_rigor": 8.8,
         "social_shareability": 8.5,
-        "legal_accuracy": 9.0,
-        "research_rigor": 9.0,
-        "data_presentation": 9.0
+        "voice_coach": 8.8
       },
-      "avg_critic": 8.79,
-      "critique_round": 1,
-      "files": {
-        "research": "drafts/1645-ic-bus-evsb-four-recalls-one-year-research.md",
-        "story": "drafts/1645-ic-bus-evsb-four-recalls-one-year.html",
-        "hero": "drafts/1645-ic-bus-evsb-four-recalls-one-year.jpg",
-        "critic_panel": "drafts/1645-ic-bus-evsb-four-recalls-one-year-critic-panel-r0.md"
-      },
-      "hard_gates": {
-        "em_dashes": 0,
-        "banned_phrases": 0,
-        "the_starters_pct": 2.1,
-        "css_class": true,
-        "style_css": true,
-        "hero_jpeg": true,
-        "hero_hash": "13cbbb97",
-        "hero_dim": "1920x1280",
-        "word_count": 896
-      },
-      "note": "2026-12-03 20:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. IC Bus EVSB, four 2026 recalls (26V168/348/460/786). Round 0: Data Presentation 8.0 (weak pull stat 4); revised pull stat to 22,730, round 1 all 8.5+ (avg 8.79). Ship fix: none needed."
+      "ship_date": "2029-01-05",
+      "slug": "1638-korea-recall-week-94584-steering",
+      "title": "Korea Recalled 94,584 Cars in One Week. 86% of Them Can't Steer."
     },
     {
-      "number": 1646,
-      "slug": "1646-autobrake-pledge-one-pound-short",
-      "title": "The Autobrake Pledge Is Complete. The Trucks That Can't Stop Start One Pound Heavier",
+      "avg_critic": 8.81,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1639-jeep-grand-cherokee-brake-booster-petition-critic-panel-r0.md",
+        "hero": "drafts/1639-jeep-grand-cherokee-brake-booster-petition.jpg",
+        "research": "drafts/1639-jeep-grand-cherokee-brake-booster-petition-research.md",
+        "story": "drafts/1639-jeep-grand-cherokee-brake-booster-petition.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1280",
+        "hero_hash": "ef03c3b1",
+        "hero_jpeg": true,
+        "rhythm_long_pct": 45.6,
+        "rhythm_short_pct": 12.3,
+        "rhythm_variance": 319.7,
+        "style_css": true,
+        "the_starters_pct": 1.8,
+        "word_count": 1049
+      },
+      "journalist": "Mia Crumplezone",
+      "kicker": "Investigation",
+      "note": "2026-12-03 08:30 run: RESEARCH->DRAFT->CRITIQUE(r0 avg 8.81, 7/7 >= 8.5, all hard gates)->SHIP in one run. Novel: NHTSA defect petition opened today Dec 3, 2026, 261,685 MY2023 Grand Cherokee/L over electric brake booster (displaced pedal position sensor); same-day NHTSA complaints-API archaeology, 5 verified exact-mechanism complaints ODI 11523878/11603787/11626761/11693418/11754867, 1,290-day trail; 21-campaign recall census incl. 3 coil-spring recalls; FARS paradox (Grand Cherokee 0.51 vs 0.54 median). Panel caught 2 factual errors pre-SHIP: 3->4 calendar years, 59->74 brake-tagged complaints. Queued 2029-01-06 (1 day after latest SHIP_BLOCKED 2029-01-05).",
+      "number": 1639,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.6,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.7,
+        "legal_accuracy": 9.0,
+        "research_rigor": 8.9,
+        "social_shareability": 8.7,
+        "voice_coach": 8.8
+      },
+      "ship_date": "2029-01-06",
+      "slug": "1639-jeep-grand-cherokee-brake-booster-petition",
+      "title": "Your Grand Cherokee's Brakes Didn't Break. They Just Stopped Helping."
+    },
+    {
+      "avg_critic": 8.71,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1640-france-takata-criminal-raids-stellantis-joyson-critic-panel-r0.md",
+        "hero": "drafts/1640-france-takata-criminal-raids-stellantis-joyson.jpg",
+        "research": "drafts/1640-france-takata-criminal-raids-stellantis-joyson-research.md",
+        "story": "drafts/1640-france-takata-criminal-raids-stellantis-joyson.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1280",
+        "hero_hash": "65ebca9a",
+        "hero_jpeg": true,
+        "style_css": true,
+        "the_starters_pct": 3.8,
+        "word_count": 832
+      },
       "journalist": "Rex Driverton",
       "kicker": "Investigation",
+      "note": "2026-12-03 10:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. First #1640 attempt (Honda desiccated Takata) killed as duplicate of #1550/#1583; replacement angle: France criminal Takata raids (Paris prosecutor Nov 26, 2026). Round-0 panel VERDICT: SHIP (avg 8.71). Pre-panel fixes: lede search timing (Stellantis 2025, Joyson Nov 9), U.S. criminal absolute softened. Ship_date 2029-01-07 = 1 day after latest SHIP_BLOCKED (2029-01-06, #1639).",
+      "number": 1640,
       "phase": "SHIP_BLOCKED",
-      "ship_date": "2029-01-13",
       "scores": {
-        "general_editor": 8.6,
-        "voice_coach": 8.9,
-        "ethics_reviewer": 9.0,
-        "social_shareability": 8.7,
-        "legal_accuracy": 8.8,
+        "data_presentation": 8.5,
+        "ethics_reviewer": 8.5,
+        "general_editor": 8.5,
+        "legal_accuracy": 9.0,
         "research_rigor": 9.0,
-        "data_presentation": 8.8
+        "social_shareability": 8.5,
+        "voice_coach": 9.0
       },
+      "ship_date": "2029-01-07",
+      "slug": "1640-france-takata-criminal-raids-stellantis-joyson",
+      "title": "France Raided Stellantis Over Takata, and the Criminal Case Is About the Recall, Not the Airbag"
+    },
+    {
+      "avg_critic": 8.76,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1641-nissan-leaf-seat-belt-child-seat-consumer-reports-critic-panel-r0.md",
+        "hero": "drafts/1641-nissan-leaf-seat-belt-child-seat-consumer-reports.jpg",
+        "research": "drafts/1641-nissan-leaf-seat-belt-child-seat-consumer-reports-research.md",
+        "story": "drafts/1641-nissan-leaf-seat-belt-child-seat-consumer-reports.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1280",
+        "hero_hash": "6cdf9414",
+        "hero_jpeg": true,
+        "rhythm_pass": true,
+        "rhythm_short_pct": 8.3,
+        "rhythm_variance": 2028.7,
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 811
+      },
+      "journalist": "Clara Rollover",
+      "kicker": "Investigation",
+      "note": "2026-12-03 12:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.76)/SHIP in one run. Nissan 26V425 (R26A7): 3,788 MY2026 Leafs, rear outboard ALR deactivates early, child seat won't stay cinched; Consumer Reports caught it Apr 22, 2026 in routine testing, no crash or complaint flagged it. Original finding: pre-production webbing lengthened 2,700 to 2,985 mm (+10.6%), shifting the ALR trigger point. Timeline: CR flag Apr 22, recall decided Jun 24 (63 days), final letters Nov 6 (198 days). Panel nits: 'final letters' label inferred from NHTSA record date; FMVSS self-certification wording loose; 198-day framing counts past the Jul 17 interim LATCH warning. Queued 2029-01-08.",
+      "number": 1641,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.7,
+        "ethics_reviewer": 8.8,
+        "general_editor": 8.7,
+        "legal_accuracy": 8.8,
+        "research_rigor": 8.9,
+        "social_shareability": 8.6,
+        "voice_coach": 8.8
+      },
+      "ship_date": "2029-01-08",
+      "slug": "1641-nissan-leaf-seat-belt-child-seat-consumer-reports",
+      "title": "The Leaf's Seat Belt Only Fails When a Child Seat Is Attached"
+    },
+    {
+      "avg_critic": 8.93,
+      "critique_round": 1,
+      "files": {
+        "critic_panel": "drafts/1642-quebec-winter-tire-mandate-us-gap-critic-panel-r1.md",
+        "hero": "drafts/1642-quebec-winter-tire-mandate-us-gap.jpg",
+        "research": "drafts/1642-quebec-winter-tire-mandate-us-gap-research.md",
+        "story": "drafts/1642-quebec-winter-tire-mandate-us-gap.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1280",
+        "hero_hash": "9023d559",
+        "hero_jpeg": true,
+        "rhythm_pass": true,
+        "rhythm_short_pct": 8.3,
+        "rhythm_variance": 601.1,
+        "style_css": true,
+        "the_starters_pct": 2.8,
+        "word_count": 732
+      },
+      "journalist": "Axle McScatter",
+      "kicker": "By The Numbers",
+      "note": "2026-12-03 14:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.79, r1 avg 8.93)/SHIP in one run. Quebec winter-tire mandate season opened Dec 1, 2026 (Dec 1-Mar 15, $200-$300 fine); no US state requires winter tires. Original findings: 10% of Quebec cars ran all-seasons but 38% of fatal/serious winter crashes involved one (3.8x overrepresentation, MTQ police data, winter 2004-05); applying Quebec 36% death/serious-injury crash cut to ~784 US winter-condition deaths/yr (FARS 2015-2024) yields ~282 lives/yr, labeled an illustration. Round-0 revision: headline Winter Deaths Fell 36% corrected to Severe Winter Crashes Fell 36% (36% = death-or-serious-injury crashes), uncited $600-$1,200 cost range softened, unverifiable never-in-print claim removed. Gates re-run after fixes: em 0, banned 0, The 2.8%, rhythm PASS. Publish-queue: 1/day gate consumed by #868 (00:30 run); #869 due 2026-12-03 hero-less, skipped; #870 due 2026-12-04. No publish this run. Killed angles this run: Ford CO recall 26V782 (#1631), Jeep Compass 26V772 (#1627), Porsche 26V762 (#1633), Jeep GC brake-booster petition (#1639), BMW X3 pedestrian perfect score (#1624), Nissan Kicks IIHS win (#1244/#1408), H1 2026 fatality estimates, 2025 full-year 36,640 deaths (already published), bicyclist deaths up 4% in 2025 (already published), Forester rear-belt fix (#1557).",
+      "number": 1642,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 9.0,
+        "ethics_reviewer": 9.0,
+        "general_editor": 9.0,
+        "legal_accuracy": 8.9,
+        "research_rigor": 8.9,
+        "social_shareability": 8.8,
+        "voice_coach": 8.9
+      },
+      "ship_date": "2029-01-09",
+      "slug": "1642-quebec-winter-tire-mandate-us-gap",
+      "title": "Quebec Made Winter Tires the Law. Severe Winter Crashes Fell 36%. America Still Trusts \"All-Season\"."
+    },
+    {
+      "avg_critic": 8.9,
+      "critique_round": 1,
+      "files": {
+        "critic_panel": "drafts/1643-gm-lyriq-brake-software-recall-26v717-critic-panel-r1.md",
+        "hero": "drafts/1643-gm-lyriq-brake-software-recall-26v717.jpg",
+        "research": "drafts/1643-gm-lyriq-brake-software-recall-26v717-research.md",
+        "story": "drafts/1643-gm-lyriq-brake-software-recall-26v717.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1280",
+        "hero_hash": "15b264ab",
+        "hero_jpeg": true,
+        "rhythm_pass": true,
+        "rhythm_short_pct": 2.3,
+        "rhythm_variance": 1724.3,
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 983
+      },
+      "journalist": "Mia Crumplezone",
+      "kicker": "Investigation",
+      "note": "2026-12-03 16:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.74 REVISE, r1 avg 8.90 SHIP)/SHIP complete, queued SHIP_BLOCKED 2029-01-10. GM 26V717: 67,380 Lyriq/Blazer EV/Celestiq/Vistiq pAWD EVs, BSCM slip-calculation defect, temporary braking loss on light braking + sharp turn + bump (driveway lip); 24 complaints, 20 minor accidents, 2 minor injuries. Novel: 2024 Lyriq carrying the 24V589 remedy software hit a garage Apr 10 2026 (Speak Up for Safety); GM replicated it, production-line fix Sep 7 2026 predated Oct 22 recall decision; 2024 Lyriq alone (22,819) exceeds whole 2024 recall (21,469). Primary Part 573 PDF read in full. R0 fixes: weight two-and-a-half-ton to nearly three-ton, Celestiq price year-tagged, refs pointed at primary filing, complaints window + AWD-vs-pAWD disclosure added. Gates r1: em 0, banned 0, The 0.0%, rhythm PASS, hero JPEG 1920x1280 ?v=15b264ab.",
+      "number": 1643,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.9,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.9,
+        "legal_accuracy": 9.0,
+        "research_rigor": 9.0,
+        "social_shareability": 8.6,
+        "voice_coach": 8.9
+      },
+      "ship_date": "2029-01-10",
+      "slug": "1643-gm-lyriq-brake-software-recall-26v717",
+      "title": "GM Fixed the Lyriq's Brakes in 2024. They Can Still Quit at the End of Your Driveway"
+    },
+    {
+      "avg_critic": 8.79,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1644-fmvss-213a-car-seat-side-impact-standard-december-5-critic-panel-r0.md",
+        "hero": "drafts/1644-fmvss-213a-car-seat-side-impact-standard-december-5.jpg",
+        "research": "drafts/1644-fmvss-213a-car-seat-side-impact-standard-december-5-research.md",
+        "story": "drafts/1644-fmvss-213a-car-seat-side-impact-standard-december-5.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1280",
+        "hero_hash": "9d22c2a8",
+        "hero_jpeg": true,
+        "rhythm_pass": true,
+        "rhythm_short_pct": 10.5,
+        "rhythm_variance": 1490.2,
+        "style_css": true,
+        "the_starters_pct": 2.6,
+        "word_count": 723
+      },
+      "journalist": "Clara Rollover",
+      "kicker": "Investigation",
+      "note": "2026-12-03 18:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.79 SHIP)/SHIP complete, queued SHIP_BLOCKED 2029-01-11. FMVSS 213a takes effect Dec 5, 2026: first US side-impact test for car seats (up to 40 lb), adopted June 2022 (FR 2022-13658, verified via FR API), compliance delayed 17 months from June 30, 2025 (FR 2026-18380). Novel: delay math 3.7 deaths/yr x 17.2 months = ~5.3 statistical child deaths; benefit is 0.55% of 677 child occupant deaths 2024; 4-to-7 group (deaths +15%) outside the test; Dorel/Graco opposed delay, already compliant. Gates r0: em 0, banned 0, The 2.6%, rhythm PASS, hero JPEG 1920x1280 ?v=9d22c2a8. Pre-panel fixes: removed unverified 'two biggest seat makers' and 'four decades', softened Dorel certified-since-2024 claim.",
+      "number": 1644,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.7,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.8,
+        "legal_accuracy": 8.8,
+        "research_rigor": 8.7,
+        "social_shareability": 8.6,
+        "voice_coach": 8.9
+      },
+      "ship_date": "2029-01-11",
+      "slug": "1644-fmvss-213a-car-seat-side-impact-standard-december-5",
+      "title": "The First Side-Impact Test for Car Seats Starts Saturday. It Arrived 17 Months Late"
+    },
+    {
+      "avg_critic": 8.79,
+      "critique_round": 1,
+      "files": {
+        "critic_panel": "drafts/1645-ic-bus-evsb-four-recalls-one-year-critic-panel-r0.md",
+        "hero": "drafts/1645-ic-bus-evsb-four-recalls-one-year.jpg",
+        "research": "drafts/1645-ic-bus-evsb-four-recalls-one-year-research.md",
+        "story": "drafts/1645-ic-bus-evsb-four-recalls-one-year.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1280",
+        "hero_hash": "13cbbb97",
+        "hero_jpeg": true,
+        "style_css": true,
+        "the_starters_pct": 2.1,
+        "word_count": 896
+      },
+      "journalist": "Mia Crumplezone",
+      "kicker": "Investigation",
+      "note": "2026-12-03 20:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. IC Bus EVSB, four 2026 recalls (26V168/348/460/786). Round 0: Data Presentation 8.0 (weak pull stat 4); revised pull stat to 22,730, round 1 all 8.5+ (avg 8.79). Ship fix: none needed.",
+      "number": 1645,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 9.0,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.5,
+        "legal_accuracy": 9.0,
+        "research_rigor": 9.0,
+        "social_shareability": 8.5,
+        "voice_coach": 8.5
+      },
+      "ship_date": "2029-01-12",
+      "slug": "1645-ic-bus-evsb-four-recalls-one-year",
+      "title": "The Electric School Bus Got Recalled Four Times in One Year. Kids Ride In It"
+    },
+    {
       "avg_critic": 8.83,
       "critique_round": 0,
       "files": {
-        "research": "drafts/1646-autobrake-pledge-one-pound-short-research.md",
-        "story": "drafts/1646-autobrake-pledge-one-pound-short.html",
+        "critic_panel": "drafts/1646-autobrake-pledge-one-pound-short-critic-panel-r0.md",
         "hero": "drafts/1646-autobrake-pledge-one-pound-short.jpg",
-        "critic_panel": "drafts/1646-autobrake-pledge-one-pound-short-critic-panel-r0.md"
+        "research": "drafts/1646-autobrake-pledge-one-pound-short-research.md",
+        "story": "drafts/1646-autobrake-pledge-one-pound-short.html"
       },
       "hard_gates": {
-        "em_dashes": 0,
         "banned_phrases": 0,
-        "the_starters_pct": 6.1,
         "css_class": true,
-        "style_css": true,
-        "hero_jpeg": true,
-        "hero_hash": "43cf4cc2",
+        "em_dashes": 0,
         "hero_dim": "1920x1280",
+        "hero_hash": "43cf4cc2",
+        "hero_jpeg": true,
+        "style_css": true,
+        "the_starters_pct": 6.1,
         "word_count": 1090
       },
-      "note": "2026-12-03 22:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. IIHS Dec 2, 2026 autobrake pledge completion; one-pound boundary vs Class 3 trucks failing Oct 8 avoidance tests; FMVSS 127 delay to 2031. Round 0 all 8.5+ (avg 8.83). Pre-panel FARS correction: ten-thousand-pound-loophole 2:1 other-death derivation is invalid (crashes field = vehicles involved; deaths = occupant deaths); article uses occupant lethality 0.34 vs 0.65. Published loophole article still carries the error; correction run flagged."
+      "journalist": "Rex Driverton",
+      "kicker": "Investigation",
+      "note": "2026-12-03 22:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. IIHS Dec 2, 2026 autobrake pledge completion; one-pound boundary vs Class 3 trucks failing Oct 8 avoidance tests; FMVSS 127 delay to 2031. Round 0 all 8.5+ (avg 8.83). Pre-panel FARS correction: ten-thousand-pound-loophole 2:1 other-death derivation is invalid (crashes field = vehicles involved; deaths = occupant deaths); article uses occupant lethality 0.34 vs 0.65. Published loophole article still carries the error; correction run flagged.",
+      "number": 1646,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.8,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.6,
+        "legal_accuracy": 8.8,
+        "research_rigor": 9.0,
+        "social_shareability": 8.7,
+        "voice_coach": 8.9
+      },
+      "ship_date": "2029-01-13",
+      "slug": "1646-autobrake-pledge-one-pound-short",
+      "title": "The Autobrake Pledge Is Complete. The Trucks That Can't Stop Start One Pound Heavier"
     },
     {
       "avg_critic": 8.79,
@@ -31849,9 +31854,9 @@
         "banned_phrases": 0,
         "css_class": true,
         "em_dashes": 0,
+        "hero_dim": "1920x1280",
         "hero_hash": "da87a9da",
         "hero_jpeg": true,
-        "hero_dim": "1920x1280",
         "rhythm_long_pct": 58.3,
         "rhythm_pass": true,
         "rhythm_short_pct": 13.9,
@@ -31891,9 +31896,9 @@
         "banned_phrases": 0,
         "css_class": true,
         "em_dashes": 0,
+        "hero_dim": "1920x1280",
         "hero_hash": "bcc4de9c",
         "hero_jpeg": true,
-        "hero_dim": "1920x1280",
         "style_css": true,
         "the_starters_pct": 0.0,
         "word_count": 497
@@ -31917,23 +31922,23 @@
       "title": "Honda Recalled 635,808 Cars. The System Watching You Drive Is the Problem."
     },
     {
-      "number": 1649,
-      "slug": "1649-slate-truck-24950-no-crash-test",
-      "title": "The $24,950 Truck 180,000 People Reserved Has No Crash-Test Score Yet",
       "journalist": "Clara Rollover",
-      "ship_date": "2029-01-16",
+      "note": "Slate Auto $24,950 EV pickup: 180k+ reservations, $300 non-refundable deposit, December delivery promise, no independent crash-test result; NHTSA MY2027 crash-test list only, no test date. FARS small-pickup cross-tab (S-10 4.83, Ranger 2.91, Dakota 2.62 vs Silverado 1.25, F-150 1.04). Killed angles verified this run: Ford 26V782 CO recall #1631, Porsche/BMW airbag 26V762/26V757 #1633, Jeep Compass 26V772 #1627, Grand Cherokee DP26015 #1639, Durango 26V760 #1603, Tundra 26V750 #1507, ProMaster EPS 26V621 #1104, IIHS Mazda3 vs Silverado #1647, NHTSA H1 2026 estimates #1494, 2024 Traffic Safety Facts sheets #1448/#1601/#1612/#1415/#1418/#1618, Honda Odyssey DP26-005 #1012, IIHS 75 safest #1622, NOPUS 2025 #1379, FMVSS 127 AEB delay #1574/#1608, AEB pledge completion #1646, NHTSA tire rulemaking #1335, MY2027 list #1375, Tesla 26V445 #1576, BMW 26V733 #1548/#1595, Waymo 26E086/26E087 #1619, NHTSA prehospital blood program. Hero JPEG 1920x1280 md5 150acc32.",
+      "number": 1649,
       "phase": "SHIP_BLOCKED",
       "scores": {
-        "general": 8.9,
-        "voice": 8.8,
+        "average": 8.83,
+        "data_presentation": 8.7,
         "ethics": 8.7,
-        "social": 8.8,
+        "general": 8.9,
         "legal": 9.0,
         "rigor": 8.9,
-        "data_presentation": 8.7,
-        "average": 8.83
+        "social": 8.8,
+        "voice": 8.8
       },
-      "note": "Slate Auto $24,950 EV pickup: 180k+ reservations, $300 non-refundable deposit, December delivery promise, no independent crash-test result; NHTSA MY2027 crash-test list only, no test date. FARS small-pickup cross-tab (S-10 4.83, Ranger 2.91, Dakota 2.62 vs Silverado 1.25, F-150 1.04). Killed angles verified this run: Ford 26V782 CO recall #1631, Porsche/BMW airbag 26V762/26V757 #1633, Jeep Compass 26V772 #1627, Grand Cherokee DP26015 #1639, Durango 26V760 #1603, Tundra 26V750 #1507, ProMaster EPS 26V621 #1104, IIHS Mazda3 vs Silverado #1647, NHTSA H1 2026 estimates #1494, 2024 Traffic Safety Facts sheets #1448/#1601/#1612/#1415/#1418/#1618, Honda Odyssey DP26-005 #1012, IIHS 75 safest #1622, NOPUS 2025 #1379, FMVSS 127 AEB delay #1574/#1608, AEB pledge completion #1646, NHTSA tire rulemaking #1335, MY2027 list #1375, Tesla 26V445 #1576, BMW 26V733 #1548/#1595, Waymo 26E086/26E087 #1619, NHTSA prehospital blood program. Hero JPEG 1920x1280 md5 150acc32."
+      "ship_date": "2029-01-16",
+      "slug": "1649-slate-truck-24950-no-crash-test",
+      "title": "The $24,950 Truck 180,000 People Reserved Has No Crash-Test Score Yet"
     },
     {
       "avg_critic": 8.93,
@@ -32066,43 +32071,43 @@
       "title": "Ford's New Explorer Comes With a Headlight That Cooks Itself"
     },
     {
-      "number": 1653,
-      "slug": "1653-ford-blank-dashboard-third-recall-26v777",
-      "title": "Ford's Dashboard Went Dark in 2019. It's Still Going Dark in 2026.",
-      "journalist": "Rex Driverton",
-      "kicker": "Investigation",
-      "phase": "SHIP_BLOCKED",
-      "ship_date": "2029-01-20",
-      "critique_round": 0,
       "avg_critic": 8.8,
-      "scores": {
-        "general_editor": 8.8,
-        "voice_coach": 8.7,
-        "ethics_reviewer": 9.0,
-        "social_shareability": 8.6,
-        "legal_accuracy": 8.8,
-        "research_rigor": 9.0,
-        "data_presentation": 8.7
-      },
+      "critique_round": 0,
       "files": {
-        "research": "drafts/1653-ford-blank-dashboard-third-recall-26v777-research.md",
-        "story": "drafts/1653-ford-blank-dashboard-third-recall-26v777.html",
+        "critic_panel": "drafts/1653-ford-blank-dashboard-third-recall-26v777-critic-panel-r0.md",
         "hero": "drafts/1653-ford-blank-dashboard-third-recall-26v777.jpg",
-        "critic_panel": "drafts/1653-ford-blank-dashboard-third-recall-26v777-critic-panel-r0.md"
+        "research": "drafts/1653-ford-blank-dashboard-third-recall-26v777-research.md",
+        "story": "drafts/1653-ford-blank-dashboard-third-recall-26v777.html"
       },
       "hard_gates": {
-        "em_dashes": 0,
         "banned_phrases": 0,
-        "the_starters_pct": 0.0,
         "css_class": true,
-        "style_css": true,
-        "rhythm": "PASS var 1178.0/short 11.6%/long 55.8%",
-        "hero_jpeg": true,
+        "em_dashes": 0,
         "hero_dim": "1920x1280",
         "hero_hash": "bcc14612",
+        "hero_jpeg": true,
+        "rhythm": "PASS var 1178.0/short 11.6%/long 55.8%",
+        "style_css": true,
+        "the_starters_pct": 0.0,
         "word_count": 786
       },
-      "note": "2026-12-05 00:30 run: full pipeline #1653 RESEARCH/DRAFT/CRITIQUE(r0 8.80 SHIP)/SHIP complete - queued SHIP_BLOCKED 2029-01-20. Novel: Ford 26V777 third recall of the same blank IPC defect (19V076 4,212 in Feb 2019; 26V372 4,151 in Jun 2026 because the 2019 fix was logged as done but never applied; 26V777 1,130 Nov 24, 2026); trilogy total 9,493 recall events; 26V372 only 26% repaired per quarterly data; Mustang FARS rate 6.02 context, explicitly non-causal. Duplicate check rejected Compass 26V772 (#1627), Waymo 26E087 (#1619), Porsche 26V762 (#1633), Ford 26V774 (#1652), Rivian 26V790 (#1651), Ranger 26V605 (#994), Lexus NX cluster (#1277/#1360)."
+      "journalist": "Rex Driverton",
+      "kicker": "Investigation",
+      "note": "2026-12-05 00:30 run: full pipeline #1653 RESEARCH/DRAFT/CRITIQUE(r0 8.80 SHIP)/SHIP complete - queued SHIP_BLOCKED 2029-01-20. Novel: Ford 26V777 third recall of the same blank IPC defect (19V076 4,212 in Feb 2019; 26V372 4,151 in Jun 2026 because the 2019 fix was logged as done but never applied; 26V777 1,130 Nov 24, 2026); trilogy total 9,493 recall events; 26V372 only 26% repaired per quarterly data; Mustang FARS rate 6.02 context, explicitly non-causal. Duplicate check rejected Compass 26V772 (#1627), Waymo 26E087 (#1619), Porsche 26V762 (#1633), Ford 26V774 (#1652), Rivian 26V790 (#1651), Ranger 26V605 (#994), Lexus NX cluster (#1277/#1360).",
+      "number": 1653,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.7,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.8,
+        "legal_accuracy": 8.8,
+        "research_rigor": 9.0,
+        "social_shareability": 8.6,
+        "voice_coach": 8.7
+      },
+      "ship_date": "2029-01-20",
+      "slug": "1653-ford-blank-dashboard-third-recall-26v777",
+      "title": "Ford's Dashboard Went Dark in 2019. It's Still Going Dark in 2026."
     },
     {
       "avg_critic": 8.77,
@@ -32156,15 +32161,15 @@
         "banned_phrases": 0,
         "css_class": true,
         "em_dashes": 0,
+        "hero_dim": "1920x1280",
         "hero_hash": "449e87fa",
         "hero_jpeg": true,
-        "hero_dim": "1920x1280",
+        "rhythm_long_pct": 65.8,
+        "rhythm_short_pct": 13.2,
+        "rhythm_variance": 539.4,
         "style_css": true,
         "the_starters_pct": 0.0,
-        "word_count": 848,
-        "rhythm_variance": 539.4,
-        "rhythm_short_pct": 13.2,
-        "rhythm_long_pct": 65.8
+        "word_count": 848
       },
       "journalist": "Dale Impactor III",
       "kicker": "Investigation",
@@ -32185,471 +32190,471 @@
       "title": "NHTSA Is Studying the Slouch. Its Own Notice Can't Add Up."
     },
     {
-      "number": 1656,
-      "slug": "1656-medix-ambulance-screw-fire-park-outside",
-      "title": "One Loose Screw Can Set an Ambulance on Fire. Park It Outside.",
-      "journalist": "Vin Wreckage",
-      "kicker": "Existential Dread",
-      "phase": "SHIP_BLOCKED",
-      "ship_date": "2029-01-23",
-      "scores": {
-        "general_editor": 9.0,
-        "voice_coach": 9.0,
-        "ethics_reviewer": 8.5,
-        "social_shareability": 8.5,
-        "legal_accuracy": 9.0,
-        "research_rigor": 9.0,
-        "data_presentation": 8.5
-      },
       "avg_critic": 8.79,
       "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1656-medix-ambulance-screw-fire-park-outside-critic-panel-r0.md",
+        "hero": "drafts/1656-medix-ambulance-screw-fire-park-outside.jpg",
+        "research": "drafts/1656-medix-ambulance-screw-fire-park-outside-research.md",
+        "story": "drafts/1656-medix-ambulance-screw-fire-park-outside.html"
+      },
       "hard_gates": {
-        "em_dashes": 0,
         "banned_phrases": 0,
-        "the_starters_pct": 0.0,
         "css_class": true,
-        "style_css": true,
-        "hero_jpeg": true,
+        "em_dashes": 0,
         "hero_hash": "6501f8ce",
+        "hero_jpeg": true,
+        "style_css": true,
+        "the_starters_pct": 0.0,
         "word_count": 1013
       },
-      "files": {
-        "research": "drafts/1656-medix-ambulance-screw-fire-park-outside-research.md",
-        "story": "drafts/1656-medix-ambulance-screw-fire-park-outside.html",
-        "critic_panel": "drafts/1656-medix-ambulance-screw-fire-park-outside-critic-panel-r0.md",
-        "hero": "drafts/1656-medix-ambulance-screw-fire-park-outside.jpg"
-      },
-      "note": "2026-12-05 06:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1656 (Medix 26V783 ambulance screw fire, park outside; Nov 23 week fastener quartet, 844 vehicles; Vin Wreckage, round-0 8.79). Gates pass (em 0, banned 0, The 0.0%, css ok, rhythm variance 1790.3, hero JPEG 1920x1280 ?v=6501f8ce). Queued 2029-01-23."
-    },
-    {
-      "number": 1657,
-      "slug": "1657-ford-explorer-transit-connecting-rod-engine-block-breach-26v781",
-      "title": "Ford's Six-Car Engine Recall Grew to 56,384. The Rod Can Punch Through the Block.",
-      "journalist": "Mia Crumplezone",
-      "kicker": "Investigation",
-      "phase": "SHIP_BLOCKED",
-      "ship_date": "2029-01-24",
-      "scores": {
-        "general_editor": 8.8,
-        "voice_coach": 9.0,
-        "ethics_reviewer": 9.0,
-        "social_shareability": 8.7,
-        "legal_accuracy": 9.0,
-        "research_rigor": 9.0,
-        "data_presentation": 8.7
-      },
-      "avg_critic": 8.89,
-      "critique_round": 0,
-      "hard_gates": {
-        "em_dashes": 0,
-        "banned_phrases": 0,
-        "the_starters_pct": 0.0,
-        "css_class": true,
-        "style_css": true,
-        "hero_jpeg": true,
-        "hero_hash": "99569169",
-        "hero_dim": "1920x1280",
-        "word_count": 1044
-      },
-      "files": {
-        "research": "drafts/1657-ford-explorer-transit-connecting-rod-engine-block-breach-26v781-research.md",
-        "story": "drafts/1657-ford-explorer-transit-connecting-rod-engine-block-breach-26v781.html",
-        "critic_panel": "drafts/1657-ford-explorer-transit-connecting-rod-engine-block-breach-26v781-critic-panel-r0.md",
-        "hero": "drafts/1657-ford-explorer-transit-connecting-rod-engine-block-breach-26v781.jpg"
-      },
-      "note": "2026-12-05 08:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1657 (Ford 26V781 connecting-rod fracture, 56,384 Explorers/Transits, round-0 8.89). Novel: five-campaign internal-engine census (68,509 vehicles, one long-block remedy); 9,397x growth from Aug 26V532 six-car recall (103 days); split remedy (PCM software + long block for 2025-2027, remedy TBD + suspect-service-parts inspection for 2020-2024, final letters Apr 2027). One pre-panel fix: 9,397x figure added to lede, gates re-run. Queued 2029-01-24."
-    },
-    {
-      "number": 1658,
-      "slug": "1658-tesla-sudden-acceleration-petition-denied-dp23-002",
-      "title": "NHTSA Closed the Book on 2.2 Million Teslas. The Verdict: It Was the Drivers All Along.",
       "journalist": "Vin Wreckage",
       "kicker": "Existential Dread",
+      "note": "2026-12-05 06:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1656 (Medix 26V783 ambulance screw fire, park outside; Nov 23 week fastener quartet, 844 vehicles; Vin Wreckage, round-0 8.79). Gates pass (em 0, banned 0, The 0.0%, css ok, rhythm variance 1790.3, hero JPEG 1920x1280 ?v=6501f8ce). Queued 2029-01-23.",
+      "number": 1656,
       "phase": "SHIP_BLOCKED",
-      "ship_date": "2029-01-25",
       "scores": {
-        "general_editor": 8.8,
-        "voice_coach": 8.9,
-        "ethics_reviewer": 9.0,
-        "social_shareability": 8.7,
-        "legal_accuracy": 8.8,
-        "research_rigor": 8.9,
-        "data_presentation": 8.8
-      },
-      "avg_critic": 8.84,
-      "critique_round": 0,
-      "hard_gates": {
-        "em_dashes": 0,
-        "banned_phrases": 0,
-        "the_starters_pct": 0.0,
-        "css_class": true,
-        "style_css": true,
-        "hero_jpeg": true,
-        "hero_hash": "5e3c2139",
-        "hero_dim": "1920x1280",
-        "word_count": 1293
-      },
-      "files": {
-        "research": "drafts/1658-tesla-sudden-acceleration-petition-denied-dp23-002-research.md",
-        "story": "drafts/1658-tesla-sudden-acceleration-petition-denied-dp23-002.html",
-        "critic_panel": "drafts/1658-tesla-sudden-acceleration-petition-denied-dp23-002-critic-panel-r0.md",
-        "hero": "drafts/1658-tesla-sudden-acceleration-petition-denied-dp23-002.jpg"
-      },
-      "note": "2026-12-05 10:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1658 (NHTSA denied Tesla SUA petition DP23-002 on Dec 4, 2026, round-0 8.84). Novel: two-denial census (246 vs 336 complaints, +36.6%), 1,254-day review, 1 complaint per 6,548 vehicles, 74.4% crash share, 2,542 days since first petition, 1.08x the Autopilot recall population; epistemic counterargument (pedal logs are the car testifying about itself). All hard gates pass (0 em dashes, 0 banned phrases, 0.0% The-starters, rhythm PASS). Queued 2029-01-25."
-    },
-    {
-      "number": 1659,
-      "slug": "1659-grand-design-reflection-trailer-brake-lockup-dp26-016",
-      "title": "Your Trailer Can Lock Its Own Brakes. NHTSA Is Now Asking Why.",
-      "journalist": "Mia Crumplezone",
-      "kicker": "Investigation",
-      "phase": "SHIP_BLOCKED",
-      "ship_date": "2029-01-26",
-      "scores": {
-        "general_editor": 8.7,
-        "voice_coach": 8.8,
-        "ethics_reviewer": 8.9,
-        "social_shareability": 8.6,
-        "legal_accuracy": 8.7,
-        "research_rigor": 8.8,
-        "data_presentation": 8.8
-      },
-      "avg_critic": 8.76,
-      "critique_round": 0,
-      "created": "2026-12-05",
-      "hard_gates": {
-        "em_dashes": 0,
-        "banned_phrases": 0,
-        "the_starters_pct": 8.0,
-        "css_class": true,
-        "style_css": true,
-        "hero_jpeg": true,
-        "hero_hash": "3a9f761b",
-        "hero_dim": "1920x1280",
-        "word_count": 939,
-        "sentence_rhythm": {
-          "passed": true,
-          "variance": 517.5,
-          "short_pct": 13.2,
-          "long_pct": 47.2
-        }
-      },
-      "files": {
-        "research": "drafts/1659-grand-design-reflection-trailer-brake-lockup-dp26-016-research.md",
-        "story": "drafts/1659-grand-design-reflection-trailer-brake-lockup-dp26-016.html",
-        "critic_panel": "drafts/1659-grand-design-reflection-trailer-brake-lockup-dp26-016-critic-panel-r0.md",
-        "hero": "drafts/1659-grand-design-reflection-trailer-brake-lockup-dp26-016.jpg"
-      },
-      "note": "2026-12-05 12:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1659 (NHTSA defect petition DP26-016 opened Dec 1, 2026, 5,542 Grand Design Reflection trailers, LCI ABS uncommanded brake lockup; Mia Crumplezone, round-0 8.76). Novel: complaint-density inversion (1.80 vs 0.19 per 10k = 9.4x vs same-day Jeep DP26-015), pair math (267,227 combined, trailers 2.1%, Jeep 47.2x population), 68-day echo to same-line solar recall 26V616 (Sep 24, brakes/lights consequence), trailer regulatory gap (no crash tests, no FARS model rate, petition as only backstop). Three pre-panel fixes: second complaint noted in disclaimer, ten weeks to under ten weeks, DP26015 to DP26-015. Duplicate screen killed Ford 26V782 #1631, Porsche 26V762 #1633, Compass 26V772 #1627, Durango 26V760 #1603, Waymo 26E087 #1619, Jeep DP #1639, Explorer headlight #1652, Ford 26V781 #1657, Tesla SUA #1658, AEB pledge #1646, work-truck IIHS #1629, Recalls Next #1083, FMVSS 213a #1644, ADAS workshop #1535, FARS sober-paradox family, Q1 2026 estimate #814/#856, Genesis 26V664. Queued SHIP_BLOCKED 2029-01-26 (1 day after #1658 2029-01-25)."
-    },
-    {
-      "number": 1660,
-      "slug": "1660-mazda-safest-brand-nine-top-safety-pick-plus",
-      "title": "Mazda Is the Safest Brand in America. Toyota Didn't Even Make the Top Five.",
-      "journalist": "Rex Driverton",
-      "kicker": "The Gap",
-      "phase": "SHIP_BLOCKED",
-      "ship_date": "2029-01-27",
-      "scores": {
-        "general_editor": 8.7,
-        "voice_coach": 8.8,
-        "ethics_reviewer": 9.0,
-        "social_shareability": 8.7,
-        "legal_accuracy": 8.7,
-        "research_rigor": 8.9,
-        "data_presentation": 8.6
-      },
-      "avg_critic": 8.77,
-      "critique_round": 0,
-      "created": "2026-12-05",
-      "hard_gates": {
-        "em_dashes": 0,
-        "banned_phrases": 0,
-        "the_starters_pct": 0.0,
-        "css_class": true,
-        "style_css": true,
-        "hero_jpeg": true,
-        "hero_hash": "718ebf68",
-        "hero_dim": "1920x1280",
-        "word_count": 1117,
-        "sentence_rhythm": {
-          "passed": true,
-          "variance": 637.2,
-          "short_pct": 3.8,
-          "long_pct": 56.6
-        }
-      },
-      "files": {
-        "research": "drafts/1660-mazda-safest-brand-nine-top-safety-pick-plus-research.md",
-        "story": "drafts/1660-mazda-safest-brand-nine-top-safety-pick-plus.html",
-        "critic_panel": "drafts/1660-mazda-safest-brand-nine-top-safety-pick-plus-critic-panel-r0.md",
-        "hero": "drafts/1660-mazda-safest-brand-nine-top-safety-pick-plus.jpg"
-      },
-      "note": "2026-12-05 14:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1660 (IIHS 2026 Top Safety Pick+ brand ranking reported Dec 1, 2026: Mazda 9 of 53, Toyota 2; Rex Driverton, round-0 8.77). Novel: hit-rate inversion (Mazda ~100% of 7-nameplate testable lineup vs Toyota ~10% of ~20), awards per vehicle sold (1 per 45,594 Mazdas vs 1 per 1,000,000+ Toyotas, >20:1), FARS cross-check (Mazda aggregate 0.42 vs Toyota 0.95 vs overall 0.91; Mazda3 1.63 vs Camry 2.03 / Corolla 1.85 / Civic 2.25 / Accord 3.07), Korean trio 17/53 (32.1%). Pre-panel fix: merged 8 short fragments (rhythm short 21.5% -> 3.8%). Duplicate screen killed Ford 26V782 #1631, Porsche 26V762 #1633, Compass 26V772 #1627, Durango 26V760 #1603, Waymo 26E087 #1619, Jeep DP #1639, Explorer headlight #1652, Ford 26V781 #1657, Tesla SUA #1658, AEB pledge #1646, work-truck IIHS #1629, H1 2026 #1458/#1494/#1598, 2025 estimate/bicyclist #1299/#1469/#1053, BMW X3 pedestrian #1624, Q1 2026 #814/#856, FARS sober-paradox family. Queued SHIP_BLOCKED 2029-01-27 (1 day after #1659 2029-01-26)."
-    },
-    {
-      "number": 1661,
-      "slug": "1661-waymo-school-bus-fix-didnt-stick",
-      "title": "Waymo Fixed the School-Bus Problem. Then It Happened Again.",
-      "journalist": "Clara Rollover",
-      "kicker": "Investigation",
-      "phase": "SHIP_BLOCKED",
-      "ship_date": "2029-01-28",
-      "scores": {
-        "general_editor": 8.6,
-        "voice_coach": 8.7,
-        "ethics_reviewer": 9.0,
-        "social_shareability": 8.7,
-        "legal_accuracy": 8.7,
-        "research_rigor": 8.9,
-        "data_presentation": 8.6
-      },
-      "avg_critic": 8.74,
-      "critique_round": 0,
-      "created": "2026-12-05",
-      "hard_gates": {
-        "em_dashes": 0,
-        "banned_phrases": 0,
-        "the_starters_pct": 7.7,
-        "css_class": true,
-        "style_css": true,
-        "hero_jpeg": true,
-        "hero_hash": "44f44044",
-        "hero_dim": "1920x1280",
-        "word_count": 1024,
-        "sentence_rhythm": {
-          "passed": true,
-          "variance": 284.8,
-          "short_pct": 13.3,
-          "long_pct": 48.3
-        }
-      },
-      "files": {
-        "research": "drafts/1661-waymo-school-bus-fix-didnt-stick-research.md",
-        "story": "drafts/1661-waymo-school-bus-fix-didnt-stick.html",
-        "critic_panel": "drafts/1661-waymo-school-bus-fix-didnt-stick-critic-panel-r0.md",
-        "hero": "drafts/1661-waymo-school-bus-fix-didnt-stick.jpg"
-      },
-      "note": "2026-12-05 16:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1661 (NHTSA RQ26006, Nov 6, 2026: recall query on 2,895 Waymo 5th-gen ADS vehicles over failed school-bus remedy; Clara Rollover, round-0 8.74, no revision). Novel: 94.4% of recalled fleet back under investigation (2,895/3,067), 23-day fix-before-paperwork inversion (remedy complete Nov 17, 2025; recall 25E084 filed Dec 10, 2025), two failure modes (2025 code vs Jan 12, 2026 remote-agent override in Novi, MI). Gates passed first draft, no pre-panel fixes. Queued SHIP_BLOCKED 2029-01-28 (1 day after #1660 2029-01-27)."
-    },
-    {
-      "number": 1662,
-      "slug": "1662-ford-escape-bronco-sport-carbon-monoxide-leak",
-      "title": "Ford Closed the Carbon Monoxide Case in 2023. Two Deaths Reopened It.",
-      "journalist": "Dale Impactor III",
-      "kicker": "Investigation",
-      "phase": "SHIP_BLOCKED",
-      "ship_date": "2029-01-29",
-      "scores": {
-        "general_editor": 8.6,
-        "voice_coach": 8.7,
-        "ethics_reviewer": 9.0,
-        "social_shareability": 8.6,
-        "legal_accuracy": 8.8,
-        "research_rigor": 8.9,
-        "data_presentation": 8.6
-      },
-      "avg_critic": 8.74,
-      "critique_round": 0,
-      "created": "2026-12-05",
-      "hard_gates": {
-        "em_dashes": 0,
-        "banned_phrases": 0,
-        "the_starters_pct": 0.0,
-        "css_class": true,
-        "style_css": true,
-        "hero_jpeg": true,
-        "hero_hash": "6181f9d5",
-        "hero_dim": "1920x1280",
-        "word_count": 761,
-        "sentence_rhythm": {
-          "passed": true,
-          "variance": 651.0,
-          "short_pct": 13.5,
-          "long_pct": 54.1
-        }
-      },
-      "files": {
-        "research": "drafts/1662-ford-escape-bronco-sport-carbon-monoxide-leak-research.md",
-        "story": "drafts/1662-ford-escape-bronco-sport-carbon-monoxide-leak.html",
-        "critic_panel": "drafts/1662-ford-escape-bronco-sport-carbon-monoxide-leak-critic-panel-r0.md",
-        "hero": "drafts/1662-ford-escape-bronco-sport-carbon-monoxide-leak.jpg"
-      },
-      "note": "2026-12-05 18:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1662 (NHTSA 26V782, Dec 2, 2026: Ford recalls 704,152 Escape/Bronco Sport over cracked catalyst inlet cone leaking CO into cabin while parked/idling; Dale Impactor III, round-0 8.74, no revision). Novel: 18% defect estimate = ~127,000 exposed vehicles; 41x signal growth (169 warranty claims closed the 2023 case, 6,959 reports by May 2026); parked-car danger inversion; 18-month timeline (deaths Jan 19, 2026 to remedy letters Aug 1, 2027). Rhythm fix during drafting (short 19.0% to 13.5% via fragment merges). Queued SHIP_BLOCKED 2029-01-29 (1 day after #1661 2029-01-28)."
-    },
-    {
-      "number": 1663,
-      "slug": "1663-2025-deaths-everything-fell-except-cyclists",
-      "title": "Everything Got Safer in 2025. Cyclists, Rural Interstates, and Seniors Didn't Get the Memo.",
-      "journalist": "Axle McScatter",
-      "kicker": "By The Numbers",
-      "phase": "SHIP_BLOCKED",
-      "ship_date": "2029-01-30",
-      "scores": {
-        "general_editor": 8.8,
-        "voice_coach": 8.7,
-        "ethics_reviewer": 8.9,
-        "social_shareability": 8.6,
-        "legal_accuracy": 8.8,
-        "research_rigor": 8.9,
-        "data_presentation": 8.7
-      },
-      "avg_critic": 8.77,
-      "critique_round": 0,
-      "created": "2026-12-05",
-      "hard_gates": {
-        "em_dashes": 0,
-        "banned_phrases": 0,
-        "the_starters_pct": 2.1,
-        "css_class": true,
-        "style_css": true,
-        "hero_jpeg": true,
-        "hero_hash": "ad7fe55f",
-        "hero_dim": "1920x1280",
-        "word_count": 984,
-        "sentence_rhythm": {
-          "passed": true,
-          "variance": 499.1,
-          "short_pct": 12.8,
-          "long_pct": 53.8
-        }
-      },
-      "files": {
-        "research": "drafts/1663-2025-deaths-everything-fell-except-cyclists-research.md",
-        "story": "drafts/1663-2025-deaths-everything-fell-except-cyclists.html",
-        "critic_panel": "drafts/1663-2025-deaths-everything-fell-except-cyclists-critic-panel-r0.md",
-        "hero": "drafts/1663-2025-deaths-everything-fell-except-cyclists.jpg"
-      },
-      "note": "2026-12-05 20:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1663 (NHTSA DOT HS 813 829, July 2026: 2025 sub-category breakdown; 36,640 est. deaths -6.7%, rate 1.10 second-lowest on record; only cyclists +4% (1,103 to 1,148), rural interstates +1% (1,806 to 1,823), 65+ flat (8,060 to 8,039); original cross-tabs: passenger/driver asymmetry -12% vs -5%, rural share 43.2%; Axle McScatter, round-0 8.77, no revision). Queued SHIP_BLOCKED 2029-01-30 (1 day after #1662 2029-01-29)."
-    },
-    {
-      "number": 1664,
-      "slug": "1664-december-part-one-recall-census-869969-filed",
-      "title": "869,969 Vehicles Filed After November's Finale Counted Zero",
-      "journalist": "Axle McScatter",
-      "kicker": "By The Numbers",
-      "phase": "SHIP_BLOCKED",
-      "ship_date": "2029-01-31",
-      "scores": {
-        "general_editor": 8.7,
-        "voice_coach": 8.8,
-        "ethics_reviewer": 9.0,
-        "social_shareability": 8.6,
-        "legal_accuracy": 8.7,
-        "research_rigor": 8.9,
-        "data_presentation": 8.7
-      },
-      "avg_critic": 8.77,
-      "critique_round": 0,
-      "created": "2026-12-05",
-      "hard_gates": {
-        "em_dashes": 0,
-        "banned_phrases": 0,
-        "the_starters_pct": 0.0,
-        "css_class": true,
-        "style_css": true,
-        "hero_jpeg": true,
-        "hero_hash": "ba55dfc1",
-        "hero_dim": "1920x1280",
-        "word_count": 1247,
-        "sentence_rhythm": {
-          "passed": true,
-          "variance": 2165.1,
-          "short_pct": 6.2,
-          "long_pct": 37.5
-        }
-      },
-      "files": {
-        "research": "drafts/1664-december-part-one-recall-census-869969-filed-research.md",
-        "story": "drafts/1664-december-part-one-recall-census-869969-filed.html",
-        "critic_panel": "drafts/1664-december-part-one-recall-census-869969-filed-critic-panel-r0.md",
-        "hero": "drafts/1664-december-part-one-recall-census-869969-filed.jpg"
-      },
-      "note": "2026-12-05 22:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1664 (December part-one recall census: 21 campaigns, 869,969 vehicles filed Nov 21-Dec 5; 18 of them in the exact week #1605 counted as zero; corrected November 59 campaigns / 3,100,864 vehicles, +55% count / +39% vehicles; Ford 89.9% of window, 26V782 80.9%; 2026-touching 11 campaigns / 161,713 vehicles, 18.6%; Axle McScatter, round-0 8.77, no revision; pre-panel fixes: median 114->142, fifth->more than a quarter). Queued SHIP_BLOCKED 2029-01-31 (1 day after #1663 2029-01-30). Note: status.json next corrected 1663->1665 (20:30 run created #1663 without bumping next)."
-    },
-    {
-      "number": 1665,
-      "slug": "1665-porsche-airbag-fires-without-crash",
-      "title": "Your Airbag Can Fire With No Crash. Porsche Just Recalled 14,345 Cars to Prove It.",
-      "journalist": "Mia Crumplezone",
-      "kicker": "Investigation",
-      "phase": "SHIP_BLOCKED",
-      "ship_date": "2029-02-01",
-      "scores": {
-        "general_editor": 8.7,
-        "voice_coach": 8.8,
-        "ethics_reviewer": 9.0,
-        "social_shareability": 8.6,
-        "legal_accuracy": 8.7,
-        "research_rigor": 8.8,
-        "data_presentation": 8.5
-      },
-      "avg_critic": 8.73,
-      "critique_round": 0,
-      "created": "2026-12-06",
-      "hard_gates": {
-        "em_dashes": 0,
-        "banned_phrases": 0,
-        "the_starters_pct": 0.0,
-        "css_class": true,
-        "style_css": true,
-        "hero_jpeg": true,
-        "hero_hash": "17883f67",
-        "hero_dim": "1920x1280",
-        "word_count": 1037,
-        "sentence_rhythm": {
-          "passed": true,
-          "variance": 369.2,
-          "short_pct": 5.0,
-          "long_pct": 55.0
-        }
-      },
-      "files": {
-        "research": "drafts/1665-porsche-airbag-fires-without-crash-research.md",
-        "story": "drafts/1665-porsche-airbag-fires-without-crash.html",
-        "critic_panel": "drafts/1665-porsche-airbag-fires-without-crash-critic-panel-r0.md",
-        "hero": "drafts/1665-porsche-airbag-fires-without-crash.jpg"
-      },
-      "note": "2026-12-06 00:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1665 (Porsche 26V762: pinched steering-wheel wire can fire driver airbag with no crash; 14,345 Panamera/911; two real deployments Feb 2025 US injury + Jun 2026 Germany walking speed; HOD safety feature as vector; 15A fuse blind to the short; 21 months first case to filing vs 5 months second case; held as backup in #1631 research, genuinely uncovered; Mia Crumplezone, round-0 8.73, no revision; pre-panel fix: rhythm short 25.0% -> 5.0% via 7 fragment merges). Queued SHIP_BLOCKED 2029-02-01 (1 day after #1664 2029-01-31)."
-    },
-    {
-      "number": 1666,
-      "slug": "1666-officer-traffic-deaths-collisions-not-struck-by",
-      "title": "Traffic Is Still the Leading Killer of Cops. The Deaths Moved From the Shoulder Into the Patrol Car.",
-      "journalist": "Rex Driverton",
-      "kicker": "Body Count",
-      "phase": "SHIP_BLOCKED",
-      "ship_date": "2029-02-02",
-      "avg_critic": 8.79,
-      "critique_round": 0,
-      "scores": {
-        "general_editor": 8.5,
-        "voice_coach": 8.5,
-        "ethics_reviewer": 9.0,
-        "social_shareability": 8.5,
+        "data_presentation": 8.5,
+        "ethics_reviewer": 8.5,
+        "general_editor": 9.0,
         "legal_accuracy": 9.0,
         "research_rigor": 9.0,
-        "data_presentation": 9.0
+        "social_shareability": 8.5,
+        "voice_coach": 9.0
+      },
+      "ship_date": "2029-01-23",
+      "slug": "1656-medix-ambulance-screw-fire-park-outside",
+      "title": "One Loose Screw Can Set an Ambulance on Fire. Park It Outside."
+    },
+    {
+      "avg_critic": 8.89,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1657-ford-explorer-transit-connecting-rod-engine-block-breach-26v781-critic-panel-r0.md",
+        "hero": "drafts/1657-ford-explorer-transit-connecting-rod-engine-block-breach-26v781.jpg",
+        "research": "drafts/1657-ford-explorer-transit-connecting-rod-engine-block-breach-26v781-research.md",
+        "story": "drafts/1657-ford-explorer-transit-connecting-rod-engine-block-breach-26v781.html"
       },
       "hard_gates": {
-        "em_dashes": 0,
         "banned_phrases": 0,
-        "the_starters_pct": 3.5,
         "css_class": true,
-        "style_css": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1280",
+        "hero_hash": "99569169",
         "hero_jpeg": true,
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 1044
+      },
+      "journalist": "Mia Crumplezone",
+      "kicker": "Investigation",
+      "note": "2026-12-05 08:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1657 (Ford 26V781 connecting-rod fracture, 56,384 Explorers/Transits, round-0 8.89). Novel: five-campaign internal-engine census (68,509 vehicles, one long-block remedy); 9,397x growth from Aug 26V532 six-car recall (103 days); split remedy (PCM software + long block for 2025-2027, remedy TBD + suspect-service-parts inspection for 2020-2024, final letters Apr 2027). One pre-panel fix: 9,397x figure added to lede, gates re-run. Queued 2029-01-24.",
+      "number": 1657,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.7,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.8,
+        "legal_accuracy": 9.0,
+        "research_rigor": 9.0,
+        "social_shareability": 8.7,
+        "voice_coach": 9.0
+      },
+      "ship_date": "2029-01-24",
+      "slug": "1657-ford-explorer-transit-connecting-rod-engine-block-breach-26v781",
+      "title": "Ford's Six-Car Engine Recall Grew to 56,384. The Rod Can Punch Through the Block."
+    },
+    {
+      "avg_critic": 8.84,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1658-tesla-sudden-acceleration-petition-denied-dp23-002-critic-panel-r0.md",
+        "hero": "drafts/1658-tesla-sudden-acceleration-petition-denied-dp23-002.jpg",
+        "research": "drafts/1658-tesla-sudden-acceleration-petition-denied-dp23-002-research.md",
+        "story": "drafts/1658-tesla-sudden-acceleration-petition-denied-dp23-002.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1280",
+        "hero_hash": "5e3c2139",
+        "hero_jpeg": true,
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 1293
+      },
+      "journalist": "Vin Wreckage",
+      "kicker": "Existential Dread",
+      "note": "2026-12-05 10:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1658 (NHTSA denied Tesla SUA petition DP23-002 on Dec 4, 2026, round-0 8.84). Novel: two-denial census (246 vs 336 complaints, +36.6%), 1,254-day review, 1 complaint per 6,548 vehicles, 74.4% crash share, 2,542 days since first petition, 1.08x the Autopilot recall population; epistemic counterargument (pedal logs are the car testifying about itself). All hard gates pass (0 em dashes, 0 banned phrases, 0.0% The-starters, rhythm PASS). Queued 2029-01-25.",
+      "number": 1658,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.8,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.8,
+        "legal_accuracy": 8.8,
+        "research_rigor": 8.9,
+        "social_shareability": 8.7,
+        "voice_coach": 8.9
+      },
+      "ship_date": "2029-01-25",
+      "slug": "1658-tesla-sudden-acceleration-petition-denied-dp23-002",
+      "title": "NHTSA Closed the Book on 2.2 Million Teslas. The Verdict: It Was the Drivers All Along."
+    },
+    {
+      "avg_critic": 8.76,
+      "created": "2026-12-05",
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1659-grand-design-reflection-trailer-brake-lockup-dp26-016-critic-panel-r0.md",
+        "hero": "drafts/1659-grand-design-reflection-trailer-brake-lockup-dp26-016.jpg",
+        "research": "drafts/1659-grand-design-reflection-trailer-brake-lockup-dp26-016-research.md",
+        "story": "drafts/1659-grand-design-reflection-trailer-brake-lockup-dp26-016.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1280",
+        "hero_hash": "3a9f761b",
+        "hero_jpeg": true,
+        "sentence_rhythm": {
+          "long_pct": 47.2,
+          "passed": true,
+          "short_pct": 13.2,
+          "variance": 517.5
+        },
+        "style_css": true,
+        "the_starters_pct": 8.0,
+        "word_count": 939
+      },
+      "journalist": "Mia Crumplezone",
+      "kicker": "Investigation",
+      "note": "2026-12-05 12:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1659 (NHTSA defect petition DP26-016 opened Dec 1, 2026, 5,542 Grand Design Reflection trailers, LCI ABS uncommanded brake lockup; Mia Crumplezone, round-0 8.76). Novel: complaint-density inversion (1.80 vs 0.19 per 10k = 9.4x vs same-day Jeep DP26-015), pair math (267,227 combined, trailers 2.1%, Jeep 47.2x population), 68-day echo to same-line solar recall 26V616 (Sep 24, brakes/lights consequence), trailer regulatory gap (no crash tests, no FARS model rate, petition as only backstop). Three pre-panel fixes: second complaint noted in disclaimer, ten weeks to under ten weeks, DP26015 to DP26-015. Duplicate screen killed Ford 26V782 #1631, Porsche 26V762 #1633, Compass 26V772 #1627, Durango 26V760 #1603, Waymo 26E087 #1619, Jeep DP #1639, Explorer headlight #1652, Ford 26V781 #1657, Tesla SUA #1658, AEB pledge #1646, work-truck IIHS #1629, Recalls Next #1083, FMVSS 213a #1644, ADAS workshop #1535, FARS sober-paradox family, Q1 2026 estimate #814/#856, Genesis 26V664. Queued SHIP_BLOCKED 2029-01-26 (1 day after #1658 2029-01-25).",
+      "number": 1659,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.8,
+        "ethics_reviewer": 8.9,
+        "general_editor": 8.7,
+        "legal_accuracy": 8.7,
+        "research_rigor": 8.8,
+        "social_shareability": 8.6,
+        "voice_coach": 8.8
+      },
+      "ship_date": "2029-01-26",
+      "slug": "1659-grand-design-reflection-trailer-brake-lockup-dp26-016",
+      "title": "Your Trailer Can Lock Its Own Brakes. NHTSA Is Now Asking Why."
+    },
+    {
+      "avg_critic": 8.77,
+      "created": "2026-12-05",
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1660-mazda-safest-brand-nine-top-safety-pick-plus-critic-panel-r0.md",
+        "hero": "drafts/1660-mazda-safest-brand-nine-top-safety-pick-plus.jpg",
+        "research": "drafts/1660-mazda-safest-brand-nine-top-safety-pick-plus-research.md",
+        "story": "drafts/1660-mazda-safest-brand-nine-top-safety-pick-plus.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1280",
+        "hero_hash": "718ebf68",
+        "hero_jpeg": true,
+        "sentence_rhythm": {
+          "long_pct": 56.6,
+          "passed": true,
+          "short_pct": 3.8,
+          "variance": 637.2
+        },
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 1117
+      },
+      "journalist": "Rex Driverton",
+      "kicker": "The Gap",
+      "note": "2026-12-05 14:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1660 (IIHS 2026 Top Safety Pick+ brand ranking reported Dec 1, 2026: Mazda 9 of 53, Toyota 2; Rex Driverton, round-0 8.77). Novel: hit-rate inversion (Mazda ~100% of 7-nameplate testable lineup vs Toyota ~10% of ~20), awards per vehicle sold (1 per 45,594 Mazdas vs 1 per 1,000,000+ Toyotas, >20:1), FARS cross-check (Mazda aggregate 0.42 vs Toyota 0.95 vs overall 0.91; Mazda3 1.63 vs Camry 2.03 / Corolla 1.85 / Civic 2.25 / Accord 3.07), Korean trio 17/53 (32.1%). Pre-panel fix: merged 8 short fragments (rhythm short 21.5% -> 3.8%). Duplicate screen killed Ford 26V782 #1631, Porsche 26V762 #1633, Compass 26V772 #1627, Durango 26V760 #1603, Waymo 26E087 #1619, Jeep DP #1639, Explorer headlight #1652, Ford 26V781 #1657, Tesla SUA #1658, AEB pledge #1646, work-truck IIHS #1629, H1 2026 #1458/#1494/#1598, 2025 estimate/bicyclist #1299/#1469/#1053, BMW X3 pedestrian #1624, Q1 2026 #814/#856, FARS sober-paradox family. Queued SHIP_BLOCKED 2029-01-27 (1 day after #1659 2029-01-26).",
+      "number": 1660,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.6,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.7,
+        "legal_accuracy": 8.7,
+        "research_rigor": 8.9,
+        "social_shareability": 8.7,
+        "voice_coach": 8.8
+      },
+      "ship_date": "2029-01-27",
+      "slug": "1660-mazda-safest-brand-nine-top-safety-pick-plus",
+      "title": "Mazda Is the Safest Brand in America. Toyota Didn't Even Make the Top Five."
+    },
+    {
+      "avg_critic": 8.74,
+      "created": "2026-12-05",
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1661-waymo-school-bus-fix-didnt-stick-critic-panel-r0.md",
+        "hero": "drafts/1661-waymo-school-bus-fix-didnt-stick.jpg",
+        "research": "drafts/1661-waymo-school-bus-fix-didnt-stick-research.md",
+        "story": "drafts/1661-waymo-school-bus-fix-didnt-stick.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1280",
+        "hero_hash": "44f44044",
+        "hero_jpeg": true,
+        "sentence_rhythm": {
+          "long_pct": 48.3,
+          "passed": true,
+          "short_pct": 13.3,
+          "variance": 284.8
+        },
+        "style_css": true,
+        "the_starters_pct": 7.7,
+        "word_count": 1024
+      },
+      "journalist": "Clara Rollover",
+      "kicker": "Investigation",
+      "note": "2026-12-05 16:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1661 (NHTSA RQ26006, Nov 6, 2026: recall query on 2,895 Waymo 5th-gen ADS vehicles over failed school-bus remedy; Clara Rollover, round-0 8.74, no revision). Novel: 94.4% of recalled fleet back under investigation (2,895/3,067), 23-day fix-before-paperwork inversion (remedy complete Nov 17, 2025; recall 25E084 filed Dec 10, 2025), two failure modes (2025 code vs Jan 12, 2026 remote-agent override in Novi, MI). Gates passed first draft, no pre-panel fixes. Queued SHIP_BLOCKED 2029-01-28 (1 day after #1660 2029-01-27).",
+      "number": 1661,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.6,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.6,
+        "legal_accuracy": 8.7,
+        "research_rigor": 8.9,
+        "social_shareability": 8.7,
+        "voice_coach": 8.7
+      },
+      "ship_date": "2029-01-28",
+      "slug": "1661-waymo-school-bus-fix-didnt-stick",
+      "title": "Waymo Fixed the School-Bus Problem. Then It Happened Again."
+    },
+    {
+      "avg_critic": 8.74,
+      "created": "2026-12-05",
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1662-ford-escape-bronco-sport-carbon-monoxide-leak-critic-panel-r0.md",
+        "hero": "drafts/1662-ford-escape-bronco-sport-carbon-monoxide-leak.jpg",
+        "research": "drafts/1662-ford-escape-bronco-sport-carbon-monoxide-leak-research.md",
+        "story": "drafts/1662-ford-escape-bronco-sport-carbon-monoxide-leak.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1280",
+        "hero_hash": "6181f9d5",
+        "hero_jpeg": true,
+        "sentence_rhythm": {
+          "long_pct": 54.1,
+          "passed": true,
+          "short_pct": 13.5,
+          "variance": 651.0
+        },
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 761
+      },
+      "journalist": "Dale Impactor III",
+      "kicker": "Investigation",
+      "note": "2026-12-05 18:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1662 (NHTSA 26V782, Dec 2, 2026: Ford recalls 704,152 Escape/Bronco Sport over cracked catalyst inlet cone leaking CO into cabin while parked/idling; Dale Impactor III, round-0 8.74, no revision). Novel: 18% defect estimate = ~127,000 exposed vehicles; 41x signal growth (169 warranty claims closed the 2023 case, 6,959 reports by May 2026); parked-car danger inversion; 18-month timeline (deaths Jan 19, 2026 to remedy letters Aug 1, 2027). Rhythm fix during drafting (short 19.0% to 13.5% via fragment merges). Queued SHIP_BLOCKED 2029-01-29 (1 day after #1661 2029-01-28).",
+      "number": 1662,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.6,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.6,
+        "legal_accuracy": 8.8,
+        "research_rigor": 8.9,
+        "social_shareability": 8.6,
+        "voice_coach": 8.7
+      },
+      "ship_date": "2029-01-29",
+      "slug": "1662-ford-escape-bronco-sport-carbon-monoxide-leak",
+      "title": "Ford Closed the Carbon Monoxide Case in 2023. Two Deaths Reopened It."
+    },
+    {
+      "avg_critic": 8.77,
+      "created": "2026-12-05",
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1663-2025-deaths-everything-fell-except-cyclists-critic-panel-r0.md",
+        "hero": "drafts/1663-2025-deaths-everything-fell-except-cyclists.jpg",
+        "research": "drafts/1663-2025-deaths-everything-fell-except-cyclists-research.md",
+        "story": "drafts/1663-2025-deaths-everything-fell-except-cyclists.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1280",
+        "hero_hash": "ad7fe55f",
+        "hero_jpeg": true,
+        "sentence_rhythm": {
+          "long_pct": 53.8,
+          "passed": true,
+          "short_pct": 12.8,
+          "variance": 499.1
+        },
+        "style_css": true,
+        "the_starters_pct": 2.1,
+        "word_count": 984
+      },
+      "journalist": "Axle McScatter",
+      "kicker": "By The Numbers",
+      "note": "2026-12-05 20:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1663 (NHTSA DOT HS 813 829, July 2026: 2025 sub-category breakdown; 36,640 est. deaths -6.7%, rate 1.10 second-lowest on record; only cyclists +4% (1,103 to 1,148), rural interstates +1% (1,806 to 1,823), 65+ flat (8,060 to 8,039); original cross-tabs: passenger/driver asymmetry -12% vs -5%, rural share 43.2%; Axle McScatter, round-0 8.77, no revision). Queued SHIP_BLOCKED 2029-01-30 (1 day after #1662 2029-01-29).",
+      "number": 1663,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.7,
+        "ethics_reviewer": 8.9,
+        "general_editor": 8.8,
+        "legal_accuracy": 8.8,
+        "research_rigor": 8.9,
+        "social_shareability": 8.6,
+        "voice_coach": 8.7
+      },
+      "ship_date": "2029-01-30",
+      "slug": "1663-2025-deaths-everything-fell-except-cyclists",
+      "title": "Everything Got Safer in 2025. Cyclists, Rural Interstates, and Seniors Didn't Get the Memo."
+    },
+    {
+      "avg_critic": 8.77,
+      "created": "2026-12-05",
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1664-december-part-one-recall-census-869969-filed-critic-panel-r0.md",
+        "hero": "drafts/1664-december-part-one-recall-census-869969-filed.jpg",
+        "research": "drafts/1664-december-part-one-recall-census-869969-filed-research.md",
+        "story": "drafts/1664-december-part-one-recall-census-869969-filed.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1280",
+        "hero_hash": "ba55dfc1",
+        "hero_jpeg": true,
+        "sentence_rhythm": {
+          "long_pct": 37.5,
+          "passed": true,
+          "short_pct": 6.2,
+          "variance": 2165.1
+        },
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 1247
+      },
+      "journalist": "Axle McScatter",
+      "kicker": "By The Numbers",
+      "note": "2026-12-05 22:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1664 (December part-one recall census: 21 campaigns, 869,969 vehicles filed Nov 21-Dec 5; 18 of them in the exact week #1605 counted as zero; corrected November 59 campaigns / 3,100,864 vehicles, +55% count / +39% vehicles; Ford 89.9% of window, 26V782 80.9%; 2026-touching 11 campaigns / 161,713 vehicles, 18.6%; Axle McScatter, round-0 8.77, no revision; pre-panel fixes: median 114->142, fifth->more than a quarter). Queued SHIP_BLOCKED 2029-01-31 (1 day after #1663 2029-01-30). Note: status.json next corrected 1663->1665 (20:30 run created #1663 without bumping next).",
+      "number": 1664,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.7,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.7,
+        "legal_accuracy": 8.7,
+        "research_rigor": 8.9,
+        "social_shareability": 8.6,
+        "voice_coach": 8.8
+      },
+      "ship_date": "2029-01-31",
+      "slug": "1664-december-part-one-recall-census-869969-filed",
+      "title": "869,969 Vehicles Filed After November's Finale Counted Zero"
+    },
+    {
+      "avg_critic": 8.73,
+      "created": "2026-12-06",
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1665-porsche-airbag-fires-without-crash-critic-panel-r0.md",
+        "hero": "drafts/1665-porsche-airbag-fires-without-crash.jpg",
+        "research": "drafts/1665-porsche-airbag-fires-without-crash-research.md",
+        "story": "drafts/1665-porsche-airbag-fires-without-crash.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1280",
+        "hero_hash": "17883f67",
+        "hero_jpeg": true,
+        "sentence_rhythm": {
+          "long_pct": 55.0,
+          "passed": true,
+          "short_pct": 5.0,
+          "variance": 369.2
+        },
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 1037
+      },
+      "journalist": "Mia Crumplezone",
+      "kicker": "Investigation",
+      "note": "2026-12-06 00:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1665 (Porsche 26V762: pinched steering-wheel wire can fire driver airbag with no crash; 14,345 Panamera/911; two real deployments Feb 2025 US injury + Jun 2026 Germany walking speed; HOD safety feature as vector; 15A fuse blind to the short; 21 months first case to filing vs 5 months second case; held as backup in #1631 research, genuinely uncovered; Mia Crumplezone, round-0 8.73, no revision; pre-panel fix: rhythm short 25.0% -> 5.0% via 7 fragment merges). Queued SHIP_BLOCKED 2029-02-01 (1 day after #1664 2029-01-31).",
+      "number": 1665,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.5,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.7,
+        "legal_accuracy": 8.7,
+        "research_rigor": 8.8,
+        "social_shareability": 8.6,
+        "voice_coach": 8.8
+      },
+      "ship_date": "2029-02-01",
+      "slug": "1665-porsche-airbag-fires-without-crash",
+      "title": "Your Airbag Can Fire With No Crash. Porsche Just Recalled 14,345 Cars to Prove It."
+    },
+    {
+      "avg_critic": 8.79,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1666-officer-traffic-deaths-collisions-not-struck-by-critic-panel-r0.md",
+        "hero": "drafts/1666-officer-traffic-deaths-collisions-not-struck-by.jpg",
+        "research": "drafts/1666-officer-traffic-deaths-collisions-not-struck-by-research.md",
+        "story": "drafts/1666-officer-traffic-deaths-collisions-not-struck-by.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
         "hero_dim": "2352x1008",
         "hero_hash": "7c8effa5",
-        "word_count": 897,
-        "rhythm_pass": true
+        "hero_jpeg": true,
+        "rhythm_pass": true,
+        "style_css": true,
+        "the_starters_pct": 3.5,
+        "word_count": 897
       },
-      "files": {
-        "research": "drafts/1666-officer-traffic-deaths-collisions-not-struck-by-research.md",
-        "story": "drafts/1666-officer-traffic-deaths-collisions-not-struck-by.html",
-        "hero": "drafts/1666-officer-traffic-deaths-collisions-not-struck-by.jpg",
-        "critic_panel": "drafts/1666-officer-traffic-deaths-collisions-not-struck-by-critic-panel-r0.md"
+      "journalist": "Rex Driverton",
+      "kicker": "Body Count",
+      "note": "2026-12-06 02:30 run: full pipeline #1666 done (RESEARCH/DRAFT/CRITIQUE r0 8.79 SHIP/SHIP_BLOCKED 2029-02-02). Sequel to #1398: Q3 decomposition \u2014 collisions 20 vs 7 (+186%), struck-by flat 10 vs 10, 7 not-at-fault head-ons; Nov 25 count 39 vs 29 verified directly against NLEOMF page; Detective Alan Smith (Nov 26 wrong-way I-95) is the arithmetic 40th. Round-0 panel VERDICT: SHIP (avg 8.79).",
+      "number": 1666,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 9.0,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.5,
+        "legal_accuracy": 9.0,
+        "research_rigor": 9.0,
+        "social_shareability": 8.5,
+        "voice_coach": 8.5
       },
-      "note": "2026-12-06 02:30 run: full pipeline #1666 done (RESEARCH/DRAFT/CRITIQUE r0 8.79 SHIP/SHIP_BLOCKED 2029-02-02). Sequel to #1398: Q3 decomposition \u2014 collisions 20 vs 7 (+186%), struck-by flat 10 vs 10, 7 not-at-fault head-ons; Nov 25 count 39 vs 29 verified directly against NLEOMF page; Detective Alan Smith (Nov 26 wrong-way I-95) is the arithmetic 40th. Round-0 panel VERDICT: SHIP (avg 8.79)."
+      "ship_date": "2029-02-02",
+      "slug": "1666-officer-traffic-deaths-collisions-not-struck-by",
+      "title": "Traffic Is Still the Leading Killer of Cops. The Deaths Moved From the Shoulder Into the Patrol Car."
     }
   ]
 }
