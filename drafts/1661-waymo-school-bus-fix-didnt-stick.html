@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Waymo Fixed the School-Bus Problem. Then It Happened Again. &mdash; The Crash Report</title>
+  <meta name="description" content="NHTSA opened recall query RQ26006 on November 6, 2026, covering 2,895 Waymo robotaxis, because most of the school-bus passes happened after Waymo said the fix was complete.">
+  <meta property="og:title" content="Waymo Fixed the School-Bus Problem. Then It Happened Again.">
+  <meta property="og:description" content="A recall is supposed to be the end of a story. Eleven months after Waymo declared its school-bus fix complete, NHTSA is asking whether the fix did anything at all.">
+  <meta property="og:image" content="https://vehicle-safety.org/images/1661-waymo-school-bus-fix-didnt-stick.jpg?v=44f44044">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://vehicle-safety.org/images/1661-waymo-school-bus-fix-didnt-stick.jpg?v=44f44044">
+  <meta property="og:type" content="article">
+  <script>
+    (function(){var t=localStorage.getItem('theme');
+    if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme: dark)').matches))
+    document.documentElement.classList.add('dark');})();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a href="../" class="back">&larr; The Crash Report</a>
+    </header>
+
+    <article class="story">
+      <div class="story-kicker">Investigation</div>
+      <h1>Waymo Fixed the School-Bus Problem. Then It Happened Again.</h1>
+      <div class="byline">Clara Rollover &bull; Clautomotive Desk</div>
+      <div class="dateline">December 5, 2026</div>
+
+      <img src="../images/1661-waymo-school-bus-fix-didnt-stick.jpg?v=44f44044" alt="A white driverless robotaxi stopped behind a yellow school bus with flashing red lights and an extended stop arm on a suburban street" class="story-hero">
+
+      <div class="story-body">
+        <p>On November 6, 2026, federal regulators did something they almost never do. <strong>NHTSA opened a recall query covering 2,895 Waymo robotaxis to ask whether a recall that was already finished had actually worked.</strong><sup class="ref-link"><a href="#ref-2">[2]</a></sup> Not whether the cars were defective. Not whether a new defect had appeared. Whether the fix Waymo declared complete eleven months earlier did anything at all. NHTSA's own words, in the closing text of the earlier investigation: "This calls into question the effectiveness of the recall remedy." Read that sentence twice. A recall is supposed to be the end of a story, and here is the regulator saying the ending might have been fiction.</p>
+
+        <div class="pull-stat">94.4%</div>
+        <div class="pull-label">Share of the recalled Waymo fleet now back under investigation: 2,895 of 3,067 vehicles</div>
+
+        <p>Start with the timeline, because the timeline is the indictment. In September 2025, footage showed a Waymo robotaxi in Atlanta maneuvering around a stopped school bus, crossing in front of it and turning left around it while the bus was unloading children with its stop sign extended and its lights flashing.<sup class="ref-link"><a href="#ref-5">[5]</a></sup> NHTSA opened a preliminary investigation on October 17. Austin's school district counted 19 incidents of its own and wrote to the agency that five of them happened after Waymo's November 5 letter assuring the district that software updates were in place. Waymo pushed a software fix over the air between November 5 and 17, told NHTSA every affected vehicle was repaired by November 17, and then filed the actual recall, 25E084, on December 10, twenty-three days after declaring the job done.<sup class="ref-link"><a href="#ref-1">[1]</a></sup> When a manufacturer owns every car it makes, a recall is paperwork ratifying a software push that already happened. No dealer visits. No owner letters. No independent check between the push and the filing. And then, per NHTSA's count, most of the violations happened after the fix date anyway.</p>
+
+        <p>Waymo's own filing is unusually frank about what went wrong the first time. An August 20, 2025 software release changed how the system predicts what other road users intend to do, and a car stopped for a school bus could decide it was impeding the bus or another priority vehicle and pull away before the lights went off or the stop arm folded in.<sup class="ref-link"><a href="#ref-3">[3]</a></sup> Waymo knew of 12 citations tied to the behavior, issued between September 25 and November 14, 2025, and reported no collisions. So the code got patched, the patch went out, the paperwork followed, and everyone moved on. Except the January 12, 2026 incident in Austin shows the problem was never only in the code. An empty Waymo Jaguar I-Pace stopped behind a school bus loading students on East Oltorf Street, red lights flashing, stop arms out, and did exactly what it was supposed to do. Then it asked a remote human for help. An agent in Novi, Michigan, answered that the bus did not have active signals. The car drove past the bus with its stop arms still extended.<sup class="ref-link"><a href="#ref-4">[4]</a></sup> No crash. No injuries. Just a driverless car that stopped correctly, phoned a person, and got told to go.</p>
+
+        <p>Now the case for Waymo, stated at full strength, because it is not nothing. "We have made significant improvements to vehicle behavior around school buses and have received no citations since March 2026," the company said when the query opened. A recall query is a question, not a finding of failure, and NHTSA is investigating reports, not crashes. Nobody has been hurt in any of these incidents, and the January failure involved a human error that the company can train away without touching the driving code. Maybe the remedy mostly worked and the regulator is doing its job by checking. Maybe. But "mostly worked" is a strange standard when the protected class is children getting off a school bus, and NHTSA's own summary says a majority of the incidents it logged came after the remedy date. Waymo's no-citations-since-March claim is the company's own statement, not something NHTSA has confirmed, and the incident count behind the agency's "majority" finding is not public. What is public is the shape of it: a fix declared complete, a recall filed after the fact, and a regulator eleven months later asking whether any of it held.</p>
+
+        <p>Here is the part that should worry you more than the code, because the code is the part recall law knows how to handle. Two failure modes, one law. The 2025 failures were software, and software gets a recall. The 2026 failure was a person in Michigan answering a yes-or-no question wrong, and almost nothing in the recall framework touches that layer. Remote assistants can wave a driverless car past a school bus, and there is no passenger-facing way to know when it happens, no dealer visit that fixes it, no owner letter that warns you about it. NHTSA asked Waymo in May 2026 for records of how it trains those remote assistants on school buses, which tells you the agency sees the same gap. If you ride in a Waymo, your car can ask a stranger for help, and that stranger can be wrong.</p>
+
+        <p>What to do with all of this is simpler than the engineering. If you drive in a Waymo city, the law for human drivers has not changed one bit: stop for a school bus with flashing red lights or an extended stop arm, every time, both directions unless a median divides the road. A robotaxi's confusion does not change your obligation, and it never will. If your kids ride a school bus in Austin, Phoenix, San Francisco or Los Angeles, know that the district-level reporting is what forced federal action in the first place, because Austin ISD's 19-incident letter is the paper trail that turned footage into an investigation. If a driverless car passes your kid's bus, report it to the district and to NHTSA at safercar.gov. The paper trail is the enforcement mechanism. And if you are a parent weighing whether to let your kid ride in a robotaxi at all, ask the company one question nobody has answered yet: who is watching the watchers, and what happens when the person in Michigan gets it wrong again?</p>
+      </div>
+    </article>
+
+    <section class="story-references">
+      <h3>Sources &amp; References</h3>
+      <ol>
+        <li id="ref-1">NHTSA, <em>Recall Acknowledgement Letter 25E084</em>, December 11, 2025. Waymo LLC recall covering 3,067 5th-generation ADS vehicles; software may cause the vehicle to pass a stopped school bus with red lights flashing and/or stop arm extended; all affected vehicles repaired by November 17, 2025. <a href="https://static.nhtsa.gov/odi/rcl/2025/RCAK-25E084-3001.pdf" target="_blank" rel="noopener">static.nhtsa.gov</a></li>
+        <li id="ref-2">NHTSA Office of Defects Investigation, <em>Recall Query RQ26006 resume</em>, November 6, 2026. Query covering 2,895 vehicles running Waymo's 5th-generation ADS; "Of the total reported incidents identified during PE25013, a majority of the incidents occurred after the November 17, 2025 remedy date"; purpose "to assess the adequacy of the remedy for Recall 25E084." First reported by Reuters, November 9, 2026. <a href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener">nhtsa.gov</a></li>
+        <li id="ref-3">Waymo LLC, <em>Part 573 Safety Recall Report 25E084</em>, December 2025. August 20, 2025 software release as cause; 12 citations tied to the behavior, issued September 25 through November 14, 2025; no collisions reported. Via NHTSA ODI. <a href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener">nhtsa.gov</a></li>
+        <li id="ref-4">NTSB, <em>Preliminary findings, January 12, 2026 Austin incident</em>. Empty Waymo Jaguar I-Pace stopped behind an Austin ISD school bus on East Oltorf Street, asked remote assistance whether the bus had active signals, and a remote agent in Novi, Michigan answered no; the vehicle proceeded past the bus with stop arms extended. Reported: <a href="https://theautowire.com/2026/10/16/waymo-school-bus-remote-assistance-austin-ntsb/" target="_blank" rel="noopener">theautowire.com</a></li>
+        <li id="ref-5">NHTSA Office of Defects Investigation, <em>Preliminary Evaluation PE25013</em>, opened October 17, 2025, after September 22, 2025 Atlanta incident; Austin ISD letter, November 20, 2025, documenting 19 incidents, five after Waymo's November 5, 2025 assurance letter. Via NHTSA ODI. <a href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener">nhtsa.gov</a></li>
+        <li id="ref-6">Arizona Republic, &ldquo;Thousands of Waymo vehicles are under investigation. Here's why,&rdquo; November 12, 2026. Waymo statement: "We have made significant improvements to vehicle behavior around school buses and have received no citations since March 2026." <a href="https://www.azcentral.com/story/money/cars/2026/11/12/federal-agency-investigates-waymo-school-bus-fix/92716371007/" target="_blank" rel="noopener">azcentral.com</a></li>
+        <li id="ref-7">The Autowire, &ldquo;NHTSA Doubts Waymo&rsquo;s School-Bus Software Fix,&rdquo; November 10, 2026. <a href="https://theautowire.com/2026/11/10/nhtsa-doubts-waymos-school-bus-software-fix/" target="_blank" rel="noopener">theautowire.com</a></li>
+      </ol>
+    </section>
+
+    <p class="story-disclaimer"><strong>Source:</strong> NHTSA recall 25E084 (December 2025), NHTSA recall query RQ26006 (November 6, 2026), Waymo Part 573 report, NTSB preliminary findings (January 12, 2026 incident), Austin ISD letter to NHTSA (November 20, 2025). Ratios computed from the cited figures: 2,895 / 3,067 = 94.4% of the recalled fleet back under investigation; the December 10, 2025 recall filing came 23 days after the November 17, 2025 remedy completion date. NHTSA's resume lists 8 incident reports with crash and injury counts marked confidential; the full incident count behind the agency's "majority after the remedy date" finding is not public, and the 172-vehicle gap between the recall population and the query population is unexplained in published records. Waymo's "no citations since March 2026" claim is the company's own statement and has not been confirmed by NHTSA. No collisions have been reported in connection with these school-bus passes. See <a href="../#method">methodology</a> for caveats.</p>
+
+    <footer class="site-footer">
+      <a href="https://github.com/rayhe/vehicle-safety" target="_blank">GitHub &rarr;</a> &mdash; Pull requests welcome.
+    </footer>
+  </div>
+</body>
+</html>
