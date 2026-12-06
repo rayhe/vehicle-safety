@@ -1,23 +1,17 @@
 {
-  "current": {
-    "slug": "1662-ford-escape-bronco-sport-carbon-monoxide-leak",
-    "phase": "CRITIQUE",
-    "journalist": "Dale Impactor III",
-    "started": "2026-12-05T18:30:00-08:00",
-    "round": 0
-  },
+  "current": null,
   "last_check_note": "2026-12-05 16:30 run: full pipeline #1661 done (RESEARCH/DRAFT/CRITIQUE r0 8.74 SHIP/SHIP_BLOCKED 2029-01-28). PUBLISH-QUEUE: 1/day gate already consumed today (Publish #869 at 00:30 run), so no publish this run. #871-blue-screen-safety-runs-on-radio (ship 2026-12-05, hero present) is due and publishable tomorrow.",
   "last_checked": "2026-12-05T14:37:00-08:00",
-  "last_completed": "2026-12-05T16:30:00-08:00",
+  "last_completed": "2026-12-05T18:30:00-08:00",
   "last_completed_date": "2026-12-05",
-  "last_journalist": "Clara Rollover",
+  "last_journalist": "Dale Impactor III",
   "last_published": "2026-12-05T00:30:00-08:00",
   "last_published_date": "2026-12-05",
   "last_published_slug": "869-june-2026-rate-reversal",
   "last_qa_date": "2026-12-05",
   "last_qa_note": "QA 2026-12-05 00:30 run: #869 live verified - story 200 via clean URL (308 redirect from .html), hero JPEG 200 (f8d92129, image/jpeg, 665054B, 1920x1280), og:title + og:description + og:image (?v=f8d92129) present in deployed file, index card first in grid, sitemap entry live (2026-12-05).",
   "last_worker_run": "2026-12-05T18:30:00-08:00",
-  "next": 1662,
+  "next": 1663,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -32437,6 +32431,51 @@
         "hero": "drafts/1661-waymo-school-bus-fix-didnt-stick.jpg"
       },
       "note": "2026-12-05 16:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1661 (NHTSA RQ26006, Nov 6, 2026: recall query on 2,895 Waymo 5th-gen ADS vehicles over failed school-bus remedy; Clara Rollover, round-0 8.74, no revision). Novel: 94.4% of recalled fleet back under investigation (2,895/3,067), 23-day fix-before-paperwork inversion (remedy complete Nov 17, 2025; recall 25E084 filed Dec 10, 2025), two failure modes (2025 code vs Jan 12, 2026 remote-agent override in Novi, MI). Gates passed first draft, no pre-panel fixes. Queued SHIP_BLOCKED 2029-01-28 (1 day after #1660 2029-01-27)."
+    },
+    {
+      "number": 1662,
+      "slug": "1662-ford-escape-bronco-sport-carbon-monoxide-leak",
+      "title": "Ford Closed the Carbon Monoxide Case in 2023. Two Deaths Reopened It.",
+      "journalist": "Dale Impactor III",
+      "kicker": "Investigation",
+      "phase": "SHIP_BLOCKED",
+      "ship_date": "2029-01-29",
+      "scores": {
+        "general_editor": 8.6,
+        "voice_coach": 8.7,
+        "ethics_reviewer": 9.0,
+        "social_shareability": 8.6,
+        "legal_accuracy": 8.8,
+        "research_rigor": 8.9,
+        "data_presentation": 8.6
+      },
+      "avg_critic": 8.74,
+      "critique_round": 0,
+      "created": "2026-12-05",
+      "hard_gates": {
+        "em_dashes": 0,
+        "banned_phrases": 0,
+        "the_starters_pct": 0.0,
+        "css_class": true,
+        "style_css": true,
+        "hero_jpeg": true,
+        "hero_hash": "6181f9d5",
+        "hero_dim": "1920x1280",
+        "word_count": 761,
+        "sentence_rhythm": {
+          "passed": true,
+          "variance": 651.0,
+          "short_pct": 13.5,
+          "long_pct": 54.1
+        }
+      },
+      "files": {
+        "research": "drafts/1662-ford-escape-bronco-sport-carbon-monoxide-leak-research.md",
+        "story": "drafts/1662-ford-escape-bronco-sport-carbon-monoxide-leak.html",
+        "critic_panel": "drafts/1662-ford-escape-bronco-sport-carbon-monoxide-leak-critic-panel-r0.md",
+        "hero": "drafts/1662-ford-escape-bronco-sport-carbon-monoxide-leak.jpg"
+      },
+      "note": "2026-12-05 18:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1662 (NHTSA 26V782, Dec 2, 2026: Ford recalls 704,152 Escape/Bronco Sport over cracked catalyst inlet cone leaking CO into cabin while parked/idling; Dale Impactor III, round-0 8.74, no revision). Novel: 18% defect estimate = ~127,000 exposed vehicles; 41x signal growth (169 warranty claims closed the 2023 case, 6,959 reports by May 2026); parked-car danger inversion; 18-month timeline (deaths Jan 19, 2026 to remedy letters Aug 1, 2027). Rhythm fix during drafting (short 19.0% to 13.5% via fragment merges). Queued SHIP_BLOCKED 2029-01-29 (1 day after #1661 2029-01-28)."
     }
   ]
 }
