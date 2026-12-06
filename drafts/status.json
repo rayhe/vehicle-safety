@@ -1,16 +1,10 @@
 {
-  "current": {
-    "slug": "1661-waymo-school-bus-fix-didnt-stick",
-    "phase": "CRITIQUE",
-    "journalist": "Clara Rollover",
-    "started": "2026-12-05T16:30:00-08:00",
-    "round": 0
-  },
-  "last_check_note": "2026-12-05 16:30 run: DRAFT #1661 done (1024 words, hero JPEG 1920x1280 ?v=44f44044, gates pre-checked: em 0, banned 0, The 7.7%, rhythm PASS). Proceeding to CRITIQUE.",
+  "current": null,
+  "last_check_note": "2026-12-05 16:30 run: full pipeline #1661 done (RESEARCH/DRAFT/CRITIQUE r0 8.74 SHIP/SHIP_BLOCKED 2029-01-28). Proceeding to PUBLISH-QUEUE.",
   "last_checked": "2026-12-05T14:37:00-08:00",
-  "last_completed": "2026-12-05T14:37:00-08:00",
+  "last_completed": "2026-12-05T16:30:00-08:00",
   "last_completed_date": "2026-12-05",
-  "last_journalist": "Rex Driverton",
+  "last_journalist": "Clara Rollover",
   "last_published": "2026-12-05T00:30:00-08:00",
   "last_published_date": "2026-12-05",
   "last_published_slug": "869-june-2026-rate-reversal",
@@ -32392,6 +32386,51 @@
         "hero": "drafts/1660-mazda-safest-brand-nine-top-safety-pick-plus.jpg"
       },
       "note": "2026-12-05 14:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1660 (IIHS 2026 Top Safety Pick+ brand ranking reported Dec 1, 2026: Mazda 9 of 53, Toyota 2; Rex Driverton, round-0 8.77). Novel: hit-rate inversion (Mazda ~100% of 7-nameplate testable lineup vs Toyota ~10% of ~20), awards per vehicle sold (1 per 45,594 Mazdas vs 1 per 1,000,000+ Toyotas, >20:1), FARS cross-check (Mazda aggregate 0.42 vs Toyota 0.95 vs overall 0.91; Mazda3 1.63 vs Camry 2.03 / Corolla 1.85 / Civic 2.25 / Accord 3.07), Korean trio 17/53 (32.1%). Pre-panel fix: merged 8 short fragments (rhythm short 21.5% -> 3.8%). Duplicate screen killed Ford 26V782 #1631, Porsche 26V762 #1633, Compass 26V772 #1627, Durango 26V760 #1603, Waymo 26E087 #1619, Jeep DP #1639, Explorer headlight #1652, Ford 26V781 #1657, Tesla SUA #1658, AEB pledge #1646, work-truck IIHS #1629, H1 2026 #1458/#1494/#1598, 2025 estimate/bicyclist #1299/#1469/#1053, BMW X3 pedestrian #1624, Q1 2026 #814/#856, FARS sober-paradox family. Queued SHIP_BLOCKED 2029-01-27 (1 day after #1659 2029-01-26)."
+    },
+    {
+      "number": 1661,
+      "slug": "1661-waymo-school-bus-fix-didnt-stick",
+      "title": "Waymo Fixed the School-Bus Problem. Then It Happened Again.",
+      "journalist": "Clara Rollover",
+      "kicker": "Investigation",
+      "phase": "SHIP_BLOCKED",
+      "ship_date": "2029-01-28",
+      "scores": {
+        "general_editor": 8.6,
+        "voice_coach": 8.7,
+        "ethics_reviewer": 9.0,
+        "social_shareability": 8.7,
+        "legal_accuracy": 8.7,
+        "research_rigor": 8.9,
+        "data_presentation": 8.6
+      },
+      "avg_critic": 8.74,
+      "critique_round": 0,
+      "created": "2026-12-05",
+      "hard_gates": {
+        "em_dashes": 0,
+        "banned_phrases": 0,
+        "the_starters_pct": 7.7,
+        "css_class": true,
+        "style_css": true,
+        "hero_jpeg": true,
+        "hero_hash": "44f44044",
+        "hero_dim": "1920x1280",
+        "word_count": 1024,
+        "sentence_rhythm": {
+          "passed": true,
+          "variance": 284.8,
+          "short_pct": 13.3,
+          "long_pct": 48.3
+        }
+      },
+      "files": {
+        "research": "drafts/1661-waymo-school-bus-fix-didnt-stick-research.md",
+        "story": "drafts/1661-waymo-school-bus-fix-didnt-stick.html",
+        "critic_panel": "drafts/1661-waymo-school-bus-fix-didnt-stick-critic-panel-r0.md",
+        "hero": "drafts/1661-waymo-school-bus-fix-didnt-stick.jpg"
+      },
+      "note": "2026-12-05 16:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1661 (NHTSA RQ26006, Nov 6, 2026: recall query on 2,895 Waymo 5th-gen ADS vehicles over failed school-bus remedy; Clara Rollover, round-0 8.74, no revision). Novel: 94.4% of recalled fleet back under investigation (2,895/3,067), 23-day fix-before-paperwork inversion (remedy complete Nov 17, 2025; recall 25E084 filed Dec 10, 2025), two failure modes (2025 code vs Jan 12, 2026 remote-agent override in Novi, MI). Gates passed first draft, no pre-panel fixes. Queued SHIP_BLOCKED 2029-01-28 (1 day after #1660 2029-01-27)."
     }
   ]
 }
