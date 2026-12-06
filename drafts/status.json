@@ -1,23 +1,17 @@
 {
-  "current": {
-    "slug": "1664-december-part-one-recall-census-869969-filed",
-    "phase": "CRITIQUE",
-    "journalist": "Axle McScatter",
-    "started": "2026-12-05T22:30:00-08:00",
-    "round": 0
-  },
-  "last_check_note": "2026-12-05 18:30 run: full pipeline #1662 done (RESEARCH/DRAFT/CRITIQUE r0 8.74 SHIP/SHIP_BLOCKED 2029-01-29). PUBLISH-QUEUE: 1/day gate already consumed today (Publish #869 at 00:30 run), so no publish this run. #871-blue-screen-safety-runs-on-radio (ship 2026-12-05, hero present) is due and publishable tomorrow.",
+  "current": null,
+  "last_check_note": "2026-12-05 22:30 run: full pipeline #1664 done (RESEARCH/DRAFT/CRITIQUE r0 8.77 SHIP/SHIP_BLOCKED 2029-01-31). PUBLISH-QUEUE: 1/day gate already consumed today (Publish #869 at 00:30 run), so no publish this run. #871-blue-screen-safety-runs-on-radio (ship 2026-12-05, hero present) is due and publishable tomorrow.",
   "last_checked": "2026-12-05T14:37:00-08:00",
-  "last_completed": "2026-12-05T20:30:00-08:00",
+  "last_completed": "2026-12-05T22:30:00-08:00",
   "last_completed_date": "2026-12-05",
-  "last_journalist": "Dale Impactor III",
+  "last_journalist": "Axle McScatter",
   "last_published": "2026-12-05T00:30:00-08:00",
   "last_published_date": "2026-12-05",
   "last_published_slug": "869-june-2026-rate-reversal",
   "last_qa_date": "2026-12-05",
   "last_qa_note": "QA 2026-12-05 00:30 run: #869 live verified - story 200 via clean URL (308 redirect from .html), hero JPEG 200 (f8d92129, image/jpeg, 665054B, 1920x1280), og:title + og:description + og:image (?v=f8d92129) present in deployed file, index card first in grid, sitemap entry live (2026-12-05).",
   "last_worker_run": "2026-12-05T22:30:00-08:00",
-  "next": 1663,
+  "next": 1665,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -32527,6 +32521,51 @@
         "hero": "drafts/1663-2025-deaths-everything-fell-except-cyclists.jpg"
       },
       "note": "2026-12-05 20:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1663 (NHTSA DOT HS 813 829, July 2026: 2025 sub-category breakdown; 36,640 est. deaths -6.7%, rate 1.10 second-lowest on record; only cyclists +4% (1,103 to 1,148), rural interstates +1% (1,806 to 1,823), 65+ flat (8,060 to 8,039); original cross-tabs: passenger/driver asymmetry -12% vs -5%, rural share 43.2%; Axle McScatter, round-0 8.77, no revision). Queued SHIP_BLOCKED 2029-01-30 (1 day after #1662 2029-01-29)."
+    },
+    {
+      "number": 1664,
+      "slug": "1664-december-part-one-recall-census-869969-filed",
+      "title": "869,969 Vehicles Filed After November's Finale Counted Zero",
+      "journalist": "Axle McScatter",
+      "kicker": "By The Numbers",
+      "phase": "SHIP_BLOCKED",
+      "ship_date": "2029-01-31",
+      "scores": {
+        "general_editor": 8.7,
+        "voice_coach": 8.8,
+        "ethics_reviewer": 9.0,
+        "social_shareability": 8.6,
+        "legal_accuracy": 8.7,
+        "research_rigor": 8.9,
+        "data_presentation": 8.7
+      },
+      "avg_critic": 8.77,
+      "critique_round": 0,
+      "created": "2026-12-05",
+      "hard_gates": {
+        "em_dashes": 0,
+        "banned_phrases": 0,
+        "the_starters_pct": 0.0,
+        "css_class": true,
+        "style_css": true,
+        "hero_jpeg": true,
+        "hero_hash": "ba55dfc1",
+        "hero_dim": "1920x1280",
+        "word_count": 1247,
+        "sentence_rhythm": {
+          "passed": true,
+          "variance": 2165.1,
+          "short_pct": 6.2,
+          "long_pct": 37.5
+        }
+      },
+      "files": {
+        "research": "drafts/1664-december-part-one-recall-census-869969-filed-research.md",
+        "story": "drafts/1664-december-part-one-recall-census-869969-filed.html",
+        "critic_panel": "drafts/1664-december-part-one-recall-census-869969-filed-critic-panel-r0.md",
+        "hero": "drafts/1664-december-part-one-recall-census-869969-filed.jpg"
+      },
+      "note": "2026-12-05 22:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1664 (December part-one recall census: 21 campaigns, 869,969 vehicles filed Nov 21-Dec 5; 18 of them in the exact week #1605 counted as zero; corrected November 59 campaigns / 3,100,864 vehicles, +55% count / +39% vehicles; Ford 89.9% of window, 26V782 80.9%; 2026-touching 11 campaigns / 161,713 vehicles, 18.6%; Axle McScatter, round-0 8.77, no revision; pre-panel fixes: median 114->142, fifth->more than a quarter). Queued SHIP_BLOCKED 2029-01-31 (1 day after #1663 2029-01-30). Note: status.json next corrected 1663->1665 (20:30 run created #1663 without bumping next)."
     }
   ]
 }
