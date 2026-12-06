@@ -1,6 +1,12 @@
 {
-  "current": null,
-  "last_check_note": "2026-12-05 22:30 run: full pipeline #1664 done (RESEARCH/DRAFT/CRITIQUE r0 8.77 SHIP/SHIP_BLOCKED 2029-01-31). PUBLISH-QUEUE: 1/day gate already consumed today (Publish #869 at 00:30 run), so no publish this run. #871-blue-screen-safety-runs-on-radio (ship 2026-12-05, hero present) is due and publishable tomorrow.",
+  "current": {
+    "slug": "1665-porsche-airbag-fires-without-crash",
+    "phase": "CRITIQUE",
+    "journalist": "Mia Crumplezone",
+    "started": "2026-12-06T00:30:00-08:00",
+    "round": 0
+  },
+  "last_check_note": "2026-12-06 00:30 run: DRAFT done for #1665 Porsche 26V762 (Mia Crumplezone); hero real JPEG 1920x1280 hash 17883f67; hard gates pre-verified (em 0, banned 0, The 0%, rhythm PASS). Proceeding to CRITIQUE.",
   "last_checked": "2026-12-05T14:37:00-08:00",
   "last_completed": "2026-12-05T22:30:00-08:00",
   "last_completed_date": "2026-12-05",
@@ -10,7 +16,7 @@
   "last_published_slug": "869-june-2026-rate-reversal",
   "last_qa_date": "2026-12-05",
   "last_qa_note": "QA 2026-12-05 00:30 run: #869 live verified - story 200 via clean URL (308 redirect from .html), hero JPEG 200 (f8d92129, image/jpeg, 665054B, 1920x1280), og:title + og:description + og:image (?v=f8d92129) present in deployed file, index card first in grid, sitemap entry live (2026-12-05).",
-  "last_worker_run": "2026-12-05T22:30:00-08:00",
+  "last_worker_run": "2026-12-06T00:30:00-08:00",
   "next": 1665,
   "queue": [
     {
