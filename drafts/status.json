@@ -1,14 +1,8 @@
 {
-  "current": {
-    "journalist": "Clara Rollover",
-    "phase": "CRITIQUE",
-    "round": 0,
-    "slug": "1667-euro-ncap-five-stars-not-equal",
-    "started": "2026-12-06T04:30:00-08:00"
-  },
+  "current": null,
   "last_check_note": "2026-12-06 02:30 run: full pipeline #1666 done (RESEARCH/DRAFT/CRITIQUE r0 8.79 SHIP/SHIP_BLOCKED 2029-02-02). PUBLISH-QUEUE: 1/day gate consumed by #871 (d9c7ec05); #872 same-rate-two-autopsies (ship 2026-12-06) is due but waits until tomorrow. Next due: #872 on 2026-12-07.",
   "last_checked": "2026-12-05T14:37:00-08:00",
-  "last_completed": "2026-12-06T02:55:00-08:00",
+  "last_completed": "2026-12-06T04:45:00-08:00",
   "last_completed_date": "2026-12-06",
   "last_journalist": "Rex Driverton",
   "last_published": "2026-12-06T00:30:00-08:00",
@@ -32656,6 +32650,51 @@
       "ship_date": "2029-02-02",
       "slug": "1666-officer-traffic-deaths-collisions-not-struck-by",
       "title": "Traffic Is Still the Leading Killer of Cops. The Deaths Moved From the Shoulder Into the Patrol Car."
+    },
+    {
+      "avg_critic": 8.71,
+      "blocked_reason": "Queued behind prior drafts; next publish slot 2029-02-03; 1/day rule.",
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1667-euro-ncap-five-stars-not-equal-critic-panel-r0.md",
+        "draft": "drafts/1667-euro-ncap-five-stars-not-equal.html",
+        "hero": "drafts/1667-euro-ncap-five-stars-not-equal.jpg",
+        "research": "drafts/1667-euro-ncap-five-stars-not-equal-research.md"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "2352x1008",
+        "hero_hash": "aa9f81af",
+        "hero_jpeg": true,
+        "sentence_rhythm": {
+          "long_pct": 52.4,
+          "passed": true,
+          "short_pct": 11.1,
+          "variance": 215.0
+        },
+        "style_css": true,
+        "the_starters_pct": 1.6,
+        "word_count": 1256
+      },
+      "journalist": "Clara Rollover",
+      "kicker": "The Gap",
+      "note": "Round-0 pass 8.71 avg; 7/7 critics >= 8.5. Novel: first site coverage of the Euro NCAP Nov 18, 2026 round, with the original computation that the star boundary cuts through the pack's own variance in all four pillars (Crash Avoidance spread 16 pts vs Leaf-to-floor gap 13; Safe Driving 12 vs 3; Crash Protection 10 vs 6; Post Crash 5 vs 5). Peaq 94% Crash Protection is the highest yet under 2026 protocols; GLE the only car already meeting 2027 five-star requirements; five of nine five-star cars are Chinese brands. Two pre-panel accuracy fixes: rhythm variance 167.7 -> 215.0 via fragment merges; 'first for Euro NCAP' claim on Chinese majority removed as unverified.",
+      "number": 1667,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.7,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.5,
+        "legal_accuracy": 9.0,
+        "research_rigor": 8.8,
+        "social_shareability": 8.5,
+        "voice_coach": 8.5
+      },
+      "ship_date": "2029-02-03",
+      "slug": "1667-euro-ncap-five-stars-not-equal",
+      "title": "Nine Cars Earned Five Stars. They Span a 16-Point Safety Gap."
     }
   ]
 }
