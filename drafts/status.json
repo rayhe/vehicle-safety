@@ -1,23 +1,17 @@
 {
-  "current": {
-    "slug": "1666-officer-traffic-deaths-collisions-not-struck-by",
-    "phase": "CRITIQUE",
-    "journalist": "Rex Driverton",
-    "started": "2026-12-06T02:45:00-08:00",
-    "round": 0
-  },
+  "current": null,
   "last_check_note": "2026-12-06 00:30 run: full pipeline #1665 done (RESEARCH/DRAFT/CRITIQUE r0 8.73 SHIP/SHIP_BLOCKED 2029-02-01). PUBLISH-QUEUE: #871 published + QA-verified live. Next due: #872 same-rate-two-autopsies (ship 2026-12-06, hero present) is due today but 1/day gate consumed by #871; publishable tomorrow.",
   "last_checked": "2026-12-05T14:37:00-08:00",
-  "last_completed": "2026-12-06T00:30:00-08:00",
+  "last_completed": "2026-12-06T02:55:00-08:00",
   "last_completed_date": "2026-12-06",
-  "last_journalist": "Mia Crumplezone",
+  "last_journalist": "Rex Driverton",
   "last_published": "2026-12-06T00:30:00-08:00",
   "last_published_date": "2026-12-06",
   "last_published_slug": "871-blue-screen-safety-runs-on-radio",
   "last_qa_date": "2026-12-06",
   "last_qa_note": "QA 2026-12-06 00:30 run: #871 live verified - story 200 (9095B), hero JPEG 200 (243621B, image/jpeg), og:title + og:description + og:image present, index card first in grid, sitemap entry live (2026-12-06).",
   "last_worker_run": "2026-12-06T02:55:00-08:00",
-  "next": 1666,
+  "next": 1667,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -32617,6 +32611,45 @@
         "hero": "drafts/1665-porsche-airbag-fires-without-crash.jpg"
       },
       "note": "2026-12-06 00:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1665 (Porsche 26V762: pinched steering-wheel wire can fire driver airbag with no crash; 14,345 Panamera/911; two real deployments Feb 2025 US injury + Jun 2026 Germany walking speed; HOD safety feature as vector; 15A fuse blind to the short; 21 months first case to filing vs 5 months second case; held as backup in #1631 research, genuinely uncovered; Mia Crumplezone, round-0 8.73, no revision; pre-panel fix: rhythm short 25.0% -> 5.0% via 7 fragment merges). Queued SHIP_BLOCKED 2029-02-01 (1 day after #1664 2029-01-31)."
+    },
+    {
+      "number": 1666,
+      "slug": "1666-officer-traffic-deaths-collisions-not-struck-by",
+      "title": "Traffic Is Still the Leading Killer of Cops. The Deaths Moved From the Shoulder Into the Patrol Car.",
+      "journalist": "Rex Driverton",
+      "kicker": "Body Count",
+      "phase": "SHIP_BLOCKED",
+      "ship_date": "2029-02-02",
+      "avg_critic": 8.79,
+      "critique_round": 0,
+      "scores": {
+        "general_editor": 8.5,
+        "voice_coach": 8.5,
+        "ethics_reviewer": 9.0,
+        "social_shareability": 8.5,
+        "legal_accuracy": 9.0,
+        "research_rigor": 9.0,
+        "data_presentation": 9.0
+      },
+      "hard_gates": {
+        "em_dashes": 0,
+        "banned_phrases": 0,
+        "the_starters_pct": 3.5,
+        "css_class": true,
+        "style_css": true,
+        "hero_jpeg": true,
+        "hero_dim": "2352x1008",
+        "hero_hash": "7c8effa5",
+        "word_count": 897,
+        "rhythm_pass": true
+      },
+      "files": {
+        "research": "drafts/1666-officer-traffic-deaths-collisions-not-struck-by-research.md",
+        "story": "drafts/1666-officer-traffic-deaths-collisions-not-struck-by.html",
+        "hero": "drafts/1666-officer-traffic-deaths-collisions-not-struck-by.jpg",
+        "critic_panel": "drafts/1666-officer-traffic-deaths-collisions-not-struck-by-critic-panel-r0.md"
+      },
+      "note": "2026-12-06 02:30 run: full pipeline #1666 done (RESEARCH/DRAFT/CRITIQUE r0 8.79 SHIP/SHIP_BLOCKED 2029-02-02). Sequel to #1398: Q3 decomposition \u2014 collisions 20 vs 7 (+186%), struck-by flat 10 vs 10, 7 not-at-fault head-ons; Nov 25 count 39 vs 29 verified directly against NLEOMF page; Detective Alan Smith (Nov 26 wrong-way I-95) is the arithmetic 40th. Round-0 panel VERDICT: SHIP (avg 8.79)."
     }
   ]
 }
