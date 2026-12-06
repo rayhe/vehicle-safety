@@ -1,15 +1,8 @@
 {
-  "current": {
-    "slug": "1672-ford-explorer-headlight-fades-to-dark-26v774",
-    "phase": "CRITIQUE",
-    "journalist": "Clara Rollover",
-    "started": "2026-12-06T14:30:00-08:00",
-    "number": 1672,
-    "round": 0
-  },
+  "current": null,
   "last_check_note": "2026-12-06 10:30 run: full pipeline #1670 done (RESEARCH/DRAFT/CRITIQUE r0 8.84 SHIP/SHIP_BLOCKED 2029-02-06). PUBLISH-QUEUE: 1/day gate consumed by #871 today; #872 same-rate-two-autopsies (ship 2026-12-06) due and hero-ready but waits until tomorrow. Next due: #872 on 2026-12-07.",
   "last_checked": "2026-12-06T10:44:00-08:00",
-  "last_completed": "2026-12-06T12:30:00-08:00",
+  "last_completed": "2026-12-06T14:30:00-08:00",
   "last_completed_date": "2026-12-06",
   "last_journalist": "Vin Wreckage",
   "last_published": "2026-12-06T00:30:00-08:00",
@@ -18,7 +11,7 @@
   "last_qa_date": "2026-12-06",
   "last_qa_note": "QA 2026-12-06 00:30 run: #871 live verified - story 200 (9095B), hero JPEG 200 (243621B, image/jpeg), og:title + og:description + og:image present, index card first in grid, sitemap entry live (2026-12-06).",
   "last_worker_run": "2026-12-06T10:44:00-08:00",
-  "next": 1672,
+  "next": 1673,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -32870,6 +32863,47 @@
         "critic_panel": "drafts/1671-rivian-five-stars-wrong-truck-photo-critic-panel-r0.md"
       },
       "note": "2026-12-06 12:30 run: full pipeline #1671 done (RESEARCH/DRAFT/CRITIQUE r0 8.84 SHIP/SHIP_BLOCKED 2029-02-07). Novel: NHTSA first 5-star overall for R1T/R1S (Dec 4, 2026) with R1T frontal result illustrated by R1S photo, R1T absent from NHTSA 2026 test list, no named commissioner; rollover table (R1S 13.3% worst of 7 big EVs, Ioniq 9 best 9.9%, 34% relative gap); 250-lb rule vs ~3,500-lb gap (14x window); 165,200 deliveries over 5y3m before first star. Pre-panel fix: rhythm short_pct 22.0% -> 5.8% via 6 fragment merges. Queued SHIP_BLOCKED for 2029-02-07 (1 day after #1670, 2029-02-06)."
+    },
+    {
+      "number": 1672,
+      "slug": "1672-ford-explorer-headlight-fades-to-dark-26v774",
+      "title": "Your Explorer's Headlight Doesn't Burn Out. It Slowly Goes Blind.",
+      "journalist": "Clara Rollover",
+      "kicker": "Investigation",
+      "phase": "SHIP_BLOCKED",
+      "ship_date": "2029-02-08",
+      "critique_round": 1,
+      "avg_critic": 8.93,
+      "scores": {
+        "general_editor": 8.5,
+        "voice_coach": 9.0,
+        "ethics_reviewer": 9.0,
+        "social_shareability": 9.0,
+        "legal_accuracy": 9.0,
+        "research_rigor": 9.0,
+        "data_presentation": 9.0
+      },
+      "hard_gates": {
+        "em_dashes": 0,
+        "banned_phrases": 0,
+        "the_starters_pct": 12.7,
+        "css_class": true,
+        "style_css": true,
+        "hero_jpeg": true,
+        "hero_dim": "1920x1280",
+        "hero_hash": "ddc7635d",
+        "rhythm_long_pct": 53.1,
+        "rhythm_short_pct": 14.3,
+        "rhythm_variance": 511.0,
+        "word_count": 1365
+      },
+      "files": {
+        "research": "drafts/1672-ford-explorer-headlight-fades-to-dark-26v774-research.md",
+        "story": "drafts/1672-ford-explorer-headlight-fades-to-dark-26v774.html",
+        "hero": "drafts/1672-ford-explorer-headlight-fades-to-dark-26v774.jpg",
+        "critic_panel": "drafts/1672-ford-explorer-headlight-fades-to-dark-26v774-critic-panel-r1.md"
+      },
+      "note": "2026-12-06 14:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.64, Rigor 8.0 -> revise; r1 avg 8.93 SHIP)/SHIP complete; queued SHIP_BLOCKED 2029-02-08 (1 day after latest SHIP_BLOCKED 2029-02-07). Angle: NHTSA 26V774 (filed Nov 24, 2026) into Explorer left low beam LED mounted badly to heatsink; gradual fade not sudden failure, 1% defect estimate = ~154 of 15,356, warning letters Dec 14-18 vs remedy letters Q2 2027 (3-6 month gap), youngest cars ~2.5 months old at Oct 9 CCRG review and ~4 months at filing, Explorer tally 14->17 with Police Interceptor scope caveat. Round-0 rigor fixes: CCRG age (80 days), tally delta (26V726 Nov 2 police-only predates census), letter gap 3-6 months. Duplicate-screen: Ford 26V782 #1631/#1662, Porsche 26V762 #1633/#1665, Compass 26V772 #1627, DP26015 #1639, Tesla DP23002 #1658, Palisade DP26013 #1538, Honda EA26007 #1604, H1 2026 estimates #1458/#1494/#1598, GV80 26V766 #1632, AEB pledge #1646, children 2024 #1407/#1618, FMVSS 213a #1644, Thomas Built 26V702 #1369, PACCAR 26V744 #1542, BMW 26V731 #1511, Rivian 26V761 #1581, Ford 26V781 #1657, Ford 26V777 #1653, Ford 26V776 (6 cars, too small standalone), FARS sober-death paradoxes #1064/#1220/#1013/#908. Gates r1: em 0, banned 0, The 12.7%, rhythm PASS (variance 511.0, short 14.3%), hero JPEG 1920x1280 ?v=ddc7635d."
     }
   ]
 }
