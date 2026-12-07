@@ -1,14 +1,8 @@
 {
-  "current": {
-    "slug": "1674-ford-one-engine-two-recalls-poison-fire",
-    "phase": "CRITIQUE",
-    "journalist": "Dale Impactor III",
-    "started": "2026-12-06T18:30:00-08:00",
-    "round": 0
-  },
+  "current": null,
   "last_check_note": "2026-12-06 16:30 run: #1673 RESEARCH/DRAFT/CRITIQUE(r0 9.00 SHIP)/SHIP queued 2029-02-09. PUBLISH-QUEUE: 1/day gate consumed (Publish #871 committed today); #872 (due 2026-12-06, hero-ready) stays SHIP_BLOCKED for next run.",
   "last_checked": "2026-12-06T16:30:00-08:00",
-  "last_completed": "2026-12-06T16:30:00-08:00",
+  "last_completed": "2026-12-06T18:30:00-08:00",
   "last_completed_date": "2026-12-06",
   "last_journalist": "Axle McScatter",
   "last_published": "2026-12-06T00:30:00-08:00",
@@ -32952,6 +32946,48 @@
         "critic_panel": "drafts/1673-2026-biggest-recall-year-decade-critic-panel-r0.md"
       },
       "note": "2026-12-06 16:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 9.00 SHIP)/SHIP complete; queued SHIP_BLOCKED 2029-02-09 (1 day after latest SHIP_BLOCKED 2029-02-08). Angle: 2026 YTD recall census (MotorBiscuit Dec 3 update of NHTSA data, Jan 1-Nov 30): 759 recalls / 37.8M vehicles, decade high vs 2023 34.8M; fewer campaigns (-5.1%) but +38.5% vehicles = consolidation +46% vehicles/campaign (49,802 vs 34,125, original calc); Ford 86 > Toyota+Chevy+Lincoln combined (69); 48% completion rate -> ~19.7M unrepaired projection; Dec part-one 869,969 (#1664) pushes final past 38.7M. Round-0 panel 9.00 all 7 at 9.0; pre-panel rhythm fix (short 19.6% -> 7.3% via 4 fragment merges). Duplicate-screen: Ford count record #1048/#1049 (Oct, count story), brand censuses #1473-#1522 (model-year cut), #1586 recount, #1664 Dec part-one (cited as add-on); Camry Hybrid cluster 508,354 and Honda sealant-bottle 26V366 uncovered supporting details. Gates r0: em 0, banned 0, The 0.0%, rhythm PASS (variance 533.7, short 7.3%), hero JPEG 1920x1280 ?v=5b0cb599."
+    },
+    {
+      "number": 1674,
+      "slug": "1674-ford-one-engine-two-recalls-poison-fire",
+      "title": "Same Engine, Same Day, Two Recalls: Poison In, Fuel Out",
+      "journalist": "Dale Impactor III",
+      "kicker": "Investigation",
+      "phase": "SHIP_BLOCKED",
+      "ship_date": "2029-02-10",
+      "scores": {
+        "general_editor": 9.0,
+        "voice_coach": 9.0,
+        "ethics_reviewer": 9.0,
+        "social_shareability": 8.5,
+        "legal_accuracy": 9.0,
+        "research_rigor": 9.0,
+        "data_presentation": 9.0
+      },
+      "avg_critic": 8.93,
+      "critique_round": 0,
+      "hard_gates": {
+        "em_dashes": 0,
+        "banned_phrases": 0,
+        "the_starters_pct": 3.9,
+        "css_class": true,
+        "style_css": true,
+        "hero_jpeg": true,
+        "hero_dim": "2048x1152",
+        "hero_hash": "1bfb2228",
+        "rhythm_variance": 821.5,
+        "rhythm_short_pct": 5.9,
+        "rhythm_long_pct": 51.0,
+        "rhythm_pass": true,
+        "word_count": 1000
+      },
+      "files": {
+        "research": "drafts/1674-ford-one-engine-two-recalls-poison-fire-research.md",
+        "story": "drafts/1674-ford-one-engine-two-recalls-poison-fire.html",
+        "hero": "drafts/1674-ford-one-engine-two-recalls-poison-fire.jpg",
+        "critic_panel": "drafts/1674-ford-one-engine-two-recalls-poison-fire-critic-panel-r0.md"
+      },
+      "note": "2026-12-06 18:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.93 SHIP)/SHIP complete; queued SHIP_BLOCKED 2029-02-10 (1 day after latest SHIP_BLOCKED 2029-02-09). Angle: Ford filed TWO recalls same day Nov 24, 2026 for the same 1.5L Escape/Bronco Sport engine, consecutive internal numbers 26S83 (fuel pump, 6 cars) + 26S84 (CO, 704,152); 117,359:1 population ratio; combined distinct 704,158; 18% defect -> ~126,747 cracked converters; Dec 4 amendment deleted Ford's own no-risk-while-driving assurance after NHTSA pushback (10 days); 2.0L Bronco Sport ODI 11781899 same symptom outside 1.5L-only scope; dealer notice 697,251 vs federal 704,152 (6,901 gap); remedy gap (6-car fix ready now, 704k fix Aug 2027, ~19 months after deaths). Round-0 panel 8.93 all 7 >= 8.5; pre-panel rhythm fix (short 16.1% -> 5.9% via 6 fragment merges). Duplicate-screen: Ford 26V782 #1631/#1662/#1669 (none cover 26V776 or Dec 4 amendment), Porsche 26V762 #1633/#1665, Jeep DP26015 #1639, BMW X3 pedestrian #1624, Durango 26V760 #1603, GV80 26V766 #1632. Gates r0: em 0, banned 0, The 3.9%, rhythm PASS (variance 821.5, short 5.9%), hero JPEG 2048x1152 ?v=1bfb2228."
     }
   ]
 }
