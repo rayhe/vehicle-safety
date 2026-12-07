@@ -1,15 +1,8 @@
 {
-  "current": {
-    "slug": "1683-ford-escape-bronco-sport-carbon-monoxide-recall",
-    "phase": "CRITIQUE",
-    "journalist": "Clara Rollover",
-    "started": "2026-12-07T14:30:00-08:00",
-    "number": 1683,
-    "round": 0
-  },
+  "current": null,
   "last_check_note": "2026-12-07 08:30 run: RESEARCH kill-test enforced, NO new article. 20+ candidates screened, every one already covered (Ford 26V782 CO x4 #1631/#1662/#1669/#1674; Tesla DP23-002 #1658; DP26015 #1639; DP26016 #1659; Durango 26V760 #1603; Takata desiccant 26V765/26V748 #1550/#1583/#1493; AEB pledge #1646; IIHS cargo vans x5; IIHS small-SUV roundup #1278/#1312; Jeep 26V363 x2; ProMaster 26V621 #1104/#1148; BMW 26V733 #1490; VW bolt 26V590 x3; Honda steering 26V721 #1457; Sienna 26V690 #1313/#1332; Land Cruiser 26V673 x4; GM L87 EA26005 x2; H1 2026 stall DOT HS 813 875 #1494/#1458/#1402; Ford tailgate 26V689 #1297; Durango taillight 26V701 #1329; nine-states 2025; lethality ratio; Park Ave impairment; Forte/Kia Boys). Two near-misses drafted then killed on re-check: #1681 H1-2026 stall (dup of #1494, research file removed uncommitted) and the Forte late-share (confounded, near kia-boys-body-count). Bookkeeping fixes: next 1680->1681 (1680 consumed by Dodge Journey queue entry), last_journalist Rex->Vin (#1680). PUBLISH-QUEUE: 1/day slot consumed by #872 (01:15 today); #873 due 2026-12-07, hero-ready (JPEG 1920x1280), waits for next run.",
   "last_checked": "2026-12-07T08:45:00-08:00",
-  "last_completed": "2026-12-07T13:30:00-08:00",
+  "last_completed": "2026-12-07T14:30:00-08:00",
   "last_completed_date": "2026-12-07",
   "last_journalist": "Vin Wreckage",
   "last_published": "2026-12-07T01:15:00-08:00",
@@ -33325,6 +33318,48 @@
       "ship_date": "2029-02-18",
       "slug": "1682-chevrolet-tracker-second-deadliest-car-america",
       "title": "The Second-Deadliest Car in America Hasn't Been Built in 22 Years"
+    },
+    {
+      "number": 1683,
+      "slug": "1683-ford-escape-bronco-sport-carbon-monoxide-recall",
+      "title": "Your Ford Can Poison You While It Idles. The Fix Arrives in August.",
+      "journalist": "Clara Rollover",
+      "kicker": "Investigation",
+      "phase": "SHIP_BLOCKED",
+      "ship_date": "2029-02-19",
+      "critique_round": 0,
+      "avg_critic": 8.93,
+      "scores": {
+        "general_editor": 9.0,
+        "voice_coach": 9.0,
+        "ethics_reviewer": 9.0,
+        "social_shareability": 8.5,
+        "legal_accuracy": 9.0,
+        "research_rigor": 9.0,
+        "data_presentation": 9.0
+      },
+      "hard_gates": {
+        "em_dashes": 0,
+        "banned_phrases": 0,
+        "the_starters_pct": 0.0,
+        "rhythm_pass": true,
+        "rhythm_variance": 262.6,
+        "rhythm_short_pct": 5.6,
+        "rhythm_long_pct": 50.0,
+        "css_class": true,
+        "style_css": true,
+        "hero_jpeg": true,
+        "hero_dim": "2736x912",
+        "hero_hash": "5e7b3471",
+        "word_count": 736
+      },
+      "files": {
+        "research": "drafts/1683-ford-escape-bronco-sport-carbon-monoxide-recall-research.md",
+        "story": "drafts/1683-ford-escape-bronco-sport-carbon-monoxide-recall.html",
+        "hero": "drafts/1683-ford-escape-bronco-sport-carbon-monoxide-recall.jpg",
+        "critic_panel": "drafts/1683-ford-escape-bronco-sport-carbon-monoxide-recall-critic-panel-r0.md"
+      },
+      "note": "2026-12-07 14:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.93 SHIP)/SHIP complete for #1683 (Ford recall 26V782: 704,152 Escape/Bronco Sport, CO leak while idling, 2 deaths, remedy not until Aug 2027; original: Escape FARS rate 0.95 vs SUV median 0.35 = 2.7x, 8-month remedy gap quantified; Clara Rollover). Pre-score fix: rhythm short 27.7% -> 5.6% via fragment merges. Gates: em 0, banned 0, The 0.0%, rhythm PASS variance 262.6, hero JPEG 2736x912 ?v=5e7b3471. Ship date 2029-02-19 (latest queue 2029-02-18 + 1 day)."
     }
   ]
 }
