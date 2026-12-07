@@ -1,7 +1,13 @@
 {
-  "current": null,
-  "last_check_note": "2026-12-06 20:30 run: #1675 RESEARCH/DRAFT/CRITIQUE(r0 8.86 SHIP)/SHIP queued 2029-02-11. PUBLISH-QUEUE: 1/day gate consumed (Publish #871 committed today); #872 (due 2026-12-06, hero-ready) stays SHIP_BLOCKED for next run.",
-  "last_checked": "2026-12-06T20:30:00-08:00",
+  "current": {
+    "slug": "1676-silverado-1500-zero-good-ratings",
+    "phase": "DRAFT",
+    "journalist": "Mia Crumplezone",
+    "started": "2026-12-06T22:30:00-08:00",
+    "number": 1676
+  },
+  "last_check_note": "2026-12-06 22:30 run: #1676 RESEARCH done (Silverado 1500 zero Good IIHS ratings; fresh angle verified vs queue). PUBLISH-QUEUE: 1/day gate consumed today (Publish #871); #872 due 2026-12-06 stays SHIP_BLOCKED for next run.",
+  "last_checked": "2026-12-06T22:30:00-08:00",
   "last_completed": "2026-12-06T20:30:00-08:00",
   "last_completed_date": "2026-12-06",
   "last_journalist": "Clara Rollover",
@@ -10,8 +16,8 @@
   "last_published_slug": "871-blue-screen-safety-runs-on-radio",
   "last_qa_date": "2026-12-06",
   "last_qa_note": "QA 2026-12-06 00:30 run: #871 live verified - story 200 (9095B), hero JPEG 200 (243621B, image/jpeg), og:title + og:description + og:image present, index card first in grid, sitemap entry live (2026-12-06).",
-  "last_worker_run": "2026-12-06T16:30:00-08:00",
-  "next": 1674,
+  "last_worker_run": "2026-12-06T22:30:00-08:00",
+  "next": 1677,
   "queue": [
     {
       "journalist": "Rex Driverton",
