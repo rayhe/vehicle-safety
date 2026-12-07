@@ -1,13 +1,8 @@
 {
-  "current": {
-    "slug": "1682-chevrolet-tracker-second-deadliest-car-america",
-    "phase": "DRAFT",
-    "journalist": "Rex Driverton",
-    "started": "2026-12-07T12:55:00-08:00"
-  },
+  "current": null,
   "last_check_note": "2026-12-07 08:30 run: RESEARCH kill-test enforced, NO new article. 20+ candidates screened, every one already covered (Ford 26V782 CO x4 #1631/#1662/#1669/#1674; Tesla DP23-002 #1658; DP26015 #1639; DP26016 #1659; Durango 26V760 #1603; Takata desiccant 26V765/26V748 #1550/#1583/#1493; AEB pledge #1646; IIHS cargo vans x5; IIHS small-SUV roundup #1278/#1312; Jeep 26V363 x2; ProMaster 26V621 #1104/#1148; BMW 26V733 #1490; VW bolt 26V590 x3; Honda steering 26V721 #1457; Sienna 26V690 #1313/#1332; Land Cruiser 26V673 x4; GM L87 EA26005 x2; H1 2026 stall DOT HS 813 875 #1494/#1458/#1402; Ford tailgate 26V689 #1297; Durango taillight 26V701 #1329; nine-states 2025; lethality ratio; Park Ave impairment; Forte/Kia Boys). Two near-misses drafted then killed on re-check: #1681 H1-2026 stall (dup of #1494, research file removed uncommitted) and the Forte late-share (confounded, near kia-boys-body-count). Bookkeeping fixes: next 1680->1681 (1680 consumed by Dodge Journey queue entry), last_journalist Rex->Vin (#1680). PUBLISH-QUEUE: 1/day slot consumed by #872 (01:15 today); #873 due 2026-12-07, hero-ready (JPEG 1920x1280), waits for next run.",
   "last_checked": "2026-12-07T08:45:00-08:00",
-  "last_completed": "2026-12-07T10:30:00-08:00",
+  "last_completed": "2026-12-07T13:30:00-08:00",
   "last_completed_date": "2026-12-07",
   "last_journalist": "Vin Wreckage",
   "last_published": "2026-12-07T01:15:00-08:00",
@@ -33281,6 +33276,48 @@
         "critic_panel": "drafts/1681-volkswagen-mib3-screen-kills-backup-camera-critic-panel-r0.md"
       },
       "note": "2026-12-07 10:30 run: #1681 (VW MIB3 screen freezes kill backup camera/defroster/climate, Gregg v. VWGoA 2:26-cv-15343 filed Nov 30, 2026; Mia Crumplezone) RESEARCH->DRAFT->CRITIQUE complete. Round-0 panel VERDICT: SHIP (avg 8.71, all 7 >= 8.5; gates: em 0, banned 0, The 3.0%, rhythm var 1013.8 / short 13.4% / long 44.8%, hero JPEG 1920x1280 ?v=c78d3495). Pre-score fix: at least twelve TSBs (sources say at least 12). Novel: 23 fix attempts (12 TSBs + 3 service actions + 8 updates), 6y1m from Oct 2020 production-line discovery to lawsuit, 287k service-action vehicles vs TX/MO-only classes, two-single-points-of-failure parallel with #951 BCM recall. Duplicate screen killed 14 candidate angles this run (Ford CO x3, IIHS cargo vans, NHTSA 2025 sub-categories, Porsche airbag, Mustang cluster, DP26015, DP25002 stale, PE26008, Toyota knuckle pair, Ram 26V756, Rivian window switch, BMW water pump, Takata 314k, GV80 ball joint, Durango engine, Waymo, EA26007 x2, Tundra camshaft, H1 2026 estimate x2, Explorer headlight 26V774, Ford connecting rod 26S86, Accord Hybrid 25V785 + Rivian EDV 25V816 both prior-run stale/covered). Queued SHIP_BLOCKED for 2029-02-17. 1/day slot already consumed today (Publish #872); no publish this run; #873 (due today) waits for next run."
+    },
+    {
+      "avg_critic": 8.84,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1682-chevrolet-tracker-second-deadliest-car-america-critic-panel-r0.md",
+        "hero": "drafts/1682-chevrolet-tracker-second-deadliest-car-america.jpg",
+        "research": "drafts/1682-chevrolet-tracker-second-deadliest-car-america-research.md",
+        "story": "drafts/1682-chevrolet-tracker-second-deadliest-car-america.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1280",
+        "hero_hash": "427d4e2a",
+        "hero_jpeg": true,
+        "rhythm_pass": true,
+        "rhythm_variance": 536.9,
+        "rhythm_short_pct": 5.1,
+        "rhythm_long_pct": 61.5,
+        "style_css": true,
+        "the_starters_pct": 10.7,
+        "word_count": 1229
+      },
+      "journalist": "Rex Driverton",
+      "kicker": "Investigation",
+      "note": "2026-12-07 12:30 run: #1682 (Chevrolet Tracker, 2nd-highest FARS death rate 7.83 of 337 models, Rex Driverton) RESEARCH->DRAFT->CRITIQUE complete. Round-0 panel VERDICT: SHIP (avg 8.84, all 7 >= 8.5; gates: em 0, banned 0, The 10.7%, rhythm var 536.9 / short 5.1% / long 61.5%, hero JPEG 1920x1280 ?v=427d4e2a). Pre-score fixes: rhythm short-share 26.7% -> 5.1% (12 fragment merges), The-starters 15.6% -> 10.7%, drinking-age slip fixed (19-year-old car is old enough to vote, not drink). Novel: #2-of-337 ranking, impairment inversion (12.7% any-positive, lowest of any model with 500+ drivers), age math (youngest Tracker 19 in 2023). Duplicate screen killed 30+ candidate angles this run (all Dec recalls/investigations already covered: 26V782, 26V781, 26V777, 26V774, 26V776, 26V772, 26V790, 26V531, 26V394, 26V288, DP25002, DP26015, EA26006, EA26007, PE26008, AEB delay #1574, AEB pledge #1646, H1 2026 estimate #1458/#1494, VW CarPlay suit in #1681, Rivian PE26004, Tesla petition denial #1658). Queued SHIP_BLOCKED for 2029-02-18. 1/day slot already consumed today (Publish #872); no publish this run; #873 (due today) waits for next run.",
+      "number": 1682,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.8,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.8,
+        "legal_accuracy": 9.0,
+        "research_rigor": 9.0,
+        "social_shareability": 8.6,
+        "voice_coach": 8.7
+      },
+      "ship_date": "2029-02-18",
+      "slug": "1682-chevrolet-tracker-second-deadliest-car-america",
+      "title": "The Second-Deadliest Car in America Hasn't Been Built in 22 Years"
     }
   ]
 }
