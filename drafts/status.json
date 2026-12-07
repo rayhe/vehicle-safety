@@ -1,6 +1,11 @@
 {
-  "current": null,
-  "last_check_note": "2026-12-06 22:30 run: #1676 RESEARCH/DRAFT/CRITIQUE(r0 8.71 SHIP)/SHIP queued 2029-02-12. PUBLISH-QUEUE: 1/day gate consumed (Publish #871 committed today); #872 (due 2026-12-06, hero-ready) stays SHIP_BLOCKED for next run.",
+  "current": {
+    "slug": "1677-nautilus-sticker-peels-off-china-reshoring",
+    "phase": "DRAFT",
+    "journalist": "Clara Rollover",
+    "started": "2026-12-07T00:55:00-08:00"
+  },
+  "last_check_note": "2026-12-07 00:30 run: #1677 RESEARCH complete (Nautilus 26V778 label recall + China reshoring; Clara Rollover). #872 due 2026-12-06 hero-ready, publishes in PUBLISH-QUEUE this run.",
   "last_checked": "2026-12-06T22:30:00-08:00",
   "last_completed": "2026-12-06T22:30:00-08:00",
   "last_completed_date": "2026-12-06",
@@ -10,7 +15,7 @@
   "last_published_slug": "871-blue-screen-safety-runs-on-radio",
   "last_qa_date": "2026-12-06",
   "last_qa_note": "QA 2026-12-06 00:30 run: #871 live verified - story 200 (9095B), hero JPEG 200 (243621B, image/jpeg), og:title + og:description + og:image present, index card first in grid, sitemap entry live (2026-12-06).",
-  "last_worker_run": "2026-12-06T22:30:00-08:00",
+  "last_worker_run": "2026-12-07T00:55:00-08:00",
   "next": 1677,
   "queue": [
     {
