@@ -1,14 +1,8 @@
 {
-  "current": {
-    "slug": "1680-dodge-journey-traps-driver-burning-car-ea24-003",
-    "phase": "CRITIQUE",
-    "journalist": "Vin Wreckage",
-    "started": "2026-12-07T06:30:00-08:00",
-    "round": 0
-  },
+  "current": null,
   "last_check_note": "2026-12-07 04:30 run: #1679 RESEARCH/DRAFT/CRITIQUE(r0 REVISE on nine-days error; r1 8.76 SHIP)/SHIP queued 2029-02-15. PUBLISH-QUEUE: 1/day slot consumed by #872 (published 01:15 today); #873 due 2026-12-07 waits for next run.",
   "last_checked": "2026-12-07T04:30:00-08:00",
-  "last_completed": "2026-12-07T04:30:00-08:00",
+  "last_completed": "2026-12-07T06:30:00-08:00",
   "last_completed_date": "2026-12-07",
   "last_journalist": "Rex Driverton",
   "last_published": "2026-12-07T01:15:00-08:00",
@@ -33198,6 +33192,48 @@
       "slug": "1679-waymo-construction-zone-fix-didnt-stick",
       "started": "2026-12-07T04:30:00-08:00",
       "title": "Waymo Recalled Its Entire Fleet. The June Fix Lasted Three Months."
+    },
+    {
+      "number": 1680,
+      "slug": "1680-dodge-journey-traps-driver-burning-car-ea24-003",
+      "title": "She Pulled Over. The Car Caught Fire. The Doors Wouldn't Let Her Out.",
+      "journalist": "Vin Wreckage",
+      "kicker": "Existential Dread",
+      "phase": "SHIP_BLOCKED",
+      "ship_date": "2029-02-16",
+      "started": "2026-12-07T06:30:00-08:00",
+      "critique_round": 0,
+      "avg_critic": 8.66,
+      "scores": {
+        "general_editor": 8.6,
+        "voice_coach": 8.7,
+        "ethics_reviewer": 9.0,
+        "social_shareability": 8.6,
+        "legal_accuracy": 8.7,
+        "research_rigor": 8.5,
+        "data_presentation": 8.5
+      },
+      "hard_gates": {
+        "em_dashes": 0,
+        "banned_phrases": 0,
+        "the_starters_pct": 0.0,
+        "css_class": true,
+        "style_css": true,
+        "hero_jpeg": true,
+        "hero_dim": "1920x1280",
+        "hero_hash": "f2e184aa",
+        "rhythm_pass": true,
+        "rhythm_variance": 1270.3,
+        "rhythm_short_pct": 6.9,
+        "word_count": 1183
+      },
+      "files": {
+        "research": "drafts/1680-dodge-journey-traps-driver-burning-car-ea24-003-research.md",
+        "story": "drafts/1680-dodge-journey-traps-driver-burning-car-ea24-003.html",
+        "hero": "drafts/1680-dodge-journey-traps-driver-burning-car-ea24-003.jpg",
+        "critic_panel": "drafts/1680-dodge-journey-traps-driver-burning-car-ea24-003-critic-panel-r0.md"
+      },
+      "note": "2026-12-07 06:30 run: #1680 (Dodge Journey entrapment EA24-003: 992,643 cars, Mary Frahm died Dec 9, 2022, probe 858 days open vs 18-month target; Vin Wreckage) RESEARCH->DRAFT->CRITIQUE complete. Round-0 panel VERDICT: SHIP (avg 8.66, all 7 >= 8.5; gates: em 0, banned 0, The 0.0%, rhythm var 1270.3 / short 6.9% / long 44.8%, hero JPEG 1920x1280 ?v=f2e184aa). Novel: child-lock paradox (FCA defense addresses rear doors, victim was the driver), 1,459 days since death, 2009 connector-recall thread. Non-blocking: OIG 1,001-day EA average context, timeline table, fiance accent. Queued SHIP_BLOCKED for 2029-02-16. 1/day slot already consumed today (Publish #872); no publish this run; #873 (due today) waits for next run."
     }
   ]
 }
