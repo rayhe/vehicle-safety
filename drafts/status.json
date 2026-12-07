@@ -1,17 +1,10 @@
 {
-  "current": {
-    "slug": "1676-silverado-1500-zero-good-ratings",
-    "phase": "CRITIQUE",
-    "journalist": "Mia Crumplezone",
-    "started": "2026-12-06T22:30:00-08:00",
-    "number": 1676,
-    "round": 0
-  },
-  "last_check_note": "2026-12-06 22:30 run: #1676 RESEARCH done (Silverado 1500 zero Good IIHS ratings; fresh angle verified vs queue). PUBLISH-QUEUE: 1/day gate consumed today (Publish #871); #872 due 2026-12-06 stays SHIP_BLOCKED for next run.",
+  "current": null,
+  "last_check_note": "2026-12-06 22:30 run: #1676 RESEARCH/DRAFT/CRITIQUE(r0 8.71 SHIP)/SHIP queued 2029-02-12. PUBLISH-QUEUE: 1/day gate consumed (Publish #871 committed today); #872 (due 2026-12-06, hero-ready) stays SHIP_BLOCKED for next run.",
   "last_checked": "2026-12-06T22:30:00-08:00",
-  "last_completed": "2026-12-06T20:30:00-08:00",
+  "last_completed": "2026-12-06T22:30:00-08:00",
   "last_completed_date": "2026-12-06",
-  "last_journalist": "Clara Rollover",
+  "last_journalist": "Mia Crumplezone",
   "last_published": "2026-12-06T00:30:00-08:00",
   "last_published_date": "2026-12-06",
   "last_published_slug": "871-blue-screen-safety-runs-on-radio",
@@ -33034,6 +33027,45 @@
       "ship_date": "2029-02-11",
       "slug": "1675-iihs-whiplash-test-four-of-eighteen-good",
       "title": "IIHS Built a Test for America's Most Common Crash Injury. Fourteen of Eighteen SUVs Failed It."
+    },
+    {
+      "avg_critic": 8.71,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1676-silverado-1500-zero-good-ratings-critic-panel-r0.md",
+        "hero": "drafts/1676-silverado-1500-zero-good-ratings.jpg",
+        "research": "drafts/1676-silverado-1500-zero-good-ratings-research.md",
+        "story": "drafts/1676-silverado-1500-zero-good-ratings.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1280",
+        "hero_hash": "f765ebda",
+        "hero_jpeg": true,
+        "rhythm": "pass (variance 864.3, short 14.3%, long 38.1%)",
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 1222
+      },
+      "journalist": "Mia Crumplezone",
+      "kicker": "The Gap",
+      "note": "2026-12-06 22:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.71 SHIP)/SHIP complete; queued SHIP_BLOCKED 2029-02-12 (1 day after latest SHIP_BLOCKED 2029-02-11). Angle: 2026 Silverado 1500 crew cab zero Good IIHS ratings (Jalopnik Nov 27, 2026); killed Ford CO angle first (covered #1631/#1669/#1674). Original: zero-Good three-truck cross-tab, 59% weight inversion vs Mazda 3, NHTSA 5-star cab-split asterisk, headlight no-upgrade-path. Round-0 panel 8.71 all 7 >= 8.5. Gates r0: em 0, banned 0, The 0.0%, rhythm PASS (variance 864.3, short 14.3%), hero JPEG 1920x1280 ?v=f765ebda.",
+      "number": 1676,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.5,
+        "ethics_reviewer": 9.0,
+        "general_editor": 9.0,
+        "legal_accuracy": 9.0,
+        "research_rigor": 9.0,
+        "social_shareability": 8.5,
+        "voice_coach": 9.0
+      },
+      "ship_date": "2029-02-12",
+      "slug": "1676-silverado-1500-zero-good-ratings",
+      "title": "America's Second-Best-Selling Truck Earned Zero Good Ratings. A Mazda 3 Earned Them All."
     }
   ]
 }
