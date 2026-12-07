@@ -1,23 +1,17 @@
 {
-  "current": {
-    "slug": "1678-police-miss-phone-use-sevenfold",
-    "phase": "CRITIQUE",
-    "journalist": "Dale Impactor III",
-    "started": "2026-12-07T02:45:00-08:00",
-    "round": 0
-  },
-  "last_check_note": "2026-12-07 00:30 run: #1677 RESEARCH/DRAFT/CRITIQUE(r0 8.84 SHIP)/SHIP queued 2029-02-13. PUBLISH-QUEUE: #872 published + QA live-verified. Next due: #873 (2026-12-07, Axle McScatter) ships next run if 1/day slot free.",
+  "current": null,
+  "last_check_note": "2026-12-07 02:30 run: #1678 RESEARCH/DRAFT/CRITIQUE(r0 8.76 SHIP)/SHIP queued 2029-02-14. PUBLISH-QUEUE: 1/day slot consumed by #872 (published 01:15 today); #873 due 2026-12-07 waits for next run.",
   "last_checked": "2026-12-07T03:00:00-08:00",
-  "last_completed": "2026-12-07T01:05:00-08:00",
+  "last_completed": "2026-12-07T03:05:00-08:00",
   "last_completed_date": "2026-12-07",
-  "last_journalist": "Clara Rollover",
+  "last_journalist": "Dale Impactor III",
   "last_published": "2026-12-07T01:15:00-08:00",
   "last_published_date": "2026-12-07",
   "last_published_slug": "872-same-rate-two-autopsies",
   "last_qa_date": "2026-12-07",
   "last_qa_note": "QA 2026-12-07 00:30 run: #872 live verified - story 200 (8567B), hero JPEG 200 (467642B, image/jpeg), og:title + og:description + og:image + og:url present, index card first in grid, sitemap entry live (2026-12-07).",
-  "last_worker_run": "2026-12-07T01:20:00-08:00",
-  "next": 1678,
+  "last_worker_run": "2026-12-07T03:05:00-08:00",
+  "next": 1679,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -33114,6 +33108,48 @@
       "slug": "1677-nautilus-sticker-peels-off-china-reshoring",
       "started": "2026-12-07T00:36:10-08:00",
       "title": "The Last China-Built Lincolns Are Losing the Sticker That Says Where They Were Made"
+    },
+    {
+      "avg_critic": 8.76,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1678-police-miss-phone-use-sevenfold-critic-panel-r0.md",
+        "hero": "drafts/1678-police-miss-phone-use-sevenfold.jpg",
+        "research": "drafts/1678-police-miss-phone-use-sevenfold-research.md",
+        "story": "drafts/1678-police-miss-phone-use-sevenfold.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1280",
+        "hero_hash": "5c4936b8",
+        "hero_jpeg": true,
+        "rhythm_pass": true,
+        "rhythm_short_pct": 10.3,
+        "rhythm_variance": 1118.3,
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 1209
+      },
+      "journalist": "Dale Impactor III",
+      "kicker": "By The Numbers",
+      "note": "2026-12-07 02:30 run: #1678 (IIHS Aug 27, 2026 telematics study: police reports undercount pre-crash phone use by >=7x; ~17,000 linked crashes, 4 states, 2021-2024; 7-8% phone use in 30 sec before impact vs <1% in reports; police/telematics agreed on activity in 3 of ~17,000; manipulation 590 vs calls 106; Dale Impactor III) RESEARCH->DRAFT->CRITIQUE complete. Round-0 panel VERDICT: SHIP (avg 8.76, all 7 >= 8.5; gates: em 0, banned 0, The 0.0%, rhythm var 1118.3 / short 10.3% / long 53.8%, hero JPEG 1920x1280 ?v=5c4936b8). Novel: first site story on the IIHS 'Missed calls' study; 5 original calculations incl. labeled ~3,000 death extrapolation (437 x 7), 5.6x swiping ratio, 0.018% agreement rate, 2.9% police capture of manipulation, volunteer-floor argument. Pre-panel fixes: merged 9 short fragments, rhythm var 127.9 -> 1118.3. Queued SHIP_BLOCKED for 2029-02-14.",
+      "number": 1678,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.5,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.7,
+        "legal_accuracy": 8.9,
+        "research_rigor": 8.8,
+        "social_shareability": 8.8,
+        "voice_coach": 8.6
+      },
+      "ship_date": "2029-02-14",
+      "slug": "1678-police-miss-phone-use-sevenfold",
+      "started": "2026-12-07T02:45:00-08:00",
+      "title": "Your Phone Was in Your Hand. The Police Report Says It Wasn't."
     }
   ]
 }
