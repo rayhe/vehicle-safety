@@ -1,17 +1,17 @@
 {
   "current": null,
-  "last_check_note": "2026-12-06 10:30 run: full pipeline #1670 done (RESEARCH/DRAFT/CRITIQUE r0 8.84 SHIP/SHIP_BLOCKED 2029-02-06). PUBLISH-QUEUE: 1/day gate consumed by #871 today; #872 same-rate-two-autopsies (ship 2026-12-06) due and hero-ready but waits until tomorrow. Next due: #872 on 2026-12-07.",
-  "last_checked": "2026-12-06T10:44:00-08:00",
-  "last_completed": "2026-12-06T14:30:00-08:00",
+  "last_check_note": "2026-12-06 16:30 run: #1673 RESEARCH/DRAFT/CRITIQUE(r0 9.00 SHIP)/SHIP queued 2029-02-09. PUBLISH-QUEUE: 1/day gate consumed (Publish #871 committed today); #872 (due 2026-12-06, hero-ready) stays SHIP_BLOCKED for next run.",
+  "last_checked": "2026-12-06T16:30:00-08:00",
+  "last_completed": "2026-12-06T16:30:00-08:00",
   "last_completed_date": "2026-12-06",
-  "last_journalist": "Vin Wreckage",
+  "last_journalist": "Axle McScatter",
   "last_published": "2026-12-06T00:30:00-08:00",
   "last_published_date": "2026-12-06",
   "last_published_slug": "871-blue-screen-safety-runs-on-radio",
   "last_qa_date": "2026-12-06",
   "last_qa_note": "QA 2026-12-06 00:30 run: #871 live verified - story 200 (9095B), hero JPEG 200 (243621B, image/jpeg), og:title + og:description + og:image present, index card first in grid, sitemap entry live (2026-12-06).",
-  "last_worker_run": "2026-12-06T10:44:00-08:00",
-  "next": 1673,
+  "last_worker_run": "2026-12-06T16:30:00-08:00",
+  "next": 1674,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -32904,6 +32904,48 @@
         "critic_panel": "drafts/1672-ford-explorer-headlight-fades-to-dark-26v774-critic-panel-r1.md"
       },
       "note": "2026-12-06 14:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.64, Rigor 8.0 -> revise; r1 avg 8.93 SHIP)/SHIP complete; queued SHIP_BLOCKED 2029-02-08 (1 day after latest SHIP_BLOCKED 2029-02-07). Angle: NHTSA 26V774 (filed Nov 24, 2026) into Explorer left low beam LED mounted badly to heatsink; gradual fade not sudden failure, 1% defect estimate = ~154 of 15,356, warning letters Dec 14-18 vs remedy letters Q2 2027 (3-6 month gap), youngest cars ~2.5 months old at Oct 9 CCRG review and ~4 months at filing, Explorer tally 14->17 with Police Interceptor scope caveat. Round-0 rigor fixes: CCRG age (80 days), tally delta (26V726 Nov 2 police-only predates census), letter gap 3-6 months. Duplicate-screen: Ford 26V782 #1631/#1662, Porsche 26V762 #1633/#1665, Compass 26V772 #1627, DP26015 #1639, Tesla DP23002 #1658, Palisade DP26013 #1538, Honda EA26007 #1604, H1 2026 estimates #1458/#1494/#1598, GV80 26V766 #1632, AEB pledge #1646, children 2024 #1407/#1618, FMVSS 213a #1644, Thomas Built 26V702 #1369, PACCAR 26V744 #1542, BMW 26V731 #1511, Rivian 26V761 #1581, Ford 26V781 #1657, Ford 26V777 #1653, Ford 26V776 (6 cars, too small standalone), FARS sober-death paradoxes #1064/#1220/#1013/#908. Gates r1: em 0, banned 0, The 12.7%, rhythm PASS (variance 511.0, short 14.3%), hero JPEG 1920x1280 ?v=ddc7635d."
+    },
+    {
+      "number": 1673,
+      "slug": "1673-2026-biggest-recall-year-decade",
+      "title": "37.8 Million Cars Recalled in 2026. About Half Will Never Be Fixed.",
+      "journalist": "Axle McScatter",
+      "kicker": "By The Numbers",
+      "phase": "SHIP_BLOCKED",
+      "ship_date": "2029-02-09",
+      "scores": {
+        "general_editor": 9.0,
+        "voice_coach": 9.0,
+        "ethics_reviewer": 9.0,
+        "social_shareability": 9.0,
+        "legal_accuracy": 9.0,
+        "research_rigor": 9.0,
+        "data_presentation": 9.0
+      },
+      "avg_critic": 9.0,
+      "critique_round": 0,
+      "hard_gates": {
+        "em_dashes": 0,
+        "banned_phrases": 0,
+        "the_starters_pct": 0.0,
+        "css_class": true,
+        "style_css": true,
+        "hero_jpeg": true,
+        "hero_dim": "1920x1280",
+        "hero_hash": "5b0cb599",
+        "rhythm_variance": 533.7,
+        "rhythm_short_pct": 7.3,
+        "rhythm_long_pct": 51.2,
+        "rhythm_pass": true,
+        "word_count": 1017
+      },
+      "files": {
+        "research": "drafts/1673-2026-biggest-recall-year-decade-research.md",
+        "story": "drafts/1673-2026-biggest-recall-year-decade.html",
+        "hero": "drafts/1673-2026-biggest-recall-year-decade.jpg",
+        "critic_panel": "drafts/1673-2026-biggest-recall-year-decade-critic-panel-r0.md"
+      },
+      "note": "2026-12-06 16:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 9.00 SHIP)/SHIP complete; queued SHIP_BLOCKED 2029-02-09 (1 day after latest SHIP_BLOCKED 2029-02-08). Angle: 2026 YTD recall census (MotorBiscuit Dec 3 update of NHTSA data, Jan 1-Nov 30): 759 recalls / 37.8M vehicles, decade high vs 2023 34.8M; fewer campaigns (-5.1%) but +38.5% vehicles = consolidation +46% vehicles/campaign (49,802 vs 34,125, original calc); Ford 86 > Toyota+Chevy+Lincoln combined (69); 48% completion rate -> ~19.7M unrepaired projection; Dec part-one 869,969 (#1664) pushes final past 38.7M. Round-0 panel 9.00 all 7 at 9.0; pre-panel rhythm fix (short 19.6% -> 7.3% via 4 fragment merges). Duplicate-screen: Ford count record #1048/#1049 (Oct, count story), brand censuses #1473-#1522 (model-year cut), #1586 recount, #1664 Dec part-one (cited as add-on); Camry Hybrid cluster 508,354 and Honda sealant-bottle 26V366 uncovered supporting details. Gates r0: em 0, banned 0, The 0.0%, rhythm PASS (variance 533.7, short 7.3%), hero JPEG 1920x1280 ?v=5b0cb599."
     }
   ]
 }
