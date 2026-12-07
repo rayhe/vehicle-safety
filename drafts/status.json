@@ -1,6 +1,6 @@
 {
   "current": null,
-  "last_check_note": "2026-12-07 00:30 run: #1677 queued 2029-02-13 (r0 8.84 SHIP). PUBLISH-QUEUE: #872 published (commit ad4b18f2); QA live verification in progress.",
+  "last_check_note": "2026-12-07 00:30 run: #1677 RESEARCH/DRAFT/CRITIQUE(r0 8.84 SHIP)/SHIP queued 2029-02-13. PUBLISH-QUEUE: #872 published + QA live-verified. Next due: #873 (2026-12-07, Axle McScatter) ships next run if 1/day slot free.",
   "last_checked": "2026-12-06T22:30:00-08:00",
   "last_completed": "2026-12-07T01:05:00-08:00",
   "last_completed_date": "2026-12-07",
@@ -8,9 +8,9 @@
   "last_published": "2026-12-07T01:15:00-08:00",
   "last_published_date": "2026-12-07",
   "last_published_slug": "872-same-rate-two-autopsies",
-  "last_qa_date": "2026-12-06",
-  "last_qa_note": "QA 2026-12-06 00:30 run: #871 live verified - story 200 (9095B), hero JPEG 200 (243621B, image/jpeg), og:title + og:description + og:image present, index card first in grid, sitemap entry live (2026-12-06).",
-  "last_worker_run": "2026-12-07T01:15:00-08:00",
+  "last_qa_date": "2026-12-07",
+  "last_qa_note": "QA 2026-12-07 00:30 run: #872 live verified - story 200 (8567B), hero JPEG 200 (467642B, image/jpeg), og:title + og:description + og:image + og:url present, index card first in grid, sitemap entry live (2026-12-07).",
+  "last_worker_run": "2026-12-07T01:20:00-08:00",
   "next": 1678,
   "queue": [
     {
@@ -2904,7 +2904,7 @@
       },
       "journalist": "Rex Driverton",
       "kicker": "Investigation",
-      "note": "Original contribution: rate decomposed as (fatal-crash involvements/100M VMT) x (occupant deaths/100 involvements), Pearson r=0.293 (near-independent axes). Matched-rate opposite-path pairs: E-350 vs Buick Century (2.51 vs 2.41), Tahoe vs Cavalier (2.49 vs 2.43), Camry vs HHR (2.03 vs 2.12), Corvette vs Suburban (1.52 vs 1.36). Hook: IIHS commercial-vehicle ratings (The Drive, Mar 23 2026) focus on avoidance; the E-350 data says why. Round-0 pass 8.86 avg; 7/7 >= 8.5; all hard gates pass incl. rhythm (2 rewrite rounds for short_pct/The-starters). PUBLISH-QUEUE 2026-12-06 18:30 run: due today (ship 2026-12-06) with hero ready, but 1/day gate consumed (Publish #858 at 00:30 today); ships earliest 2026-12-07. | 2026-12-07 00:30 run: published as #872 (earliest-due SHIP_BLOCKED, ship 2026-12-06; 1/day slot; 0 prior publishes today). Pre-ship re-verification: em 0, banned 0, The 2.8%, class=story, style.css, hero JPEG 2240x1120 hash d3088470. Publish transforms: og:image/twitter/canonical/JSON-LD added, dateline Sep 10 -> Dec 7, 2026, hero renamed to images/872-...jpg?v=d3088470. QA live verification pending this run.",
+      "note": "Original contribution: rate decomposed as (fatal-crash involvements/100M VMT) x (occupant deaths/100 involvements), Pearson r=0.293 (near-independent axes). Matched-rate opposite-path pairs: E-350 vs Buick Century (2.51 vs 2.41), Tahoe vs Cavalier (2.49 vs 2.43), Camry vs HHR (2.03 vs 2.12), Corvette vs Suburban (1.52 vs 1.36). Hook: IIHS commercial-vehicle ratings (The Drive, Mar 23 2026) focus on avoidance; the E-350 data says why. Round-0 pass 8.86 avg; 7/7 >= 8.5; all hard gates pass incl. rhythm (2 rewrite rounds for short_pct/The-starters). PUBLISH-QUEUE 2026-12-06 18:30 run: due today (ship 2026-12-06) with hero ready, but 1/day gate consumed (Publish #858 at 00:30 today); ships earliest 2026-12-07. | 2026-12-07 00:30 run: published as #872 (earliest-due SHIP_BLOCKED, ship 2026-12-06; 1/day slot; 0 prior publishes today). Pre-ship re-verification: em 0, banned 0, The 2.8%, class=story, style.css, hero JPEG 2240x1120 hash d3088470. Publish transforms: og:image/twitter/canonical/JSON-LD added, dateline Sep 10 -> Dec 7, 2026, hero renamed to images/872-...jpg?v=d3088470. QA live-verified: story 200 (8567B), hero JPEG 200 (467642B, image/jpeg), og:title + og:description + og:image + og:url present, index card first in grid, sitemap entry live (2026-12-07).",
       "number": 872,
       "phase": "PUBLISHED",
       "scores": {
