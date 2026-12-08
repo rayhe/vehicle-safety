@@ -2,7 +2,7 @@
   "current": null,
   "last_check_note": "2026-12-07 18:30 run: full pipeline #1685 RESEARCH+DRAFT+CRITIQUE(r0 avg 8.77 SHIP)/SHIP complete (NHTSA denied Tesla SUA petition DP23002 Dec 4, 2026; novel: second pedal-petition denial of 2026 after DP23001 Mar 30, third denial in 7-year arc from DP20001; 336 complaints, 61 black boxes, 1,254-day review; Vin Wreckage; ship 2029-02-21). Screened and killed 25+ candidates incl. Ford 26V782 (#1683/#1684), Porsche 26V762, Rivian 26V761, Ford 26V777, Toyota Takata 26V748, BMW 26V733, IIHS cargo-van ratings, Jeep DP26015 (#1639), FARS 2024 pedestrian data (#834/#950/#1304), Chicco FIT360 (#1572), Intoxalock (#1571), GM Lyriq brake (#1643). PUBLISH-QUEUE: 1/day slot consumed by #872 (01:15 today); #873 due 2026-12-07, hero-ready, waits for next run (Dec 8).",
   "last_checked": "2026-12-07T18:30:00-08:00",
-  "last_completed": "2026-12-07T18:30:00-08:00",
+  "last_completed": "2026-12-07T20:30:00-08:00",
   "last_completed_date": "2026-12-07",
   "last_journalist": "Vin Wreckage",
   "last_published": "2026-12-07T01:15:00-08:00",
@@ -33443,6 +33443,50 @@
         "critic_panel": "drafts/1685-nhtsa-denied-tesla-sudden-acceleration-twice-critic-panel-r0.md"
       },
       "note": "2026-12-07 18:30 run: RESEARCH->DRAFT->CRITIQUE(r0 avg 8.77, 7/7 >= 8.5, all hard gates)->SHIP in one run. Novel: NHTSA denied DP23002 Dec 4, 2026 (2.2M Teslas, 12V-dip theory, 336 complaints, 61 black boxes); second Tesla pedal-petition denial of 2026 after DP23001 (Mar 30, FR docket NHTSA-2026-0562); third denial in 7-year arc from DP20001 (Sparks, 2019). Pre-panel fix: FSD EA wording softened (only Mar 2026 upgrade sourced). Queued 2029-02-21 (1 day after latest SHIP_BLOCKED 2029-02-20)."
+    },
+    {
+      "avg_critic": 8.81,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1686-nissan-armada-qx80-gawr-sticker-168k-critic-panel-r0.md",
+        "draft": "drafts/1686-nissan-armada-qx80-gawr-sticker-168k.html",
+        "hero": "drafts/1686-nissan-armada-qx80-gawr-sticker-168k.jpg",
+        "research": "drafts/1686-nissan-armada-qx80-gawr-sticker-168k-research.md"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1280",
+        "hero_hash": "23e142cf",
+        "hero_jpeg": true,
+        "sentence_rhythm": {
+          "long_pct": 44.7,
+          "passed": true,
+          "short_pct": 12.8,
+          "variance": 392.5
+        },
+        "style_css": true,
+        "the_starters_pct": 12.2,
+        "word_count": 948
+      },
+      "journalist": "Clara Rollover",
+      "kicker": "The Gap",
+      "note": "2026-12-07 20:30 run: RESEARCH->DRAFT->CRITIQUE(r0 avg 8.81, 7/7 >= 8.5, all hard gates)->SHIP in one run. Novel: first coverage on site of Nissan 26V455 (168,149 Armada/QX56/QX80, wrong GAWR, 100% defective, FMVSS 110) + original FMVSS 110 label-cluster count (174,883 across Nissan/Rivian 26V761/Ford 26V778; Nissan 96.1%) + FARS cross-tab (Armada 0.55, QX56 0.35 vs fleet 0.91). Pre-panel fixes: 2 fragment merges (rhythm short 16.0% -> 12.8%); hero gen failed once on service restart, retried OK. Queued SHIP_BLOCKED for 2029-02-22.",
+      "number": 1686,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.8,
+        "ethics_reviewer": 8.8,
+        "general_editor": 8.8,
+        "legal_accuracy": 8.8,
+        "research_rigor": 8.9,
+        "social_shareability": 8.7,
+        "voice_coach": 8.9
+      },
+      "ship_date": "2029-02-22",
+      "slug": "1686-nissan-armada-qx80-gawr-sticker-168k",
+      "title": "Nissan Printed the Wrong Weight Limit on 168,149 SUVs. The Fix Is a Sticker. The Sticker Is Late."
     }
   ]
 }
