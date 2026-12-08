@@ -1,5 +1,10 @@
 {
-  "current": null,
+  "current": {
+    "slug": "1684-ford-closed-the-carbon-monoxide-file",
+    "phase": "DRAFT",
+    "journalist": "Rex Driverton",
+    "started": "2026-12-07T16:30:00-08:00"
+  },
   "last_check_note": "2026-12-07 08:30 run: RESEARCH kill-test enforced, NO new article. 20+ candidates screened, every one already covered (Ford 26V782 CO x4 #1631/#1662/#1669/#1674; Tesla DP23-002 #1658; DP26015 #1639; DP26016 #1659; Durango 26V760 #1603; Takata desiccant 26V765/26V748 #1550/#1583/#1493; AEB pledge #1646; IIHS cargo vans x5; IIHS small-SUV roundup #1278/#1312; Jeep 26V363 x2; ProMaster 26V621 #1104/#1148; BMW 26V733 #1490; VW bolt 26V590 x3; Honda steering 26V721 #1457; Sienna 26V690 #1313/#1332; Land Cruiser 26V673 x4; GM L87 EA26005 x2; H1 2026 stall DOT HS 813 875 #1494/#1458/#1402; Ford tailgate 26V689 #1297; Durango taillight 26V701 #1329; nine-states 2025; lethality ratio; Park Ave impairment; Forte/Kia Boys). Two near-misses drafted then killed on re-check: #1681 H1-2026 stall (dup of #1494, research file removed uncommitted) and the Forte late-share (confounded, near kia-boys-body-count). Bookkeeping fixes: next 1680->1681 (1680 consumed by Dodge Journey queue entry), last_journalist Rex->Vin (#1680). PUBLISH-QUEUE: 1/day slot consumed by #872 (01:15 today); #873 due 2026-12-07, hero-ready (JPEG 1920x1280), waits for next run.",
   "last_checked": "2026-12-07T08:45:00-08:00",
   "last_completed": "2026-12-07T14:30:00-08:00",
@@ -10,8 +15,8 @@
   "last_published_slug": "872-same-rate-two-autopsies",
   "last_qa_date": "2026-12-07",
   "last_qa_note": "QA 2026-12-07 00:30 run: #872 live verified - story 200 (8567B), hero JPEG 200 (467642B, image/jpeg), og:title + og:description + og:image + og:url present, index card first in grid, sitemap entry live (2026-12-07).",
-  "last_worker_run": "2026-12-07T08:45:00-08:00",
-  "next": 1681,
+  "last_worker_run": "2026-12-07T16:30:00-08:00",
+  "next": 1684,
   "queue": [
     {
       "journalist": "Rex Driverton",
