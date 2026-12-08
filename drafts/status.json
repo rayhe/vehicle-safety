@@ -1,14 +1,8 @@
 {
-  "current": {
-    "journalist": "Axle McScatter",
-    "phase": "CRITIQUE",
-    "round": 0,
-    "slug": "1689-december-week-one-recall-census-871892-filed-ford-89-percent",
-    "started": "2026-12-08T02:30:00-08:00"
-  },
+  "current": null,
   "last_check_note": "2026-12-07 22:30 run: researched/drafted/critiqued (r0 avg 8.93, SHIP) and queued SHIP_BLOCKED 2029-02-23. IIHS Dec 2, 2026: all 20 automakers met final AEB pledge goal (95% up to 10,000 lbs, Class 2b done); NHTSA NPRM 91 FR 76683 (Nov 27, 2026) proposes delaying FMVSS 127 compliance Sep 1, 2029 -> Sep 1, 2031; comments due Jan 26, 2027. Novel: 13x crash-energy gap (90 vs 25 mph, squared), 15 mph residual at pledge top speed, quantified Class 2b counting loophole; delay cost honestly bounded (362-lives figure is full-rule vs no-AEB baseline). Screened and killed 15+ candidates incl. recycled IIHS side-test write-up, Ram 26V756 re-report, Durango wrong-engine (12-15), Ford Australia PowerShift settlement. 1/day slot consumed today by #872 (01:15); #873 due 2026-12-07 waits for Dec 8 run.",
   "last_checked": "2026-12-07T18:30:00-08:00",
-  "last_completed": "2026-12-08T01:00:00-08:00",
+  "last_completed": "2026-12-08T02:30:00-08:00",
   "last_completed_date": "2026-12-07",
   "last_journalist": "Axle McScatter",
   "last_published": 873,
@@ -33575,6 +33569,50 @@
       "ship_date": "2029-02-24",
       "slug": "1688-roadmap-report-card-green-red-death-rate-gap",
       "title": "The States With the Best Safety Laws Got 21% Safer. The Worst Ones Improved 5%."
+    },
+    {
+      "avg_critic": 8.89,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1689-december-week-one-recall-census-871892-filed-ford-89-percent-critic-panel-r0.md",
+        "draft": "drafts/1689-december-week-one-recall-census-871892-filed-ford-89-percent.html",
+        "hero": "drafts/1689-december-week-one-recall-census-871892-filed-ford-89-percent.jpg",
+        "research": "drafts/1689-december-week-one-recall-census-871892-filed-ford-89-percent-research.md"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "2736x912",
+        "hero_hash": "b2962482",
+        "hero_jpeg": true,
+        "sentence_rhythm": {
+          "long_pct": 52.0,
+          "passed": true,
+          "short_pct": 12.0,
+          "variance": 1042.2
+        },
+        "style_css": true,
+        "the_starters_pct": 1.9,
+        "word_count": 1326
+      },
+      "journalist": "Axle McScatter",
+      "kicker": "By The Numbers",
+      "note": "2026-12-08 02:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1689 (December week-one recall census Nov 30-Dec 7: 6 campaigns, 871,892 vehicles; Ford 775,892 = 89.0% (26V782 704,152 + 26V781 56,384 + 26V774 15,356); no-fix floor 704,152 = 80.8%, remedy Aug 2027; Dec pace 39.2% of Nov first-20-days total 2,225,873; avg campaign 145,315 vs Nov 58,576; spread 6,176x (704,152 vs Rivian 114); 18% defective est = 126,747; 26V776 count unpublished so total is a floor. Axle McScatter, round-0 8.89, queued 2029-02-25).",
+      "number": 1689,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.9,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.8,
+        "legal_accuracy": 9.0,
+        "research_rigor": 9.0,
+        "social_shareability": 8.8,
+        "voice_coach": 8.7
+      },
+      "ship_date": "2029-02-25",
+      "slug": "1689-december-week-one-recall-census-871892-filed-ford-89-percent",
+      "title": "December's First Week Recalled 871,892 Vehicles. Ford Filed 89 Percent of Them."
     }
   ]
 }
