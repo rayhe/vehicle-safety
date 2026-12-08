@@ -5,12 +5,12 @@
   "last_completed": "2026-12-07T22:30:00-08:00",
   "last_completed_date": "2026-12-07",
   "last_journalist": "Rex Driverton",
-  "last_published": "2026-12-07T01:15:00-08:00",
-  "last_published_date": "2026-12-07",
-  "last_published_slug": "872-same-rate-two-autopsies",
+  "last_published": 873,
+  "last_published_date": "2026-12-08",
+  "last_published_slug": "873-ram-1500-safest-pickup-spreadsheet-error",
   "last_qa_date": "2026-12-07",
   "last_qa_note": "QA 2026-12-07 00:30 run: #872 live verified - story 200 (8567B), hero JPEG 200 (467642B, image/jpeg), og:title + og:description + og:image + og:url present, index card first in grid, sitemap entry live (2026-12-07).",
-  "last_worker_run": "2026-12-07T22:30:00-08:00",
+  "last_worker_run": "2026-12-08T00:30:00-08:00",
   "next": 1688,
   "queue": [
     {
@@ -2949,9 +2949,9 @@
       },
       "journalist": "Axle McScatter",
       "kicker": "By The Numbers",
-      "note": "Original contribution: FARS dual-coding denominator artifact \u2014 Dodge RAM (4,407 deaths, 0.78) and Ram 1500 (714 deaths, 0.13) share one 4.2M fleet (pipeline SALES_DATA assigns 480k/yr to both); combined 5,121 deaths = 0.90, in the full-size pack (Tundra 0.94, Sierra 1.01, F-150 1.04). Same artifact: Grand Caravan 1.33+0.23 -> 1.56. Round-0 pass 8.93 avg; 7/7 >= 8.5; all hard gates pass. | 2026-12-07 04:30 run: 1/day slot consumed by #872 (published 01:15 today); #873 due 2026-12-07 waits for next run (hero JPEG present in drafts/).",
+      "note": "Original contribution: FARS dual-coding denominator artifact \u2014 Dodge RAM (4,407 deaths, 0.78) and Ram 1500 (714 deaths, 0.13) share one 4.2M fleet (pipeline SALES_DATA assigns 480k/yr to both); combined 5,121 deaths = 0.90, in the full-size pack (Tundra 0.94, Sierra 1.01, F-150 1.04). Same artifact: Grand Caravan 1.33+0.23 -> 1.56. Round-0 pass 8.93 avg; 7/7 >= 8.5; all hard gates pass. | 2026-12-07 04:30 run: 1/day slot consumed by #872 (published 01:15 today); #873 due 2026-12-07 waits for next run (hero JPEG present in drafts/). | 2026-12-08 00:30 run: PUBLISHED (ship_date 2026-12-07, 1/day slot free; story stories/873-ram-1500-safest-pickup-spreadsheet-error.html, hero images/873-ram-1500-safest-pickup-spreadsheet-error.jpg, index card first in grid, sitemap entry 2026-12-08; QA pending live verification).",
       "number": 873,
-      "phase": "SHIP_BLOCKED",
+      "phase": "PUBLISHED",
       "scores": {
         "data_presentation": 8.5,
         "ethics_reviewer": 9.0,
