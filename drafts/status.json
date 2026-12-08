@@ -1,23 +1,17 @@
 {
-  "current": {
-    "slug": "1684-ford-closed-the-carbon-monoxide-file",
-    "phase": "CRITIQUE",
-    "journalist": "Rex Driverton",
-    "started": "2026-12-07T16:30:00-08:00",
-    "round": 0
-  },
+  "current": null,
   "last_check_note": "2026-12-07 08:30 run: RESEARCH kill-test enforced, NO new article. 20+ candidates screened, every one already covered (Ford 26V782 CO x4 #1631/#1662/#1669/#1674; Tesla DP23-002 #1658; DP26015 #1639; DP26016 #1659; Durango 26V760 #1603; Takata desiccant 26V765/26V748 #1550/#1583/#1493; AEB pledge #1646; IIHS cargo vans x5; IIHS small-SUV roundup #1278/#1312; Jeep 26V363 x2; ProMaster 26V621 #1104/#1148; BMW 26V733 #1490; VW bolt 26V590 x3; Honda steering 26V721 #1457; Sienna 26V690 #1313/#1332; Land Cruiser 26V673 x4; GM L87 EA26005 x2; H1 2026 stall DOT HS 813 875 #1494/#1458/#1402; Ford tailgate 26V689 #1297; Durango taillight 26V701 #1329; nine-states 2025; lethality ratio; Park Ave impairment; Forte/Kia Boys). Two near-misses drafted then killed on re-check: #1681 H1-2026 stall (dup of #1494, research file removed uncommitted) and the Forte late-share (confounded, near kia-boys-body-count). Bookkeeping fixes: next 1680->1681 (1680 consumed by Dodge Journey queue entry), last_journalist Rex->Vin (#1680). PUBLISH-QUEUE: 1/day slot consumed by #872 (01:15 today); #873 due 2026-12-07, hero-ready (JPEG 1920x1280), waits for next run.",
   "last_checked": "2026-12-07T08:45:00-08:00",
   "last_completed": "2026-12-07T14:30:00-08:00",
   "last_completed_date": "2026-12-07",
-  "last_journalist": "Vin Wreckage",
+  "last_journalist": "Rex Driverton",
   "last_published": "2026-12-07T01:15:00-08:00",
   "last_published_date": "2026-12-07",
   "last_published_slug": "872-same-rate-two-autopsies",
   "last_qa_date": "2026-12-07",
   "last_qa_note": "QA 2026-12-07 00:30 run: #872 live verified - story 200 (8567B), hero JPEG 200 (467642B, image/jpeg), og:title + og:description + og:image + og:url present, index card first in grid, sitemap entry live (2026-12-07).",
-  "last_worker_run": "2026-12-07T16:45:00-08:00",
-  "next": 1684,
+  "last_worker_run": "2026-12-07T17:00:00-08:00",
+  "next": 1685,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -33366,6 +33360,48 @@
         "critic_panel": "drafts/1683-ford-escape-bronco-sport-carbon-monoxide-recall-critic-panel-r0.md"
       },
       "note": "2026-12-07 14:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.93 SHIP)/SHIP complete for #1683 (Ford recall 26V782: 704,152 Escape/Bronco Sport, CO leak while idling, 2 deaths, remedy not until Aug 2027; original: Escape FARS rate 0.95 vs SUV median 0.35 = 2.7x, 8-month remedy gap quantified; Clara Rollover). Pre-score fix: rhythm short 27.7% -> 5.6% via fragment merges. Gates: em 0, banned 0, The 0.0%, rhythm PASS variance 262.6, hero JPEG 2736x912 ?v=5e7b3471. Ship date 2029-02-19 (latest queue 2029-02-18 + 1 day)."
+    },
+    {
+      "number": 1684,
+      "slug": "1684-ford-closed-the-carbon-monoxide-file",
+      "title": "Ford Found the Carbon Monoxide Leak in 2023. It Closed the File Anyway.",
+      "journalist": "Rex Driverton",
+      "kicker": "Investigation",
+      "phase": "SHIP_BLOCKED",
+      "ship_date": "2029-02-20",
+      "critique_round": 0,
+      "avg_critic": 8.71,
+      "scores": {
+        "general_editor": 8.5,
+        "voice_coach": 9.0,
+        "ethics_reviewer": 8.5,
+        "social_shareability": 8.5,
+        "legal_accuracy": 9.0,
+        "research_rigor": 9.0,
+        "data_presentation": 8.5
+      },
+      "hard_gates": {
+        "em_dashes": 0,
+        "banned_phrases": 0,
+        "the_starters_pct": 11.8,
+        "rhythm_pass": true,
+        "rhythm_variance": 297.7,
+        "rhythm_short_pct": 10.5,
+        "rhythm_long_pct": 71.1,
+        "css_class": true,
+        "style_css": true,
+        "hero_jpeg": true,
+        "hero_dim": "1920x1280",
+        "hero_hash": "4d9090bc",
+        "word_count": 1065
+      },
+      "files": {
+        "research": "drafts/1684-ford-closed-the-carbon-monoxide-file-research.md",
+        "story": "drafts/1684-ford-closed-the-carbon-monoxide-file.html",
+        "hero": "drafts/1684-ford-closed-the-carbon-monoxide-file.jpg",
+        "critic_panel": "drafts/1684-ford-closed-the-carbon-monoxide-file-critic-panel-r0.md"
+      },
+      "note": "2026-12-07 16:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.71 SHIP)/SHIP complete for #1684 (Ford sued over 26V782: 2 class actions filed Dec 6 NJ + Dec 7 MI alleging concealment, warranty claims since 2020; original: Part 573 chronology day-counts - 49 days to close file, 1,358 days closed, 179 days death-notice lag, 6,959 reports/3.3 per day, 126,747 est. defective; Rex Driverton). Pre-score fixes: rhythm short 31.9% -> 10.5% via fragment merges, The-starters 14.7% -> 11.8%. Gates: em 0, banned 0, The 11.8%, rhythm PASS variance 297.7, hero JPEG 1920x1280 ?v=4d9090bc. Ship date 2029-02-20 (latest queue 2029-02-19 + 1 day)."
     }
   ]
 }
