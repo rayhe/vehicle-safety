@@ -1,22 +1,17 @@
 {
-  "current": {
-    "slug": "1688-roadmap-report-card-green-red-death-rate-gap",
-    "phase": "DRAFT",
-    "journalist": "Axle McScatter",
-    "started": "2026-12-08T00:50:00-08:00"
-  },
+  "current": null,
   "last_check_note": "2026-12-07 22:30 run: researched/drafted/critiqued (r0 avg 8.93, SHIP) and queued SHIP_BLOCKED 2029-02-23. IIHS Dec 2, 2026: all 20 automakers met final AEB pledge goal (95% up to 10,000 lbs, Class 2b done); NHTSA NPRM 91 FR 76683 (Nov 27, 2026) proposes delaying FMVSS 127 compliance Sep 1, 2029 -> Sep 1, 2031; comments due Jan 26, 2027. Novel: 13x crash-energy gap (90 vs 25 mph, squared), 15 mph residual at pledge top speed, quantified Class 2b counting loophole; delay cost honestly bounded (362-lives figure is full-rule vs no-AEB baseline). Screened and killed 15+ candidates incl. recycled IIHS side-test write-up, Ram 26V756 re-report, Durango wrong-engine (12-15), Ford Australia PowerShift settlement. 1/day slot consumed today by #872 (01:15); #873 due 2026-12-07 waits for Dec 8 run.",
   "last_checked": "2026-12-07T18:30:00-08:00",
-  "last_completed": "2026-12-08T00:40:00-08:00",
+  "last_completed": "2026-12-08T01:00:00-08:00",
   "last_completed_date": "2026-12-07",
-  "last_journalist": "Rex Driverton",
+  "last_journalist": "Axle McScatter",
   "last_published": 873,
   "last_published_date": "2026-12-08",
   "last_published_slug": "873-ram-1500-safest-pickup-spreadsheet-error",
   "last_qa_date": "2026-12-08",
   "last_qa_note": "Publish #873 QA live-verified (story 200, hero JPEG 200, og tags, index card, sitemap).",
-  "last_worker_run": "2026-12-08T00:50:00-08:00",
-  "next": 1688,
+  "last_worker_run": "2026-12-08T01:00:00-08:00",
+  "next": 1689,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -33530,6 +33525,50 @@
         "critic_panel": "drafts/1687-aeb-pledge-complete-federal-rule-delayed-2031-critic-panel-r0.md"
       },
       "note": "2026-12-07 22:30 run: researched/drafted/critiqued (r0 avg 8.93, SHIP) and queued SHIP_BLOCKED 2029-02-23. IIHS Dec 2, 2026: all 20 automakers met final AEB pledge goal (95% up to 10,000 lbs, Class 2b done); NHTSA NPRM 91 FR 76683 (Nov 27, 2026) proposes delaying FMVSS 127 compliance Sep 1, 2029 -> Sep 1, 2031; comments due Jan 26, 2027. Novel: 13x crash-energy gap (90 vs 25 mph, squared), 15 mph residual at pledge top speed, quantified Class 2b counting loophole; delay cost honestly bounded (362-lives figure is full-rule vs no-AEB baseline). Screened and killed 15+ candidates incl. recycled IIHS side-test write-up, Ram 26V756 re-report, Durango wrong-engine (12-15), Ford Australia PowerShift settlement. 1/day slot consumed today by #872 (01:15); #873 due 2026-12-07 waits for Dec 8 run."
+    },
+    {
+      "avg_critic": 8.71,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1688-roadmap-report-card-green-red-death-rate-gap-critic-panel-r0.md",
+        "draft": "drafts/1688-roadmap-report-card-green-red-death-rate-gap.html",
+        "hero": "drafts/1688-roadmap-report-card-green-red-death-rate-gap.jpg",
+        "research": "drafts/1688-roadmap-report-card-green-red-death-rate-gap-research.md"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 3,
+        "hero_dim": "1920x1280",
+        "hero_hash": "77202604",
+        "hero_jpeg": true,
+        "sentence_rhythm": {
+          "long_pct": 44.6,
+          "passed": true,
+          "short_pct": 3.6,
+          "variance": 244.5
+        },
+        "style_css": true,
+        "the_starters_pct": 11.3,
+        "word_count": 1203
+      },
+      "journalist": "Axle McScatter",
+      "kicker": "By The Numbers",
+      "note": "2026-12-08 00:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1688 (Advocates 2027 Roadmap Dec 2, 2026 cross-tabbed vs NHTSA DOT HS 813 800 Table 3: Green mean 0.87 vs Red 1.21, Red 38% higher; Green -20.7% vs Red -4.9% in one year; twist: five deadliest-rate states NM 1.59/MS 1.52/SC 1.51/AZ 1.50/WV 1.46 all Yellow; Green Oregon 1.29 worse than four Red states; Axle McScatter, round-0 8.71, queued 2029-02-24).",
+      "number": 1688,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.5,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.7,
+        "legal_accuracy": 8.8,
+        "research_rigor": 9.0,
+        "social_shareability": 8.5,
+        "voice_coach": 8.5
+      },
+      "ship_date": "2029-02-24",
+      "slug": "1688-roadmap-report-card-green-red-death-rate-gap",
+      "title": "The States With the Best Safety Laws Got 21% Safer. The Worst Ones Improved 5%."
     }
   ]
 }
