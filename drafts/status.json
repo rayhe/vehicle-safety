@@ -1,23 +1,17 @@
 {
-  "current": {
-    "slug": "1694-ford-90-recalls-year-end-tally",
-    "phase": "CRITIQUE",
-    "journalist": "Axle McScatter",
-    "started": "2026-12-08T12:30:00-08:00",
-    "round": 0
-  },
-  "last_check_note": "2026-12-08 10:30 run: researched/drafted/critiqued (r0 avg 8.86, SHIP) and queued SHIP_BLOCKED 2029-03-01. New Flyer 26V763 brake-light software: 180 buses, 100% defective, lights die exactly when front air reservoir is empty; 88% zero-emission fleet. 1/day slot consumed today (Publish #873 + #874); nothing due to publish this run.",
+  "current": null,
+  "last_check_note": "2026-12-08 12:30 run: researched/drafted/critiqued (r0 avg 8.81, SHIP) and queued SHIP_BLOCKED 2029-03-02. Ford 2026 year-end tally: 86 recalls thru Nov 30 (90 by early Dec), 14.2M units, 40.9% share; CO recall first with deaths. 1/day slot consumed today by Publish #873; #874 (due today) held to next run.",
   "last_checked": "2026-12-07T18:30:00-08:00",
-  "last_completed": "2026-12-08T10:55:00-08:00",
+  "last_completed": "2026-12-08T12:55:00-08:00",
   "last_completed_date": "2026-12-08",
-  "last_journalist": "Mia Crumplezone",
+  "last_journalist": "Axle McScatter",
   "last_published": 873,
   "last_published_date": "2026-12-08",
   "last_published_slug": "873-ram-1500-safest-pickup-spreadsheet-error",
   "last_qa_date": "2026-12-08",
   "last_qa_note": "Publish #873 QA live-verified (story 200, hero JPEG 200, og tags, index card, sitemap).",
-  "last_worker_run": "2026-12-08T12:45:00-08:00",
-  "next": 1693,
+  "last_worker_run": "2026-12-08T12:55:00-08:00",
+  "next": 1695,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -33775,6 +33769,45 @@
         "critic_panel": "drafts/1693-new-flyer-brake-lights-die-when-brakes-fail-critic-panel-r0.md"
       },
       "note": "2026-12-08 10:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1693 (New Flyer 26V763 brake-light software, 180 buses, 100% defective; Mia Crumplezone, round-0 8.86, queued 2029-03-01). Novel: failure-compounds-failure framing; 88% zero-emission fleet (159/180); second New Flyer recall in 9 days after #1692 fuel hose. 1/day slot consumed today by Publish #873/#874; no publish this run."
+    },
+    {
+      "avg_critic": 8.81,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1694-ford-90-recalls-year-end-tally-critic-panel-r0.md",
+        "hero": "drafts/1694-ford-90-recalls-year-end-tally.jpg",
+        "research": "drafts/1694-ford-90-recalls-year-end-tally-research.md",
+        "story": "drafts/1694-ford-90-recalls-year-end-tally.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1280",
+        "hero_hash": "53988e14",
+        "hero_jpeg": true,
+        "rhythm": "PASS var=1678.5 short=14.0% long=44.0%",
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 900
+      },
+      "journalist": "Axle McScatter",
+      "kicker": "By The Numbers",
+      "note": "2026-12-08 12:30 run: round-0 pass 8.81 avg; 7/7 critics >= 8.5. Novel: year-end Ford tally update to #1048 \u2014 86 recalls thru Nov 30 (90 by early Dec), 14.2M units, 40.9% of all recalled units; projection check (103.3 projected vs ~90 actual, pace halved after Sept); one recall = 11.6% of the whole industry's year; avg recall +46% YoY; CO recall 26V782 first Ford recall of 2026 with deaths (2 potentially linked); Explorer most-recalled model at 21 campaigns. Queued 2029-03-02. 1/day slot consumed today by Publish #873; #874 due today but held to tomorrow's slot.",
+      "number": 1694,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.7,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.8,
+        "legal_accuracy": 8.8,
+        "research_rigor": 9.0,
+        "social_shareability": 8.7,
+        "voice_coach": 8.7
+      },
+      "ship_date": "2029-03-02",
+      "slug": "1694-ford-90-recalls-year-end-tally",
+      "title": "Ford's 2026 Recall Tally: 90 Campaigns, 14 Million Vehicles, Two Deaths"
     }
   ]
 }
