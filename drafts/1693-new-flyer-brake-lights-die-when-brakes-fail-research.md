@@ -16,14 +16,14 @@ A 40-ton city bus can brake with no brake lights at all — but only in the exac
 - **Consequence (NHTSA's words):** "Brake lights that fail to illuminate can fail to indicate to other drivers that the bus is slowing down, increasing the risk of a crash."
 - **Remedy:** free software update; owner letters expected mailed January 8, 2027. New Flyer customer service 1-800-241-2947.
 - **Driver does get warnings about the underlying low-air condition:** low-air buzzer, dashboard low-air lamp, secondary-system pressure gauge reading zero (per Part 573 filing via ProntoCDL). The following driver gets nothing.
-- **Fleet mix (per-model counts from the filing):** 70 XE60 battery-electric, 51 XE40 battery-electric, 35 XHE40 fuel-cell, 13 XD40 diesel, 3 XE35 battery-electric, 3 XDE40 hybrid, 3 XD60 diesel, 2 XN35 CNG. **156 of 180 (87%) are battery-electric or fuel-cell** — the newest zero-emission fleets carry this one.
+- **Fleet mix (per-model counts from the filing):** 70 XE60 battery-electric, 51 XE40 battery-electric, 35 XHE40 fuel-cell, 13 XD40 diesel, 3 XE35 battery-electric, 3 XDE40 hybrid, 3 XD60 diesel, 2 XN35 CNG. **159 of 180 (88%) are battery-electric or fuel-cell** — the newest zero-emission fleets carry this one.
 - **Production window for some configurations:** built July 24–Aug 7, 2026 (per 77.today filing extract); population identified by installed programming, not by model/year alone.
 
 ## The angle (why this is new, not a census line)
 - **Failure compounds failure.** The lights don't fail randomly. They fail precisely when the front air reservoir is empty — i.e., when the bus is already braking on its backup circuit, stopping longer, in the one moment following traffic most needs the warning. The warning system and the braking system fail together, by design of the same bug.
 - **A software defect, not a part.** No cracked hose, no worn pad. A programming change deleted a transducer signal from the stop-lamp circuit. The bus's brain stopped telling its tail to light up.
-- **New Flyer's second November recall.** Nine days earlier (Nov 10) New Flyer filed the Cummins L9 fuel-hose recall (35,118 vehicles, #1692). Same manufacturer, same month, two unrelated systems — hoses that leak fuel, lights that don't.
-- **The buses are the future fleet.** 87% of the affected buses are battery-electric or hydrogen fuel-cell — the exact vehicles cities are buying to replace diesel. The defect lives in the newest iron, not the oldest.
+- **New Flyer's second November recall.** Nine days earlier (Nov 10) New Flyer filed the Cummins L9 fuel-hose recall (1,182 buses in its own filing; 35,118 vehicles downstream, #1692). Same manufacturer, same month, two unrelated systems — hoses that leak fuel, lights that don't.
+- **The buses are the future fleet.** 88% of the affected buses are battery-electric or hydrogen fuel-cell — the exact vehicles cities are buying to replace diesel. The defect lives in the newest iron, not the oldest.
 
 ## Kill test
 - Genuinely newsworthy? Yes — a 40-ton passenger vehicle braking invisibly in traffic, caused by a single deleted software signal, with a 100% defect rate in the population.
@@ -45,7 +45,7 @@ A 40-ton city bus can brake with no brake lights at all — but only in the exac
 
 ## Numbers to use in the article
 - 180 buses; 100% defective; 8 configurations; model years 2022–2027
-- 156 of 180 (87%) battery-electric or fuel-cell
+- 159 of 180 (88%) battery-electric or fuel-cell
 - Filed Nov 19, 2026; letters Jan 8, 2027 (50 days later)
 - Second New Flyer recall in 9 days (Nov 10 fuel hose, 35,118 vehicles — #1692)
 - FMVSS 121; NHTSA campaign 26V763
@@ -53,4 +53,4 @@ A 40-ton city bus can brake with no brake lights at all — but only in the exac
 ## Suggested headline
 "A 40-Ton Bus Can Brake With No Brake Lights. All It Takes Is One Empty Tank."
 Kicker: "The Gap" or "Trend Watch"
-Pull stat: **180 buses, 100% defective** / **87% zero-emission**
+Pull stat: **180 buses, 100% defective** / **88% zero-emission**
