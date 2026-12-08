@@ -1,23 +1,17 @@
 {
-  "current": {
-    "journalist": "Mia Crumplezone",
-    "phase": "CRITIQUE",
-    "round": 0,
-    "slug": "1690-explorer-side-airbag-burns-pe26008",
-    "started": "2026-12-08T04:30:00-08:00"
-  },
+  "current": null,
   "last_check_note": "2026-12-07 22:30 run: researched/drafted/critiqued (r0 avg 8.93, SHIP) and queued SHIP_BLOCKED 2029-02-23. IIHS Dec 2, 2026: all 20 automakers met final AEB pledge goal (95% up to 10,000 lbs, Class 2b done); NHTSA NPRM 91 FR 76683 (Nov 27, 2026) proposes delaying FMVSS 127 compliance Sep 1, 2029 -> Sep 1, 2031; comments due Jan 26, 2027. Novel: 13x crash-energy gap (90 vs 25 mph, squared), 15 mph residual at pledge top speed, quantified Class 2b counting loophole; delay cost honestly bounded (362-lives figure is full-rule vs no-AEB baseline). Screened and killed 15+ candidates incl. recycled IIHS side-test write-up, Ram 26V756 re-report, Durango wrong-engine (12-15), Ford Australia PowerShift settlement. 1/day slot consumed today by #872 (01:15); #873 due 2026-12-07 waits for Dec 8 run.",
   "last_checked": "2026-12-07T18:30:00-08:00",
-  "last_completed": "2026-12-08T02:30:00-08:00",
-  "last_completed_date": "2026-12-07",
-  "last_journalist": "Axle McScatter",
+  "last_completed": "2026-12-08T04:30:00-08:00",
+  "last_completed_date": "2026-12-08",
+  "last_journalist": "Mia Crumplezone",
   "last_published": 873,
   "last_published_date": "2026-12-08",
   "last_published_slug": "873-ram-1500-safest-pickup-spreadsheet-error",
   "last_qa_date": "2026-12-08",
   "last_qa_note": "Publish #873 QA live-verified (story 200, hero JPEG 200, og tags, index card, sitemap).",
   "last_worker_run": "2026-12-08T04:30:00-08:00",
-  "next": 1690,
+  "next": 1691,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -33619,6 +33613,45 @@
       "ship_date": "2029-02-25",
       "slug": "1689-december-week-one-recall-census-871892-filed-ford-89-percent",
       "title": "December's First Week Recalled 871,892 Vehicles. Ford Filed 89 Percent of Them."
+    },
+    {
+      "avg_critic": 8.81,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1690-explorer-side-airbag-burns-pe26008-critic-panel-r0.md",
+        "hero": "drafts/1690-explorer-side-airbag-burns-pe26008.jpg",
+        "research": "drafts/1690-explorer-side-airbag-burns-pe26008-research.md",
+        "story": "drafts/1690-explorer-side-airbag-burns-pe26008.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1280",
+        "hero_hash": "fbc2aaac",
+        "hero_jpeg": true,
+        "rhythm": "PASS var=284.5 short=12.2% long=51.2%",
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 771
+      },
+      "journalist": "Mia Crumplezone",
+      "kicker": "Investigation",
+      "note": "2026-12-08 04:30 run: round-0 pass 8.81 avg; 7/7 critics >= 8.5. Novel: PE26008 Explorer side-airbag burns, 1,236,155 vehicles, 11 incidents / 10 injuries / 0 deaths; FARS cross-tab Explorer 9th-highest fatality rate of 337 models (1.54, 3,797 deaths 2014-2023); per-deployment burn rate unknowable from public file; officer burned on duty (ODI 11766049); vent-direction allegation in 3 of 8 complaints, no NHTSA finding. Queued 2029-02-26.",
+      "number": 1690,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.7,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.8,
+        "legal_accuracy": 8.8,
+        "research_rigor": 8.9,
+        "social_shareability": 8.8,
+        "voice_coach": 8.7
+      },
+      "ship_date": "2029-02-26",
+      "slug": "1690-explorer-side-airbag-burns-pe26008",
+      "title": "The Airbag That Saves You in a Crash Can Burn You. NHTSA Is Probing 1.24 Million Explorers."
     }
   ]
 }
