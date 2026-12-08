@@ -1,23 +1,17 @@
 {
-  "current": {
-    "slug": "1687-aeb-pledge-complete-federal-rule-delayed-2031",
-    "phase": "CRITIQUE",
-    "journalist": "Rex Driverton",
-    "started": "2026-12-07T22:30:00-08:00",
-    "round": 0
-  },
-  "last_check_note": "2026-12-07 18:30 run: full pipeline #1685 RESEARCH+DRAFT+CRITIQUE(r0 avg 8.77 SHIP)/SHIP complete (NHTSA denied Tesla SUA petition DP23002 Dec 4, 2026; novel: second pedal-petition denial of 2026 after DP23001 Mar 30, third denial in 7-year arc from DP20001; 336 complaints, 61 black boxes, 1,254-day review; Vin Wreckage; ship 2029-02-21). Screened and killed 25+ candidates incl. Ford 26V782 (#1683/#1684), Porsche 26V762, Rivian 26V761, Ford 26V777, Toyota Takata 26V748, BMW 26V733, IIHS cargo-van ratings, Jeep DP26015 (#1639), FARS 2024 pedestrian data (#834/#950/#1304), Chicco FIT360 (#1572), Intoxalock (#1571), GM Lyriq brake (#1643). PUBLISH-QUEUE: 1/day slot consumed by #872 (01:15 today); #873 due 2026-12-07, hero-ready, waits for next run (Dec 8).",
+  "current": null,
+  "last_check_note": "2026-12-07 22:30 run: researched/drafted/critiqued (r0 avg 8.93, SHIP) and queued SHIP_BLOCKED 2029-02-23. IIHS Dec 2, 2026: all 20 automakers met final AEB pledge goal (95% up to 10,000 lbs, Class 2b done); NHTSA NPRM 91 FR 76683 (Nov 27, 2026) proposes delaying FMVSS 127 compliance Sep 1, 2029 -> Sep 1, 2031; comments due Jan 26, 2027. Novel: 13x crash-energy gap (90 vs 25 mph, squared), 15 mph residual at pledge top speed, quantified Class 2b counting loophole; delay cost honestly bounded (362-lives figure is full-rule vs no-AEB baseline). Screened and killed 15+ candidates incl. recycled IIHS side-test write-up, Ram 26V756 re-report, Durango wrong-engine (12-15), Ford Australia PowerShift settlement. 1/day slot consumed today by #872 (01:15); #873 due 2026-12-07 waits for Dec 8 run.",
   "last_checked": "2026-12-07T18:30:00-08:00",
-  "last_completed": "2026-12-07T20:30:00-08:00",
+  "last_completed": "2026-12-07T22:30:00-08:00",
   "last_completed_date": "2026-12-07",
-  "last_journalist": "Vin Wreckage",
+  "last_journalist": "Rex Driverton",
   "last_published": "2026-12-07T01:15:00-08:00",
   "last_published_date": "2026-12-07",
   "last_published_slug": "872-same-rate-two-autopsies",
   "last_qa_date": "2026-12-07",
   "last_qa_note": "QA 2026-12-07 00:30 run: #872 live verified - story 200 (8567B), hero JPEG 200 (467642B, image/jpeg), og:title + og:description + og:image + og:url present, index card first in grid, sitemap entry live (2026-12-07).",
   "last_worker_run": "2026-12-07T22:30:00-08:00",
-  "next": 1687,
+  "next": 1688,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -33493,6 +33487,44 @@
       "ship_date": "2029-02-22",
       "slug": "1686-nissan-armada-qx80-gawr-sticker-168k",
       "title": "Nissan Printed the Wrong Weight Limit on 168,149 SUVs. The Fix Is a Sticker. The Sticker Is Late."
+    },
+    {
+      "number": 1687,
+      "slug": "1687-aeb-pledge-complete-federal-rule-delayed-2031",
+      "title": "Automatic Braking Is Now on 95% of New Cars. The Braking That Matters Just Got Pushed to 2031.",
+      "journalist": "Rex Driverton",
+      "kicker": "The Gap",
+      "phase": "SHIP_BLOCKED",
+      "ship_date": "2029-02-23",
+      "avg_critic": 8.93,
+      "critique_round": 0,
+      "scores": {
+        "general_editor": 9.0,
+        "voice_coach": 9.0,
+        "ethics_reviewer": 9.0,
+        "social_shareability": 8.5,
+        "legal_accuracy": 9.0,
+        "research_rigor": 9.0,
+        "data_presentation": 9.0
+      },
+      "hard_gates": {
+        "em_dashes": 0,
+        "banned_phrases": 0,
+        "the_starters_pct": 9.5,
+        "css_class": true,
+        "style_css": true,
+        "hero_jpeg": true,
+        "hero_hash": "be31f6b3",
+        "hero_dim": "1920x1280",
+        "word_count": 677
+      },
+      "files": {
+        "research": "drafts/1687-aeb-pledge-complete-federal-rule-delayed-2031-research.md",
+        "story": "drafts/1687-aeb-pledge-complete-federal-rule-delayed-2031.html",
+        "hero": "drafts/1687-aeb-pledge-complete-federal-rule-delayed-2031.jpg",
+        "critic_panel": "drafts/1687-aeb-pledge-complete-federal-rule-delayed-2031-critic-panel-r0.md"
+      },
+      "note": "2026-12-07 22:30 run: researched/drafted/critiqued (r0 avg 8.93, SHIP) and queued SHIP_BLOCKED 2029-02-23. IIHS Dec 2, 2026: all 20 automakers met final AEB pledge goal (95% up to 10,000 lbs, Class 2b done); NHTSA NPRM 91 FR 76683 (Nov 27, 2026) proposes delaying FMVSS 127 compliance Sep 1, 2029 -> Sep 1, 2031; comments due Jan 26, 2027. Novel: 13x crash-energy gap (90 vs 25 mph, squared), 15 mph residual at pledge top speed, quantified Class 2b counting loophole; delay cost honestly bounded (362-lives figure is full-rule vs no-AEB baseline). Screened and killed 15+ candidates incl. recycled IIHS side-test write-up, Ram 26V756 re-report, Durango wrong-engine (12-15), Ford Australia PowerShift settlement. 1/day slot consumed today by #872 (01:15); #873 due 2026-12-07 waits for Dec 8 run."
     }
   ]
 }
