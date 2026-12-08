@@ -115,7 +115,7 @@ This is a caught-early defect with no crashes, no injuries, and an estimated fiv
 5. If you find a loose or missing Huck collar or pin, report it to NHTSA (888-327-4236 or nhtsa.gov) — the entire population estimate runs on field reports.
 
 ## Sources (for references section)
-1. NHTSA, Part 573 Safety Recall Report 26V768, Blue Bird Body Company (Amendment 1, Dec 1, 2026). https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V768-2261.pdf (link to be verified at draft time; cite as NHTSA Part 573 26V768 if the PDF path differs)
+1. NHTSA, Part 573 Safety Recall Report 26V768, Blue Bird Body Company (Amendment 1, Dec 1, 2026) — verified primary PDF, 8 pages. https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V768-4435.pdf
 2. NHTSA, Part 573 Safety Recall Report 26E078, Hendrickson USA, L.L.C. (Nov 11, 2026). https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26E078-3212.pdf
 3. Motoring Chronicle, "Blue Bird Recalls 4,981 School Buses as Front Axle Pins Can Work Loose," Dec 2026. https://motoringchronicle.com/blue-bird-recalls-4-981-school-buses-as-front-axle-pins-can-work-loose/
 4. NHTSA recall record 26V768000 (Blue Bird, 4,981 school buses) and 26V767000 (199 transit buses). https://www.nhtsa.gov/recalls
