@@ -1,5 +1,10 @@
 {
-  "current": null,
+  "current": {
+    "journalist": "Axle McScatter",
+    "phase": "DRAFT",
+    "slug": "1689-december-week-one-recall-census-871892-filed-ford-89-percent",
+    "started": "2026-12-08T02:30:00-08:00"
+  },
   "last_check_note": "2026-12-07 22:30 run: researched/drafted/critiqued (r0 avg 8.93, SHIP) and queued SHIP_BLOCKED 2029-02-23. IIHS Dec 2, 2026: all 20 automakers met final AEB pledge goal (95% up to 10,000 lbs, Class 2b done); NHTSA NPRM 91 FR 76683 (Nov 27, 2026) proposes delaying FMVSS 127 compliance Sep 1, 2029 -> Sep 1, 2031; comments due Jan 26, 2027. Novel: 13x crash-energy gap (90 vs 25 mph, squared), 15 mph residual at pledge top speed, quantified Class 2b counting loophole; delay cost honestly bounded (362-lives figure is full-rule vs no-AEB baseline). Screened and killed 15+ candidates incl. recycled IIHS side-test write-up, Ram 26V756 re-report, Durango wrong-engine (12-15), Ford Australia PowerShift settlement. 1/day slot consumed today by #872 (01:15); #873 due 2026-12-07 waits for Dec 8 run.",
   "last_checked": "2026-12-07T18:30:00-08:00",
   "last_completed": "2026-12-08T01:00:00-08:00",
@@ -2907,6 +2912,7 @@
       "note": "Original contribution: rate decomposed as (fatal-crash involvements/100M VMT) x (occupant deaths/100 involvements), Pearson r=0.293 (near-independent axes). Matched-rate opposite-path pairs: E-350 vs Buick Century (2.51 vs 2.41), Tahoe vs Cavalier (2.49 vs 2.43), Camry vs HHR (2.03 vs 2.12), Corvette vs Suburban (1.52 vs 1.36). Hook: IIHS commercial-vehicle ratings (The Drive, Mar 23 2026) focus on avoidance; the E-350 data says why. Round-0 pass 8.86 avg; 7/7 >= 8.5; all hard gates pass incl. rhythm (2 rewrite rounds for short_pct/The-starters). PUBLISH-QUEUE 2026-12-06 18:30 run: due today (ship 2026-12-06) with hero ready, but 1/day gate consumed (Publish #858 at 00:30 today); ships earliest 2026-12-07. | 2026-12-07 00:30 run: published as #872 (earliest-due SHIP_BLOCKED, ship 2026-12-06; 1/day slot; 0 prior publishes today). Pre-ship re-verification: em 0, banned 0, The 2.8%, class=story, style.css, hero JPEG 2240x1120 hash d3088470. Publish transforms: og:image/twitter/canonical/JSON-LD added, dateline Sep 10 -> Dec 7, 2026, hero renamed to images/872-...jpg?v=d3088470. QA live-verified: story 200 (8567B), hero JPEG 200 (467642B, image/jpeg), og:title + og:description + og:image + og:url present, index card first in grid, sitemap entry live (2026-12-07).",
       "number": 872,
       "phase": "PUBLISHED",
+      "publish_commit": "ad4b18f2",
       "scores": {
         "data_presentation": 9.0,
         "ethics_reviewer": 8.5,
@@ -2919,8 +2925,7 @@
       "ship_date": "2026-12-06",
       "slug": "same-rate-two-autopsies",
       "started": "2026-09-10T13:30:00-07:00",
-      "title": "Same Death Rate, Two Different Autopsies",
-      "publish_commit": "ad4b18f2"
+      "title": "Same Death Rate, Two Different Autopsies"
     },
     {
       "blocked_reason": "1/day gate consumed on 2026-09-10; queue slot after #872 (2026-11-15) is 2026-11-16",
@@ -32821,174 +32826,174 @@
       "title": "Roll Down the Window, Pop Open the Door: Rivian's 114 Cars That Mishear You"
     },
     {
-      "number": 1671,
-      "slug": "1671-rivian-five-stars-wrong-truck-photo",
-      "title": "Rivian's First Five Stars Came With a Photo of the Wrong Truck",
-      "journalist": "Rex Driverton",
-      "kicker": "Investigation",
-      "phase": "SHIP_BLOCKED",
-      "ship_date": "2029-02-07",
+      "avg_critic": 8.84,
       "created": "2026-12-06",
       "critique_round": 0,
-      "avg_critic": 8.84,
-      "scores": {
-        "general_editor": 8.8,
-        "voice_coach": 8.8,
-        "ethics_reviewer": 9.0,
-        "social_shareability": 8.7,
-        "legal_accuracy": 9.0,
-        "research_rigor": 8.9,
-        "data_presentation": 8.7
+      "files": {
+        "critic_panel": "drafts/1671-rivian-five-stars-wrong-truck-photo-critic-panel-r0.md",
+        "hero": "drafts/1671-rivian-five-stars-wrong-truck-photo.jpg",
+        "research": "drafts/1671-rivian-five-stars-wrong-truck-photo-research.md",
+        "story": "drafts/1671-rivian-five-stars-wrong-truck-photo.html"
       },
       "hard_gates": {
-        "em_dashes": 0,
         "banned_phrases": 0,
-        "the_starters_pct": 2.9,
         "css_class": true,
-        "style_css": true,
-        "hero_jpeg": true,
+        "em_dashes": 0,
         "hero_dim": "1920x1280",
         "hero_hash": "b619a378",
+        "hero_jpeg": true,
         "sentence_rhythm": {
-          "variance": 967.3,
-          "short_pct": 5.8,
           "long_pct": 50.0,
-          "passed": true
+          "passed": true,
+          "short_pct": 5.8,
+          "variance": 967.3
         },
+        "style_css": true,
+        "the_starters_pct": 2.9,
         "word_count": 1200
       },
-      "files": {
-        "research": "drafts/1671-rivian-five-stars-wrong-truck-photo-research.md",
-        "story": "drafts/1671-rivian-five-stars-wrong-truck-photo.html",
-        "hero": "drafts/1671-rivian-five-stars-wrong-truck-photo.jpg",
-        "critic_panel": "drafts/1671-rivian-five-stars-wrong-truck-photo-critic-panel-r0.md"
+      "journalist": "Rex Driverton",
+      "kicker": "Investigation",
+      "note": "2026-12-06 12:30 run: full pipeline #1671 done (RESEARCH/DRAFT/CRITIQUE r0 8.84 SHIP/SHIP_BLOCKED 2029-02-07). Novel: NHTSA first 5-star overall for R1T/R1S (Dec 4, 2026) with R1T frontal result illustrated by R1S photo, R1T absent from NHTSA 2026 test list, no named commissioner; rollover table (R1S 13.3% worst of 7 big EVs, Ioniq 9 best 9.9%, 34% relative gap); 250-lb rule vs ~3,500-lb gap (14x window); 165,200 deliveries over 5y3m before first star. Pre-panel fix: rhythm short_pct 22.0% -> 5.8% via 6 fragment merges. Queued SHIP_BLOCKED for 2029-02-07 (1 day after #1670, 2029-02-06).",
+      "number": 1671,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.7,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.8,
+        "legal_accuracy": 9.0,
+        "research_rigor": 8.9,
+        "social_shareability": 8.7,
+        "voice_coach": 8.8
       },
-      "note": "2026-12-06 12:30 run: full pipeline #1671 done (RESEARCH/DRAFT/CRITIQUE r0 8.84 SHIP/SHIP_BLOCKED 2029-02-07). Novel: NHTSA first 5-star overall for R1T/R1S (Dec 4, 2026) with R1T frontal result illustrated by R1S photo, R1T absent from NHTSA 2026 test list, no named commissioner; rollover table (R1S 13.3% worst of 7 big EVs, Ioniq 9 best 9.9%, 34% relative gap); 250-lb rule vs ~3,500-lb gap (14x window); 165,200 deliveries over 5y3m before first star. Pre-panel fix: rhythm short_pct 22.0% -> 5.8% via 6 fragment merges. Queued SHIP_BLOCKED for 2029-02-07 (1 day after #1670, 2029-02-06)."
+      "ship_date": "2029-02-07",
+      "slug": "1671-rivian-five-stars-wrong-truck-photo",
+      "title": "Rivian's First Five Stars Came With a Photo of the Wrong Truck"
     },
     {
-      "number": 1672,
-      "slug": "1672-ford-explorer-headlight-fades-to-dark-26v774",
-      "title": "Your Explorer's Headlight Doesn't Burn Out. It Slowly Goes Blind.",
-      "journalist": "Clara Rollover",
-      "kicker": "Investigation",
-      "phase": "SHIP_BLOCKED",
-      "ship_date": "2029-02-08",
-      "critique_round": 1,
       "avg_critic": 8.93,
-      "scores": {
-        "general_editor": 8.5,
-        "voice_coach": 9.0,
-        "ethics_reviewer": 9.0,
-        "social_shareability": 9.0,
-        "legal_accuracy": 9.0,
-        "research_rigor": 9.0,
-        "data_presentation": 9.0
+      "critique_round": 1,
+      "files": {
+        "critic_panel": "drafts/1672-ford-explorer-headlight-fades-to-dark-26v774-critic-panel-r1.md",
+        "hero": "drafts/1672-ford-explorer-headlight-fades-to-dark-26v774.jpg",
+        "research": "drafts/1672-ford-explorer-headlight-fades-to-dark-26v774-research.md",
+        "story": "drafts/1672-ford-explorer-headlight-fades-to-dark-26v774.html"
       },
       "hard_gates": {
-        "em_dashes": 0,
         "banned_phrases": 0,
-        "the_starters_pct": 12.7,
         "css_class": true,
-        "style_css": true,
-        "hero_jpeg": true,
+        "em_dashes": 0,
         "hero_dim": "1920x1280",
         "hero_hash": "ddc7635d",
+        "hero_jpeg": true,
         "rhythm_long_pct": 53.1,
         "rhythm_short_pct": 14.3,
         "rhythm_variance": 511.0,
+        "style_css": true,
+        "the_starters_pct": 12.7,
         "word_count": 1365
       },
-      "files": {
-        "research": "drafts/1672-ford-explorer-headlight-fades-to-dark-26v774-research.md",
-        "story": "drafts/1672-ford-explorer-headlight-fades-to-dark-26v774.html",
-        "hero": "drafts/1672-ford-explorer-headlight-fades-to-dark-26v774.jpg",
-        "critic_panel": "drafts/1672-ford-explorer-headlight-fades-to-dark-26v774-critic-panel-r1.md"
-      },
-      "note": "2026-12-06 14:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.64, Rigor 8.0 -> revise; r1 avg 8.93 SHIP)/SHIP complete; queued SHIP_BLOCKED 2029-02-08 (1 day after latest SHIP_BLOCKED 2029-02-07). Angle: NHTSA 26V774 (filed Nov 24, 2026) into Explorer left low beam LED mounted badly to heatsink; gradual fade not sudden failure, 1% defect estimate = ~154 of 15,356, warning letters Dec 14-18 vs remedy letters Q2 2027 (3-6 month gap), youngest cars ~2.5 months old at Oct 9 CCRG review and ~4 months at filing, Explorer tally 14->17 with Police Interceptor scope caveat. Round-0 rigor fixes: CCRG age (80 days), tally delta (26V726 Nov 2 police-only predates census), letter gap 3-6 months. Duplicate-screen: Ford 26V782 #1631/#1662, Porsche 26V762 #1633/#1665, Compass 26V772 #1627, DP26015 #1639, Tesla DP23002 #1658, Palisade DP26013 #1538, Honda EA26007 #1604, H1 2026 estimates #1458/#1494/#1598, GV80 26V766 #1632, AEB pledge #1646, children 2024 #1407/#1618, FMVSS 213a #1644, Thomas Built 26V702 #1369, PACCAR 26V744 #1542, BMW 26V731 #1511, Rivian 26V761 #1581, Ford 26V781 #1657, Ford 26V777 #1653, Ford 26V776 (6 cars, too small standalone), FARS sober-death paradoxes #1064/#1220/#1013/#908. Gates r1: em 0, banned 0, The 12.7%, rhythm PASS (variance 511.0, short 14.3%), hero JPEG 1920x1280 ?v=ddc7635d."
-    },
-    {
-      "number": 1673,
-      "slug": "1673-2026-biggest-recall-year-decade",
-      "title": "37.8 Million Cars Recalled in 2026. About Half Will Never Be Fixed.",
-      "journalist": "Axle McScatter",
-      "kicker": "By The Numbers",
+      "journalist": "Clara Rollover",
+      "kicker": "Investigation",
+      "note": "2026-12-06 14:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.64, Rigor 8.0 -> revise; r1 avg 8.93 SHIP)/SHIP complete; queued SHIP_BLOCKED 2029-02-08 (1 day after latest SHIP_BLOCKED 2029-02-07). Angle: NHTSA 26V774 (filed Nov 24, 2026) into Explorer left low beam LED mounted badly to heatsink; gradual fade not sudden failure, 1% defect estimate = ~154 of 15,356, warning letters Dec 14-18 vs remedy letters Q2 2027 (3-6 month gap), youngest cars ~2.5 months old at Oct 9 CCRG review and ~4 months at filing, Explorer tally 14->17 with Police Interceptor scope caveat. Round-0 rigor fixes: CCRG age (80 days), tally delta (26V726 Nov 2 police-only predates census), letter gap 3-6 months. Duplicate-screen: Ford 26V782 #1631/#1662, Porsche 26V762 #1633/#1665, Compass 26V772 #1627, DP26015 #1639, Tesla DP23002 #1658, Palisade DP26013 #1538, Honda EA26007 #1604, H1 2026 estimates #1458/#1494/#1598, GV80 26V766 #1632, AEB pledge #1646, children 2024 #1407/#1618, FMVSS 213a #1644, Thomas Built 26V702 #1369, PACCAR 26V744 #1542, BMW 26V731 #1511, Rivian 26V761 #1581, Ford 26V781 #1657, Ford 26V777 #1653, Ford 26V776 (6 cars, too small standalone), FARS sober-death paradoxes #1064/#1220/#1013/#908. Gates r1: em 0, banned 0, The 12.7%, rhythm PASS (variance 511.0, short 14.3%), hero JPEG 1920x1280 ?v=ddc7635d.",
+      "number": 1672,
       "phase": "SHIP_BLOCKED",
-      "ship_date": "2029-02-09",
       "scores": {
-        "general_editor": 9.0,
-        "voice_coach": 9.0,
+        "data_presentation": 9.0,
         "ethics_reviewer": 9.0,
-        "social_shareability": 9.0,
+        "general_editor": 8.5,
         "legal_accuracy": 9.0,
         "research_rigor": 9.0,
-        "data_presentation": 9.0
+        "social_shareability": 9.0,
+        "voice_coach": 9.0
       },
+      "ship_date": "2029-02-08",
+      "slug": "1672-ford-explorer-headlight-fades-to-dark-26v774",
+      "title": "Your Explorer's Headlight Doesn't Burn Out. It Slowly Goes Blind."
+    },
+    {
       "avg_critic": 9.0,
       "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1673-2026-biggest-recall-year-decade-critic-panel-r0.md",
+        "hero": "drafts/1673-2026-biggest-recall-year-decade.jpg",
+        "research": "drafts/1673-2026-biggest-recall-year-decade-research.md",
+        "story": "drafts/1673-2026-biggest-recall-year-decade.html"
+      },
       "hard_gates": {
-        "em_dashes": 0,
         "banned_phrases": 0,
-        "the_starters_pct": 0.0,
         "css_class": true,
-        "style_css": true,
-        "hero_jpeg": true,
+        "em_dashes": 0,
         "hero_dim": "1920x1280",
         "hero_hash": "5b0cb599",
-        "rhythm_variance": 533.7,
-        "rhythm_short_pct": 7.3,
+        "hero_jpeg": true,
         "rhythm_long_pct": 51.2,
         "rhythm_pass": true,
+        "rhythm_short_pct": 7.3,
+        "rhythm_variance": 533.7,
+        "style_css": true,
+        "the_starters_pct": 0.0,
         "word_count": 1017
       },
-      "files": {
-        "research": "drafts/1673-2026-biggest-recall-year-decade-research.md",
-        "story": "drafts/1673-2026-biggest-recall-year-decade.html",
-        "hero": "drafts/1673-2026-biggest-recall-year-decade.jpg",
-        "critic_panel": "drafts/1673-2026-biggest-recall-year-decade-critic-panel-r0.md"
-      },
-      "note": "2026-12-06 16:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 9.00 SHIP)/SHIP complete; queued SHIP_BLOCKED 2029-02-09 (1 day after latest SHIP_BLOCKED 2029-02-08). Angle: 2026 YTD recall census (MotorBiscuit Dec 3 update of NHTSA data, Jan 1-Nov 30): 759 recalls / 37.8M vehicles, decade high vs 2023 34.8M; fewer campaigns (-5.1%) but +38.5% vehicles = consolidation +46% vehicles/campaign (49,802 vs 34,125, original calc); Ford 86 > Toyota+Chevy+Lincoln combined (69); 48% completion rate -> ~19.7M unrepaired projection; Dec part-one 869,969 (#1664) pushes final past 38.7M. Round-0 panel 9.00 all 7 at 9.0; pre-panel rhythm fix (short 19.6% -> 7.3% via 4 fragment merges). Duplicate-screen: Ford count record #1048/#1049 (Oct, count story), brand censuses #1473-#1522 (model-year cut), #1586 recount, #1664 Dec part-one (cited as add-on); Camry Hybrid cluster 508,354 and Honda sealant-bottle 26V366 uncovered supporting details. Gates r0: em 0, banned 0, The 0.0%, rhythm PASS (variance 533.7, short 7.3%), hero JPEG 1920x1280 ?v=5b0cb599."
-    },
-    {
-      "number": 1674,
-      "slug": "1674-ford-one-engine-two-recalls-poison-fire",
-      "title": "Same Engine, Same Day, Two Recalls: Poison In, Fuel Out",
-      "journalist": "Dale Impactor III",
-      "kicker": "Investigation",
+      "journalist": "Axle McScatter",
+      "kicker": "By The Numbers",
+      "note": "2026-12-06 16:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 9.00 SHIP)/SHIP complete; queued SHIP_BLOCKED 2029-02-09 (1 day after latest SHIP_BLOCKED 2029-02-08). Angle: 2026 YTD recall census (MotorBiscuit Dec 3 update of NHTSA data, Jan 1-Nov 30): 759 recalls / 37.8M vehicles, decade high vs 2023 34.8M; fewer campaigns (-5.1%) but +38.5% vehicles = consolidation +46% vehicles/campaign (49,802 vs 34,125, original calc); Ford 86 > Toyota+Chevy+Lincoln combined (69); 48% completion rate -> ~19.7M unrepaired projection; Dec part-one 869,969 (#1664) pushes final past 38.7M. Round-0 panel 9.00 all 7 at 9.0; pre-panel rhythm fix (short 19.6% -> 7.3% via 4 fragment merges). Duplicate-screen: Ford count record #1048/#1049 (Oct, count story), brand censuses #1473-#1522 (model-year cut), #1586 recount, #1664 Dec part-one (cited as add-on); Camry Hybrid cluster 508,354 and Honda sealant-bottle 26V366 uncovered supporting details. Gates r0: em 0, banned 0, The 0.0%, rhythm PASS (variance 533.7, short 7.3%), hero JPEG 1920x1280 ?v=5b0cb599.",
+      "number": 1673,
       "phase": "SHIP_BLOCKED",
-      "ship_date": "2029-02-10",
       "scores": {
-        "general_editor": 9.0,
-        "voice_coach": 9.0,
+        "data_presentation": 9.0,
         "ethics_reviewer": 9.0,
-        "social_shareability": 8.5,
+        "general_editor": 9.0,
         "legal_accuracy": 9.0,
         "research_rigor": 9.0,
-        "data_presentation": 9.0
+        "social_shareability": 9.0,
+        "voice_coach": 9.0
       },
+      "ship_date": "2029-02-09",
+      "slug": "1673-2026-biggest-recall-year-decade",
+      "title": "37.8 Million Cars Recalled in 2026. About Half Will Never Be Fixed."
+    },
+    {
       "avg_critic": 8.93,
       "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1674-ford-one-engine-two-recalls-poison-fire-critic-panel-r0.md",
+        "hero": "drafts/1674-ford-one-engine-two-recalls-poison-fire.jpg",
+        "research": "drafts/1674-ford-one-engine-two-recalls-poison-fire-research.md",
+        "story": "drafts/1674-ford-one-engine-two-recalls-poison-fire.html"
+      },
       "hard_gates": {
-        "em_dashes": 0,
         "banned_phrases": 0,
-        "the_starters_pct": 3.9,
         "css_class": true,
-        "style_css": true,
-        "hero_jpeg": true,
+        "em_dashes": 0,
         "hero_dim": "2048x1152",
         "hero_hash": "1bfb2228",
-        "rhythm_variance": 821.5,
-        "rhythm_short_pct": 5.9,
+        "hero_jpeg": true,
         "rhythm_long_pct": 51.0,
         "rhythm_pass": true,
+        "rhythm_short_pct": 5.9,
+        "rhythm_variance": 821.5,
+        "style_css": true,
+        "the_starters_pct": 3.9,
         "word_count": 1000
       },
-      "files": {
-        "research": "drafts/1674-ford-one-engine-two-recalls-poison-fire-research.md",
-        "story": "drafts/1674-ford-one-engine-two-recalls-poison-fire.html",
-        "hero": "drafts/1674-ford-one-engine-two-recalls-poison-fire.jpg",
-        "critic_panel": "drafts/1674-ford-one-engine-two-recalls-poison-fire-critic-panel-r0.md"
+      "journalist": "Dale Impactor III",
+      "kicker": "Investigation",
+      "note": "2026-12-06 18:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.93 SHIP)/SHIP complete; queued SHIP_BLOCKED 2029-02-10 (1 day after latest SHIP_BLOCKED 2029-02-09). Angle: Ford filed TWO recalls same day Nov 24, 2026 for the same 1.5L Escape/Bronco Sport engine, consecutive internal numbers 26S83 (fuel pump, 6 cars) + 26S84 (CO, 704,152); 117,359:1 population ratio; combined distinct 704,158; 18% defect -> ~126,747 cracked converters; Dec 4 amendment deleted Ford's own no-risk-while-driving assurance after NHTSA pushback (10 days); 2.0L Bronco Sport ODI 11781899 same symptom outside 1.5L-only scope; dealer notice 697,251 vs federal 704,152 (6,901 gap); remedy gap (6-car fix ready now, 704k fix Aug 2027, ~19 months after deaths). Round-0 panel 8.93 all 7 >= 8.5; pre-panel rhythm fix (short 16.1% -> 5.9% via 6 fragment merges). Duplicate-screen: Ford 26V782 #1631/#1662/#1669 (none cover 26V776 or Dec 4 amendment), Porsche 26V762 #1633/#1665, Jeep DP26015 #1639, BMW X3 pedestrian #1624, Durango 26V760 #1603, GV80 26V766 #1632. Gates r0: em 0, banned 0, The 3.9%, rhythm PASS (variance 821.5, short 5.9%), hero JPEG 2048x1152 ?v=1bfb2228.",
+      "number": 1674,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 9.0,
+        "ethics_reviewer": 9.0,
+        "general_editor": 9.0,
+        "legal_accuracy": 9.0,
+        "research_rigor": 9.0,
+        "social_shareability": 8.5,
+        "voice_coach": 9.0
       },
-      "note": "2026-12-06 18:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.93 SHIP)/SHIP complete; queued SHIP_BLOCKED 2029-02-10 (1 day after latest SHIP_BLOCKED 2029-02-09). Angle: Ford filed TWO recalls same day Nov 24, 2026 for the same 1.5L Escape/Bronco Sport engine, consecutive internal numbers 26S83 (fuel pump, 6 cars) + 26S84 (CO, 704,152); 117,359:1 population ratio; combined distinct 704,158; 18% defect -> ~126,747 cracked converters; Dec 4 amendment deleted Ford's own no-risk-while-driving assurance after NHTSA pushback (10 days); 2.0L Bronco Sport ODI 11781899 same symptom outside 1.5L-only scope; dealer notice 697,251 vs federal 704,152 (6,901 gap); remedy gap (6-car fix ready now, 704k fix Aug 2027, ~19 months after deaths). Round-0 panel 8.93 all 7 >= 8.5; pre-panel rhythm fix (short 16.1% -> 5.9% via 6 fragment merges). Duplicate-screen: Ford 26V782 #1631/#1662/#1669 (none cover 26V776 or Dec 4 amendment), Porsche 26V762 #1633/#1665, Jeep DP26015 #1639, BMW X3 pedestrian #1624, Durango 26V760 #1603, GV80 26V766 #1632. Gates r0: em 0, banned 0, The 3.9%, rhythm PASS (variance 821.5, short 5.9%), hero JPEG 2048x1152 ?v=1bfb2228."
+      "ship_date": "2029-02-10",
+      "slug": "1674-ford-one-engine-two-recalls-poison-fire",
+      "title": "Same Engine, Same Day, Two Recalls: Poison In, Fuel Out"
     },
     {
       "avg_critic": 8.86,
@@ -33194,88 +33199,88 @@
       "title": "Waymo Recalled Its Entire Fleet. The June Fix Lasted Three Months."
     },
     {
-      "number": 1680,
-      "slug": "1680-dodge-journey-traps-driver-burning-car-ea24-003",
-      "title": "She Pulled Over. The Car Caught Fire. The Doors Wouldn't Let Her Out.",
-      "journalist": "Vin Wreckage",
-      "kicker": "Existential Dread",
-      "phase": "SHIP_BLOCKED",
-      "ship_date": "2029-02-16",
-      "started": "2026-12-07T06:30:00-08:00",
-      "critique_round": 0,
       "avg_critic": 8.66,
-      "scores": {
-        "general_editor": 8.6,
-        "voice_coach": 8.7,
-        "ethics_reviewer": 9.0,
-        "social_shareability": 8.6,
-        "legal_accuracy": 8.7,
-        "research_rigor": 8.5,
-        "data_presentation": 8.5
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1680-dodge-journey-traps-driver-burning-car-ea24-003-critic-panel-r0.md",
+        "hero": "drafts/1680-dodge-journey-traps-driver-burning-car-ea24-003.jpg",
+        "research": "drafts/1680-dodge-journey-traps-driver-burning-car-ea24-003-research.md",
+        "story": "drafts/1680-dodge-journey-traps-driver-burning-car-ea24-003.html"
       },
       "hard_gates": {
-        "em_dashes": 0,
         "banned_phrases": 0,
-        "the_starters_pct": 0.0,
         "css_class": true,
-        "style_css": true,
-        "hero_jpeg": true,
+        "em_dashes": 0,
         "hero_dim": "1920x1280",
         "hero_hash": "f2e184aa",
+        "hero_jpeg": true,
         "rhythm_pass": true,
-        "rhythm_variance": 1270.3,
         "rhythm_short_pct": 6.9,
+        "rhythm_variance": 1270.3,
+        "style_css": true,
+        "the_starters_pct": 0.0,
         "word_count": 1183
       },
-      "files": {
-        "research": "drafts/1680-dodge-journey-traps-driver-burning-car-ea24-003-research.md",
-        "story": "drafts/1680-dodge-journey-traps-driver-burning-car-ea24-003.html",
-        "hero": "drafts/1680-dodge-journey-traps-driver-burning-car-ea24-003.jpg",
-        "critic_panel": "drafts/1680-dodge-journey-traps-driver-burning-car-ea24-003-critic-panel-r0.md"
+      "journalist": "Vin Wreckage",
+      "kicker": "Existential Dread",
+      "note": "2026-12-07 06:30 run: #1680 (Dodge Journey entrapment EA24-003: 992,643 cars, Mary Frahm died Dec 9, 2022, probe 858 days open vs 18-month target; Vin Wreckage) RESEARCH->DRAFT->CRITIQUE complete. Round-0 panel VERDICT: SHIP (avg 8.66, all 7 >= 8.5; gates: em 0, banned 0, The 0.0%, rhythm var 1270.3 / short 6.9% / long 44.8%, hero JPEG 1920x1280 ?v=f2e184aa). Novel: child-lock paradox (FCA defense addresses rear doors, victim was the driver), 1,459 days since death, 2009 connector-recall thread. Non-blocking: OIG 1,001-day EA average context, timeline table, fiance accent. Queued SHIP_BLOCKED for 2029-02-16. 1/day slot already consumed today (Publish #872); no publish this run; #873 (due today) waits for next run.",
+      "number": 1680,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.5,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.6,
+        "legal_accuracy": 8.7,
+        "research_rigor": 8.5,
+        "social_shareability": 8.6,
+        "voice_coach": 8.7
       },
-      "note": "2026-12-07 06:30 run: #1680 (Dodge Journey entrapment EA24-003: 992,643 cars, Mary Frahm died Dec 9, 2022, probe 858 days open vs 18-month target; Vin Wreckage) RESEARCH->DRAFT->CRITIQUE complete. Round-0 panel VERDICT: SHIP (avg 8.66, all 7 >= 8.5; gates: em 0, banned 0, The 0.0%, rhythm var 1270.3 / short 6.9% / long 44.8%, hero JPEG 1920x1280 ?v=f2e184aa). Novel: child-lock paradox (FCA defense addresses rear doors, victim was the driver), 1,459 days since death, 2009 connector-recall thread. Non-blocking: OIG 1,001-day EA average context, timeline table, fiance accent. Queued SHIP_BLOCKED for 2029-02-16. 1/day slot already consumed today (Publish #872); no publish this run; #873 (due today) waits for next run."
+      "ship_date": "2029-02-16",
+      "slug": "1680-dodge-journey-traps-driver-burning-car-ea24-003",
+      "started": "2026-12-07T06:30:00-08:00",
+      "title": "She Pulled Over. The Car Caught Fire. The Doors Wouldn't Let Her Out."
     },
     {
-      "number": 1681,
-      "slug": "1681-volkswagen-mib3-screen-kills-backup-camera",
-      "title": "Your Backup Camera Lives Inside a Screen That Freezes. Volkswagen Has Known Since 2020.",
-      "journalist": "Mia Crumplezone",
-      "kicker": "Investigation",
-      "phase": "SHIP_BLOCKED",
-      "ship_date": "2029-02-17",
-      "started": "2026-12-07T10:30:00-08:00",
-      "critique_round": 0,
       "avg_critic": 8.71,
-      "scores": {
-        "general_editor": 8.6,
-        "voice_coach": 8.7,
-        "ethics_reviewer": 9.0,
-        "social_shareability": 8.6,
-        "legal_accuracy": 8.7,
-        "research_rigor": 8.8,
-        "data_presentation": 8.6
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1681-volkswagen-mib3-screen-kills-backup-camera-critic-panel-r0.md",
+        "hero": "drafts/1681-volkswagen-mib3-screen-kills-backup-camera.jpg",
+        "research": "drafts/1681-volkswagen-mib3-screen-kills-backup-camera-research.md",
+        "story": "drafts/1681-volkswagen-mib3-screen-kills-backup-camera.html"
       },
       "hard_gates": {
-        "em_dashes": 0,
         "banned_phrases": 0,
-        "the_starters_pct": 3.0,
         "css_class": true,
-        "style_css": true,
-        "hero_jpeg": true,
+        "em_dashes": 0,
         "hero_dim": "1920x1280",
         "hero_hash": "c78d3495",
+        "hero_jpeg": true,
         "rhythm_pass": true,
-        "rhythm_variance": 1013.8,
         "rhythm_short_pct": 13.4,
+        "rhythm_variance": 1013.8,
+        "style_css": true,
+        "the_starters_pct": 3.0,
         "word_count": 1276
       },
-      "files": {
-        "research": "drafts/1681-volkswagen-mib3-screen-kills-backup-camera-research.md",
-        "story": "drafts/1681-volkswagen-mib3-screen-kills-backup-camera.html",
-        "hero": "drafts/1681-volkswagen-mib3-screen-kills-backup-camera.jpg",
-        "critic_panel": "drafts/1681-volkswagen-mib3-screen-kills-backup-camera-critic-panel-r0.md"
+      "journalist": "Mia Crumplezone",
+      "kicker": "Investigation",
+      "note": "2026-12-07 10:30 run: #1681 (VW MIB3 screen freezes kill backup camera/defroster/climate, Gregg v. VWGoA 2:26-cv-15343 filed Nov 30, 2026; Mia Crumplezone) RESEARCH->DRAFT->CRITIQUE complete. Round-0 panel VERDICT: SHIP (avg 8.71, all 7 >= 8.5; gates: em 0, banned 0, The 3.0%, rhythm var 1013.8 / short 13.4% / long 44.8%, hero JPEG 1920x1280 ?v=c78d3495). Pre-score fix: at least twelve TSBs (sources say at least 12). Novel: 23 fix attempts (12 TSBs + 3 service actions + 8 updates), 6y1m from Oct 2020 production-line discovery to lawsuit, 287k service-action vehicles vs TX/MO-only classes, two-single-points-of-failure parallel with #951 BCM recall. Duplicate screen killed 14 candidate angles this run (Ford CO x3, IIHS cargo vans, NHTSA 2025 sub-categories, Porsche airbag, Mustang cluster, DP26015, DP25002 stale, PE26008, Toyota knuckle pair, Ram 26V756, Rivian window switch, BMW water pump, Takata 314k, GV80 ball joint, Durango engine, Waymo, EA26007 x2, Tundra camshaft, H1 2026 estimate x2, Explorer headlight 26V774, Ford connecting rod 26S86, Accord Hybrid 25V785 + Rivian EDV 25V816 both prior-run stale/covered). Queued SHIP_BLOCKED for 2029-02-17. 1/day slot already consumed today (Publish #872); no publish this run; #873 (due today) waits for next run.",
+      "number": 1681,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.6,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.6,
+        "legal_accuracy": 8.7,
+        "research_rigor": 8.8,
+        "social_shareability": 8.6,
+        "voice_coach": 8.7
       },
-      "note": "2026-12-07 10:30 run: #1681 (VW MIB3 screen freezes kill backup camera/defroster/climate, Gregg v. VWGoA 2:26-cv-15343 filed Nov 30, 2026; Mia Crumplezone) RESEARCH->DRAFT->CRITIQUE complete. Round-0 panel VERDICT: SHIP (avg 8.71, all 7 >= 8.5; gates: em 0, banned 0, The 3.0%, rhythm var 1013.8 / short 13.4% / long 44.8%, hero JPEG 1920x1280 ?v=c78d3495). Pre-score fix: at least twelve TSBs (sources say at least 12). Novel: 23 fix attempts (12 TSBs + 3 service actions + 8 updates), 6y1m from Oct 2020 production-line discovery to lawsuit, 287k service-action vehicles vs TX/MO-only classes, two-single-points-of-failure parallel with #951 BCM recall. Duplicate screen killed 14 candidate angles this run (Ford CO x3, IIHS cargo vans, NHTSA 2025 sub-categories, Porsche airbag, Mustang cluster, DP26015, DP25002 stale, PE26008, Toyota knuckle pair, Ram 26V756, Rivian window switch, BMW water pump, Takata 314k, GV80 ball joint, Durango engine, Waymo, EA26007 x2, Tundra camshaft, H1 2026 estimate x2, Explorer headlight 26V774, Ford connecting rod 26S86, Accord Hybrid 25V785 + Rivian EDV 25V816 both prior-run stale/covered). Queued SHIP_BLOCKED for 2029-02-17. 1/day slot already consumed today (Publish #872); no publish this run; #873 (due today) waits for next run."
+      "ship_date": "2029-02-17",
+      "slug": "1681-volkswagen-mib3-screen-kills-backup-camera",
+      "started": "2026-12-07T10:30:00-08:00",
+      "title": "Your Backup Camera Lives Inside a Screen That Freezes. Volkswagen Has Known Since 2020."
     },
     {
       "avg_critic": 8.84,
@@ -33293,10 +33298,10 @@
         "hero_dim": "1920x1280",
         "hero_hash": "427d4e2a",
         "hero_jpeg": true,
-        "rhythm_pass": true,
-        "rhythm_variance": 536.9,
-        "rhythm_short_pct": 5.1,
         "rhythm_long_pct": 61.5,
+        "rhythm_pass": true,
+        "rhythm_short_pct": 5.1,
+        "rhythm_variance": 536.9,
         "style_css": true,
         "the_starters_pct": 10.7,
         "word_count": 1229
@@ -33320,129 +33325,129 @@
       "title": "The Second-Deadliest Car in America Hasn't Been Built in 22 Years"
     },
     {
-      "number": 1683,
-      "slug": "1683-ford-escape-bronco-sport-carbon-monoxide-recall",
-      "title": "Your Ford Can Poison You While It Idles. The Fix Arrives in August.",
-      "journalist": "Clara Rollover",
-      "kicker": "Investigation",
-      "phase": "SHIP_BLOCKED",
-      "ship_date": "2029-02-19",
-      "critique_round": 0,
       "avg_critic": 8.93,
-      "scores": {
-        "general_editor": 9.0,
-        "voice_coach": 9.0,
-        "ethics_reviewer": 9.0,
-        "social_shareability": 8.5,
-        "legal_accuracy": 9.0,
-        "research_rigor": 9.0,
-        "data_presentation": 9.0
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1683-ford-escape-bronco-sport-carbon-monoxide-recall-critic-panel-r0.md",
+        "hero": "drafts/1683-ford-escape-bronco-sport-carbon-monoxide-recall.jpg",
+        "research": "drafts/1683-ford-escape-bronco-sport-carbon-monoxide-recall-research.md",
+        "story": "drafts/1683-ford-escape-bronco-sport-carbon-monoxide-recall.html"
       },
       "hard_gates": {
-        "em_dashes": 0,
         "banned_phrases": 0,
-        "the_starters_pct": 0.0,
-        "rhythm_pass": true,
-        "rhythm_variance": 262.6,
-        "rhythm_short_pct": 5.6,
-        "rhythm_long_pct": 50.0,
         "css_class": true,
-        "style_css": true,
-        "hero_jpeg": true,
+        "em_dashes": 0,
         "hero_dim": "2736x912",
         "hero_hash": "5e7b3471",
+        "hero_jpeg": true,
+        "rhythm_long_pct": 50.0,
+        "rhythm_pass": true,
+        "rhythm_short_pct": 5.6,
+        "rhythm_variance": 262.6,
+        "style_css": true,
+        "the_starters_pct": 0.0,
         "word_count": 736
       },
-      "files": {
-        "research": "drafts/1683-ford-escape-bronco-sport-carbon-monoxide-recall-research.md",
-        "story": "drafts/1683-ford-escape-bronco-sport-carbon-monoxide-recall.html",
-        "hero": "drafts/1683-ford-escape-bronco-sport-carbon-monoxide-recall.jpg",
-        "critic_panel": "drafts/1683-ford-escape-bronco-sport-carbon-monoxide-recall-critic-panel-r0.md"
-      },
-      "note": "2026-12-07 14:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.93 SHIP)/SHIP complete for #1683 (Ford recall 26V782: 704,152 Escape/Bronco Sport, CO leak while idling, 2 deaths, remedy not until Aug 2027; original: Escape FARS rate 0.95 vs SUV median 0.35 = 2.7x, 8-month remedy gap quantified; Clara Rollover). Pre-score fix: rhythm short 27.7% -> 5.6% via fragment merges. Gates: em 0, banned 0, The 0.0%, rhythm PASS variance 262.6, hero JPEG 2736x912 ?v=5e7b3471. Ship date 2029-02-19 (latest queue 2029-02-18 + 1 day)."
-    },
-    {
-      "number": 1684,
-      "slug": "1684-ford-closed-the-carbon-monoxide-file",
-      "title": "Ford Found the Carbon Monoxide Leak in 2023. It Closed the File Anyway.",
-      "journalist": "Rex Driverton",
+      "journalist": "Clara Rollover",
       "kicker": "Investigation",
+      "note": "2026-12-07 14:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.93 SHIP)/SHIP complete for #1683 (Ford recall 26V782: 704,152 Escape/Bronco Sport, CO leak while idling, 2 deaths, remedy not until Aug 2027; original: Escape FARS rate 0.95 vs SUV median 0.35 = 2.7x, 8-month remedy gap quantified; Clara Rollover). Pre-score fix: rhythm short 27.7% -> 5.6% via fragment merges. Gates: em 0, banned 0, The 0.0%, rhythm PASS variance 262.6, hero JPEG 2736x912 ?v=5e7b3471. Ship date 2029-02-19 (latest queue 2029-02-18 + 1 day).",
+      "number": 1683,
       "phase": "SHIP_BLOCKED",
-      "ship_date": "2029-02-20",
-      "critique_round": 0,
-      "avg_critic": 8.71,
       "scores": {
-        "general_editor": 8.5,
-        "voice_coach": 9.0,
-        "ethics_reviewer": 8.5,
-        "social_shareability": 8.5,
+        "data_presentation": 9.0,
+        "ethics_reviewer": 9.0,
+        "general_editor": 9.0,
         "legal_accuracy": 9.0,
         "research_rigor": 9.0,
-        "data_presentation": 8.5
+        "social_shareability": 8.5,
+        "voice_coach": 9.0
       },
-      "hard_gates": {
-        "em_dashes": 0,
-        "banned_phrases": 0,
-        "the_starters_pct": 11.8,
-        "rhythm_pass": true,
-        "rhythm_variance": 297.7,
-        "rhythm_short_pct": 10.5,
-        "rhythm_long_pct": 71.1,
-        "css_class": true,
-        "style_css": true,
-        "hero_jpeg": true,
-        "hero_dim": "1920x1280",
-        "hero_hash": "4d9090bc",
-        "word_count": 1065
-      },
-      "files": {
-        "research": "drafts/1684-ford-closed-the-carbon-monoxide-file-research.md",
-        "story": "drafts/1684-ford-closed-the-carbon-monoxide-file.html",
-        "hero": "drafts/1684-ford-closed-the-carbon-monoxide-file.jpg",
-        "critic_panel": "drafts/1684-ford-closed-the-carbon-monoxide-file-critic-panel-r0.md"
-      },
-      "note": "2026-12-07 16:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.71 SHIP)/SHIP complete for #1684 (Ford sued over 26V782: 2 class actions filed Dec 6 NJ + Dec 7 MI alleging concealment, warranty claims since 2020; original: Part 573 chronology day-counts - 49 days to close file, 1,358 days closed, 179 days death-notice lag, 6,959 reports/3.3 per day, 126,747 est. defective; Rex Driverton). Pre-score fixes: rhythm short 31.9% -> 10.5% via fragment merges, The-starters 14.7% -> 11.8%. Gates: em 0, banned 0, The 11.8%, rhythm PASS variance 297.7, hero JPEG 1920x1280 ?v=4d9090bc. Ship date 2029-02-20 (latest queue 2029-02-19 + 1 day)."
+      "ship_date": "2029-02-19",
+      "slug": "1683-ford-escape-bronco-sport-carbon-monoxide-recall",
+      "title": "Your Ford Can Poison You While It Idles. The Fix Arrives in August."
     },
     {
-      "number": 1685,
-      "slug": "1685-nhtsa-denied-tesla-sudden-acceleration-twice",
-      "title": "NHTSA Killed the Tesla Sudden-Acceleration Theory Twice in 2026. The Black Box Killed It Three Times.",
-      "journalist": "Vin Wreckage",
-      "kicker": "Existential Dread",
-      "phase": "SHIP_BLOCKED",
-      "ship_date": "2029-02-21",
-      "avg_critic": 8.77,
+      "avg_critic": 8.71,
       "critique_round": 0,
-      "scores": {
-        "general_editor": 8.8,
-        "voice_coach": 9.0,
-        "ethics_reviewer": 8.8,
-        "social_shareability": 8.6,
-        "legal_accuracy": 8.8,
-        "research_rigor": 8.7,
-        "data_presentation": 8.7
+      "files": {
+        "critic_panel": "drafts/1684-ford-closed-the-carbon-monoxide-file-critic-panel-r0.md",
+        "hero": "drafts/1684-ford-closed-the-carbon-monoxide-file.jpg",
+        "research": "drafts/1684-ford-closed-the-carbon-monoxide-file-research.md",
+        "story": "drafts/1684-ford-closed-the-carbon-monoxide-file.html"
       },
       "hard_gates": {
-        "em_dashes": 0,
         "banned_phrases": 0,
-        "the_starters_pct": 2.1,
         "css_class": true,
-        "style_css": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1280",
+        "hero_hash": "4d9090bc",
         "hero_jpeg": true,
+        "rhythm_long_pct": 71.1,
+        "rhythm_pass": true,
+        "rhythm_short_pct": 10.5,
+        "rhythm_variance": 297.7,
+        "style_css": true,
+        "the_starters_pct": 11.8,
+        "word_count": 1065
+      },
+      "journalist": "Rex Driverton",
+      "kicker": "Investigation",
+      "note": "2026-12-07 16:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.71 SHIP)/SHIP complete for #1684 (Ford sued over 26V782: 2 class actions filed Dec 6 NJ + Dec 7 MI alleging concealment, warranty claims since 2020; original: Part 573 chronology day-counts - 49 days to close file, 1,358 days closed, 179 days death-notice lag, 6,959 reports/3.3 per day, 126,747 est. defective; Rex Driverton). Pre-score fixes: rhythm short 31.9% -> 10.5% via fragment merges, The-starters 14.7% -> 11.8%. Gates: em 0, banned 0, The 11.8%, rhythm PASS variance 297.7, hero JPEG 1920x1280 ?v=4d9090bc. Ship date 2029-02-20 (latest queue 2029-02-19 + 1 day).",
+      "number": 1684,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.5,
+        "ethics_reviewer": 8.5,
+        "general_editor": 8.5,
+        "legal_accuracy": 9.0,
+        "research_rigor": 9.0,
+        "social_shareability": 8.5,
+        "voice_coach": 9.0
+      },
+      "ship_date": "2029-02-20",
+      "slug": "1684-ford-closed-the-carbon-monoxide-file",
+      "title": "Ford Found the Carbon Monoxide Leak in 2023. It Closed the File Anyway."
+    },
+    {
+      "avg_critic": 8.77,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1685-nhtsa-denied-tesla-sudden-acceleration-twice-critic-panel-r0.md",
+        "hero": "drafts/1685-nhtsa-denied-tesla-sudden-acceleration-twice.jpg",
+        "research": "drafts/1685-nhtsa-denied-tesla-sudden-acceleration-twice-research.md",
+        "story": "drafts/1685-nhtsa-denied-tesla-sudden-acceleration-twice.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
         "hero_dim": "1920x1280",
         "hero_hash": "3c4c363c",
-        "word_count": 765,
-        "rhythm_short_pct": 27.1,
+        "hero_jpeg": true,
         "rhythm_long_pct": 18.8,
-        "rhythm_variance": 104.4
+        "rhythm_short_pct": 27.1,
+        "rhythm_variance": 104.4,
+        "style_css": true,
+        "the_starters_pct": 2.1,
+        "word_count": 765
       },
-      "files": {
-        "research": "drafts/1685-nhtsa-denied-tesla-sudden-acceleration-twice-research.md",
-        "story": "drafts/1685-nhtsa-denied-tesla-sudden-acceleration-twice.html",
-        "hero": "drafts/1685-nhtsa-denied-tesla-sudden-acceleration-twice.jpg",
-        "critic_panel": "drafts/1685-nhtsa-denied-tesla-sudden-acceleration-twice-critic-panel-r0.md"
+      "journalist": "Vin Wreckage",
+      "kicker": "Existential Dread",
+      "note": "2026-12-07 18:30 run: RESEARCH->DRAFT->CRITIQUE(r0 avg 8.77, 7/7 >= 8.5, all hard gates)->SHIP in one run. Novel: NHTSA denied DP23002 Dec 4, 2026 (2.2M Teslas, 12V-dip theory, 336 complaints, 61 black boxes); second Tesla pedal-petition denial of 2026 after DP23001 (Mar 30, FR docket NHTSA-2026-0562); third denial in 7-year arc from DP20001 (Sparks, 2019). Pre-panel fix: FSD EA wording softened (only Mar 2026 upgrade sourced). Queued 2029-02-21 (1 day after latest SHIP_BLOCKED 2029-02-20).",
+      "number": 1685,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.7,
+        "ethics_reviewer": 8.8,
+        "general_editor": 8.8,
+        "legal_accuracy": 8.8,
+        "research_rigor": 8.7,
+        "social_shareability": 8.6,
+        "voice_coach": 9.0
       },
-      "note": "2026-12-07 18:30 run: RESEARCH->DRAFT->CRITIQUE(r0 avg 8.77, 7/7 >= 8.5, all hard gates)->SHIP in one run. Novel: NHTSA denied DP23002 Dec 4, 2026 (2.2M Teslas, 12V-dip theory, 336 complaints, 61 black boxes); second Tesla pedal-petition denial of 2026 after DP23001 (Mar 30, FR docket NHTSA-2026-0562); third denial in 7-year arc from DP20001 (Sparks, 2019). Pre-panel fix: FSD EA wording softened (only Mar 2026 upgrade sourced). Queued 2029-02-21 (1 day after latest SHIP_BLOCKED 2029-02-20)."
+      "ship_date": "2029-02-21",
+      "slug": "1685-nhtsa-denied-tesla-sudden-acceleration-twice",
+      "title": "NHTSA Killed the Tesla Sudden-Acceleration Theory Twice in 2026. The Black Box Killed It Three Times."
     },
     {
       "avg_critic": 8.81,
@@ -33489,42 +33494,42 @@
       "title": "Nissan Printed the Wrong Weight Limit on 168,149 SUVs. The Fix Is a Sticker. The Sticker Is Late."
     },
     {
-      "number": 1687,
-      "slug": "1687-aeb-pledge-complete-federal-rule-delayed-2031",
-      "title": "Automatic Braking Is Now on 95% of New Cars. The Braking That Matters Just Got Pushed to 2031.",
-      "journalist": "Rex Driverton",
-      "kicker": "The Gap",
-      "phase": "SHIP_BLOCKED",
-      "ship_date": "2029-02-23",
       "avg_critic": 8.93,
       "critique_round": 0,
-      "scores": {
-        "general_editor": 9.0,
-        "voice_coach": 9.0,
-        "ethics_reviewer": 9.0,
-        "social_shareability": 8.5,
-        "legal_accuracy": 9.0,
-        "research_rigor": 9.0,
-        "data_presentation": 9.0
+      "files": {
+        "critic_panel": "drafts/1687-aeb-pledge-complete-federal-rule-delayed-2031-critic-panel-r0.md",
+        "hero": "drafts/1687-aeb-pledge-complete-federal-rule-delayed-2031.jpg",
+        "research": "drafts/1687-aeb-pledge-complete-federal-rule-delayed-2031-research.md",
+        "story": "drafts/1687-aeb-pledge-complete-federal-rule-delayed-2031.html"
       },
       "hard_gates": {
-        "em_dashes": 0,
         "banned_phrases": 0,
-        "the_starters_pct": 9.5,
         "css_class": true,
-        "style_css": true,
-        "hero_jpeg": true,
-        "hero_hash": "be31f6b3",
+        "em_dashes": 0,
         "hero_dim": "1920x1280",
+        "hero_hash": "be31f6b3",
+        "hero_jpeg": true,
+        "style_css": true,
+        "the_starters_pct": 9.5,
         "word_count": 677
       },
-      "files": {
-        "research": "drafts/1687-aeb-pledge-complete-federal-rule-delayed-2031-research.md",
-        "story": "drafts/1687-aeb-pledge-complete-federal-rule-delayed-2031.html",
-        "hero": "drafts/1687-aeb-pledge-complete-federal-rule-delayed-2031.jpg",
-        "critic_panel": "drafts/1687-aeb-pledge-complete-federal-rule-delayed-2031-critic-panel-r0.md"
+      "journalist": "Rex Driverton",
+      "kicker": "The Gap",
+      "note": "2026-12-07 22:30 run: researched/drafted/critiqued (r0 avg 8.93, SHIP) and queued SHIP_BLOCKED 2029-02-23. IIHS Dec 2, 2026: all 20 automakers met final AEB pledge goal (95% up to 10,000 lbs, Class 2b done); NHTSA NPRM 91 FR 76683 (Nov 27, 2026) proposes delaying FMVSS 127 compliance Sep 1, 2029 -> Sep 1, 2031; comments due Jan 26, 2027. Novel: 13x crash-energy gap (90 vs 25 mph, squared), 15 mph residual at pledge top speed, quantified Class 2b counting loophole; delay cost honestly bounded (362-lives figure is full-rule vs no-AEB baseline). Screened and killed 15+ candidates incl. recycled IIHS side-test write-up, Ram 26V756 re-report, Durango wrong-engine (12-15), Ford Australia PowerShift settlement. 1/day slot consumed today by #872 (01:15); #873 due 2026-12-07 waits for Dec 8 run.",
+      "number": 1687,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 9.0,
+        "ethics_reviewer": 9.0,
+        "general_editor": 9.0,
+        "legal_accuracy": 9.0,
+        "research_rigor": 9.0,
+        "social_shareability": 8.5,
+        "voice_coach": 9.0
       },
-      "note": "2026-12-07 22:30 run: researched/drafted/critiqued (r0 avg 8.93, SHIP) and queued SHIP_BLOCKED 2029-02-23. IIHS Dec 2, 2026: all 20 automakers met final AEB pledge goal (95% up to 10,000 lbs, Class 2b done); NHTSA NPRM 91 FR 76683 (Nov 27, 2026) proposes delaying FMVSS 127 compliance Sep 1, 2029 -> Sep 1, 2031; comments due Jan 26, 2027. Novel: 13x crash-energy gap (90 vs 25 mph, squared), 15 mph residual at pledge top speed, quantified Class 2b counting loophole; delay cost honestly bounded (362-lives figure is full-rule vs no-AEB baseline). Screened and killed 15+ candidates incl. recycled IIHS side-test write-up, Ram 26V756 re-report, Durango wrong-engine (12-15), Ford Australia PowerShift settlement. 1/day slot consumed today by #872 (01:15); #873 due 2026-12-07 waits for Dec 8 run."
+      "ship_date": "2029-02-23",
+      "slug": "1687-aeb-pledge-complete-federal-rule-delayed-2031",
+      "title": "Automatic Braking Is Now on 95% of New Cars. The Braking That Matters Just Got Pushed to 2031."
     },
     {
       "avg_critic": 8.71,
