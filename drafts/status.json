@@ -1,17 +1,17 @@
 {
   "current": null,
-  "last_check_note": "2026-12-08 16:30 run: #1696 queued SHIP_BLOCKED 2029-03-04 (r0 avg 8.79). 1/day publish slot consumed today by Publish #873 (2 Publish commits today); earliest-due held to next run.",
+  "last_check_note": "2026-12-08 18:30 run: #1697 queued SHIP_BLOCKED 2029-03-05 (r0 avg 8.71). 1/day publish slot consumed today by Publish #873; earliest-due #874 held to next run.",
   "last_checked": "2026-12-07T18:30:00-08:00",
-  "last_completed": "2026-12-08T16:55:00-08:00",
+  "last_completed": "2026-12-08T18:45:00-08:00",
   "last_completed_date": "2026-12-08",
-  "last_journalist": "Clara Rollover",
+  "last_journalist": "Vin Wreckage",
   "last_published": 873,
   "last_published_date": "2026-12-08",
   "last_published_slug": "873-ram-1500-safest-pickup-spreadsheet-error",
   "last_qa_date": "2026-12-08",
   "last_qa_note": "Publish #873 QA live-verified (story 200, hero JPEG 200, og tags, index card, sitemap).",
-  "last_worker_run": "2026-12-08T16:55:00-08:00",
-  "next": 1697,
+  "last_worker_run": "2026-12-08T18:45:00-08:00",
+  "next": 1698,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -33892,6 +33892,48 @@
       "ship_date": "2029-03-04",
       "slug": "1696-ram-promaster-cooling-fan-fire-third-time",
       "title": "Ram Recalled 88 More ProMasters for a Fan That Can Catch Fire. That Makes 399,907 Since 2019."
+    },
+    {
+      "avg_critic": 8.71,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1697-lamborghini-temerario-warranty-repair-fuel-fire-critic-panel-r0.md",
+        "hero": "drafts/1697-lamborghini-temerario-warranty-repair-fuel-fire.jpg",
+        "research": "drafts/1697-lamborghini-temerario-warranty-repair-fuel-fire-research.md",
+        "story": "drafts/1697-lamborghini-temerario-warranty-repair-fuel-fire.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "2048x1152",
+        "hero_hash": "f6eed0f6",
+        "hero_jpeg": true,
+        "rhythm_long_pct": 59.1,
+        "rhythm_pass": true,
+        "rhythm_short_pct": 4.5,
+        "rhythm_variance": 1026.6,
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 729
+      },
+      "journalist": "Vin Wreckage",
+      "kicker": "Existential Dread",
+      "note": "2026-12-08 18:30 run: researched/drafted/critiqued r0 avg 8.71 SHIP. NHTSA 26V789: 47 US 2026 Temerarios, fuel system possibly reassembled wrong during earlier warranty repair; +4 Australia = 51 known; ~$18.2M US base-price exposure; letters Jan 14 2027 (48-day lag); 0 complaints, first Temerario recall. 1/day publish slot consumed today by Publish #873; earliest-due #874 held.",
+      "number": 1697,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.5,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.5,
+        "legal_accuracy": 9.0,
+        "research_rigor": 8.5,
+        "social_shareability": 9.0,
+        "voice_coach": 8.5
+      },
+      "ship_date": "2029-03-05",
+      "slug": "1697-lamborghini-temerario-warranty-repair-fuel-fire",
+      "title": "Lamborghini Recalled 47 Temerarios Because the Warranty Repair Might Set Them on Fire"
     }
   ]
 }
