@@ -2,15 +2,15 @@
   "current": null,
   "last_check_note": "2026-12-09 04:30 run: #1702 queued SHIP_BLOCKED 2029-03-10 (r0 avg 8.76). Publish-queue skipped, 1/day gate consumed by Publish #874; earliest-due #875 (2026-12-09) held to next publish-eligible run.",
   "last_checked": "2026-12-07T18:30:00-08:00",
-  "last_completed": "2026-12-09T08:30:00-08:00",
+  "last_completed": "2026-12-09T10:30:00-08:00",
   "last_completed_date": "2026-12-09",
-  "last_journalist": "Mia Crumplezone",
+  "last_journalist": "Vin Wreckage",
   "last_published": 874,
   "last_published_date": "2026-12-09",
   "last_published_slug": "874-telluride-tsp-build-month-asterisk",
   "last_qa_date": "2026-12-09",
   "last_qa_note": "Publish #874 QA live-verified (story 200 9250B, hero JPEG 200 507752B image/jpeg, og:title/og:description/og:image present, index card, sitemap entry).",
-  "last_worker_run": "2026-12-09T08:30:00-08:00",
+  "last_worker_run": "2026-12-09T10:30:00-08:00",
   "next": 1703,
   "queue": [
     {
@@ -34223,6 +34223,51 @@
       "slug": "1704-pacifica-steering-sticks-probe-doubled",
       "title": "Your Pacifica's Steering Sticks at 11 O'Clock. NHTSA Has Been Watching for 15 Months.",
       "word_count": 1089
+    },
+    {
+      "avg_critic": 8.74,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1705-critic-panel-r0.md",
+        "hero": "drafts/1705-indian-chief-abs-light-never-warns.jpg",
+        "research": "drafts/1705-indian-chief-abs-light-never-warns-research.md",
+        "story": "drafts/1705-indian-chief-abs-light-never-warns.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1080",
+        "hero_hash": "7e833b25",
+        "hero_jpeg": true,
+        "rhythm": {
+          "long_pct": 58.3,
+          "passed": true,
+          "short_pct": 13.9,
+          "variance": 4114.5
+        },
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 1214
+      },
+      "journalist": "Vin Wreckage",
+      "kicker": "Existential Dread",
+      "note": "2026-12-09 10:30 run: RESEARCH+DRAFT+CRITIQUE(r0 8.74 SHIP)+SHIP #1705 (Indian 26V742: 290 analog-gauge Chief/Bobber, ABS telltale default off, letters start Dec 9 phased to Jan 29; FMVSS 122 mandates telltale while ABS optional since 2013 IIHS petition; cruiser ABS benefit 32%). Duplicate screen killed BAC .15 (#927/#1073), Ford rod 26V781 (#1657), Durango wrong engine (#1603). Queued SHIP_BLOCKED 2029-03-13 (1 day after latest #1704). PUBLISH-QUEUE: 1/day gate already consumed today by Publish #874; earliest-due #875 (2026-12-09) held to next publish-eligible run.",
+      "number": 1705,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.8,
+        "ethics_reviewer": 8.9,
+        "general_editor": 8.7,
+        "legal_accuracy": 8.6,
+        "research_rigor": 8.7,
+        "social_shareability": 8.7,
+        "voice_coach": 8.8
+      },
+      "ship_date": "2029-03-13",
+      "slug": "1705-indian-chief-abs-light-never-warns",
+      "title": "Your Indian Chief's ABS Light Will Never Warn You. Federal Law Protects the Light, Not the Brakes.",
+      "word_count": 1214
     }
   ]
 }
