@@ -1,17 +1,17 @@
 {
   "current": null,
-  "last_check_note": "2026-12-08 22:30 run: #1699 queued SHIP_BLOCKED 2029-03-07 (r0 avg 8.67). 1/day publish slot consumed today by Publish #873; earliest-due #874 held to next run.",
+  "last_check_note": "2026-12-09 00:30 run: Publish #874 + QA live-verified; #1700 queued SHIP_BLOCKED 2029-03-08 (r0 avg 8.71). Earliest-due #875 (2026-12-09) held by 1/day gate to next publish-eligible run.",
   "last_checked": "2026-12-07T18:30:00-08:00",
-  "last_completed": "2026-12-08T22:30:00-08:00",
-  "last_completed_date": "2026-12-08",
-  "last_journalist": "Mia Crumplezone",
+  "last_completed": "2026-12-09T00:30:00-08:00",
+  "last_completed_date": "2026-12-09",
+  "last_journalist": "Vin Wreckage",
   "last_published": 874,
   "last_published_date": "2026-12-09",
   "last_published_slug": "874-telluride-tsp-build-month-asterisk",
-  "last_qa_date": "2026-12-08",
-  "last_qa_note": "Publish #873 QA live-verified (story 200, hero JPEG 200, og tags, index card, sitemap).",
+  "last_qa_date": "2026-12-09",
+  "last_qa_note": "Publish #874 QA live-verified (story 200 9250B, hero JPEG 200 507752B image/jpeg, og:title/og:description/og:image present, index card, sitemap entry).",
   "last_worker_run": "2026-12-09T00:30:00-08:00",
-  "next": 1700,
+  "next": 1701,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -34008,6 +34008,45 @@
       "ship_date": "2029-03-07",
       "slug": "1699-ic-bus-electric-school-bus-loose-cables-third-maker",
       "title": "A Supplier Changed the Bolt. Now 2,286 Electric School Buses Can Lose Power With Kids Aboard"
+    },
+    {
+      "avg_critic": 8.71,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1700-brakes-work-tire-fine-recalled-for-silence-critic-panel-r0.md",
+        "hero": "drafts/1700-brakes-work-tire-fine-recalled-for-silence.jpg",
+        "research": "drafts/1700-brakes-work-tire-fine-recalled-for-silence-research.md",
+        "story": "drafts/1700-brakes-work-tire-fine-recalled-for-silence.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1280",
+        "hero_hash": "667a06d7",
+        "hero_jpeg": true,
+        "rhythm_pass": true,
+        "style_css": true,
+        "the_starters_pct": 2.9,
+        "word_count": 963
+      },
+      "journalist": "Vin Wreckage",
+      "kicker": "Existential Dread",
+      "note": "2026-12-09 00:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.71)+SHIP in one run. Pairing of Indian 26V742 (290 Chief/Bobber, ABS works, warning light permanently off, FMVSS 122) and Michelin 26T017 (~473 Pilot Alpin 5 SUV tires, meet all other FMVSS, missing DOT letters, FMVSS 139). Novel: 763 combined units, both ~2.5yr production spans, both found internally (2027 dev-bike logs / internal review), remedy asymmetry (software flash vs destroying good tires, same-tire replacement June 1 2027 after winter). Duplicate screen killed Ford 26V782/26V781, Compass 26V772, ProMaster 26V621, Palisade 26V160, DP26015/16, FMVSS 213a, Nautilus 26V778. PUBLISH-QUEUE: published #874 today (ship 2026-12-08), QA live-verified; earliest-due now #875 (2026-12-09) held to next publish-eligible run by 1/day gate.",
+      "number": 1700,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.6,
+        "ethics_reviewer": 8.8,
+        "general_editor": 8.7,
+        "legal_accuracy": 8.7,
+        "research_rigor": 8.7,
+        "social_shareability": 8.7,
+        "voice_coach": 8.8
+      },
+      "ship_date": "2029-03-08",
+      "slug": "1700-brakes-work-tire-fine-recalled-for-silence",
+      "title": "The Brakes Work. The Tire Is Fine. Both Got Recalled for Staying Silent."
     }
   ]
 }
