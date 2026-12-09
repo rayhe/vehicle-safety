@@ -1,24 +1,17 @@
 {
-  "current": {
-    "journalist": "Clara Rollover",
-    "number": 1696,
-    "phase": "CRITIQUE",
-    "round": 0,
-    "slug": "1696-ram-promaster-cooling-fan-fire-third-time",
-    "started": "2026-12-08T16:30:00-08:00"
-  },
-  "last_check_note": "2026-12-08 14:30 run: #1695 queued SHIP_BLOCKED 2029-03-03 (r0 avg 8.86). 1/day publish slot consumed today by Publish #873 (2 Publish commits today); #874 held to next run.",
+  "current": null,
+  "last_check_note": "2026-12-08 16:30 run: #1696 queued SHIP_BLOCKED 2029-03-04 (r0 avg 8.79). 1/day publish slot consumed today by Publish #873 (2 Publish commits today); earliest-due held to next run.",
   "last_checked": "2026-12-07T18:30:00-08:00",
-  "last_completed": "2026-12-08T14:55:00-08:00",
+  "last_completed": "2026-12-08T16:55:00-08:00",
   "last_completed_date": "2026-12-08",
-  "last_journalist": "Rex Driverton",
+  "last_journalist": "Clara Rollover",
   "last_published": 873,
   "last_published_date": "2026-12-08",
   "last_published_slug": "873-ram-1500-safest-pickup-spreadsheet-error",
   "last_qa_date": "2026-12-08",
   "last_qa_note": "Publish #873 QA live-verified (story 200, hero JPEG 200, og tags, index card, sitemap).",
-  "last_worker_run": "2026-12-08T14:55:00-08:00",
-  "next": 1696,
+  "last_worker_run": "2026-12-08T16:55:00-08:00",
+  "next": 1697,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -33857,6 +33850,48 @@
       "ship_date": "2029-03-03",
       "slug": "1695-jeep-compass-too-fast-for-its-own-tires",
       "title": "Jeep Built 81,541 Compasses Faster Than Their Own Tires. It Already Did This Once."
+    },
+    {
+      "avg_critic": 8.79,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1696-ram-promaster-cooling-fan-fire-third-time-critic-panel-r0.md",
+        "hero": "drafts/1696-ram-promaster-cooling-fan-fire-third-time.jpg",
+        "research": "drafts/1696-ram-promaster-cooling-fan-fire-third-time-research.md",
+        "story": "drafts/1696-ram-promaster-cooling-fan-fire-third-time.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "2048x1152",
+        "hero_hash": "2bd72d8b",
+        "hero_jpeg": true,
+        "rhythm_long_pct": 58.3,
+        "rhythm_pass": true,
+        "rhythm_short_pct": 12.5,
+        "rhythm_variance": 1220.2,
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 782
+      },
+      "journalist": "Clara Rollover",
+      "kicker": "Investigation",
+      "note": "2026-12-08 16:30 run: researched/drafted/critiqued r0 avg 8.79 SHIP. 26V773 adds 88 fleet ProMasters to 25V720 fan-fire recall; trilogy with 19V818 = 399,907 campaign units (overlap caveated); 25V720 grew 291,664->300,691 since ack letter; 34% completion leaves ~198k unremedied. 1/day publish slot already consumed today (2 Publish commits); no publish this run.",
+      "number": 1696,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 9.0,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.5,
+        "legal_accuracy": 9.0,
+        "research_rigor": 9.0,
+        "social_shareability": 8.5,
+        "voice_coach": 8.5
+      },
+      "ship_date": "2029-03-04",
+      "slug": "1696-ram-promaster-cooling-fan-fire-third-time",
+      "title": "Ram Recalled 88 More ProMasters for a Fan That Can Catch Fire. That Makes 399,907 Since 2019."
     }
   ]
 }
