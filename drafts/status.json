@@ -1,5 +1,11 @@
 {
-  "current": null,
+  "current": {
+    "journalist": "Clara Rollover",
+    "number": 1696,
+    "phase": "DRAFT",
+    "slug": "1696-ram-promaster-cooling-fan-fire-third-time",
+    "started": "2026-12-08T16:30:00-08:00"
+  },
   "last_check_note": "2026-12-08 14:30 run: #1695 queued SHIP_BLOCKED 2029-03-03 (r0 avg 8.86). 1/day publish slot consumed today by Publish #873 (2 Publish commits today); #874 held to next run.",
   "last_checked": "2026-12-07T18:30:00-08:00",
   "last_completed": "2026-12-08T14:55:00-08:00",
@@ -33694,24 +33700,13 @@
       "title": "The Recall With No VINs Just Got 5,180 School Buses"
     },
     {
-      "number": 1692,
-      "slug": "1692-cummins-l9-hose-new-flyer-entegra-35118",
-      "title": "The Hose That Wouldn't Die Just Claimed a City Bus and a $780,000 Motorhome",
-      "journalist": "Vin Wreckage",
-      "kicker": "Existential Dread",
-      "ship_date": "2029-02-28",
-      "phase": "SHIP_BLOCKED",
-      "score": 8.93,
       "avg_critic": 8.93,
       "critique_round": 0,
-      "scores": {
-        "general_editor": 8.5,
-        "voice_coach": 9.0,
-        "ethics_reviewer": 9.0,
-        "social_shareability": 9.0,
-        "legal_accuracy": 9.0,
-        "research_rigor": 9.0,
-        "data_presentation": 9.0
+      "files": {
+        "critic_panel": "drafts/1692-cummins-l9-hose-new-flyer-entegra-35118-critic-panel-r0.md",
+        "hero": "drafts/1692-cummins-l9-hose-new-flyer-entegra-35118.jpg",
+        "research": "drafts/1692-cummins-l9-hose-new-flyer-entegra-35118-research.md",
+        "story": "drafts/1692-cummins-l9-hose-new-flyer-entegra-35118.html"
       },
       "hard_gates": {
         "banned_phrases": 0,
@@ -33725,50 +33720,61 @@
         "the_starters_pct": 0.0,
         "word_count": 1112
       },
-      "files": {
-        "critic_panel": "drafts/1692-cummins-l9-hose-new-flyer-entegra-35118-critic-panel-r0.md",
-        "hero": "drafts/1692-cummins-l9-hose-new-flyer-entegra-35118.jpg",
-        "research": "drafts/1692-cummins-l9-hose-new-flyer-entegra-35118-research.md",
-        "story": "drafts/1692-cummins-l9-hose-new-flyer-entegra-35118.html"
-      },
-      "note": "2026-12-08 08:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1692 (Cummins L9 fuel hose cascade, 4th installment: New Flyer 26V741 Nov 10, 1,182 buses; Jayco/Entegra 26V793 Dec 1, 142 motorhomes, newest filing in published record. Novel: corrected cascade total 35,118 with DTNA 2,592->2,456 correction disclosed (-136); Jayco re-recall of its own Apr 2025 fix 25V205 (34 coaches); Nov 16 amendment delays fix on supply constraints, interim letters Nov 30; Big Rig + Grove still silent; ~3,934 engines unaccounted for. Vin Wreckage, round-0 8.93, queued 2029-02-28)."
-    },
-    {
-      "number": 1693,
-      "slug": "1693-new-flyer-brake-lights-die-when-brakes-fail",
-      "title": "A 40-Ton Bus Can Brake With No Brake Lights. All It Takes Is One Empty Tank.",
-      "journalist": "Mia Crumplezone",
-      "kicker": "The Gap",
+      "journalist": "Vin Wreckage",
+      "kicker": "Existential Dread",
+      "note": "2026-12-08 08:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1692 (Cummins L9 fuel hose cascade, 4th installment: New Flyer 26V741 Nov 10, 1,182 buses; Jayco/Entegra 26V793 Dec 1, 142 motorhomes, newest filing in published record. Novel: corrected cascade total 35,118 with DTNA 2,592->2,456 correction disclosed (-136); Jayco re-recall of its own Apr 2025 fix 25V205 (34 coaches); Nov 16 amendment delays fix on supply constraints, interim letters Nov 30; Big Rig + Grove still silent; ~3,934 engines unaccounted for. Vin Wreckage, round-0 8.93, queued 2029-02-28).",
+      "number": 1692,
       "phase": "SHIP_BLOCKED",
-      "ship_date": "2029-03-01",
+      "score": 8.93,
       "scores": {
-        "general_editor": 8.5,
-        "voice_coach": 9.0,
+        "data_presentation": 9.0,
         "ethics_reviewer": 9.0,
-        "social_shareability": 8.5,
+        "general_editor": 8.5,
         "legal_accuracy": 9.0,
         "research_rigor": 9.0,
-        "data_presentation": 9.0
+        "social_shareability": 9.0,
+        "voice_coach": 9.0
       },
+      "ship_date": "2029-02-28",
+      "slug": "1692-cummins-l9-hose-new-flyer-entegra-35118",
+      "title": "The Hose That Wouldn't Die Just Claimed a City Bus and a $780,000 Motorhome"
+    },
+    {
       "avg_critic": 8.86,
       "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1693-new-flyer-brake-lights-die-when-brakes-fail-critic-panel-r0.md",
+        "hero": "drafts/1693-new-flyer-brake-lights-die-when-brakes-fail.jpg",
+        "research": "drafts/1693-new-flyer-brake-lights-die-when-brakes-fail-research.md",
+        "story": "drafts/1693-new-flyer-brake-lights-die-when-brakes-fail.html"
+      },
       "hard_gates": {
-        "em_dashes": 0,
         "banned_phrases": 0,
-        "the_starters_pct": 8.1,
         "css_class": true,
-        "style_css": true,
-        "hero_jpeg": true,
+        "em_dashes": 0,
         "hero_hash": "43a946fc",
+        "hero_jpeg": true,
+        "style_css": true,
+        "the_starters_pct": 8.1,
         "word_count": 544
       },
-      "files": {
-        "research": "drafts/1693-new-flyer-brake-lights-die-when-brakes-fail-research.md",
-        "story": "drafts/1693-new-flyer-brake-lights-die-when-brakes-fail.html",
-        "hero": "drafts/1693-new-flyer-brake-lights-die-when-brakes-fail.jpg",
-        "critic_panel": "drafts/1693-new-flyer-brake-lights-die-when-brakes-fail-critic-panel-r0.md"
+      "journalist": "Mia Crumplezone",
+      "kicker": "The Gap",
+      "note": "2026-12-08 10:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1693 (New Flyer 26V763 brake-light software, 180 buses, 100% defective; Mia Crumplezone, round-0 8.86, queued 2029-03-01). Novel: failure-compounds-failure framing; 88% zero-emission fleet (159/180); second New Flyer recall in 9 days after #1692 fuel hose. 1/day slot consumed today by Publish #873/#874; no publish this run.",
+      "number": 1693,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 9.0,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.5,
+        "legal_accuracy": 9.0,
+        "research_rigor": 9.0,
+        "social_shareability": 8.5,
+        "voice_coach": 9.0
       },
-      "note": "2026-12-08 10:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1693 (New Flyer 26V763 brake-light software, 180 buses, 100% defective; Mia Crumplezone, round-0 8.86, queued 2029-03-01). Novel: failure-compounds-failure framing; 88% zero-emission fleet (159/180); second New Flyer recall in 9 days after #1692 fuel hose. 1/day slot consumed today by Publish #873/#874; no publish this run."
+      "ship_date": "2029-03-01",
+      "slug": "1693-new-flyer-brake-lights-die-when-brakes-fail",
+      "title": "A 40-Ton Bus Can Brake With No Brake Lights. All It Takes Is One Empty Tank."
     },
     {
       "avg_critic": 8.81,
@@ -33810,46 +33816,46 @@
       "title": "Ford's 2026 Recall Tally: 90 Campaigns, 14 Million Vehicles, Two Deaths"
     },
     {
-      "number": 1695,
-      "slug": "1695-jeep-compass-too-fast-for-its-own-tires",
-      "title": "Jeep Built 81,541 Compasses Faster Than Their Own Tires. It Already Did This Once.",
-      "journalist": "Rex Driverton",
-      "kicker": "Investigation",
-      "phase": "SHIP_BLOCKED",
-      "ship_date": "2029-03-03",
-      "scores": {
-        "general_editor": 8.5,
-        "voice_coach": 9.0,
-        "ethics_reviewer": 9.0,
-        "social_shareability": 9.0,
-        "legal_accuracy": 8.5,
-        "research_rigor": 9.0,
-        "data_presentation": 9.0
-      },
       "avg_critic": 8.86,
       "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1695-jeep-compass-too-fast-for-its-own-tires-critic-panel-r0.md",
+        "hero": "drafts/1695-jeep-compass-too-fast-for-its-own-tires.jpg",
+        "research": "drafts/1695-jeep-compass-too-fast-for-its-own-tires-research.md",
+        "story": "drafts/1695-jeep-compass-too-fast-for-its-own-tires.html"
+      },
       "hard_gates": {
-        "em_dashes": 0,
         "banned_phrases": 0,
-        "the_starters_pct": 2.6,
         "css_class": true,
-        "style_css": true,
-        "hero_jpeg": true,
+        "em_dashes": 0,
         "hero_dim": "2352x1008",
         "hero_hash": "bf290c0d",
-        "word_count": 740,
+        "hero_jpeg": true,
+        "rhythm_long_pct": 52.6,
         "rhythm_pass": true,
-        "rhythm_variance": 324,
         "rhythm_short_pct": 5.3,
-        "rhythm_long_pct": 52.6
+        "rhythm_variance": 324,
+        "style_css": true,
+        "the_starters_pct": 2.6,
+        "word_count": 740
       },
-      "files": {
-        "research": "drafts/1695-jeep-compass-too-fast-for-its-own-tires-research.md",
-        "story": "drafts/1695-jeep-compass-too-fast-for-its-own-tires.html",
-        "hero": "drafts/1695-jeep-compass-too-fast-for-its-own-tires.jpg",
-        "critic_panel": "drafts/1695-jeep-compass-too-fast-for-its-own-tires-critic-panel-r0.md"
+      "journalist": "Rex Driverton",
+      "kicker": "Investigation",
+      "note": "2026-12-08 14:30 run: researched/drafted/critiqued r0 avg 8.86 SHIP. Jeep Compass 26V772: 81,541 SUVs outrun tire speed rating; repeat of Ram 2500 26V288 (12,736, May 7); combined 94,277; Compass kept shipping wrong calibration 153 days after Ram filing; investigation opened Oct 13, 6 days after last bad unit. Zero crashes/injuries. Rhythm gate fixed pre-critique (short 20% -> 5.3%).",
+      "number": 1695,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 9.0,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.5,
+        "legal_accuracy": 8.5,
+        "research_rigor": 9.0,
+        "social_shareability": 9.0,
+        "voice_coach": 9.0
       },
-      "note": "2026-12-08 14:30 run: researched/drafted/critiqued r0 avg 8.86 SHIP. Jeep Compass 26V772: 81,541 SUVs outrun tire speed rating; repeat of Ram 2500 26V288 (12,736, May 7); combined 94,277; Compass kept shipping wrong calibration 153 days after Ram filing; investigation opened Oct 13, 6 days after last bad unit. Zero crashes/injuries. Rhythm gate fixed pre-critique (short 20% -> 5.3%)."
+      "ship_date": "2029-03-03",
+      "slug": "1695-jeep-compass-too-fast-for-its-own-tires",
+      "title": "Jeep Built 81,541 Compasses Faster Than Their Own Tires. It Already Did This Once."
     }
   ]
 }
