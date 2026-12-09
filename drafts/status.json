@@ -1,25 +1,17 @@
 {
-  "current": {
-    "slug": "1701-ford-carbon-monoxide-lawsuits-four-days-no-fix",
-    "phase": "CRITIQUE",
-    "journalist": "Clara Rollover",
-    "started": "2026-12-09T02:30:00-08:00",
-    "number": 1701,
-    "title": "Ford Recalled 704,152 SUVs With No Fix. Owners Sued in Four Days.",
-    "round": 0
-  },
-  "last_check_note": "2026-12-09 00:30 run: Publish #874 + QA live-verified; #1700 queued SHIP_BLOCKED 2029-03-08 (r0 avg 8.71). Earliest-due #875 (2026-12-09) held by 1/day gate to next publish-eligible run.",
+  "current": null,
+  "last_check_note": "2026-12-09 02:30 run: #1701 queued SHIP_BLOCKED 2029-03-09 (r0 avg 8.73). Publish-queue skipped, 1/day gate consumed by Publish #874; earliest-due #875 (2026-12-09) held to next publish-eligible run.",
   "last_checked": "2026-12-07T18:30:00-08:00",
-  "last_completed": "2026-12-09T00:30:00-08:00",
+  "last_completed": "2026-12-09T02:30:00-08:00",
   "last_completed_date": "2026-12-09",
-  "last_journalist": "Vin Wreckage",
+  "last_journalist": "Clara Rollover",
   "last_published": 874,
   "last_published_date": "2026-12-09",
   "last_published_slug": "874-telluride-tsp-build-month-asterisk",
   "last_qa_date": "2026-12-09",
   "last_qa_note": "Publish #874 QA live-verified (story 200 9250B, hero JPEG 200 507752B image/jpeg, og:title/og:description/og:image present, index card, sitemap entry).",
   "last_worker_run": "2026-12-09T02:30:00-08:00",
-  "next": 1701,
+  "next": 1702,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -34055,6 +34047,49 @@
       "ship_date": "2029-03-08",
       "slug": "1700-brakes-work-tire-fine-recalled-for-silence",
       "title": "The Brakes Work. The Tire Is Fine. Both Got Recalled for Staying Silent."
+    },
+    {
+      "number": 1701,
+      "slug": "1701-ford-carbon-monoxide-lawsuits-four-days-no-fix",
+      "title": "Ford Recalled 704,152 SUVs With No Fix. Owners Sued in Four Days.",
+      "journalist": "Clara Rollover",
+      "kicker": "Investigation",
+      "phase": "SHIP_BLOCKED",
+      "ship_date": "2029-03-09",
+      "critique_round": 0,
+      "avg_critic": 8.73,
+      "scores": {
+        "general_editor": 8.7,
+        "voice_coach": 8.6,
+        "ethics_reviewer": 8.8,
+        "social_shareability": 8.9,
+        "legal_accuracy": 8.7,
+        "research_rigor": 8.6,
+        "data_presentation": 8.8
+      },
+      "hard_gates": {
+        "em_dashes": 0,
+        "banned_phrases": 0,
+        "the_starters_pct": 0.0,
+        "css_class": true,
+        "style_css": true,
+        "hero_jpeg": true,
+        "hero_hash": "6b91722e",
+        "hero_dim": "2048x1152",
+        "rhythm": {
+          "variance": 11349.6,
+          "short_pct": 7.1,
+          "long_pct": 78.6,
+          "passed": true
+        }
+      },
+      "files": {
+        "research": "drafts/1701-ford-carbon-monoxide-lawsuits-four-days-no-fix-research.md",
+        "story": "drafts/1701-ford-carbon-monoxide-lawsuits-four-days-no-fix.html",
+        "hero": "drafts/1701-ford-carbon-monoxide-lawsuits-four-days-no-fix.jpg",
+        "critic_panel": "drafts/1701-ford-carbon-monoxide-lawsuits-four-days-no-fix-critic-panel-r0.md"
+      },
+      "note": "2026-12-09 02:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1701 (Mathews Dec 6 + Marin Dec 7 class actions vs Ford 26V782, 4-5 days after Dec 2 NHTSA alert, remedy letters ~Aug 1 2027 = 242 days; Clara Rollover, round-0 avg 8.73). Novel: litigation-vs-remedy clock ratio ~60x, 18% x 704,152 = 126,747 estimated defective, 2,294 days first reports to recall approval. Duplicate screen killed Durango 26V760 (#1603), Rivian 26V790 (#1651), Ford rod 26V781 (#1657), CO recall itself (#1631/#1662/#1683/#1684). Queued SHIP_BLOCKED 2029-03-09 (1 day after latest #1700). PUBLISH-QUEUE: 1/day gate already consumed today by Publish #874; earliest-due #875 (2026-12-09) held to next publish-eligible run."
     }
   ]
 }
