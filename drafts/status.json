@@ -2,7 +2,7 @@
   "current": null,
   "last_check_note": "2026-12-09 04:30 run: #1702 queued SHIP_BLOCKED 2029-03-10 (r0 avg 8.76). Publish-queue skipped, 1/day gate consumed by Publish #874; earliest-due #875 (2026-12-09) held to next publish-eligible run.",
   "last_checked": "2026-12-07T18:30:00-08:00",
-  "last_completed": "2026-12-09T04:30:00-08:00",
+  "last_completed": "2026-12-09T06:30:00-08:00",
   "last_completed_date": "2026-12-09",
   "last_journalist": "Rex Driverton",
   "last_published": 874,
@@ -34133,6 +34133,51 @@
       "ship_date": "2029-03-10",
       "slug": "1702-ford-10r80-seven-years-no-class",
       "title": "Seven Years, 208,639 Trucks, No Class: Ford's 10-Speed Outlasted the Lawsuit"
+    },
+    {
+      "avg_critic": 8.73,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1703-portland-parked-car-70-percent-fault-critic-panel-r0.md",
+        "hero": "drafts/1703-portland-parked-car-70-percent-fault.jpg",
+        "research": "drafts/1703-portland-parked-car-70-percent-fault-research.md",
+        "story": "drafts/1703-portland-parked-car-70-percent-fault.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "2048x1152",
+        "hero_hash": "c425a03f",
+        "hero_jpeg": true,
+        "rhythm": {
+          "long_pct": 72.7,
+          "passed": true,
+          "short_pct": 9.1,
+          "variance": 4222.3
+        },
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 1312
+      },
+      "journalist": "Axle McScatter",
+      "kicker": "By The Numbers",
+      "note": "2026-12-09 06:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1703 (Portland 70% fault, $5.1M verdict, Elijah Coe 2019 Burnside/17th; visibility 63-108 ft vs 200 ft standard = 31-54%, 1.4-2.5s at 30 mph; caps cut recovery to 28.4%; capped payout equals 1,813-2,071 daylit corners at advocacy-cited PBOT cost; Axle McScatter, round-0 avg 8.73). Duplicate screen killed Porsche 26V762, Explorer 26V774, Transit rod, Sienna, Durango, Grand Cherokee DP26015, Grand Design DP26016, Chicco, Intoxalock, Palisade, BorgWarner. Queued SHIP_BLOCKED 2029-03-11 (1 day after latest #1702). PUBLISH-QUEUE: 1/day gate already consumed today by Publish #874; earliest-due #875 (2026-12-09) held to next publish-eligible run.",
+      "number": 1703,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.8,
+        "ethics_reviewer": 8.9,
+        "general_editor": 8.7,
+        "legal_accuracy": 8.6,
+        "research_rigor": 8.7,
+        "social_shareability": 8.8,
+        "voice_coach": 8.6
+      },
+      "ship_date": "2029-03-11",
+      "slug": "1703-portland-parked-car-70-percent-fault",
+      "title": "Portland Parked Cars to the Corner. A Jury Assigned the City 70% of a Fatal Crash.",
+      "word_count": 1312
     }
   ]
 }
