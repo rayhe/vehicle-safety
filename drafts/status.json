@@ -2,15 +2,15 @@
   "current": null,
   "last_check_note": "2026-12-09 04:30 run: #1702 queued SHIP_BLOCKED 2029-03-10 (r0 avg 8.76). Publish-queue skipped, 1/day gate consumed by Publish #874; earliest-due #875 (2026-12-09) held to next publish-eligible run.",
   "last_checked": "2026-12-07T18:30:00-08:00",
-  "last_completed": "2026-12-09T06:30:00-08:00",
+  "last_completed": "2026-12-09T08:30:00-08:00",
   "last_completed_date": "2026-12-09",
-  "last_journalist": "Rex Driverton",
+  "last_journalist": "Mia Crumplezone",
   "last_published": 874,
   "last_published_date": "2026-12-09",
   "last_published_slug": "874-telluride-tsp-build-month-asterisk",
   "last_qa_date": "2026-12-09",
   "last_qa_note": "Publish #874 QA live-verified (story 200 9250B, hero JPEG 200 507752B image/jpeg, og:title/og:description/og:image present, index card, sitemap entry).",
-  "last_worker_run": "2026-12-09T04:30:00-08:00",
+  "last_worker_run": "2026-12-09T08:30:00-08:00",
   "next": 1703,
   "queue": [
     {
@@ -34178,6 +34178,51 @@
       "slug": "1703-portland-parked-car-70-percent-fault",
       "title": "Portland Parked Cars to the Corner. A Jury Assigned the City 70% of a Fatal Crash.",
       "word_count": 1312
+    },
+    {
+      "avg_critic": 8.73,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1704-pacifica-steering-sticks-probe-doubled-critic-panel-r0.md",
+        "hero": "drafts/1704-pacifica-steering-sticks-probe-doubled.jpg",
+        "research": "drafts/1704-pacifica-steering-sticks-probe-doubled-research.md",
+        "story": "drafts/1704-pacifica-steering-sticks-probe-doubled.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1080",
+        "hero_hash": "19b717e8",
+        "hero_jpeg": true,
+        "rhythm": {
+          "long_pct": 70.4,
+          "passed": true,
+          "short_pct": 11.1,
+          "variance": 1825.5
+        },
+        "style_css": true,
+        "the_starters_pct": 2.4,
+        "word_count": 1089
+      },
+      "journalist": "Mia Crumplezone",
+      "kicker": "Investigation",
+      "note": "2026-12-09 08:30 run: RESEARCH+DRAFT+CRITIQUE(r0 8.73 SHIP)+SHIP #1704 (Pacifica PE25-009 sticky steering: 94 reports Sep 2025 to 201 Mar 2026, +114% in 199 days; scope 2017-2018 to 2017-2020; 460 days open vs 8-month PE target and 383-day median; no recall so VIN check clean; Mia Crumplezone). Duplicate screen killed Ford CO, Porsche 26V762, Jeep tires, Explorer headlight, Sienna seatback, IC Bus, Ram fan, Ford connecting rod, H1 deaths. Queued SHIP_BLOCKED 2029-03-12 (1 day after latest #1703). PUBLISH-QUEUE: 1/day gate already consumed today by Publish #874; earliest-due #875 (2026-12-09) held to next publish-eligible run.",
+      "number": 1704,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.8,
+        "ethics_reviewer": 8.9,
+        "general_editor": 8.7,
+        "legal_accuracy": 8.7,
+        "research_rigor": 8.8,
+        "social_shareability": 8.6,
+        "voice_coach": 8.6
+      },
+      "ship_date": "2029-03-12",
+      "slug": "1704-pacifica-steering-sticks-probe-doubled",
+      "title": "Your Pacifica's Steering Sticks at 11 O'Clock. NHTSA Has Been Watching for 15 Months.",
+      "word_count": 1089
     }
   ]
 }
