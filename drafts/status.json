@@ -1,5 +1,11 @@
 {
-  "current": null,
+  "current": {
+    "journalist": "Clara Rollover",
+    "number": 1698,
+    "phase": "DRAFT",
+    "slug": "1698-bmw-mirror-airbag-projectile-windshield-fix",
+    "started": "2026-12-08T20:30:00-08:00"
+  },
   "last_check_note": "2026-12-08 18:30 run: #1697 queued SHIP_BLOCKED 2029-03-05 (r0 avg 8.71). 1/day publish slot consumed today by Publish #873; earliest-due #874 held to next run.",
   "last_checked": "2026-12-07T18:30:00-08:00",
   "last_completed": "2026-12-08T18:45:00-08:00",
@@ -10,7 +16,7 @@
   "last_published_slug": "873-ram-1500-safest-pickup-spreadsheet-error",
   "last_qa_date": "2026-12-08",
   "last_qa_note": "Publish #873 QA live-verified (story 200, hero JPEG 200, og tags, index card, sitemap).",
-  "last_worker_run": "2026-12-08T18:45:00-08:00",
+  "last_worker_run": "2026-12-08T20:30:00-08:00",
   "next": 1698,
   "queue": [
     {
