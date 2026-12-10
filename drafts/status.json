@@ -1,17 +1,17 @@
 {
   "current": null,
-  "last_check_note": "2026-12-09 20:30 run: #1710 queued SHIP_BLOCKED 2029-03-18 (r0 avg 8.83). Publish-queue skipped, 1/day gate consumed by Publish #874; earliest-due #875 (2026-12-09) held to next publish-eligible run.",
+  "last_check_note": "2026-12-09 22:30 run: #1711 queued SHIP_BLOCKED 2029-03-19 (r0 avg 8.81). Publish-queue skipped, 1/day gate consumed by Publish #874; earliest-due #875 (2026-12-09) held to next publish-eligible run.",
   "last_checked": "2026-12-07T18:30:00-08:00",
-  "last_completed": "2026-12-09T20:30:00-08:00",
+  "last_completed": "2026-12-09T22:30:00-08:00",
   "last_completed_date": "2026-12-09",
-  "last_journalist": "Axle McScatter",
+  "last_journalist": "Dale Impactor III",
   "last_published": 874,
   "last_published_date": "2026-12-09",
   "last_published_slug": "874-telluride-tsp-build-month-asterisk",
   "last_qa_date": "2026-12-09",
   "last_qa_note": "Publish #874 QA live-verified (story 200 9250B, hero JPEG 200 507752B image/jpeg, og:title/og:description/og:image present, index card, sitemap entry).",
-  "last_worker_run": "2026-12-09T20:30:00-08:00",
-  "next": 1711,
+  "last_worker_run": "2026-12-09T22:30:00-08:00",
+  "next": 1712,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -34497,6 +34497,49 @@
       "slug": "1710-hawaii-deaths-outside-the-car",
       "title": "In Hawaii, Most Traffic Deaths Happen Outside a Car. 51 of 86 This Year.",
       "word_count": 856
+    },
+    {
+      "avg_critic": 8.81,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1711-critic-panel-r0.md",
+        "draft": "drafts/1711-alcohol-delivery-more-deaths-to-go-fewer.html",
+        "hero": "drafts/1711-alcohol-delivery-more-deaths-to-go-fewer.jpg",
+        "research": "drafts/1711-alcohol-delivery-more-deaths-to-go-fewer-research.md"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_hash": "ebaaab69",
+        "hero_jpeg": true,
+        "sentence_rhythm": {
+          "long_pct": 56.7,
+          "passed": true,
+          "short_pct": 13.3,
+          "variance": 781.3
+        },
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 838
+      },
+      "journalist": "Dale Impactor III",
+      "kicker": "Sobriety Report",
+      "note": "2026-12-09 22:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP complete. Round-0 panel avg 8.81, 7/7 >=8.5, rhythm PASS after fragment merges. Novel: Eichelberger IIHS panel 2018-2022, home delivery associated with more high-BAC driver deaths, to-go with fewer; only police employment and suicide plans consistent incl ages 16-20; original +26.1% 2019-2022 math. Duplicate Tesla DP23002 draft discarded pre-commit (#1685). Publish-queue skipped, 1/day gate consumed by Publish #874; earliest-due #875 held.",
+      "number": 1711,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.9,
+        "ethics_reviewer": 8.9,
+        "general_editor": 8.7,
+        "legal_accuracy": 8.8,
+        "research_rigor": 8.8,
+        "social_shareability": 8.8,
+        "voice_coach": 8.8
+      },
+      "ship_date": "2029-03-19",
+      "slug": "1711-alcohol-delivery-more-deaths-to-go-fewer",
+      "title": "Alcohol Delivered to Your Door Tracked With More Drunk-Driving Deaths. Picking It Up Tracked With Fewer."
     }
   ]
 }
