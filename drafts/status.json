@@ -1,17 +1,17 @@
 {
   "current": null,
-  "last_check_note": "2026-12-10 00:30 run: Publish #875 shipped (1/day slot) + QA live-verified. #1712 queued SHIP_BLOCKED 2029-03-20 (r0 avg 8.81). Earliest-due next: #876 (2026-12-10) held to next publish-eligible run.",
+  "last_check_note": "2026-12-10 04:30 run: #1713 queued SHIP_BLOCKED 2029-03-21 (r0 avg 8.81). Publish-queue skipped, 1/day gate consumed by Publish #875; earliest-due #876 (2026-12-10) held to next publish-eligible run.",
   "last_checked": "2026-12-07T18:30:00-08:00",
-  "last_completed": "2026-12-10T00:30:00-08:00",
+  "last_completed": "2026-12-10T04:30:00-08:00",
   "last_completed_date": "2026-12-10",
-  "last_journalist": "Axle McScatter",
+  "last_journalist": "Rex Driverton",
   "last_published": 875,
   "last_published_date": "2026-12-10",
   "last_published_slug": "875-tesla-asleep-cabin-camera-probe",
   "last_qa_date": "2026-12-10",
   "last_qa_note": "Publish #875 QA live-verified (story 200 9293B, hero JPEG 200 612977B image/jpeg, og:title/og:description/og:image present, index card, sitemap entry).",
-  "last_worker_run": "2026-12-10T00:30:00-08:00",
-  "next": 1713,
+  "last_worker_run": "2026-12-10T04:30:00-08:00",
+  "next": 1714,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -34583,6 +34583,50 @@
       "ship_date": "2029-03-20",
       "slug": "1712-las-vegas-crashes-barely-fell-deaths-fell-quarter",
       "title": "Las Vegas Crashes Barely Fell. Deaths Fell 27%. Pedestrians Are Now 45% of Them."
+    },
+    {
+      "avg_critic": 8.81,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1713-critic-panel-r0.md",
+        "draft": "drafts/1713-maryland-deaths-fell-motorcyclists-rose.html",
+        "hero": "drafts/1713-maryland-deaths-fell-motorcyclists-rose.jpg",
+        "research": "drafts/1713-maryland-deaths-fell-motorcyclists-rose-research.md"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1080",
+        "hero_hash": "80e6d47e",
+        "hero_jpeg": true,
+        "sentence_rhythm": {
+          "long_pct": 53.8,
+          "passed": true,
+          "short_pct": 11.5,
+          "variance": 1158.6
+        },
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 744
+      },
+      "journalist": "Rex Driverton",
+      "kicker": "The Gap",
+      "note": "2026-12-10 04:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP complete. Round-0 panel avg 8.81, 7/7 >=8.5, rhythm PASS after fragment merges. Novel: Maryland Jan-Nov deaths 410 vs 445 (-7.9%) but motorcyclists 72 vs 49 all-2025 (17.6% share, passed full-2025 total by Aug 24 snapshot at 53) and bicyclists 16 vs 10; counterfactual 381 / -14.4% if two-wheelers matched full-2025; decade-low-base counterargument included; table seams disclosed (rows sum 412 vs total 410). PUBLISH-QUEUE: 1/day gate consumed today by Publish #875; earliest-due #876 (2026-12-10) held to next publish-eligible run.",
+      "number": 1713,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.8,
+        "ethics_reviewer": 8.9,
+        "general_editor": 8.8,
+        "legal_accuracy": 8.8,
+        "research_rigor": 8.9,
+        "social_shareability": 8.8,
+        "voice_coach": 8.7
+      },
+      "ship_date": "2029-03-21",
+      "slug": "1713-maryland-deaths-fell-motorcyclists-rose",
+      "title": "Maryland Traffic Deaths Fell 8%. Motorcyclist Deaths Passed All of Last Year by August."
     }
   ]
 }
