@@ -1,17 +1,17 @@
 {
   "current": null,
-  "last_check_note": "2026-12-10 10:30 run: #1716 queued SHIP_BLOCKED 2029-03-24 (r0 avg 8.76). Publish-queue skipped, 1/day gate consumed by Publish #875; earliest-due #876 (2026-12-10) held to next publish-eligible run.",
+  "last_check_note": "2026-12-10 12:30 run: #1717 queued SHIP_BLOCKED 2029-03-25 (r0 avg 8.79). Publish-queue skipped, 1/day gate consumed by Publish #875; earliest-due #876 (2026-12-10) held to next publish-eligible run.",
   "last_checked": "2026-12-07T18:30:00-08:00",
-  "last_completed": "2026-12-10T10:30:00-08:00",
+  "last_completed": "2026-12-10T12:30:00-08:00",
   "last_completed_date": "2026-12-10",
-  "last_journalist": "Clara Rollover",
+  "last_journalist": "Axle McScatter",
   "last_published": 875,
   "last_published_date": "2026-12-10",
   "last_published_slug": "875-tesla-asleep-cabin-camera-probe",
   "last_qa_date": "2026-12-10",
   "last_qa_note": "Publish #875 QA live-verified (story 200 9293B, hero JPEG 200 612977B image/jpeg, og:title/og:description/og:image present, index card, sitemap entry).",
-  "last_worker_run": "2026-12-10T10:30:00-08:00",
-  "next": 1717,
+  "last_worker_run": "2026-12-10T12:30:00-08:00",
+  "next": 1718,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -34755,6 +34755,48 @@
       "ship_date": "2029-03-24",
       "slug": "1716-new-hampshire-target-below-best-year",
       "title": "New Hampshire Cut Road Deaths 22%. Its Target Required Beating the Best Year in State History by 30%."
+    },
+    {
+      "avg_critic": 8.79,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1717-critic-panel-r0.md",
+        "hero": "drafts/1717-florida-834-fewer-deaths-calendar.jpg",
+        "research": "drafts/1717-florida-834-fewer-deaths-calendar-research.md",
+        "story": "drafts/1717-florida-834-fewer-deaths-calendar.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1080",
+        "hero_hash": "0d6c1253",
+        "hero_jpeg": true,
+        "rhythm_long_pct": 65.2,
+        "rhythm_pass": true,
+        "rhythm_short_pct": 4.3,
+        "rhythm_variance": 4172.6,
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 1094
+      },
+      "journalist": "Axle McScatter",
+      "kicker": "By The Numbers",
+      "note": "2026-12-10 12:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1717 (WFTV claimed 834 fewer Florida deaths, 2,155 partial-year vs nearly 3,000 full-year 2025; 47 unelapsed days explain about 385, 46%; NHTSA actual H1 Florida 1,439 vs 1,474, -2.4%; Axle McScatter, round-0 8.79, queued 2029-03-25). Novel: baseline back-solved to 2,989 matching preliminary full-year 2025; deaths per 1,000 crashes fell 9.32 to 8.12 from 2021 to 2025. Panel softened intent language. PUBLISH-QUEUE: 1/day gate consumed today by Publish #875; earliest-due #876 (2026-12-10) held to next publish-eligible run.",
+      "number": 1717,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.9,
+        "ethics_reviewer": 8.9,
+        "general_editor": 8.8,
+        "legal_accuracy": 8.6,
+        "research_rigor": 8.8,
+        "social_shareability": 8.8,
+        "voice_coach": 8.7
+      },
+      "ship_date": "2029-03-25",
+      "slug": "1717-florida-834-fewer-deaths-calendar",
+      "title": "Florida Was Credited With 834 Fewer Road Deaths. Nearly Half of Them Are Days That Had Not Happened Yet."
     }
   ]
 }
