@@ -1,17 +1,17 @@
 {
   "current": null,
-  "last_check_note": "2026-12-10 12:30 run: #1717 queued SHIP_BLOCKED 2029-03-25 (r0 avg 8.79). Publish-queue skipped, 1/day gate consumed by Publish #875; earliest-due #876 (2026-12-10) held to next publish-eligible run.",
+  "last_check_note": "2026-12-10 14:30 run: #1718 queued SHIP_BLOCKED 2029-03-26 (r0 avg 8.79). Publish-queue skipped, 1/day gate consumed by Publish #875; earliest-due #876 (2026-12-10) held to next publish-eligible run.",
   "last_checked": "2026-12-07T18:30:00-08:00",
-  "last_completed": "2026-12-10T12:30:00-08:00",
+  "last_completed": "2026-12-10T14:30:00-08:00",
   "last_completed_date": "2026-12-10",
-  "last_journalist": "Axle McScatter",
+  "last_journalist": "Rex Driverton",
   "last_published": 875,
   "last_published_date": "2026-12-10",
   "last_published_slug": "875-tesla-asleep-cabin-camera-probe",
   "last_qa_date": "2026-12-10",
   "last_qa_note": "Publish #875 QA live-verified (story 200 9293B, hero JPEG 200 612977B image/jpeg, og:title/og:description/og:image present, index card, sitemap entry).",
-  "last_worker_run": "2026-12-10T12:30:00-08:00",
-  "next": 1718,
+  "last_worker_run": "2026-12-10T14:30:00-08:00",
+  "next": 1719,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -34797,6 +34797,49 @@
       "ship_date": "2029-03-25",
       "slug": "1717-florida-834-fewer-deaths-calendar",
       "title": "Florida Was Credited With 834 Fewer Road Deaths. Nearly Half of Them Are Days That Had Not Happened Yet."
+    },
+    {
+      "avg_critic": 8.79,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1718-critic-panel-r0.md",
+        "hero": "drafts/1718-georgia-deaths-rose-after-march.jpg",
+        "research": "drafts/1718-georgia-deaths-rose-after-march-research.md",
+        "story": "drafts/1718-georgia-deaths-rose-after-march.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1080",
+        "hero_hash": "b6035e31",
+        "hero_jpeg": true,
+        "rhythm_long_pct": 50.0,
+        "rhythm_pass": true,
+        "rhythm_short_pct": 10.0,
+        "rhythm_variance": 3325.7,
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 1068
+      },
+      "journalist": "Rex Driverton",
+      "kicker": "The Gap",
+      "note": "2026-12-10 14:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1718 (Georgia H1 2026 deaths 658 vs 598, +60 largest state increase while US fell 2.5%; implied Q2 371 vs 303, +22.4%, after Q1 down 8; Rex Driverton, round-0 8.79, queued 2029-03-26). Novel: entire increase concentrated after March; rate gap flipped 0.07 below US to 0.06 above; 15.6% of rising-jurisdiction increase; Thanksgiving 22 vs 12 corroboration. Killed angles: Porsche 26V762 (#1665), Ford Transit 26V781 (#1657), Hawaii outside-car (#1710). PUBLISH-QUEUE: 1/day gate consumed today by Publish #875; earliest-due #876 (2026-12-10) held to next publish-eligible run.",
+      "number": 1718,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.8,
+        "ethics_reviewer": 8.9,
+        "general_editor": 8.8,
+        "legal_accuracy": 8.6,
+        "research_rigor": 8.9,
+        "social_shareability": 8.8,
+        "voice_coach": 8.7
+      },
+      "ship_date": "2029-03-26",
+      "slug": "1718-georgia-deaths-rose-after-march",
+      "started": "2026-12-10T14:30:00-08:00",
+      "title": "Georgia Added More Traffic Deaths Than Any State. All of It Happened After March."
     }
   ]
 }
