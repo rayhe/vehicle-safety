@@ -1,17 +1,17 @@
 {
   "current": null,
-  "last_check_note": "2026-12-10 04:30 run: #1713 queued SHIP_BLOCKED 2029-03-21 (r0 avg 8.81). Publish-queue skipped, 1/day gate consumed by Publish #875; earliest-due #876 (2026-12-10) held to next publish-eligible run.",
+  "last_check_note": "2026-12-10 06:30 run: #1714 queued SHIP_BLOCKED 2029-03-22 (r0 avg 8.80). Publish-queue skipped, 1/day gate consumed by Publish #875; earliest-due #876 (2026-12-10) held to next publish-eligible run.",
   "last_checked": "2026-12-07T18:30:00-08:00",
-  "last_completed": "2026-12-10T04:30:00-08:00",
+  "last_completed": "2026-12-10T06:30:00-08:00",
   "last_completed_date": "2026-12-10",
-  "last_journalist": "Rex Driverton",
+  "last_journalist": "Dale Impactor III",
   "last_published": 875,
   "last_published_date": "2026-12-10",
   "last_published_slug": "875-tesla-asleep-cabin-camera-probe",
   "last_qa_date": "2026-12-10",
   "last_qa_note": "Publish #875 QA live-verified (story 200 9293B, hero JPEG 200 612977B image/jpeg, og:title/og:description/og:image present, index card, sitemap entry).",
-  "last_worker_run": "2026-12-10T04:30:00-08:00",
-  "next": 1714,
+  "last_worker_run": "2026-12-10T06:30:00-08:00",
+  "next": 1715,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -34627,6 +34627,50 @@
       "ship_date": "2029-03-21",
       "slug": "1713-maryland-deaths-fell-motorcyclists-rose",
       "title": "Maryland Traffic Deaths Fell 8%. Motorcyclist Deaths Passed All of Last Year by August."
+    },
+    {
+      "avg_critic": 8.8,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1714-critic-panel-r0.md",
+        "draft": "drafts/1714-colorado-impairment-deaths-fell-most.html",
+        "hero": "drafts/1714-colorado-impairment-deaths-fell-most.jpg",
+        "research": "drafts/1714-colorado-impairment-deaths-fell-most-research.md"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1080",
+        "hero_hash": "eaef9d53",
+        "hero_jpeg": true,
+        "sentence_rhythm": {
+          "long_pct": 50.0,
+          "passed": true,
+          "short_pct": 9.1,
+          "variance": 1746.8
+        },
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 753
+      },
+      "journalist": "Dale Impactor III",
+      "kicker": "Sobriety Report",
+      "note": "2026-12-10 06:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP complete. Round-0 panel avg 8.80, 7/7 >=8.5, rhythm PASS after fragment merges. Novel: Colorado deaths 477 vs 569 YTD (-16.2%) but impairment-related 137 vs 193 (-29.0%), supplying 56 of 92 fewer deaths (60.9%); non-impairment -9.6%; August snapshot impairment supplied 46 of 48 decline before gains broadened; motorcyclists 23.7% of mode-classified deaths through Oct. 2025 spike-base/regression counterargument included; preliminary/suspected-impairment and table seams (mode sum 464 vs total 477, moto 147 vs 148) disclosed. PUBLISH-QUEUE: 1/day gate consumed today by Publish #875; earliest-due #876 (2026-12-10) held to next publish-eligible run.",
+      "number": 1714,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 9.0,
+        "ethics_reviewer": 8.9,
+        "general_editor": 8.8,
+        "legal_accuracy": 8.6,
+        "research_rigor": 8.9,
+        "social_shareability": 8.7,
+        "voice_coach": 8.7
+      },
+      "ship_date": "2029-03-22",
+      "slug": "1714-colorado-impairment-deaths-fell-most",
+      "title": "Colorado Traffic Deaths Fell 16%. Impaired Driving Supplied 61% of the Drop."
     }
   ]
 }
