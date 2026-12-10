@@ -1,17 +1,17 @@
 {
   "current": null,
-  "last_check_note": "2026-12-09 18:30 run: #1709 queued SHIP_BLOCKED 2029-03-17 (r0 avg 8.79). Publish-queue skipped, 1/day gate consumed by Publish #874; earliest-due #875 (2026-12-09) held to next publish-eligible run.",
+  "last_check_note": "2026-12-09 20:30 run: #1710 queued SHIP_BLOCKED 2029-03-18 (r0 avg 8.83). Publish-queue skipped, 1/day gate consumed by Publish #874; earliest-due #875 (2026-12-09) held to next publish-eligible run.",
   "last_checked": "2026-12-07T18:30:00-08:00",
-  "last_completed": "2026-12-09T18:30:00-08:00",
+  "last_completed": "2026-12-09T20:30:00-08:00",
   "last_completed_date": "2026-12-09",
-  "last_journalist": "Mia Crumplezone",
+  "last_journalist": "Axle McScatter",
   "last_published": 874,
   "last_published_date": "2026-12-09",
   "last_published_slug": "874-telluride-tsp-build-month-asterisk",
   "last_qa_date": "2026-12-09",
   "last_qa_note": "Publish #874 QA live-verified (story 200 9250B, hero JPEG 200 507752B image/jpeg, og:title/og:description/og:image present, index card, sitemap entry).",
-  "last_worker_run": "2026-12-09T18:30:00-08:00",
-  "next": 1710,
+  "last_worker_run": "2026-12-09T20:30:00-08:00",
+  "next": 1711,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -34452,6 +34452,51 @@
       "slug": "1709-spartan-fire-truck-brake-air-seven-years",
       "title": "Spartan's Fire Trucks Are 120 Cubic Inches Short of Brake Air. NHTSA Waited Seven Years to Say No.",
       "word_count": 1177
+    },
+    {
+      "avg_critic": 8.83,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1710-critic-panel-r0.md",
+        "hero": "drafts/1710-hawaii-deaths-outside-the-car.jpg",
+        "research": "drafts/1710-hawaii-deaths-outside-the-car-research.md",
+        "story": "drafts/1710-hawaii-deaths-outside-the-car.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1080",
+        "hero_hash": "11d8c21d",
+        "hero_jpeg": true,
+        "rhythm": {
+          "long_pct": 48.3,
+          "passed": true,
+          "short_pct": 13.8,
+          "variance": 832.5
+        },
+        "style_css": true,
+        "the_starters_pct": 2.0,
+        "word_count": 856
+      },
+      "journalist": "Axle McScatter",
+      "kicker": "By The Numbers",
+      "note": "2026-12-09 20:30 run: full pipeline #1710 (HDOT preliminary through Dec 9 2026: 86 deaths, occupants 35/40.7%, outside car 51/59.3%, two-wheel 26/30.2%, pedestrians 19/22.1%; national FARS 2024 occupants 62.3%; county occupant shares Honolulu 36.1%, Hawaii County 50%, Maui 26.7%; Axle McScatter, round-0 8.83, queued 2029-03-18). Duplicate screen killed Ford CO 26V782 (#1631), Jeep Compass 26V772 (#1627), Tesla DP23002 (#1658/#1685), Ford Transit 26V781 (#1657), Grand Design DP26016 (#1659). PUBLISH-QUEUE: 1/day gate consumed today by Publish #874; earliest-due #875 (2026-12-09) held to next publish-eligible run.",
+      "number": 1710,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.8,
+        "ethics_reviewer": 8.9,
+        "general_editor": 8.8,
+        "legal_accuracy": 8.9,
+        "research_rigor": 8.9,
+        "social_shareability": 8.7,
+        "voice_coach": 8.8
+      },
+      "ship_date": "2029-03-18",
+      "slug": "1710-hawaii-deaths-outside-the-car",
+      "title": "In Hawaii, Most Traffic Deaths Happen Outside a Car. 51 of 86 This Year.",
+      "word_count": 856
     }
   ]
 }
