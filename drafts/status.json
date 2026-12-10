@@ -1,17 +1,17 @@
 {
   "current": null,
-  "last_check_note": "2026-12-09 22:30 run: #1711 queued SHIP_BLOCKED 2029-03-19 (r0 avg 8.81). Publish-queue skipped, 1/day gate consumed by Publish #874; earliest-due #875 (2026-12-09) held to next publish-eligible run.",
+  "last_check_note": "2026-12-10 00:30 run: Publish #875 shipped (1/day slot) + QA live-verified. #1712 queued SHIP_BLOCKED 2029-03-20 (r0 avg 8.81). Earliest-due next: #876 (2026-12-10) held to next publish-eligible run.",
   "last_checked": "2026-12-07T18:30:00-08:00",
-  "last_completed": "2026-12-09T22:30:00-08:00",
-  "last_completed_date": "2026-12-09",
-  "last_journalist": "Dale Impactor III",
+  "last_completed": "2026-12-10T00:30:00-08:00",
+  "last_completed_date": "2026-12-10",
+  "last_journalist": "Axle McScatter",
   "last_published": 875,
   "last_published_date": "2026-12-10",
   "last_published_slug": "875-tesla-asleep-cabin-camera-probe",
-  "last_qa_date": "2026-12-09",
-  "last_qa_note": "Publish #874 QA live-verified (story 200 9250B, hero JPEG 200 507752B image/jpeg, og:title/og:description/og:image present, index card, sitemap entry).",
+  "last_qa_date": "2026-12-10",
+  "last_qa_note": "Publish #875 QA live-verified (story 200 9293B, hero JPEG 200 612977B image/jpeg, og:title/og:description/og:image present, index card, sitemap entry).",
   "last_worker_run": "2026-12-10T00:30:00-08:00",
-  "next": 1712,
+  "next": 1713,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -34540,6 +34540,49 @@
       "ship_date": "2029-03-19",
       "slug": "1711-alcohol-delivery-more-deaths-to-go-fewer",
       "title": "Alcohol Delivered to Your Door Tracked With More Drunk-Driving Deaths. Picking It Up Tracked With Fewer."
+    },
+    {
+      "avg_critic": 8.81,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1712-critic-panel-r0.md",
+        "draft": "drafts/1712-las-vegas-crashes-barely-fell-deaths-fell-quarter.html",
+        "hero": "drafts/1712-las-vegas-crashes-barely-fell-deaths-fell-quarter.jpg",
+        "research": "drafts/1712-las-vegas-crashes-barely-fell-deaths-fell-quarter-research.md"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_hash": "1290aab3",
+        "hero_jpeg": true,
+        "sentence_rhythm": {
+          "long_pct": 36.8,
+          "passed": true,
+          "short_pct": 10.5,
+          "variance": 106.0
+        },
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 798
+      },
+      "journalist": "Axle McScatter",
+      "kicker": "By The Numbers",
+      "note": "2026-12-10 00:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP complete. Round-0 panel avg 8.81, 7/7 >=8.5. Novel: LVMPD collisions -4.3% but deaths -26.8% thru Dec 6; original severity math 6.9 vs 9.0 deaths/1,000 collisions, ~34-life gap; pedestrian share rose to 45.5% (51/112), hit-and-run fatals 10 vs 6, officer-initiated citations +50% (correlation only). Publish #875 shipped this run + QA live-verified; 1/day gate consumed.",
+      "number": 1712,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.8,
+        "ethics_reviewer": 8.9,
+        "general_editor": 8.8,
+        "legal_accuracy": 8.8,
+        "research_rigor": 8.9,
+        "social_shareability": 8.8,
+        "voice_coach": 8.7
+      },
+      "ship_date": "2029-03-20",
+      "slug": "1712-las-vegas-crashes-barely-fell-deaths-fell-quarter",
+      "title": "Las Vegas Crashes Barely Fell. Deaths Fell 27%. Pedestrians Are Now 45% of Them."
     }
   ]
 }
