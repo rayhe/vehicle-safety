@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-11 10:30 run: #1728 queued SHIP_BLOCKED 2029-04-05 (r0 avg 8.80); publish-queue skipped, 1/day slot used by Publish #876 earlier Dec 11.",
+ "last_check_note": "2026-12-11 12:30 run: #1729 queued SHIP_BLOCKED 2029-04-06 (r0 avg 8.79); publish-queue skipped, 1/day slot used by Publish #876 earlier Dec 11.",
  "last_checked": "2026-12-07T18:30:00-08:00",
- "last_completed": "2026-12-11T10:30:00-08:00",
+ "last_completed": "2026-12-11T12:30:00-08:00",
  "last_completed_date": "2026-12-11",
- "last_journalist": "Rex Driverton",
+ "last_journalist": "Axle McScatter",
  "last_published": 876,
  "last_published_date": "2026-12-11",
  "last_published_slug": "876-toyota-c-hr-ev-regen-overcharge-recall",
  "last_qa_date": "2026-12-11",
  "last_qa_note": "Publish #876 QA live-verified (story 200 9717B, hero JPEG 200 328647B image/jpeg, og:title/og:description/og:image present, index card, sitemap entry).",
- "last_worker_run": "2026-12-11T10:30:00-08:00",
- "next": 1729,
+ "last_worker_run": "2026-12-11T12:30:00-08:00",
+ "next": 1730,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -35249,6 +35249,43 @@
    "ship_date": "2029-04-05",
    "slug": "1728-nevada-motorcycle-deaths-november-flip",
    "title": "Nevada Road Deaths Fell in November. Rider Deaths Nearly Quadrupled."
+  },
+  {
+   "avg_critic": 8.79,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1729-critic-panel-r0.md",
+    "hero": "drafts/1729-maryland-october-deaths-revised-37-to-46.jpg",
+    "research": "drafts/1729-maryland-october-deaths-revised-37-to-46-research.md",
+    "story": "drafts/1729-maryland-october-deaths-revised-37-to-46.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "4e0a416e",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Axle McScatter",
+   "kicker": "By The Numbers",
+   "note": "2026-12-11 12:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.79 SHIP)/SHIP complete for #1729 (Maryland October deaths revised 37 to 46 between Nov 2 and Dec 2 MDOT releases; original: +9/+24.3% October revision, net Jan-Oct revisions +8, YoY cushion shrank 38 to 35 despite November improving by 8, category sums 412 vs stated 410 flagged; Axle McScatter). Pre-score fix: rhythm short 20.6% -> 13.3% via fragment merges. Gates: em 0, banned 0, The 0.0%, rhythm PASS variance 1163.7, hero JPEG 2048x1152 ?v=4e0a416e. Ship date 2029-04-06 (latest queue 2029-04-05 + 1 day). Publish-queue skipped: 1/day slot used by Publish #876 earlier Dec 11.",
+   "number": 1729,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.8,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.9,
+    "social_shareability": 8.7,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-04-06",
+   "slug": "1729-maryland-october-deaths-revised-37-to-46",
+   "title": "Maryland Said 37 People Died in October. A Month Later October Had 46."
   }
  ]
 }
