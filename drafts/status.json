@@ -1,17 +1,17 @@
 {
   "current": null,
-  "last_check_note": "2026-12-11 02:30 run: #1724 queued SHIP_BLOCKED 2029-04-01 (r0 avg 8.73); publish-queue skipped, 1/day slot used by Publish #876 earlier Dec 11.",
+  "last_check_note": "2026-12-11 04:30 run: #1725 queued SHIP_BLOCKED 2029-04-02 (r0 avg 8.67); publish-queue skipped, 1/day slot used by Publish #876 earlier Dec 11.",
   "last_checked": "2026-12-07T18:30:00-08:00",
-  "last_completed": "2026-12-11T02:30:00-08:00",
+  "last_completed": "2026-12-11T04:30:00-08:00",
   "last_completed_date": "2026-12-11",
-  "last_journalist": "Mia Crumplezone",
+  "last_journalist": "Clara Rollover",
   "last_published": 876,
   "last_published_date": "2026-12-11",
   "last_published_slug": "876-toyota-c-hr-ev-regen-overcharge-recall",
   "last_qa_date": "2026-12-11",
   "last_qa_note": "Publish #876 QA live-verified (story 200 9717B, hero JPEG 200 328647B image/jpeg, og:title/og:description/og:image present, index card, sitemap entry).",
-  "last_worker_run": "2026-12-11T02:30:00-08:00",
-  "next": 1725,
+  "last_worker_run": "2026-12-11T04:30:00-08:00",
+  "next": 1726,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -35095,6 +35095,45 @@
       "slug": "1724-lucid-air-passenger-airbag-whole-fleet-again",
       "started": "2026-12-11T02:30:00-08:00",
       "title": "Lucid Recalled Nearly Every Air Again. This Time the Passenger Airbag May Not Show Up."
+    },
+    {
+      "avg_critic": 8.67,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1725-critic-panel-r0.md",
+        "draft": "drafts/1725-mercedes-cla-steering-column-fixed-may-recalled-november.html",
+        "hero": "drafts/1725-mercedes-cla-steering-column-fixed-may-recalled-november.jpg",
+        "research": "drafts/1725-mercedes-cla-steering-column-fixed-may-recalled-november-research.md"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_hash": "f5656502",
+        "hero_jpeg": true,
+        "rhythm_long_pct": 55.0,
+        "rhythm_short_pct": 10.0,
+        "rhythm_variance": 5991.2,
+        "style_css": true,
+        "the_starters_pct": 0.0
+      },
+      "journalist": "Clara Rollover",
+      "kicker": "The Gap",
+      "note": "2026-12-11 04:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1725 (Mercedes CLA steering column 26V791; production fixed May 28, recall decided Nov 20, letters Jan 29 2027 = 246-day lag; 43/145 in dealer inventory; r0 avg 8.67, queued 2029-04-02). Publish-queue skipped: 1/day slot used by Publish #876 earlier Dec 11; earliest due #877 (2026-12-11) waits for next publish-eligible run.",
+      "number": 1725,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.6,
+        "ethics_reviewer": 8.8,
+        "general_editor": 8.7,
+        "legal_accuracy": 8.8,
+        "research_rigor": 8.7,
+        "social_shareability": 8.5,
+        "voice_coach": 8.6
+      },
+      "ship_date": "2029-04-02",
+      "slug": "1725-mercedes-cla-steering-column-fixed-may-recalled-november",
+      "title": "Mercedes Fixed the CLA Steering Column in May. It Recalled the Cars in November."
     }
   ]
 }
