@@ -1,17 +1,17 @@
 {
   "current": null,
-  "last_check_note": "2026-12-10 20:30 run: #1721 queued SHIP_BLOCKED 2029-03-29 (r0 avg 8.80). Publish-queue skipped, 1/day gate consumed today (Publish #875); earliest-due #876 (2026-12-10) held to next publish-eligible run.",
+  "last_check_note": "2026-12-10 22:30 run: #1722 queued SHIP_BLOCKED 2029-03-30 (r0 avg 8.77). Publish-queue skipped, 1/day gate consumed today (Publish #875); earliest-due #876 (2026-12-10) held to next publish-eligible run.",
   "last_checked": "2026-12-07T18:30:00-08:00",
-  "last_completed": "2026-12-10T20:30:00-08:00",
+  "last_completed": "2026-12-10T22:30:00-08:00",
   "last_completed_date": "2026-12-10",
-  "last_journalist": "Axle McScatter",
+  "last_journalist": "Rex Driverton",
   "last_published": 875,
   "last_published_date": "2026-12-10",
   "last_published_slug": "875-tesla-asleep-cabin-camera-probe",
   "last_qa_date": "2026-12-10",
   "last_qa_note": "Publish #875 QA live-verified (story 200 9293B, hero JPEG 200 612977B image/jpeg, og:title/og:description/og:image present, index card, sitemap entry).",
-  "last_worker_run": "2026-12-10T20:30:00-08:00",
-  "next": 1722,
+  "last_worker_run": "2026-12-10T22:30:00-08:00",
+  "next": 1723,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -34969,6 +34969,43 @@
       "slug": "1721-ohio-deaths-rose-while-neighbors-fell",
       "started": "2026-12-10T20:30:00-08:00",
       "title": "Ohio Cut Traffic Deaths Four Years Straight. In 2026 It Went the Other Way."
+    },
+    {
+      "avg_critic": 8.77,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1722-critic-panel-r0.md",
+        "hero": "drafts/1722-maine-deaths-fell-speeding-didnt.jpg",
+        "research": "drafts/1722-maine-deaths-fell-speeding-didnt-research.md",
+        "story": "drafts/1722-maine-deaths-fell-speeding-didnt.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_hash": "374b7b8d",
+        "hero_jpeg": true,
+        "style_css": true,
+        "the_starters_pct": 2.4,
+        "word_count": 791
+      },
+      "journalist": "Rex Driverton",
+      "kicker": "Trend Watch",
+      "note": "2026-12-10 22:30 run: full pipeline #1722 (Maine 149 deaths by Dec 10 2026 vs 171 same date 2025, -12.9%, after 135 in 2023 to 177 in 2024 spike and 174 estimated 2025; speeding 34 of 146 through Dec 7 = 23.3% vs 24% in 2024; seasonality projection about 156 for 2026; Rex Driverton, round-0 8.77, queued 2029-03-30). Publish-queue skipped, 1/day gate consumed today (Publish #875); earliest-due #876 (2026-12-10) held to next publish-eligible run.",
+      "number": 1722,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.7,
+        "ethics_reviewer": 8.9,
+        "general_editor": 8.8,
+        "legal_accuracy": 8.8,
+        "research_rigor": 8.9,
+        "social_shareability": 8.6,
+        "voice_coach": 8.7
+      },
+      "ship_date": "2029-03-30",
+      "slug": "1722-maine-deaths-fell-speeding-didnt",
+      "title": "Maine Is Saving Lives Again. Speeding Did Not Get the Memo."
     }
   ]
 }
