@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-11 12:30 run: #1729 queued SHIP_BLOCKED 2029-04-06 (r0 avg 8.79); publish-queue skipped, 1/day slot used by Publish #876 earlier Dec 11.",
+ "last_check_note": "2026-12-11 14:30 run: #1730 queued SHIP_BLOCKED 2029-04-07 (r0 avg 8.79); publish-queue skipped, 1/day slot used by Publish #876 earlier Dec 11.",
  "last_checked": "2026-12-07T18:30:00-08:00",
- "last_completed": "2026-12-11T12:30:00-08:00",
+ "last_completed": "2026-12-11T14:30:00-08:00",
  "last_completed_date": "2026-12-11",
- "last_journalist": "Axle McScatter",
+ "last_journalist": "Vin Wreckage",
  "last_published": 876,
  "last_published_date": "2026-12-11",
  "last_published_slug": "876-toyota-c-hr-ev-regen-overcharge-recall",
  "last_qa_date": "2026-12-11",
  "last_qa_note": "Publish #876 QA live-verified (story 200 9717B, hero JPEG 200 328647B image/jpeg, og:title/og:description/og:image present, index card, sitemap entry).",
- "last_worker_run": "2026-12-11T12:30:00-08:00",
- "next": 1730,
+ "last_worker_run": "2026-12-11T14:30:00-08:00",
+ "next": 1731,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -35286,6 +35286,43 @@
    "ship_date": "2029-04-06",
    "slug": "1729-maryland-october-deaths-revised-37-to-46",
    "title": "Maryland Said 37 People Died in October. A Month Later October Had 46."
+  },
+  {
+   "avg_critic": 8.79,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1730-critic-panel-r0.md",
+    "hero": "drafts/1730-nashville-half-road-deaths-outside-cars.jpg",
+    "research": "drafts/1730-nashville-half-road-deaths-outside-cars-research.md",
+    "story": "drafts/1730-nashville-half-road-deaths-outside-cars.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "4649f218",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Vin Wreckage",
+   "kicker": "Existential Dread",
+   "note": "2026-12-11 14:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.79 SHIP)/SHIP complete for #1730 (Nashville 106 road deaths thru late Nov 2026, exactly 53 outside cars: 35 ped + 2 cyclist + 16 motorcyclist vs 53 vehicle; ped 33.0%, +45.8% over full-year 2025's 24, 97.2% of since-2020 average 36; 8.6 deaths/100 recorded ped crashes; 53 deaths per fatal-review staffer; Vin Wreckage). Pre-panel fix: rhythm short 18.2% -> 10.5% via fragment merges. Gates: em 0, banned 0, The 0.0%, rhythm PASS variance 2887.0, hero JPEG 2048x1152 ?v=4649f218. Ship date 2029-04-07 (latest queue 2029-04-06 + 1 day). Publish-queue skipped: 1/day slot used by Publish #876 earlier Dec 11; earliest due #877 (2026-12-11) waits.",
+   "number": 1730,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.9,
+    "social_shareability": 8.8,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-04-07",
+   "slug": "1730-nashville-half-road-deaths-outside-cars",
+   "title": "Half the People Dying on Nashville Roads Are Not in Cars. Pedestrians Alone Are a Third."
   }
  ]
 }
