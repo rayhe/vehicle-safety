@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-11 08:30 run: #1727 queued SHIP_BLOCKED 2029-04-04 (r0 avg 8.74); publish-queue skipped, 1/day slot used by Publish #876 earlier Dec 11.",
+ "last_check_note": "2026-12-11 10:30 run: #1728 queued SHIP_BLOCKED 2029-04-05 (r0 avg 8.80); publish-queue skipped, 1/day slot used by Publish #876 earlier Dec 11.",
  "last_checked": "2026-12-07T18:30:00-08:00",
- "last_completed": "2026-12-11T08:30:00-08:00",
+ "last_completed": "2026-12-11T10:30:00-08:00",
  "last_completed_date": "2026-12-11",
- "last_journalist": "Mia Crumplezone",
+ "last_journalist": "Rex Driverton",
  "last_published": 876,
  "last_published_date": "2026-12-11",
  "last_published_slug": "876-toyota-c-hr-ev-regen-overcharge-recall",
  "last_qa_date": "2026-12-11",
  "last_qa_note": "Publish #876 QA live-verified (story 200 9717B, hero JPEG 200 328647B image/jpeg, og:title/og:description/og:image present, index card, sitemap entry).",
- "last_worker_run": "2026-12-11T08:30:00-08:00",
- "next": 1728,
+ "last_worker_run": "2026-12-11T10:30:00-08:00",
+ "next": 1729,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -35212,6 +35212,43 @@
    "ship_date": "2029-04-04",
    "slug": "1727-ford-police-explorer-transit-connecting-rod-fires",
    "title": "Ford's Cop Cars Burn at Twice the Van Rate. Both Got the Same Bad Rod Cap."
+  },
+  {
+   "avg_critic": 8.8,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1728-critic-panel-r0.md",
+    "hero": "drafts/1728-nevada-motorcycle-deaths-november-flip.jpg",
+    "research": "drafts/1728-nevada-motorcycle-deaths-november-flip-research.md",
+    "story": "drafts/1728-nevada-motorcycle-deaths-november-flip.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "fe1b6f3f",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Rex Driverton",
+   "kicker": "The Gap",
+   "note": "2026-12-11 10:30 run: research+draft+critique r0 avg 8.80, gates pass; queued SHIP_BLOCKED 2029-04-05. Publish-queue skipped: 1/day slot used by Publish #876 Dec 11; due #877 waits.",
+   "number": 1728,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.8,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.9,
+    "research_rigor": 8.9,
+    "social_shareability": 8.7,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-04-05",
+   "slug": "1728-nevada-motorcycle-deaths-november-flip",
+   "title": "Nevada Road Deaths Fell in November. Rider Deaths Nearly Quadrupled."
   }
  ]
 }
