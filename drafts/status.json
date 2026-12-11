@@ -1,17 +1,17 @@
 {
   "current": null,
-  "last_check_note": "2026-12-10 22:30 run: #1722 queued SHIP_BLOCKED 2029-03-30 (r0 avg 8.77). Publish-queue skipped, 1/day gate consumed today (Publish #875); earliest-due #876 (2026-12-10) held to next publish-eligible run.",
+  "last_check_note": "2026-12-11 00:30 run: Publish #876 shipped + QA live-verified (1/day slot); #1723 queued SHIP_BLOCKED 2029-03-31 (r0 avg 8.79).",
   "last_checked": "2026-12-07T18:30:00-08:00",
-  "last_completed": "2026-12-10T22:30:00-08:00",
-  "last_completed_date": "2026-12-10",
-  "last_journalist": "Rex Driverton",
+  "last_completed": "2026-12-11T00:30:00-08:00",
+  "last_completed_date": "2026-12-11",
+  "last_journalist": "Axle McScatter",
   "last_published": 876,
   "last_published_date": "2026-12-11",
   "last_published_slug": "876-toyota-c-hr-ev-regen-overcharge-recall",
-  "last_qa_date": "2026-12-10",
-  "last_qa_note": "Publish #875 QA live-verified (story 200 9293B, hero JPEG 200 612977B image/jpeg, og:title/og:description/og:image present, index card, sitemap entry).",
+  "last_qa_date": "2026-12-11",
+  "last_qa_note": "Publish #876 QA live-verified (story 200 9717B, hero JPEG 200 328647B image/jpeg, og:title/og:description/og:image present, index card, sitemap entry).",
   "last_worker_run": "2026-12-11T00:30:00-08:00",
-  "next": 1723,
+  "next": 1724,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -3083,7 +3083,7 @@
       },
       "journalist": "Mia Crumplezone",
       "kicker": "Trend Watch",
-      "note": "Round-0 pass 8.87 avg; 7/7 critics >= 8.5. Novel: Sept 2/10 2026 Toyota C-HR EV recall 26TA17 (8,521 US units) \u2014 regen braking at high SoC overcharges pack, drive system shuts down; 2026 C-HR has no OTA so fix is dealer-only, notifications not until Oct 18. Pattern context: July 2026 ~21k Toyota/Lexus/Subaru Denso battery-ECU recall, same failure class (Toyota first said BEVs unaffected, Sept 2025, then reopened). No site coverage of C-HR. | 2026-12-11 00:30 run: PUBLISHED (ship_date 2026-12-10, earliest-due, 1/day slot free, 0 prior publishes today; story stories/876-toyota-c-hr-ev-regen-overcharge-recall.html, hero images/876-toyota-c-hr-ev-regen-overcharge-recall.jpg?v=319e445d, index card first in grid, sitemap entry 2026-12-11; QA pending live verification).",
+      "note": "Round-0 pass 8.87 avg; 7/7 critics >= 8.5. Novel: Sept 2/10 2026 Toyota C-HR EV recall 26TA17 (8,521 US units) \u2014 regen braking at high SoC overcharges pack, drive system shuts down; 2026 C-HR has no OTA so fix is dealer-only, notifications not until Oct 18. Pattern context: July 2026 ~21k Toyota/Lexus/Subaru Denso battery-ECU recall, same failure class (Toyota first said BEVs unaffected, Sept 2025, then reopened). No site coverage of C-HR. | 2026-12-11 00:30 run: PUBLISHED (ship_date 2026-12-10, earliest-due, 1/day slot free, 0 prior publishes today; story stories/876-toyota-c-hr-ev-regen-overcharge-recall.html, hero images/876-toyota-c-hr-ev-regen-overcharge-recall.jpg?v=319e445d, index card first in grid, sitemap entry 2026-12-11; QA pending live verification). QA live-verified 2026-12-11.",
       "number": 876,
       "phase": "PUBLISHED",
       "scores": {
@@ -35007,6 +35007,49 @@
       "ship_date": "2029-03-30",
       "slug": "1722-maine-deaths-fell-speeding-didnt",
       "title": "Maine Is Saving Lives Again. Speeding Did Not Get the Memo."
+    },
+    {
+      "avg_critic": 8.79,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1723-critic-panel-r0.md",
+        "draft": "drafts/1723-south-carolina-deaths-fell-rate-still-deadly.html",
+        "hero": "drafts/1723-south-carolina-deaths-fell-rate-still-deadly.jpg",
+        "research": "drafts/1723-south-carolina-deaths-fell-rate-still-deadly-research.md"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_hash": "c0f681bd",
+        "hero_jpeg": true,
+        "sentence_rhythm": {
+          "long_pct": 56.7,
+          "passed": true,
+          "short_pct": 13.3,
+          "variance": 4286.5
+        },
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 744
+      },
+      "journalist": "Axle McScatter",
+      "kicker": "By The Numbers",
+      "note": "Round-0 pass 8.79 avg; 7/7 critics >= 8.5. Novel: SC deaths 760 by Nov 12 2026, -52 YoY, third straight decline, yet H1 rate 1.37 vs 1.02 national (34% deadlier per mile, ~111 excess H1 deaths by original calculation); 2024 ranked 3rd per mile. No prior SC coverage.",
+      "number": 1723,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.9,
+        "ethics_reviewer": 8.8,
+        "general_editor": 8.8,
+        "legal_accuracy": 8.8,
+        "research_rigor": 8.9,
+        "social_shareability": 8.6,
+        "voice_coach": 8.7
+      },
+      "ship_date": "2029-03-31",
+      "slug": "1723-south-carolina-deaths-fell-rate-still-deadly",
+      "title": "South Carolina Is Dying Less. Its Roads Are Still a Third Deadlier Than America's."
     }
   ]
 }
