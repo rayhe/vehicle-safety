@@ -1,17 +1,17 @@
 {
   "current": null,
-  "last_check_note": "2026-12-10 16:30 run: #1719 queued SHIP_BLOCKED 2029-03-27 (r0 avg 8.80). Publish-queue skipped, 1/day gate consumed today (2 Publish commits); earliest-due #876 (2026-12-10) held to next publish-eligible run.",
+  "last_check_note": "2026-12-10 18:30 run: #1720 queued SHIP_BLOCKED 2029-03-28 (r0 avg 8.80). Publish-queue skipped, 1/day gate consumed today (Publish #875); earliest-due #876 (2026-12-10) held to next publish-eligible run.",
   "last_checked": "2026-12-07T18:30:00-08:00",
-  "last_completed": "2026-12-10T16:30:00-08:00",
+  "last_completed": "2026-12-10T18:30:00-08:00",
   "last_completed_date": "2026-12-10",
-  "last_journalist": "Mia Crumplezone",
+  "last_journalist": "Dale Impactor III",
   "last_published": 875,
   "last_published_date": "2026-12-10",
   "last_published_slug": "875-tesla-asleep-cabin-camera-probe",
   "last_qa_date": "2026-12-10",
   "last_qa_note": "Publish #875 QA live-verified (story 200 9293B, hero JPEG 200 612977B image/jpeg, og:title/og:description/og:image present, index card, sitemap entry).",
-  "last_worker_run": "2026-12-10T16:30:00-08:00",
-  "next": 1720,
+  "last_worker_run": "2026-12-10T18:30:00-08:00",
+  "next": 1721,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -34883,6 +34883,49 @@
       "slug": "1719-kentucky-deaths-surged-then-fell",
       "started": "2026-12-10T16:30:00-08:00",
       "title": "Kentucky Traffic Deaths Jumped 18%. By November, Kentucky Was Beating Last Year."
+    },
+    {
+      "avg_critic": 8.8,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1720-critic-panel-r0.md",
+        "hero": "drafts/1720-iowa-hands-free-deaths-rose-november.jpg",
+        "research": "drafts/1720-iowa-hands-free-deaths-rose-november-research.md",
+        "story": "drafts/1720-iowa-hands-free-deaths-rose-november.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "1920x1080",
+        "hero_hash": "4a071f3b",
+        "hero_jpeg": true,
+        "rhythm_long_pct": 62.5,
+        "rhythm_pass": true,
+        "rhythm_short_pct": 8.3,
+        "rhythm_variance": 9510.7,
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 1065
+      },
+      "journalist": "Dale Impactor III",
+      "kicker": "By The Numbers",
+      "note": "2026-12-10 18:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1720 (Iowa hands-free full enforcement Jan 1 2026; 13,600+ citations Jan-Oct 31; deaths 260 by Dec 1 passing 259 in all of record-low 2025, 276 by Dec 9; Nov 32 vs 17; Dale Impactor III, round-0 8.80, queued 2029-03-28). Novel: November excess about 71% of YTD excess; multi-fatality excess +13 exceeded total excess +11 on Nov 12; H1 monthly reconstruction 141 vs 121. PUBLISH-QUEUE: 1/day gate consumed today (Publish #875); earliest-due #876 (2026-12-10) held to next publish-eligible run.",
+      "number": 1720,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.8,
+        "ethics_reviewer": 8.9,
+        "general_editor": 8.8,
+        "legal_accuracy": 8.7,
+        "research_rigor": 8.9,
+        "social_shareability": 8.8,
+        "voice_coach": 8.7
+      },
+      "ship_date": "2029-03-28",
+      "slug": "1720-iowa-hands-free-deaths-rose-november",
+      "started": "2026-12-10T18:30:00-08:00",
+      "title": "Iowa Wrote 13,600 Hands-Free Tickets. Deaths Still Passed Last Year."
     }
   ]
 }
