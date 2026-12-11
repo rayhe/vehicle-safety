@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-11 06:30 run: #1726 queued SHIP_BLOCKED 2029-04-03 (r0 avg 8.74); publish-queue skipped, 1/day slot used by Publish #876 earlier Dec 11.",
+ "last_check_note": "2026-12-11 08:30 run: #1727 queued SHIP_BLOCKED 2029-04-04 (r0 avg 8.74); publish-queue skipped, 1/day slot used by Publish #876 earlier Dec 11.",
  "last_checked": "2026-12-07T18:30:00-08:00",
- "last_completed": "2026-12-11T06:30:00-08:00",
+ "last_completed": "2026-12-11T08:30:00-08:00",
  "last_completed_date": "2026-12-11",
- "last_journalist": "Axle McScatter",
+ "last_journalist": "Mia Crumplezone",
  "last_published": 876,
  "last_published_date": "2026-12-11",
  "last_published_slug": "876-toyota-c-hr-ev-regen-overcharge-recall",
  "last_qa_date": "2026-12-11",
  "last_qa_note": "Publish #876 QA live-verified (story 200 9717B, hero JPEG 200 328647B image/jpeg, og:title/og:description/og:image present, index card, sitemap entry).",
- "last_worker_run": "2026-12-11T06:30:00-08:00",
- "next": 1727,
+ "last_worker_run": "2026-12-11T08:30:00-08:00",
+ "next": 1728,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -35173,6 +35173,45 @@
    "ship_date": "2029-04-03",
    "slug": "1726-iihs-crash-tests-saved-48352-mostly-unbelted",
    "title": "IIHS Says Its Crash Tests Saved 48,352 Lives. Most Were Not Wearing Seat Belts."
+  },
+  {
+   "avg_critic": 8.74,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1727-critic-panel-r0.md",
+    "draft": "drafts/1727-ford-police-explorer-transit-connecting-rod-fires.html",
+    "hero": "drafts/1727-ford-police-explorer-transit-connecting-rod-fires.jpg",
+    "research": "drafts/1727-ford-police-explorer-transit-connecting-rod-fires-research.md"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_hash": "b8a60ebe",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 75.0,
+    "rhythm_short_pct": 10.0,
+    "rhythm_variance": 2505.3,
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Mia Crumplezone",
+   "kicker": "Investigation",
+   "note": "2026-12-11 08:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1727 (Ford 26V781, 56,384 Transit/Police Interceptor connecting-rod fires; original math: police fire incidence 2.18x Transit per recalled vehicle, ~1,128 defective engines at 2%; r0 avg 8.74, queued 2029-04-04). Publish-queue skipped: 1/day slot used by Publish #876 earlier Dec 11; #877 due 2026-12-11 remains earliest-due for next slot.",
+   "number": 1727,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.9,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.7,
+    "research_rigor": 8.8,
+    "social_shareability": 8.7,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-04-04",
+   "slug": "1727-ford-police-explorer-transit-connecting-rod-fires",
+   "title": "Ford's Cop Cars Burn at Twice the Van Rate. Both Got the Same Bad Rod Cap."
   }
  ]
 }
