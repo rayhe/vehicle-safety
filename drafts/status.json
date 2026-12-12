@@ -5,12 +5,12 @@
  "last_completed": "2026-12-11T22:30:00-08:00",
  "last_completed_date": "2026-12-11",
  "last_journalist": "Axle McScatter",
- "last_published": 876,
- "last_published_date": "2026-12-11",
- "last_published_slug": "876-toyota-c-hr-ev-regen-overcharge-recall",
+ "last_published": 877,
+ "last_published_date": "2026-12-12",
+ "last_published_slug": "877-rivian-turn-signal-recall-expansion",
  "last_qa_date": "2026-12-11",
  "last_qa_note": "Publish #876 QA live-verified (story 200 9717B, hero JPEG 200 328647B image/jpeg, og:title/og:description/og:image present, index card, sitemap entry).",
- "last_worker_run": "2026-12-11T22:30:00-08:00",
+ "last_worker_run": "2026-12-12T00:30:00-08:00",
  "next": 1735,
  "queue": [
   {
@@ -3100,11 +3100,19 @@
    "title": "Toyota's New Electric C-HR Can Lose Power Because You Braked"
   },
   {
+   "files": {
+    "critic_panel": "drafts/877-critic-panel-r0.md",
+    "hero": "images/877-rivian-turn-signal-recall-expansion.jpg",
+    "research": "drafts/877-rivian-turn-signal-recall-expansion-research.md",
+    "story": "stories/877-rivian-turn-signal-recall-expansion.html"
+   },
    "journalist": "Vin Wreckage",
+   "note": "2026-12-12 00:30 run: PUBLISHED (ship_date 2026-12-11, earliest-due, 1/day slot free, 0 prior publishes today; gates em 0, banned 0, The-starters 4.5%, class=story, style.css, hero JPEG 1920x1280 ?v=3ca16e0e hash corrected from stale d8c80d87, dateline Dec 12 2026; index card first, sitemap 2026-12-12; QA pending live verification).",
    "number": 877,
-   "phase": "SHIP_BLOCKED",
+   "phase": "PUBLISHED",
    "ship_date": "2026-12-11",
-   "slug": "877-rivian-turn-signal-recall-expansion"
+   "slug": "877-rivian-turn-signal-recall-expansion",
+   "title": "Rivian Recalled Its Turn Signals Last Year. Now It's Recalling the Recall."
   },
   {
    "journalist": "Dale Impactor III",
