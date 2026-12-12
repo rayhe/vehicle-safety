@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-11 16:30 run: #1731 queued SHIP_BLOCKED 2029-04-08 (r0 avg 8.83); publish-queue skipped, 1/day slot used by Publish #876 earlier Dec 11.",
+ "last_check_note": "2026-12-11 18:30 run: #1732 queued SHIP_BLOCKED 2029-04-09 (r0 avg 8.80); publish-queue skipped, 1/day slot used by Publish #876 earlier Dec 11.",
  "last_checked": "2026-12-07T18:30:00-08:00",
- "last_completed": "2026-12-11T16:30:00-08:00",
+ "last_completed": "2026-12-11T18:30:00-08:00",
  "last_completed_date": "2026-12-11",
- "last_journalist": "Mia Crumplezone",
+ "last_journalist": "Axle McScatter",
  "last_published": 876,
  "last_published_date": "2026-12-11",
  "last_published_slug": "876-toyota-c-hr-ev-regen-overcharge-recall",
  "last_qa_date": "2026-12-11",
  "last_qa_note": "Publish #876 QA live-verified (story 200 9717B, hero JPEG 200 328647B image/jpeg, og:title/og:description/og:image present, index card, sitemap entry).",
- "last_worker_run": "2026-12-11T16:30:00-08:00",
- "next": 1732,
+ "last_worker_run": "2026-12-11T18:30:00-08:00",
+ "next": 1733,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -35366,6 +35366,49 @@
    "slug": "1731-ram-1500-classic-brake-pedal-drift-26v756",
    "started": "2026-12-11T16:30:00-08:00",
    "title": "Seven Complaints Uncovered 6,001 Warranty Claims. Ram's Brake Lights Were Crying Wolf."
+  },
+  {
+   "avg_critic": 8.8,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1732-critic-panel-r0.md",
+    "hero": "drafts/1732-waymo-swiss-re-220-million-miles-liability-claims.jpg",
+    "research": "drafts/1732-waymo-swiss-re-220-million-miles-liability-claims-research.md",
+    "story": "drafts/1732-waymo-swiss-re-220-million-miles-liability-claims.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "1920x1088",
+    "hero_hash": "c6530338",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 70.4,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 14.8,
+    "rhythm_variance": 2364.8,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 1066
+   },
+   "journalist": "Axle McScatter",
+   "kicker": "By The Numbers",
+   "note": "2026-12-11 18:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.80 SHIP)/SHIP complete for #1732 (Swiss Re Dec 10 2026 Waymo study: 220.7M miles, 95.2% fewer BI liability claims 20.8x, 93.7% fewer PD; Axle McScatter). Novel: 8.72x scale vs 2024 study yet residual BI share fell 8.0%->4.8%, PD 12.0%->6.3%; lowest-risk cohort still 12.8x; human baseline ~1,359x exposure; IIHS 68% involvement vs 95.2% liability metric gap. Duplicate screen killed Lucid 26V803 (#1724), Ford 26V782/26V781/26V777, IC Bus 26V786 (#1645). Gates: em 0, banned 0, The 0.0%, rhythm PASS, hero JPEG 1920x1088 ?v=c6530338. Ship date 2029-04-09 (latest queue 2029-04-08 + 1 day). Publish-queue skipped: 1/day slot used by Publish #876 earlier Dec 11.",
+   "number": 1732,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.9,
+    "social_shareability": 8.8,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-04-09",
+   "slug": "1732-waymo-swiss-re-220-million-miles-liability-claims",
+   "started": "2026-12-11T18:30:00-08:00",
+   "title": "Waymo Drove 8.7 Times Farther. Its Injury-Claim Advantage Got Bigger, Not Smaller."
   }
  ]
 }
