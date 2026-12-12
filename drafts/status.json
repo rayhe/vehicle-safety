@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-12 08:30 run: 1/day publish gate already consumed by #877; #879 due 2026-12-12 held by gate; #1739 queued SHIP_BLOCKED 2029-04-16 (r0 avg 8.80).",
+ "last_check_note": "2026-12-12 10:30 run: 1/day publish gate already consumed by #877; #879 due 2026-12-12 held by gate; #1740 queued SHIP_BLOCKED 2029-04-17 (r0 avg 8.84).",
  "last_checked": "2026-12-07T18:30:00-08:00",
- "last_completed": "2026-12-12T08:30:00-08:00",
+ "last_completed": "2026-12-12T10:30:00-08:00",
  "last_completed_date": "2026-12-12",
- "last_journalist": "Vin Wreckage",
+ "last_journalist": "Axle McScatter",
  "last_published": 877,
  "last_published_date": "2026-12-12",
  "last_published_slug": "877-rivian-turn-signal-recall-expansion",
  "last_qa_date": "2026-12-12",
  "last_qa_note": "Publish #877 QA live-verified (story 200 7590B after clean-URL redirect, hero JPEG 200 511792B image/jpeg, og:title/og:description/og:image present, index card, sitemap entry).",
- "last_worker_run": "2026-12-12T08:30:00-08:00",
- "next": 1740,
+ "last_worker_run": "2026-12-12T10:30:00-08:00",
+ "next": 1741,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -35687,6 +35687,43 @@
    "ship_date": "2029-04-16",
    "slug": "1739-michigan-73-deaths-ahead-october-50-gone-december",
    "title": "Michigan Was 73 Deaths Ahead of Last Year in October. By December, 50 Were Gone."
+  },
+  {
+   "avg_critic": 8.84,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1740-critic-panel-r0.md",
+    "hero": "drafts/1740-wabash-guard-14-inches-short-each-side.jpg",
+    "research": "drafts/1740-wabash-guard-14-inches-short-each-side-research.md",
+    "story": "drafts/1740-wabash-guard-14-inches-short-each-side.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "58fd01c9",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Axle McScatter",
+   "kicker": "By The Numbers",
+   "note": "2026-12-12 10:30 run: queued SHIP_BLOCKED 2029-04-17 (r0 avg 8.84). Publish gate already consumed today by #877; #879 due 2026-12-12 held by 1/day gate.",
+   "number": 1740,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 9.0,
+    "ethics_reviewer": 9.0,
+    "general_editor": 8.8,
+    "legal_accuracy": 9.0,
+    "research_rigor": 8.8,
+    "social_shareability": 8.6,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-04-17",
+   "slug": "1740-wabash-guard-14-inches-short-each-side",
+   "title": "Wabash Built 4,861 Trailer Guards 14 Inches Short on Each Side. It Wants to Skip Telling Owners."
   }
  ]
 }
