@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-11 20:30 run: #1733 queued SHIP_BLOCKED 2029-04-10 (r0 avg 8.70); publish-queue skipped, 1/day slot used by Publish #876 earlier Dec 11.",
+ "last_check_note": "2026-12-11 22:30 run: #1734 queued SHIP_BLOCKED 2029-04-11 (r0 avg 8.69); publish-queue skipped, 1/day slot used by Publish #876 earlier Dec 11.",
  "last_checked": "2026-12-07T18:30:00-08:00",
- "last_completed": "2026-12-11T20:30:00-08:00",
+ "last_completed": "2026-12-11T22:30:00-08:00",
  "last_completed_date": "2026-12-11",
- "last_journalist": "Dale Impactor III",
+ "last_journalist": "Axle McScatter",
  "last_published": 876,
  "last_published_date": "2026-12-11",
  "last_published_slug": "876-toyota-c-hr-ev-regen-overcharge-recall",
  "last_qa_date": "2026-12-11",
  "last_qa_note": "Publish #876 QA live-verified (story 200 9717B, hero JPEG 200 328647B image/jpeg, og:title/og:description/og:image present, index card, sitemap entry).",
- "last_worker_run": "2026-12-11T20:30:00-08:00",
- "next": 1734,
+ "last_worker_run": "2026-12-11T22:30:00-08:00",
+ "next": 1735,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -35446,6 +35446,43 @@
    "ship_date": "2029-04-10",
    "slug": "1733-tennessee-deaths-fell-two-years-memphis",
    "title": "Tennessee Cut Road Deaths Two Years Running. Memphis Did Most of the First Cut."
+  },
+  {
+   "avg_critic": 8.69,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1734-critic-panel-r0.md",
+    "hero": "drafts/1734-new-hampshire-deaths-fell-target-impossible.jpg",
+    "research": "drafts/1734-new-hampshire-deaths-fell-target-impossible-research.md",
+    "story": "drafts/1734-new-hampshire-deaths-fell-target-impossible.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "997d78b6",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Axle McScatter",
+   "kicker": "By The Numbers",
+   "note": "2026-12-11 22:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1734, round-0 avg 8.69, queued SHIP_BLOCKED 2029-04-11. Novel: NH fatal crashes -22.7% and deaths -21.6% through Nov 10, 2026, yet five-year target allowed only 63 deaths all year (30% below 2011 record low 90); age groups under 21 and over 70 supplied 68% of drop; motorcycle/pedestrian shares rose. Publish-queue skipped: 1/day slot used by Publish #876 earlier Dec 11; earliest due #877 (2026-12-11) waits.",
+   "number": 1734,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.9,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.6,
+    "research_rigor": 8.5,
+    "social_shareability": 8.6,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-04-11",
+   "slug": "1734-new-hampshire-deaths-fell-target-impossible",
+   "title": "New Hampshire Cut Fatal Crashes 22%. Its Own Target Needed a Miracle Year."
   }
  ]
 }
