@@ -2,7 +2,7 @@
  "current": null,
  "last_check_note": "2026-12-12 12:30 run: 1/day publish gate already consumed by #877; #879 due 2026-12-12 held by gate; #1741 queued SHIP_BLOCKED 2029-04-18 (r0 avg 8.81).",
  "last_checked": "2026-12-07T18:30:00-08:00",
- "last_completed": "2026-12-12T12:30:00-08:00",
+ "last_completed": "2026-12-12T14:30:00-08:00",
  "last_completed_date": "2026-12-12",
  "last_journalist": "Mia Crumplezone",
  "last_published": 877,
@@ -35762,6 +35762,48 @@
    "ship_date": "2029-04-18",
    "slug": "1741-lucid-airbag-found-by-dashboard-wrap-test",
    "title": "Lucid Found a Bad Airbag Joint Only Because It Was Testing New Dashboard Wrap. 27,826 Cars Need Inspection."
+  },
+  {
+   "avg_critic": 8.8,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1742-critic-panel-r0.md",
+    "hero": "drafts/1742-san-jose-pedestrian-deaths-pass-2025-total.jpg",
+    "research": "drafts/1742-san-jose-pedestrian-deaths-pass-2025-total-research.md",
+    "story": "drafts/1742-san-jose-pedestrian-deaths-pass-2025-total.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "7e90f4dc",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 68.4,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 10.5,
+    "rhythm_variance": 3478.8,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 714
+   },
+   "journalist": "Clara Rollover",
+   "kicker": "The Gap",
+   "note": "2026-12-12 14:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.80)/SHIP complete; queued 2029-04-19 (1 day after latest SHIP_BLOCKED 2029-04-18). Angle: SJPD Dec 2 count 48 traffic deaths, 21 pedestrians (43.8%, 2.43x national 18.0% FARS share, ~12 excess); already +17% above full-year 2025 total of 41 (decade low) with 29 days left; pace 52/yr; H1 fatalities +53% while KSI fell 4.1%; Jul-Dec daily rate +27% vs H1. Hero JPEG visually verified. Publish-queue: 1/day gate consumed by #877 today; #879 due 2026-12-12 held by gate, no publish.",
+   "number": 1742,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.8,
+    "ethics_reviewer": 9.0,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.8,
+    "social_shareability": 8.7,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-04-19",
+   "slug": "1742-san-jose-pedestrian-deaths-pass-2025-total",
+   "title": "San Jose Passed Last Year's Traffic Death Toll on December 2. Pedestrians Are 21 of the 48 Dead."
   }
  ]
 }
