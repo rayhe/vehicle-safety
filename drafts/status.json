@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-11 22:30 run: #1734 queued SHIP_BLOCKED 2029-04-11 (r0 avg 8.69); publish-queue skipped, 1/day slot used by Publish #876 earlier Dec 11.",
+ "last_check_note": "2026-12-12 00:30 run: Publish #877 live QA verified; #1735 queued SHIP_BLOCKED 2029-04-12 (r0 avg 8.69).",
  "last_checked": "2026-12-07T18:30:00-08:00",
- "last_completed": "2026-12-11T22:30:00-08:00",
- "last_completed_date": "2026-12-11",
- "last_journalist": "Axle McScatter",
+ "last_completed": "2026-12-12T00:30:00-08:00",
+ "last_completed_date": "2026-12-12",
+ "last_journalist": "Clara Rollover",
  "last_published": 877,
  "last_published_date": "2026-12-12",
  "last_published_slug": "877-rivian-turn-signal-recall-expansion",
- "last_qa_date": "2026-12-11",
- "last_qa_note": "Publish #876 QA live-verified (story 200 9717B, hero JPEG 200 328647B image/jpeg, og:title/og:description/og:image present, index card, sitemap entry).",
+ "last_qa_date": "2026-12-12",
+ "last_qa_note": "Publish #877 QA live-verified (story 200 7590B after clean-URL redirect, hero JPEG 200 511792B image/jpeg, og:title/og:description/og:image present, index card, sitemap entry).",
  "last_worker_run": "2026-12-12T00:30:00-08:00",
- "next": 1735,
+ "next": 1736,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -3107,7 +3107,7 @@
     "story": "stories/877-rivian-turn-signal-recall-expansion.html"
    },
    "journalist": "Vin Wreckage",
-   "note": "2026-12-12 00:30 run: PUBLISHED (ship_date 2026-12-11, earliest-due, 1/day slot free, 0 prior publishes today; gates em 0, banned 0, The-starters 4.5%, class=story, style.css, hero JPEG 1920x1280 ?v=3ca16e0e hash corrected from stale d8c80d87, dateline Dec 12 2026; index card first, sitemap 2026-12-12; QA pending live verification).",
+   "note": "2026-12-12 00:30 run: PUBLISHED (ship_date 2026-12-11, earliest-due, 1/day slot free, 0 prior publishes today; gates em 0, banned 0, The-starters 4.5%, class=story, style.css, hero JPEG 1920x1280 ?v=3ca16e0e hash corrected from stale d8c80d87, dateline Dec 12 2026; index card first, sitemap 2026-12-12; QA live-verified Dec 12: story 200, hero JPEG 200, og tags, index card, sitemap).",
    "number": 877,
    "phase": "PUBLISHED",
    "ship_date": "2026-12-11",
@@ -35491,6 +35491,43 @@
    "ship_date": "2029-04-11",
    "slug": "1734-new-hampshire-deaths-fell-target-impossible",
    "title": "New Hampshire Cut Fatal Crashes 22%. Its Own Target Needed a Miracle Year."
+  },
+  {
+   "avg_critic": 8.69,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1735-critic-panel-r0.md",
+    "draft": "drafts/1735-wisconsin-deaths-fell-motorcyclists-share-rose.html",
+    "hero": "drafts/1735-wisconsin-deaths-fell-motorcyclists-share-rose.jpg",
+    "research": "drafts/1735-wisconsin-deaths-fell-motorcyclists-share-rose-research.md"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_hash": "04b6e47e",
+    "hero_jpeg": true,
+    "rhythm_passed": true,
+    "style_css": true,
+    "the_starters_pct": 4.7
+   },
+   "journalist": "Clara Rollover",
+   "kicker": "The Gap",
+   "note": "Round-0 pass 8.69 avg; 7/7 critics >= 8.5. Novel: WisDOT preliminary through Nov 29, 2026, deaths 486 vs 509 (-23) but motorcyclists 94 vs 96 (-2); non-motorcyclists supplied 21 of 23 (91%) of improvement, rider share rose 18.9% to 19.3%. No prior Wisconsin coverage.",
+   "number": 1735,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.5,
+    "research_rigor": 8.9,
+    "social_shareability": 8.5,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-04-12",
+   "slug": "1735-wisconsin-deaths-fell-motorcyclists-share-rose",
+   "title": "Wisconsin Cut Road Deaths by 23. Motorcyclists Supplied Only Two of Them."
   }
  ]
 }
