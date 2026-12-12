@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-12 02:30 run: 1/day publish gate already consumed by #877; #1736 queued SHIP_BLOCKED 2029-04-13 (r0 avg 8.71).",
+ "last_check_note": "2026-12-12 04:30 run: 1/day publish gate already consumed by #877; #1737 queued SHIP_BLOCKED 2029-04-14 (r0 avg 8.73).",
  "last_checked": "2026-12-07T18:30:00-08:00",
- "last_completed": "2026-12-12T02:30:00-08:00",
+ "last_completed": "2026-12-12T04:30:00-08:00",
  "last_completed_date": "2026-12-12",
- "last_journalist": "Rex Driverton",
+ "last_journalist": "Dale Impactor III",
  "last_published": 877,
  "last_published_date": "2026-12-12",
  "last_published_slug": "877-rivian-turn-signal-recall-expansion",
  "last_qa_date": "2026-12-12",
  "last_qa_note": "Publish #877 QA live-verified (story 200 7590B after clean-URL redirect, hero JPEG 200 511792B image/jpeg, og:title/og:description/og:image present, index card, sitemap entry).",
- "last_worker_run": "2026-12-12T02:30:00-08:00",
- "next": 1737,
+ "last_worker_run": "2026-12-12T04:30:00-08:00",
+ "next": 1738,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -35565,6 +35565,48 @@
    "ship_date": "2029-04-13",
    "slug": "1736-austin-small-streets-safer-freeways-backwards",
    "title": "Austin Made Its Smallest Streets 39% Safer. Its Freeways Went Backwards."
+  },
+  {
+   "avg_critic": 8.73,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1737-critic-panel-r0.md",
+    "draft": "drafts/1737-virginia-thanksgiving-deaths-doubled-citations-fell.html",
+    "hero": "drafts/1737-virginia-thanksgiving-deaths-doubled-citations-fell.jpg",
+    "research": "drafts/1737-virginia-thanksgiving-deaths-doubled-citations-fell-research.md"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "1920x1280",
+    "hero_hash": "9efe64e4",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 70.4,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 14.8,
+    "rhythm_variance": 2060.5,
+    "style_css": true,
+    "the_starters_pct": 2.9,
+    "word_count": 908
+   },
+   "journalist": "Dale Impactor III",
+   "kicker": "Sobriety Report",
+   "note": "2026-12-12 04:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP complete in one run. Round-0 panel VERDICT SHIP (avg 8.73, 7/7 >= 8.5; gates em 0, banned 0, The 2.9%, rhythm PASS var 2060.5/short 14.8%, hero JPEG 1920x1280 hash 9efe64e4). Novel: first Virginia Thanksgiving story; deaths doubled 8 to 16 while crashes worked rose 30.4%, deaths per 1,000 worked crashes up 53% (7.0 to 10.7), DUI arrests +38.1% as speeding citations fell 22.2%, seat-belt citations -6.9%, child-restraint -23.8%; unbuckled 58.3% of known-status deaths; 31.3% of deaths in 2 multi-fatal crashes; worst Thanksgiving since 2022 despite unrestrained fatalities falling 335 to 277 (2023-2025). Killed: Ford 26V781 (#1727), Lucid 26V803 (#1724), Mercedes CLA (#1725), Nautilus 26V778 (#1677), Lamborghini Temerario (#1697), Nevada Nov (#1728), Hawaii (#1710), Maryland Nov (#1713/#1729), Tesla DP23002 (#1685), Explorer PE26008 (#1590/#1690). PUBLISH-QUEUE: 1/day gate consumed by Publish #877 on 2026-12-12; earliest-due #879 (2026-12-12) waits for next publish day. Queued SHIP_BLOCKED 2029-04-14 (1 day after latest).",
+   "number": 1737,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.9,
+    "social_shareability": 8.6,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-04-14",
+   "slug": "1737-virginia-thanksgiving-deaths-doubled-citations-fell",
+   "title": "Virginia's Thanksgiving Deaths Doubled. Speeding Tickets Fell 22%."
   }
  ]
 }
