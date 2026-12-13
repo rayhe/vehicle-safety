@@ -2,16 +2,16 @@
  "current": null,
  "last_check_note": "2026-12-12 20:30 run: 1/day publish gate already consumed by #877; #879 due 2026-12-12 held by gate; #1744 queued SHIP_BLOCKED 2029-04-21 (r0 avg 8.81).",
  "last_checked": "2026-12-07T18:30:00-08:00",
- "last_completed": "2026-12-12T20:30:00-08:00",
+ "last_completed": "2026-12-12T22:30:00-08:00",
  "last_completed_date": "2026-12-12",
- "last_journalist": "Axle McScatter",
+ "last_journalist": "Mia Crumplezone",
  "last_published": 877,
  "last_published_date": "2026-12-12",
  "last_published_slug": "877-rivian-turn-signal-recall-expansion",
  "last_qa_date": "2026-12-12",
  "last_qa_note": "Publish #877 QA live-verified (story 200 7590B after clean-URL redirect, hero JPEG 200 511792B image/jpeg, og:title/og:description/og:image present, index card, sitemap entry).",
- "last_worker_run": "2026-12-12T20:30:00-08:00",
- "next": 1745,
+ "last_worker_run": "2026-12-12T22:30:00-08:00",
+ "next": 1746,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -35888,6 +35888,48 @@
    "ship_date": "2029-04-21",
    "slug": "1744-oahu-traffic-deaths-cut-in-half",
    "title": "Oahu Cut Traffic Deaths in Half. Hawaii County, With One-Fifth the People, Nearly Matched It."
+  },
+  {
+   "avg_critic": 8.76,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1745-critic-panel-r0.md",
+    "hero": "drafts/1745-ford-police-explorer-transit-connecting-rod-fires.jpg",
+    "research": "drafts/1745-ford-police-explorer-transit-connecting-rod-fires-research.md",
+    "story": "drafts/1745-ford-police-explorer-transit-connecting-rod-fires.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "4d7d7292",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 66.7,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 14.3,
+    "rhythm_variance": 4005.4,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 889
+   },
+   "journalist": "Mia Crumplezone",
+   "kicker": "Investigation",
+   "note": "2026-12-12 22:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.76)/SHIP complete; queued 2029-04-22 (1 day after latest SHIP_BLOCKED 2029-04-21). Angle: Ford recall 26V781/26S86, 56,384 Transit vans + Explorer Police Interceptor Utilities, rod cap assembly error at Lima, 20 fires; original per-vehicle rates police 62.7 vs Transit 28.8 per 100k (2.2x), police 19.8% of population / 35% of fires, est. 1,128 defective engines; 2020-2024 remedy under development, remedy letters Apr 5-9 2027. Hero JPEG visually verified. Publish-queue: 1/day gate already consumed by #877 today; #879 due 2026-12-12 held by gate, no publish.",
+   "number": 1745,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.7,
+    "ethics_reviewer": 9.0,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.7,
+    "social_shareability": 8.6,
+    "voice_coach": 8.8
+   },
+   "ship_date": "2029-04-22",
+   "slug": "1745-ford-police-explorer-transit-connecting-rod-fires",
+   "title": "Ford's Police Explorers Are Catching Fire at Twice the Transit Rate. The Older Ones Get No Fix Until April."
   }
  ]
 }
