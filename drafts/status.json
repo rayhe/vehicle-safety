@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-13 02:30 run: 1/day publish gate already consumed by #879; #880 due 2026-12-13 held by gate (hero-ready); #1747 queued SHIP_BLOCKED 2029-04-24 (r0 avg 8.80).",
+ "last_check_note": "2026-12-13 04:30 run: 1/day publish gate already consumed by #879; #880 due 2026-12-13 held by gate (hero-ready); #1748 queued SHIP_BLOCKED 2029-04-25 (r0 avg 8.79).",
  "last_checked": "2026-12-07T18:30:00-08:00",
- "last_completed": "2026-12-13T02:30:00-08:00",
+ "last_completed": "2026-12-13T04:30:00-08:00",
  "last_completed_date": "2026-12-13",
- "last_journalist": "Clara Rollover",
+ "last_journalist": "Vin Wreckage",
  "last_published": 879,
  "last_published_date": "2026-12-13",
  "last_published_slug": "879-young-drunk-driver-pedestrian-doubling",
  "last_qa_date": "2026-12-13",
  "last_qa_note": "Publish #879 QA live-verified (story 200 8730B, hero JPEG 200 300636B image/jpeg, og:title present, index card, sitemap entry).",
- "last_worker_run": "2026-12-13T02:30:00-08:00",
- "next": 1748,
+ "last_worker_run": "2026-12-13T04:30:00-08:00",
+ "next": 1749,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -36012,6 +36012,48 @@
    "ship_date": "2029-04-24",
    "slug": "1747-california-five-step-seat-belt-test-january",
    "title": "California Stops Asking How Old Your Kid Is on January 1. It Starts Asking Whether the Belt Fits."
+  },
+  {
+   "avg_critic": 8.79,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1748-california-ebike-label-january-e-moto-critic-panel-r0.md",
+    "hero": "drafts/1748-california-ebike-label-january-e-moto.jpg",
+    "research": "drafts/1748-california-ebike-label-january-e-moto-research.md",
+    "story": "drafts/1748-california-ebike-label-january-e-moto.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "1920x1080",
+    "hero_hash": "762e4ab9",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 66.7,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 0.0,
+    "rhythm_variance": 2644.4,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 1114
+   },
+   "journalist": "Vin Wreckage",
+   "kicker": "Existential Dread",
+   "note": "2026-12-13 04:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.79)/SHIP in one run. SB 1167 (Ch.846) + AB 2346 (Ch.842) operative Jan 1, 2027: overpowered devices may not be sold/labeled as e-bikes, visible brand/maker/class/speed/wattage label, label info (or absence) required in police crash reports, >20mph throttle-only devices barred from public ROW unless authorized class, 10mph prima facie sidewalk limit. Original: MTI ~90% illegal at dozen NorCal school racks = 1:9 legal:illegal; 8x750W=6,000W is 2.0x new moped ceiling (3,000W) and 1.6x motor-driven-cycle ceiling (3,750W); 28mph carries 7.8x kinetic energy of 10mph sidewalk limit; CA ER 2023 1:9:60 puts e-bikes ~1.4% of combined pool. Counterargument (regulating rounding error vs cars) at full strength. Gates: em 0, banned 0, The 0.0%, rhythm PASS. Hero JPEG visually verified. Publish-queue: 1/day gate consumed by #879 today; #880 due 2026-12-13 hero-ready held by gate. Killed angles: Q3 nine-month deaths (1743), FMVSS127 AEB delay (1574/1608/1687), Maryland moto (1713), Iowa Nov (1720), Florida 834 (1717), Roadmap report card (1688), Lamborghini Temerario (1697), Genesis GV80 ball joint (1632), Durango wrong powertrain (1603).",
+   "number": 1748,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.8,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.9,
+    "research_rigor": 8.8,
+    "social_shareability": 8.7,
+    "voice_coach": 8.8
+   },
+   "ship_date": "2029-04-25",
+   "slug": "1748-california-ebike-label-january-e-moto",
+   "title": "Nine in Ten \"E-Bikes\" at California Schools Were Not E-Bikes. On January 1, the Label Has to Say So."
   }
  ]
 }
