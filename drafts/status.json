@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-13 08:30 run: 1/day publish gate already consumed by #879; #880 due 2026-12-13 held by gate (hero-ready); #1750 queued SHIP_BLOCKED 2029-04-27 (r0 avg 8.81).",
+ "last_check_note": "2026-12-13 10:30 run: 1/day publish gate already consumed by #879; #880 due 2026-12-13 held by gate (hero-ready); #1751 queued SHIP_BLOCKED 2029-04-28 (r0 avg 8.84).",
  "last_checked": "2026-12-07T18:30:00-08:00",
- "last_completed": "2026-12-13T08:30:00-08:00",
+ "last_completed": "2026-12-13T10:30:00-08:00",
  "last_completed_date": "2026-12-13",
- "last_journalist": "Rex Driverton",
+ "last_journalist": "Mia Crumplezone",
  "last_published": 879,
  "last_published_date": "2026-12-13",
  "last_published_slug": "879-young-drunk-driver-pedestrian-doubling",
  "last_qa_date": "2026-12-13",
  "last_qa_note": "Publish #879 QA live-verified (story 200 8730B, hero JPEG 200 300636B image/jpeg, og:title present, index card, sitemap entry).",
- "last_worker_run": "2026-12-13T08:30:00-08:00",
- "next": 1751,
+ "last_worker_run": "2026-12-13T10:30:00-08:00",
+ "next": 1752,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -36133,6 +36133,45 @@
    "ship_date": "2029-04-27",
    "slug": "1750-missouri-deaths-fell-three-troops-passed-last-year",
    "title": "Missouri Road Deaths Fell by 33. Three Patrol Regions Already Passed All of Last Year."
+  },
+  {
+   "avg_critic": 8.84,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1751-ford-heat-test-cleared-1130-blank-dashboards-critic-panel-r0.md",
+    "hero": "drafts/1751-ford-heat-test-cleared-1130-blank-dashboards.jpg",
+    "research": "drafts/1751-ford-heat-test-cleared-1130-blank-dashboards-research.md",
+    "story": "drafts/1751-ford-heat-test-cleared-1130-blank-dashboards.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "1920x1280",
+    "hero_hash": "00caebc4",
+    "hero_jpeg": true,
+    "rhythm_variance": 1389.3,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 882
+   },
+   "journalist": "Mia Crumplezone",
+   "kicker": "Investigation",
+   "note": "2026-12-13 10:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. Ford 26V777 expands 19V076 blank-cluster recall by 1,130 heat-test passers excluded in 2019; June 2026 audit 26V372 recalled 4,151/4,212 (98.6% unverified remedy). Expansion +26.8%, 56 reports on 1,130 vehicles. Round 0 all 8.5+ (avg 8.84). Publish gate already consumed by #879 today; #880 due held by gate.",
+   "number": 1751,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.8,
+    "ethics_reviewer": 9.0,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.9,
+    "research_rigor": 8.9,
+    "social_shareability": 8.6,
+    "voice_coach": 8.9
+   },
+   "ship_date": "2029-04-28",
+   "slug": "1751-ford-heat-test-cleared-1130-blank-dashboards",
+   "title": "Ford's Heat Test Cleared 1,130 Dashboards in 2019. Seven Years Later They Went Blank."
   }
  ]
 }
