@@ -2,16 +2,16 @@
  "current": null,
  "last_check_note": "2026-12-12 20:30 run: 1/day publish gate already consumed by #877; #879 due 2026-12-12 held by gate; #1744 queued SHIP_BLOCKED 2029-04-21 (r0 avg 8.81).",
  "last_checked": "2026-12-07T18:30:00-08:00",
- "last_completed": "2026-12-12T22:30:00-08:00",
- "last_completed_date": "2026-12-12",
- "last_journalist": "Mia Crumplezone",
+ "last_completed": "2026-12-13T00:30:00-08:00",
+ "last_completed_date": "2026-12-13",
+ "last_journalist": "Rex Driverton",
  "last_published": 879,
  "last_published_date": "2026-12-13",
  "last_published_slug": "879-young-drunk-driver-pedestrian-doubling",
- "last_qa_date": "2026-12-12",
- "last_qa_note": "Publish #877 QA live-verified (story 200 7590B after clean-URL redirect, hero JPEG 200 511792B image/jpeg, og:title/og:description/og:image present, index card, sitemap entry).",
- "last_worker_run": "2026-12-12T22:30:00-08:00",
- "next": 1746,
+ "last_qa_date": "2026-12-13",
+ "last_qa_note": "Publish #879 QA live-verified (story 200 8730B, hero JPEG 200 300636B image/jpeg, og:title present, index card, sitemap entry).",
+ "last_worker_run": "2026-12-13T00:30:00-08:00",
+ "next": 1747,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -35930,6 +35930,47 @@
    "ship_date": "2029-04-22",
    "slug": "1745-ford-police-explorer-transit-connecting-rod-fires",
    "title": "Ford's Police Explorers Are Catching Fire at Twice the Transit Rate. The Older Ones Get No Fix Until April."
+  },
+  {
+   "avg_critic": 8.73,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1746-tql-broker-396-million-double-brokered-load-critic-panel-r0.md",
+    "hero": "drafts/1746-tql-broker-396-million-double-brokered-load.jpg",
+    "research": "drafts/1746-tql-broker-396-million-double-brokered-load-research.md",
+    "story": "drafts/1746-tql-broker-396-million-double-brokered-load.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "1920x1280",
+    "hero_hash": "4aff19bc",
+    "hero_jpeg": true,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 13.3,
+    "rhythm_variance": 1062.2,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 991
+   },
+   "journalist": "Rex Driverton",
+   "kicker": "Investigation",
+   "note": "2026-12-13 00:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.73, 7/7 >=8.5, all hard gates)+SHIP in one run. Novel: Dec 9 Santa Fe $396M verdict vs broker TQL (70% fault, all $300M punitive) over 2023 double-brokered-load fatal crash; original math 14x fault inversion vs hauling carrier, $367.2M/92.7% exposure, two 2026 broker verdicts ~$1.0B within 209 days of Montgomery. Duplicate screen killed Lucid 26V803, Ford 26V781/26S84, GM 26V717, Iowa/Illinois deaths, Grand Design DP26016, Temerario, Chicco (all covered). Also published #879 (earliest due) + live QA pass. Queued 2029-04-23 (1 day after latest SHIP_BLOCKED 2029-04-22).",
+   "number": 1746,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.6,
+    "ethics_reviewer": 8.6,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.7,
+    "social_shareability": 8.9,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-04-23",
+   "slug": "1746-tql-broker-396-million-double-brokered-load",
+   "title": "TQL Never Hired the Truck That Killed Tatiana Green Gonzalez. A Jury Put 70% of the Blame on TQL Anyway."
   }
  ]
 }
