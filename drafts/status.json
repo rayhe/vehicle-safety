@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-14 12:30 run: 1/day publish gate consumed by #880; #881 due 2026-12-14 held by gate (hero-ready); #1764 queued SHIP_BLOCKED 2029-05-11 (r0 avg 8.83, hero JPEG ready).",
+ "last_check_note": "2026-12-14 14:30 run: 1/day publish gate consumed by #880; #881 due 2026-12-14 held by gate (hero-ready); #1765 queued SHIP_BLOCKED 2029-05-12 (r0 avg 8.76, hero JPEG ready).",
  "last_checked": "2026-12-07T18:30:00-08:00",
- "last_completed": "2026-12-14T12:30:00-08:00",
+ "last_completed": "2026-12-14T14:30:00-08:00",
  "last_completed_date": "2026-12-13",
- "last_journalist": "Axle McScatter",
+ "last_journalist": "Dale Impactor III",
  "last_published": 880,
  "last_published_date": "2026-12-14",
  "last_published_slug": "880-china-door-handle-sticker-recall",
  "last_qa_date": "2026-12-13",
  "last_qa_note": "Publish #879 QA live-verified (story 200 8730B, hero JPEG 200 300636B image/jpeg, og:title present, index card, sitemap entry).",
- "last_worker_run": "2026-12-14T12:30:00-08:00",
- "next": 1765,
+ "last_worker_run": "2026-12-14T14:30:00-08:00",
+ "next": 1766,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -36692,6 +36692,45 @@
    "ship_date": "2029-05-11",
    "slug": "1764-nhtsa-nine-months-rate-ties-2014-96-a-day",
    "title": "America Tied Its Safest Driving Rate Ever. It Still Buried 96 People a Day."
+  },
+  {
+   "avg_critic": 8.76,
+   "created": "2026-12-14",
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1765-puerto-rico-deaths-down-31-drunk-drivers-week-critic-panel-r0.md",
+    "hero": "drafts/1765-puerto-rico-deaths-down-31-drunk-drivers-week.jpg",
+    "research": "drafts/1765-puerto-rico-deaths-down-31-drunk-drivers-week-research.md",
+    "story": "drafts/1765-puerto-rico-deaths-down-31-drunk-drivers-week.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "1920x1280",
+    "hero_hash": "4e3899a0",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 634
+   },
+   "journalist": "Dale Impactor III",
+   "kicker": "Sobriety Report",
+   "note": "2026-12-14 14:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1765 (Puerto Rico 235 deaths, 31 fewer than 2025, -11.7%; 73 intoxicated drivers stopped Dec 7-13 with 13,355 tickets; alcohol rate 0.54 vs 0.36 national = 1.5x; round-0 8.76). First Puerto Rico article in queue (note-aware dup check). An earlier Roadmap draft this run was discarded as duplicate of #1688. Queued 2029-05-12. Publish gate already consumed today by #880; #881 due 2026-12-14 held by gate.",
+   "number": 1765,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.8,
+    "social_shareability": 8.6,
+    "voice_coach": 8.8
+   },
+   "ship_date": "2029-05-12",
+   "slug": "1765-puerto-rico-deaths-down-31-drunk-drivers-week",
+   "title": "Puerto Rico Cut Road Deaths by 31. Police Still Caught 73 Drunk Drivers in One Week."
   }
  ]
 }
