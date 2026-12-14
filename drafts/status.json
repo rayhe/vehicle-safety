@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-14 08:30 run: 1/day publish gate consumed by #880; #881 due 2026-12-14 held by gate (hero-ready); #1762 queued SHIP_BLOCKED 2029-05-09 (r0 avg 8.79, hero JPEG ready).",
+ "last_check_note": "2026-12-14 10:30 run: 1/day publish gate consumed by #880; #881 due 2026-12-14 held by gate (hero-ready); #1763 queued SHIP_BLOCKED 2029-05-10 (r0 avg 8.81, hero JPEG ready).",
  "last_checked": "2026-12-07T18:30:00-08:00",
- "last_completed": "2026-12-14T08:30:00-08:00",
+ "last_completed": "2026-12-14T10:30:00-08:00",
  "last_completed_date": "2026-12-13",
- "last_journalist": "Rex Driverton",
+ "last_journalist": "Vin Wreckage",
  "last_published": 880,
  "last_published_date": "2026-12-14",
  "last_published_slug": "880-china-door-handle-sticker-recall",
  "last_qa_date": "2026-12-13",
  "last_qa_note": "Publish #879 QA live-verified (story 200 8730B, hero JPEG 200 300636B image/jpeg, og:title present, index card, sitemap entry).",
- "last_worker_run": "2026-12-14T08:30:00-08:00",
- "next": 1763,
+ "last_worker_run": "2026-12-14T10:30:00-08:00",
+ "next": 1764,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -36616,6 +36616,44 @@
    "ship_date": "2029-05-09",
    "slug": "1762-indianapolis-pedestrian-deaths-share-rapid-response",
    "title": "Indianapolis Traffic Deaths Barely Moved. Pedestrian Deaths Nearly Doubled."
+  },
+  {
+   "avg_critic": 8.81,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1763-los-angeles-traffic-deaths-pedestrian-majority-data-blackout-critic-panel-r0.md",
+    "hero": "drafts/1763-los-angeles-traffic-deaths-pedestrian-majority-data-blackout.jpg",
+    "research": "drafts/1763-los-angeles-traffic-deaths-pedestrian-majority-data-blackout-research.md",
+    "story": "drafts/1763-los-angeles-traffic-deaths-pedestrian-majority-data-blackout.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "1920x1088",
+    "hero_hash": "651ac0e7",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 952
+   },
+   "journalist": "Vin Wreckage",
+   "kicker": "Existential Dread",
+   "note": "2026-12-14 10:30 run: RESEARCH+DRAFT+CRITIQUE r0 avg 8.81, hero JPEG ready; queued SHIP_BLOCKED 2029-05-10 (day after latest blocked 2029-05-09). 1/day publish gate consumed today by #880; #881 due 2026-12-14 held by gate.",
+   "number": 1763,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.8,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.9,
+    "social_shareability": 8.8,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-05-10",
+   "slug": "1763-los-angeles-traffic-deaths-pedestrian-majority-data-blackout",
+   "title": "Los Angeles Promised Zero Traffic Deaths by 2025. Pedestrians Are Now the Majority of the Dead."
   }
  ]
 }
