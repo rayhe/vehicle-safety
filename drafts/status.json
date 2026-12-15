@@ -2,15 +2,15 @@
  "current": null,
  "last_check_note": "2026-12-14 14:30 run: 1/day publish gate consumed by #880; #881 due 2026-12-14 held by gate (hero-ready); #1765 queued SHIP_BLOCKED 2029-05-12 (r0 avg 8.76, hero JPEG ready).",
  "last_checked": "2026-12-07T18:30:00-08:00",
- "last_completed": "2026-12-14T14:30:00-08:00",
+ "last_completed": "2026-12-14T20:30:00-08:00",
  "last_completed_date": "2026-12-13",
- "last_journalist": "Dale Impactor III",
+ "last_journalist": "Clara Rollover",
  "last_published": 880,
  "last_published_date": "2026-12-14",
  "last_published_slug": "880-china-door-handle-sticker-recall",
  "last_qa_date": "2026-12-13",
  "last_qa_note": "Publish #879 QA live-verified (story 200 8730B, hero JPEG 200 300636B image/jpeg, og:title present, index card, sitemap entry).",
- "last_worker_run": "2026-12-14T14:30:00-08:00",
+ "last_worker_run": "2026-12-14T20:30:00-08:00",
  "next": 1766,
  "queue": [
   {
@@ -36731,6 +36731,51 @@
    "ship_date": "2029-05-12",
    "slug": "1765-puerto-rico-deaths-down-31-drunk-drivers-week",
    "title": "Puerto Rico Cut Road Deaths by 31. Police Still Caught 73 Drunk Drivers in One Week."
+  },
+  {
+   "avg_critic": 8.77,
+   "created": "2026-12-14",
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1766-western-cape-pedestrians-two-thirds-festive-deaths-critic-panel-r0.md",
+    "hero": "drafts/1766-western-cape-pedestrians-two-thirds-festive-deaths.jpg",
+    "research": "drafts/1766-western-cape-pedestrians-two-thirds-festive-deaths-research.md",
+    "story": "drafts/1766-western-cape-pedestrians-two-thirds-festive-deaths.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "1920x1280",
+    "hero_hash": "0c2f5099",
+    "hero_jpeg": true,
+    "sentence_rhythm": {
+     "long_pct": 59.3,
+     "passed": true,
+     "short_pct": 7.4,
+     "variance": 1477.5
+    },
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 664
+   },
+   "journalist": "Clara Rollover",
+   "kicker": "The Gap",
+   "note": "2026-12-14 20:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1766 (Western Cape Dec 1-5 preliminary: 15 deaths, 10 pedestrians = 66.7%, vs 47.0% last festive season 79/168 and 44% national; zero drivers listed; Clara Rollover, round-0 8.77). Novel: 1.42x/1.52x share ratios, metro >60% baseline match, 8 areas for 10 deaths, 16.2 officers per pedestrian ambassador. First Western Cape article in queue. All hard gates pass. Queued 2029-05-13. Publish gate already consumed today by #880; #881 due 2026-12-14 held by gate.",
+   "number": 1766,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.8,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.8,
+    "social_shareability": 8.6,
+    "voice_coach": 8.8
+   },
+   "ship_date": "2029-05-13",
+   "slug": "1766-western-cape-pedestrians-two-thirds-festive-deaths",
+   "title": "Western Cape Counted 15 Holiday Road Deaths. Ten Were People on Foot."
   }
  ]
 }
