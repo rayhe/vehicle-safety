@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-15 04:30 run: queued #1770 SHIP_BLOCKED 2029-05-17 (r0 avg 8.74, hero JPEG ready); publish-queue held by 1/day gate (Publish #881 today); #882 due 2026-12-15 hero-ready.",
+ "last_check_note": "2026-12-15 06:30 run: queued #1771 SHIP_BLOCKED 2029-05-18 (r0 avg 8.71, hero JPEG ready); publish-queue held by 1/day gate (Publish #881 today); #882 due 2026-12-15 hero-ready.",
  "last_checked": "2026-12-07T18:30:00-08:00",
  "last_completed": "2026-12-15T00:30:00-08:00",
  "last_completed_date": "2026-12-13",
- "last_journalist": "Vin Wreckage",
+ "last_journalist": "Axle McScatter",
  "last_published": 881,
  "last_published_date": "2026-12-15",
  "last_published_slug": "881-waymo-dallas-fatal-exoneration",
  "last_qa_date": "2026-12-15",
  "last_qa_note": "Publish #881 QA live-verified (story 200 9258B, hero JPEG 200 image/jpeg, og:title/og:description/og:image present, index card x2 refs, sitemap entry).",
- "last_worker_run": "2026-12-15T04:30:00-08:00",
- "next": 1771,
+ "last_worker_run": "2026-12-15T06:30:00-08:00",
+ "next": 1772,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -36935,6 +36935,44 @@
    "ship_date": "2029-05-17",
    "slug": "1770-oregon-illinois-ebike-age-14-15",
    "title": "Oregon Says a 14-Year-Old Can Ride an E-Bike. Illinois Says Wait Until 15. Both Laws Start the Same Day."
+  },
+  {
+   "number": 1771,
+   "slug": "1771-virginia-colorado-wait-until-18-driver-ed",
+   "title": "Waiting Until 18 Used to Skip Driver's Ed. Virginia and Colorado Close the Loophole on the Same Day.",
+   "journalist": "Axle McScatter",
+   "kicker": "By The Numbers",
+   "phase": "SHIP_BLOCKED",
+   "ship_date": "2029-05-18",
+   "critique_round": 0,
+   "avg_critic": 8.71,
+   "scores": {
+    "general_editor": 8.5,
+    "voice_coach": 8.5,
+    "ethics_reviewer": 9.0,
+    "social_shareability": 8.5,
+    "legal_accuracy": 9.0,
+    "research_rigor": 8.5,
+    "data_presentation": 9.0
+   },
+   "hard_gates": {
+    "em_dashes": 0,
+    "banned_phrases": 0,
+    "the_starters_pct": 0.0,
+    "css_class": true,
+    "style_css": true,
+    "hero_jpeg": true,
+    "hero_dim": "2048x1152",
+    "hero_hash": "a4ca37b6",
+    "rhythm_pass": true
+   },
+   "files": {
+    "research": "drafts/1771-virginia-colorado-wait-until-18-driver-ed-research.md",
+    "story": "drafts/1771-virginia-colorado-wait-until-18-driver-ed.html",
+    "hero": "drafts/1771-virginia-colorado-wait-until-18-driver-ed.jpg",
+    "critic_panel": "drafts/1771-critic-panel-r0.md"
+   },
+   "note": "2026-12-15 06:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.71, all gates pass, hero JPEG visually verified)+SHIP in one run. Novel: VA HB1224 and CO HB24-1021 both close wait-until-18 driver-ed loophole Jan 1 2027; grandfather asymmetry (CO pre-2027 permits exempt, VA course still required); CO 30h vs 4h = 7.5x spread; IIHS risk ratios 3.9x/2.7x; age-21 cliff rewards waiting. Duplicate screen rejected Ford 26V782, IIHS 48352, CA AB435, International 26V804/806, NH SB649, Mazda Takata. Publish-queue: 1/day gate consumed by Publish #881 today; #882 due 2026-12-15 hero-ready, held by gate."
   }
  ]
 }
