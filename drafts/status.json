@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "Queued #1774 SHIP_BLOCKED 2029-05-21; publish gate consumed by #881, #882 due held.",
- "last_checked": "2026-12-15T12:30:00-08:00",
+ "last_check_note": "Queued #1775 SHIP_BLOCKED 2029-05-22; publish gate consumed by #881, #882 due held.",
+ "last_checked": "2026-12-15T14:30:00-08:00",
  "last_completed": "2026-12-15T00:30:00-08:00",
  "last_completed_date": "2026-12-13",
- "last_journalist": "Axle McScatter",
+ "last_journalist": "Clara Rollover",
  "last_published": 881,
  "last_published_date": "2026-12-15",
  "last_published_slug": "881-waymo-dallas-fatal-exoneration",
  "last_qa_date": "2026-12-15",
  "last_qa_note": "Publish #881 QA live-verified (story 200 9258B, hero JPEG 200 image/jpeg, og:title/og:description/og:image present, index card x2 refs, sitemap entry).",
- "last_worker_run": "2026-12-15T12:30:00-08:00",
- "next": 1775,
+ "last_worker_run": "2026-12-15T14:30:00-08:00",
+ "next": 1776,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -37099,6 +37099,45 @@
    "ship_date": "2029-05-21",
    "slug": "1774-eighteen-quarters-death-toll-streak",
    "title": "America Has Now Beaten Last Year's Death Toll 18 Quarters in a Row. May and June Almost Broke It."
+  },
+  {
+   "avg_critic": 8.79,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1775-iihs-back-seat-good-49-of-200-critic-panel-r0.md",
+    "hero": "drafts/1775-iihs-back-seat-good-49-of-200.jpg",
+    "research": "drafts/1775-iihs-back-seat-good-49-of-200-research.md",
+    "story": "drafts/1775-iihs-back-seat-good-49-of-200.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2352x1008",
+    "hero_hash": "8740fd0e",
+    "hero_jpeg": true,
+    "rhythm_pass": true,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 832
+   },
+   "journalist": "Clara Rollover",
+   "kicker": "The Gap",
+   "note": "2026-12-15 14:30 run: full pipeline #1775 (RESEARCH/DRAFT/CRITIQUE r0 8.79 SHIP/SHIP_BLOCKED 2029-05-22). Dec 12 snapshot of 200 current IIHS records: rear-restraints subrating 49 Good / 103 below / 48 not reported; original denominators 32.2% of 152 reported vs 24.5% of all, blank 24.0%; 74 unranked, 85 Poor-or-Marginal. Publish gate already consumed by #881 today, #882 due held.",
+   "number": 1775,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 9.0,
+    "ethics_reviewer": 9.0,
+    "general_editor": 8.6,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.8,
+    "social_shareability": 8.6,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-05-22",
+   "slug": "1775-iihs-back-seat-good-49-of-200",
+   "title": "IIHS Asked for Excellent Back Seats. Only 49 of 200 Current Cars Rate Good Back There."
   }
  ]
 }
