@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-15 06:30 run: queued #1771 SHIP_BLOCKED 2029-05-18 (r0 avg 8.71, hero JPEG ready); publish-queue held by 1/day gate (Publish #881 today); #882 due 2026-12-15 hero-ready.",
- "last_checked": "2026-12-07T18:30:00-08:00",
+ "last_check_note": "Queued #1772 SHIP_BLOCKED 2029-05-19; publish gate consumed by #881, #882 due held.",
+ "last_checked": "2026-12-15T08:30:00-08:00",
  "last_completed": "2026-12-15T00:30:00-08:00",
  "last_completed_date": "2026-12-13",
- "last_journalist": "Axle McScatter",
+ "last_journalist": "Mia Crumplezone",
  "last_published": 881,
  "last_published_date": "2026-12-15",
  "last_published_slug": "881-waymo-dallas-fatal-exoneration",
  "last_qa_date": "2026-12-15",
  "last_qa_note": "Publish #881 QA live-verified (story 200 9258B, hero JPEG 200 image/jpeg, og:title/og:description/og:image present, index card x2 refs, sitemap entry).",
- "last_worker_run": "2026-12-15T06:30:00-08:00",
- "next": 1772,
+ "last_worker_run": "2026-12-15T08:30:00-08:00",
+ "next": 1773,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -36937,42 +36937,87 @@
    "title": "Oregon Says a 14-Year-Old Can Ride an E-Bike. Illinois Says Wait Until 15. Both Laws Start the Same Day."
   },
   {
-   "number": 1771,
-   "slug": "1771-virginia-colorado-wait-until-18-driver-ed",
-   "title": "Waiting Until 18 Used to Skip Driver's Ed. Virginia and Colorado Close the Loophole on the Same Day.",
-   "journalist": "Axle McScatter",
-   "kicker": "By The Numbers",
-   "phase": "SHIP_BLOCKED",
-   "ship_date": "2029-05-18",
-   "critique_round": 0,
    "avg_critic": 8.71,
-   "scores": {
-    "general_editor": 8.5,
-    "voice_coach": 8.5,
-    "ethics_reviewer": 9.0,
-    "social_shareability": 8.5,
-    "legal_accuracy": 9.0,
-    "research_rigor": 8.5,
-    "data_presentation": 9.0
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1771-critic-panel-r0.md",
+    "hero": "drafts/1771-virginia-colorado-wait-until-18-driver-ed.jpg",
+    "research": "drafts/1771-virginia-colorado-wait-until-18-driver-ed-research.md",
+    "story": "drafts/1771-virginia-colorado-wait-until-18-driver-ed.html"
    },
    "hard_gates": {
-    "em_dashes": 0,
     "banned_phrases": 0,
-    "the_starters_pct": 0.0,
     "css_class": true,
-    "style_css": true,
-    "hero_jpeg": true,
+    "em_dashes": 0,
     "hero_dim": "2048x1152",
     "hero_hash": "a4ca37b6",
-    "rhythm_pass": true
+    "hero_jpeg": true,
+    "rhythm_pass": true,
+    "style_css": true,
+    "the_starters_pct": 0.0
    },
+   "journalist": "Axle McScatter",
+   "kicker": "By The Numbers",
+   "note": "2026-12-15 06:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.71, all gates pass, hero JPEG visually verified)+SHIP in one run. Novel: VA HB1224 and CO HB24-1021 both close wait-until-18 driver-ed loophole Jan 1 2027; grandfather asymmetry (CO pre-2027 permits exempt, VA course still required); CO 30h vs 4h = 7.5x spread; IIHS risk ratios 3.9x/2.7x; age-21 cliff rewards waiting. Duplicate screen rejected Ford 26V782, IIHS 48352, CA AB435, International 26V804/806, NH SB649, Mazda Takata. Publish-queue: 1/day gate consumed by Publish #881 today; #882 due 2026-12-15 hero-ready, held by gate.",
+   "number": 1771,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 9.0,
+    "ethics_reviewer": 9.0,
+    "general_editor": 8.5,
+    "legal_accuracy": 9.0,
+    "research_rigor": 8.5,
+    "social_shareability": 8.5,
+    "voice_coach": 8.5
+   },
+   "ship_date": "2029-05-18",
+   "slug": "1771-virginia-colorado-wait-until-18-driver-ed",
+   "title": "Waiting Until 18 Used to Skip Driver's Ed. Virginia and Colorado Close the Loophole on the Same Day."
+  },
+  {
+   "avg_critic": 8.73,
+   "created": "2026-12-15",
+   "critique_round": 0,
    "files": {
-    "research": "drafts/1771-virginia-colorado-wait-until-18-driver-ed-research.md",
-    "story": "drafts/1771-virginia-colorado-wait-until-18-driver-ed.html",
-    "hero": "drafts/1771-virginia-colorado-wait-until-18-driver-ed.jpg",
-    "critic_panel": "drafts/1771-critic-panel-r0.md"
+    "critic_panel": "drafts/1772-critic-panel-r0.md",
+    "hero": "drafts/1772-ineos-bmw-brake-backup.jpg",
+    "research": "drafts/1772-ineos-bmw-brake-backup-research.md",
+    "story": "drafts/1772-ineos-bmw-brake-backup.html"
    },
-   "note": "2026-12-15 06:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.71, all gates pass, hero JPEG visually verified)+SHIP in one run. Novel: VA HB1224 and CO HB24-1021 both close wait-until-18 driver-ed loophole Jan 1 2027; grandfather asymmetry (CO pre-2027 permits exempt, VA course still required); CO 30h vs 4h = 7.5x spread; IIHS risk ratios 3.9x/2.7x; age-21 cliff rewards waiting. Duplicate screen rejected Ford 26V782, IIHS 48352, CA AB435, International 26V804/806, NH SB649, Mazda Takata. Publish-queue: 1/day gate consumed by Publish #881 today; #882 due 2026-12-15 hero-ready, held by gate."
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "00731ba4",
+    "hero_jpeg": true,
+    "rhythm_pass": true,
+    "sentence_rhythm": {
+     "long_pct": 56.0,
+     "passed": true,
+     "short_pct": 12.0,
+     "variance": 1356.3
+    },
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Mia Crumplezone",
+   "kicker": "The Gap",
+   "note": "2026-12-15 08:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.73, all gates pass, hero JPEG visually verified)+SHIP in one run. Novel pairing: Ineos 26V801 (17 Grenadiers, loose caliper bolt, second bolt holds, 37.5s/bolt takt, 17-month fix lag, owner-date discrepancy Dec 18 vs Feb 2) vs BMW 26V808 (4 iX3s, stray spring disables assist+ABS+DSC, VINs unsearchable until Feb 1 2027). Publish-queue: 1/day gate consumed by Publish #881 today; #882 due 2026-12-15 hero-ready, held by gate.",
+   "number": 1772,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.6,
+    "ethics_reviewer": 9.0,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.9,
+    "research_rigor": 8.8,
+    "social_shareability": 8.5,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-05-19",
+   "slug": "1772-ineos-bmw-brake-backup",
+   "title": "One Loose Bolt Leaves a Grenadier a Backup. One Stray Spring Takes Three Brake Systems From a BMW."
   }
  ]
 }
