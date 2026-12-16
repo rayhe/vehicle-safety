@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-16 02:30 run: #1781 Dacia Striker queued SHIP_BLOCKED 2029-05-28 (r0 avg 8.79, hero JPEG ready); publish gate consumed by #882 today, due #883 waits.",
- "last_checked": "2026-12-16T02:30:00-08:00",
+ "last_check_note": "2026-12-16 04:30 run: #1782 ANCAP compensation queued SHIP_BLOCKED 2029-05-29 (r0 avg 8.79, hero JPEG ready); publish gate consumed by #882 today, due #883 waits.",
+ "last_checked": "2026-12-16T04:30:00-08:00",
  "last_completed": "2026-12-16T00:30:00-08:00",
  "last_completed_date": "2026-12-13",
- "last_journalist": "Mia Crumplezone",
+ "last_journalist": "Axle McScatter",
  "last_published": 882,
  "last_published_date": "2026-12-16",
  "last_published_slug": "882-jeep-grand-cherokee-coil-spring-third-recall",
  "last_qa_date": "2026-12-16",
  "last_qa_note": "Publish #882 QA live-verified 2026-12-16 (story 200 10175B, hero JPEG 200 462121B image/jpeg, og:title/og:image present, index card, sitemap entry). Initial 404 was deploy lag.",
- "last_worker_run": "2026-12-16T02:30:00-08:00",
- "next": 1782,
+ "last_worker_run": "2026-12-16T04:30:00-08:00",
+ "next": 1783,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -37367,6 +37367,43 @@
    "ship_date": "2029-05-28",
    "slug": "1781-dacia-striker-three-stars-buttons",
    "title": "Full Points for Buttons, Three Stars Overall: The Dacia Striker Finished Last in Every Euro NCAP Stage"
+  },
+  {
+   "avg_critic": 8.79,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1782-critic-panel-r0.md",
+    "hero": "drafts/1782-ancap-five-stars-below-threshold-compensation.jpg",
+    "research": "drafts/1782-ancap-five-stars-below-threshold-compensation-research.md",
+    "story": "drafts/1782-ancap-five-stars-below-threshold-compensation.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "af629b21",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Axle McScatter",
+   "kicker": "By The Numbers",
+   "note": "2026-12-16 04:30 run: r0 panel SHIP avg 8.79; original audit finds 3/18 ANCAP five-star cars below a stage threshold via compensation rule; hero JPEG ready. Publish gate consumed by #882 today, due #883 waits.",
+   "number": 1782,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 9.0,
+    "ethics_reviewer": 9.0,
+    "general_editor": 8.5,
+    "legal_accuracy": 9.0,
+    "research_rigor": 9.0,
+    "social_shareability": 8.5,
+    "voice_coach": 8.5
+   },
+   "ship_date": "2029-05-29",
+   "slug": "1782-ancap-five-stars-below-threshold-compensation",
+   "title": "Three of ANCAP's 18 Five-Star Cars Missed a Five-Star Threshold, Covered by a Compensation Rule"
   }
  ]
 }
