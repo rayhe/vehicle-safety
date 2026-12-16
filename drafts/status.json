@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-16 08:30 run: #1784 Grand Cherokee brake-booster petition queued SHIP_BLOCKED 2029-05-31 (r0 avg 8.83, hero JPEG ready); publish gate consumed by #882 today, due #883 waits.",
- "last_checked": "2026-12-16T08:30:00-08:00",
+ "last_check_note": "2026-12-16 10:30 run: #1785 Skoda Peaq 94/65 queued SHIP_BLOCKED 2029-06-01 (r0 avg 8.84, hero JPEG ready); publish gate consumed by #882 today, due #883 waits.",
+ "last_checked": "2026-12-16T10:30:00-08:00",
  "last_completed": "2026-12-16T00:30:00-08:00",
  "last_completed_date": "2026-12-13",
- "last_journalist": "Rex Driverton",
+ "last_journalist": "Mia Crumplezone",
  "last_published": 882,
  "last_published_date": "2026-12-16",
  "last_published_slug": "882-jeep-grand-cherokee-coil-spring-third-recall",
  "last_qa_date": "2026-12-16",
  "last_qa_note": "Publish #882 QA live-verified 2026-12-16 (story 200 10175B, hero JPEG 200 462121B image/jpeg, og:title/og:image present, index card, sitemap entry). Initial 404 was deploy lag.",
- "last_worker_run": "2026-12-16T08:30:00-08:00",
- "next": 1785,
+ "last_worker_run": "2026-12-16T10:30:00-08:00",
+ "next": 1786,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -37494,6 +37494,44 @@
    "slug": "1784-grand-cherokee-brake-booster-three-complaints",
    "started": "2026-12-16T08:30:00-08:00",
    "title": "Three Owners Stood on the Brake Pedal. NHTSA Is Now Deciding Whether 261,685 Jeeps Have a Defect."
+  },
+  {
+   "number": 1785,
+   "slug": "1785-skoda-peaq-94-crash-protection-65-safe-driving",
+   "title": "The Skoda Peaq Set a Crash Protection Record at 94%. Safe Driving Scored 65%.",
+   "journalist": "Mia Crumplezone",
+   "phase": "SHIP_BLOCKED",
+   "ship_date": "2029-06-01",
+   "kicker": "Trend Watch",
+   "critique_round": 0,
+   "avg_critic": 8.84,
+   "scores": {
+    "general_editor": 8.7,
+    "voice_coach": 8.8,
+    "ethics_reviewer": 9.0,
+    "social_shareability": 8.6,
+    "legal_accuracy": 9.0,
+    "research_rigor": 8.8,
+    "data_presentation": 9.0
+   },
+   "hard_gates": {
+    "em_dashes": 0,
+    "banned_phrases": 0,
+    "the_starters_pct": 0.0,
+    "css_class": true,
+    "style_css": true,
+    "hero_jpeg": true,
+    "hero_dim": "2048x1152",
+    "hero_hash": "5165c1ee",
+    "word_count": 650
+   },
+   "files": {
+    "research": "drafts/1785-skoda-peaq-94-crash-protection-65-safe-driving-research.md",
+    "story": "drafts/1785-skoda-peaq-94-crash-protection-65-safe-driving.html",
+    "hero": "drafts/1785-skoda-peaq-94-crash-protection-65-safe-driving.jpg",
+    "critic_panel": "drafts/1785-critic-panel-r0.md"
+   },
+   "note": "2026-12-16 10:30 run: RESEARCH+DRAFT+CRITIQUE r0 SHIP (avg 8.84); queued SHIP_BLOCKED 2029-06-01 (day after latest blocked 2029-05-31). Publish-queue skipped: 1/day gate consumed by Publish #882 today."
   }
  ]
 }
