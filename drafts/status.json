@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "Queued #1778 SHIP_BLOCKED 2029-05-25; publish gate consumed by #881, #882 due held.",
+ "last_check_note": "2026-12-16 00:30 run: published #882 (due 2026-12-15, 1/day slot); #1780 queued SHIP_BLOCKED 2029-05-27 (r0 avg 8.76, hero JPEG ready).",
  "last_checked": "2026-12-15T20:30:00-08:00",
  "last_completed": "2026-12-16T00:30:00-08:00",
  "last_completed_date": "2026-12-13",
- "last_journalist": "Rex Driverton",
+ "last_journalist": "Clara Rollover",
  "last_published": 882,
  "last_published_date": "2026-12-16",
  "last_published_slug": "882-jeep-grand-cherokee-coil-spring-third-recall",
  "last_qa_date": "2026-12-15",
  "last_qa_note": "Publish #881 QA live-verified (story 200 9258B, hero JPEG 200 image/jpeg, og:title/og:description/og:image present, index card x2 refs, sitemap entry).",
  "last_worker_run": "2026-12-16T00:30:00-08:00",
- "next": 1780,
+ "next": 1781,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -37289,6 +37289,47 @@
    "ship_date": "2029-05-26",
    "slug": "1779-electric-buses-lose-drive-power-three-makers",
    "title": "Three Makers Recalled 3,826 Electric Buses in 15 Days. All of Them Can Quit in Traffic."
+  },
+  {
+   "avg_critic": 8.76,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1780-critic-panel-r0.md",
+    "hero": "drafts/1780-id-polo-fifth-star-option-pack.jpg",
+    "research": "drafts/1780-id-polo-fifth-star-option-pack-research.md",
+    "story": "drafts/1780-id-polo-fifth-star-option-pack.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "1920x1080",
+    "hero_hash": "b8354ff3",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 63.4,
+    "rhythm_short_pct": 7.3,
+    "rhythm_variance": 551.8,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 1087
+   },
+   "journalist": "Clara Rollover",
+   "kicker": "The Gap",
+   "note": "2026-12-16 00:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.76, 7/7 >= 8.5)/SHIP complete; queued SHIP_BLOCKED 2029-05-27 (1 day after latest 2029-05-26). Angle: Euro NCAP Dec 9 2026 round, ID. Polo rated twice (4 stars standard, 5 with Assistance Package ACC), identical 91/95 crash scores; standard misses both soft thresholds by exactly 5 points; Changan Nevo Q05 five stars with same 55 Safe Driving via compensation; only 1 of 11 five-star assessments (VLE) clears 2027 bars. Publish-queue: #882 published this run (1/day slot).",
+   "number": 1780,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.6,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.9,
+    "social_shareability": 8.6,
+    "voice_coach": 8.8
+   },
+   "ship_date": "2029-05-27",
+   "slug": "1780-id-polo-fifth-star-option-pack",
+   "title": "Same Crash Scores, Two Star Ratings: The ID. Polo's Fifth Star Is an Option Pack"
   }
  ]
 }
