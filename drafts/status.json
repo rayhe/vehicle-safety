@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-16 00:30 run: published #882 (due 2026-12-15, 1/day slot); #1780 queued SHIP_BLOCKED 2029-05-27 (r0 avg 8.76, hero JPEG ready).",
- "last_checked": "2026-12-15T20:30:00-08:00",
+ "last_check_note": "2026-12-16 02:30 run: #1781 Dacia Striker queued SHIP_BLOCKED 2029-05-28 (r0 avg 8.79, hero JPEG ready); publish gate consumed by #882 today, due #883 waits.",
+ "last_checked": "2026-12-16T02:30:00-08:00",
  "last_completed": "2026-12-16T00:30:00-08:00",
  "last_completed_date": "2026-12-13",
- "last_journalist": "Clara Rollover",
+ "last_journalist": "Mia Crumplezone",
  "last_published": 882,
  "last_published_date": "2026-12-16",
  "last_published_slug": "882-jeep-grand-cherokee-coil-spring-third-recall",
  "last_qa_date": "2026-12-16",
  "last_qa_note": "Publish #882 QA live-verified 2026-12-16 (story 200 10175B, hero JPEG 200 462121B image/jpeg, og:title/og:image present, index card, sitemap entry). Initial 404 was deploy lag.",
- "last_worker_run": "2026-12-16T00:30:00-08:00",
- "next": 1781,
+ "last_worker_run": "2026-12-16T02:30:00-08:00",
+ "next": 1782,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -37330,6 +37330,43 @@
    "ship_date": "2029-05-27",
    "slug": "1780-id-polo-fifth-star-option-pack",
    "title": "Same Crash Scores, Two Star Ratings: The ID. Polo's Fifth Star Is an Option Pack"
+  },
+  {
+   "avg_critic": 8.79,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1781-critic-panel-r0.md",
+    "hero": "drafts/1781-dacia-striker-three-stars-buttons.jpg",
+    "research": "drafts/1781-dacia-striker-three-stars-buttons-research.md",
+    "story": "drafts/1781-dacia-striker-three-stars-buttons.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "5adff216",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Mia Crumplezone",
+   "kicker": "Trend Watch",
+   "note": "2026-12-16 02:30 run: researched, drafted, critiqued r0 avg 8.79, queued SHIP_BLOCKED 2029-05-28 (day after #1780). Publish-queue: 1/day gate already consumed today by Publish #882; due #883 (2026-12-16) waits for next slot.",
+   "number": 1781,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 9.0,
+    "ethics_reviewer": 9.0,
+    "general_editor": 8.5,
+    "legal_accuracy": 9.0,
+    "research_rigor": 8.5,
+    "social_shareability": 8.5,
+    "voice_coach": 9.0
+   },
+   "ship_date": "2029-05-28",
+   "slug": "1781-dacia-striker-three-stars-buttons",
+   "title": "Full Points for Buttons, Three Stars Overall: The Dacia Striker Finished Last in Every Euro NCAP Stage"
   }
  ]
 }
