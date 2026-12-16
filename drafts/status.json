@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-16 04:30 run: #1782 ANCAP compensation queued SHIP_BLOCKED 2029-05-29 (r0 avg 8.79, hero JPEG ready); publish gate consumed by #882 today, due #883 waits.",
- "last_checked": "2026-12-16T04:30:00-08:00",
+ "last_check_note": "2026-12-16 06:30 run: #1783 Twingo two stars queued SHIP_BLOCKED 2029-05-30 (r0 avg 8.83, hero JPEG ready); publish gate consumed by #882 today, due #883 waits.",
+ "last_checked": "2026-12-16T06:30:00-08:00",
  "last_completed": "2026-12-16T00:30:00-08:00",
  "last_completed_date": "2026-12-13",
- "last_journalist": "Axle McScatter",
+ "last_journalist": "Clara Rollover",
  "last_published": 882,
  "last_published_date": "2026-12-16",
  "last_published_slug": "882-jeep-grand-cherokee-coil-spring-third-recall",
  "last_qa_date": "2026-12-16",
  "last_qa_note": "Publish #882 QA live-verified 2026-12-16 (story 200 10175B, hero JPEG 200 462121B image/jpeg, og:title/og:image present, index card, sitemap entry). Initial 404 was deploy lag.",
- "last_worker_run": "2026-12-16T04:30:00-08:00",
- "next": 1783,
+ "last_worker_run": "2026-12-16T06:30:00-08:00",
+ "next": 1784,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -37404,6 +37404,51 @@
    "ship_date": "2029-05-29",
    "slug": "1782-ancap-five-stars-below-threshold-compensation",
    "title": "Three of ANCAP's 18 Five-Star Cars Missed a Five-Star Threshold, Covered by a Compensation Rule"
+  },
+  {
+   "avg_critic": 8.83,
+   "critic_avg": 8.83,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1783-critic-panel-r0.md",
+    "draft": "drafts/1783-twingo-two-stars-little-more-6750.html",
+    "hero": "drafts/1783-twingo-two-stars-little-more-6750.jpg",
+    "research": "drafts/1783-twingo-two-stars-little-more-6750-research.md"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_hash": "f2766cee",
+    "hero_jpeg": true,
+    "sentence_rhythm": {
+     "long_pct": 70.8,
+     "passed": true,
+     "short_pct": 8.3,
+     "variance": 1841.0
+    },
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 851
+   },
+   "journalist": "Clara Rollover",
+   "kicker": "The Gap",
+   "note": "2026-12-16 06:30 run: Euro NCAP Dec 16 round; Twingo 2 stars 33/43/74/87, 60-point threshold shortfall (12x compensation cap), rear door opened in side test; Renault 5 alternative \u00a36,750/45.8% more in UK after grants. Round-0 panel SHIP avg 8.83. Publish gate consumed today by #882; due #883 waits.",
+   "number": 1783,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.8,
+    "ethics_reviewer": 9.0,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.8,
+    "social_shareability": 8.8,
+    "voice_coach": 8.8
+   },
+   "ship_date": "2029-05-30",
+   "slug": "1783-twingo-two-stars-little-more-6750",
+   "started": "2026-12-16T06:30:00-08:00",
+   "title": "Euro NCAP Says Spend a Little More Than a Twingo. In Britain, a Little Is \u00a36,750."
   }
  ]
 }
