@@ -2,15 +2,15 @@
  "current": null,
  "last_check_note": "Queued #1778 SHIP_BLOCKED 2029-05-25; publish gate consumed by #881, #882 due held.",
  "last_checked": "2026-12-15T20:30:00-08:00",
- "last_completed": "2026-12-15T00:30:00-08:00",
+ "last_completed": "2026-12-16T00:30:00-08:00",
  "last_completed_date": "2026-12-13",
  "last_journalist": "Rex Driverton",
- "last_published": 881,
- "last_published_date": "2026-12-15",
- "last_published_slug": "881-waymo-dallas-fatal-exoneration",
+ "last_published": 882,
+ "last_published_date": "2026-12-16",
+ "last_published_slug": "882-jeep-grand-cherokee-coil-spring-third-recall",
  "last_qa_date": "2026-12-15",
  "last_qa_note": "Publish #881 QA live-verified (story 200 9258B, hero JPEG 200 image/jpeg, og:title/og:description/og:image present, index card x2 refs, sitemap entry).",
- "last_worker_run": "2026-12-15T22:30:00-08:00",
+ "last_worker_run": "2026-12-16T00:30:00-08:00",
  "next": 1780,
  "queue": [
   {
@@ -3187,9 +3187,9 @@
    "critique_round": 0,
    "files": {
     "critic_panel": "drafts/882-critic-panel-r0.md",
-    "draft": "drafts/882-jeep-grand-cherokee-coil-spring-third-recall.html",
-    "hero": "drafts/882-jeep-grand-cherokee-coil-spring-third-recall.jpg",
-    "research": "drafts/882-jeep-grand-cherokee-coil-spring-third-recall-research.md"
+    "hero": "images/882-jeep-grand-cherokee-coil-spring-third-recall.jpg",
+    "research": "drafts/882-jeep-grand-cherokee-coil-spring-third-recall-research.md",
+    "story": "stories/882-jeep-grand-cherokee-coil-spring-third-recall.html"
    },
    "hard_gates": {
     "banned_phrases": 0,
@@ -3208,9 +3208,9 @@
    },
    "journalist": "Clara Rollover",
    "kicker": "Investigation",
-   "note": "Round-0 pass 8.93 avg; 7/7 critics >= 8.5. Novel: third campaign (26V562/89D) for the same rear coil spring defect (23V413 Jun 2023 -> 26V051 Jan 2026 -> Sep 2026); 328,381 vehicles; 0.12% observed warranty-claim rate vs Stellantis 0.1% estimate cross-check; 23% of campaign-1 population re-recalled in campaign 2. No site coverage of this.",
+   "note": "Round-0 pass 8.93 avg; 7/7 critics >= 8.5. Novel: third campaign (26V562/89D) for the same rear coil spring defect (23V413 Jun 2023 -> 26V051 Jan 2026 -> Sep 2026); 328,381 vehicles; 0.12% observed warranty-claim rate vs Stellantis 0.1% estimate cross-check; 23% of campaign-1 population re-recalled in campaign 2. No site coverage of this. | 2026-12-16 00:30 run: published as #882 (earliest-due SHIP_BLOCKED, ship_date 2026-12-15; 1/day slot, 0 prior publishes today). Added og/twitter tags missing from draft. Hero JPEG 1920x1280.",
    "number": 882,
-   "phase": "SHIP_BLOCKED",
+   "phase": "PUBLISHED",
    "ship_date": "2026-12-15",
    "slug": "882-jeep-grand-cherokee-coil-spring-third-recall",
    "title": "Jeep Has Recalled the Same Coil Spring Three Times. The Fix Is Still Coming."
