@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-16 12:30 run: #1786 five-star speed-sign audit queued SHIP_BLOCKED 2029-06-02 (r0 avg 8.77, hero JPEG ready); publish gate consumed by #882 today, due #883 waits.",
- "last_checked": "2026-12-16T12:30:00-08:00",
+ "last_check_note": "2026-12-16 14:30 run: #1787 Suffolk pedestrian cluster queued SHIP_BLOCKED 2029-06-03 (r0 avg 8.76, hero JPEG ready); publish gate consumed by #882 today, due #883 waits.",
+ "last_checked": "2026-12-16T14:30:00-08:00",
  "last_completed": "2026-12-16T00:30:00-08:00",
  "last_completed_date": "2026-12-13",
- "last_journalist": "Clara Rollover",
+ "last_journalist": "Axle McScatter",
  "last_published": 882,
  "last_published_date": "2026-12-16",
  "last_published_slug": "882-jeep-grand-cherokee-coil-spring-third-recall",
  "last_qa_date": "2026-12-16",
  "last_qa_note": "Publish #882 QA live-verified 2026-12-16 (story 200 10175B, hero JPEG 200 462121B image/jpeg, og:title/og:image present, index card, sitemap entry). Initial 404 was deploy lag.",
- "last_worker_run": "2026-12-16T12:30:00-08:00",
- "next": 1787,
+ "last_worker_run": "2026-12-16T14:30:00-08:00",
+ "next": 1788,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -37574,6 +37574,48 @@
    "slug": "1786-five-stars-speed-sign-43-percent",
    "started": "2026-12-16T12:30:00-08:00",
    "title": "Three Five-Star Cars Read Speed Signs at 43%, 69% and 85%. Only One Number Should Worry You."
+  },
+  {
+   "avg_critic": 8.76,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1787-critic-panel-r0.md",
+    "hero": "drafts/1787-suffolk-six-pedestrian-deaths-twenty-days.jpg",
+    "research": "drafts/1787-suffolk-six-pedestrian-deaths-twenty-days-research.md",
+    "story": "drafts/1787-suffolk-six-pedestrian-deaths-twenty-days.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "8ce93458",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 46.9,
+    "rhythm_short_pct": 3.1,
+    "rhythm_variance": 162.2,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 826
+   },
+   "journalist": "Axle McScatter",
+   "kicker": "By The Numbers",
+   "note": "2026-12-16 14:30 run: RESEARCH+DRAFT+CRITIQUE r0 SHIP (avg 8.76); queued SHIP_BLOCKED 2029-06-03 (day after latest blocked 2029-06-02). Angle: Suffolk County six pedestrian deaths in 20 days Nov 21-Dec 10, all after dark, vs 33/year baseline (expected 1.8, 3.3x, annualized about 110); all-dark probability about 20% at GHSA 76.5% share; 2027 Complete Streets plus intersection budget $1.3M, about $0.87/resident, Vision Zero zero-by-2035. Duplicate-screen: Mazda 26V809 #1768, Lucid 26V803 covered, BMW 26V808 #1772, Lamborghini 26V789 #1697, Ford 26V781 #1657, Iowa #1720, Hawaii #1710/#1744. Publish-queue skipped: 1/day gate consumed by Publish #882 today, due #883 waits.",
+   "number": 1787,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.8,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.8,
+    "social_shareability": 8.7,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-06-03",
+   "slug": "1787-suffolk-six-pedestrian-deaths-twenty-days",
+   "started": "2026-12-16T14:30:00-08:00",
+   "title": "Suffolk County Usually Loses a Pedestrian Every 11 Days. It Lost Six in 20, All After Dark."
   }
  ]
 }
