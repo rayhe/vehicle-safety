@@ -4,14 +4,14 @@
  "last_checked": "2026-12-15T20:30:00-08:00",
  "last_completed": "2026-12-15T00:30:00-08:00",
  "last_completed_date": "2026-12-13",
- "last_journalist": "Clara Rollover",
+ "last_journalist": "Rex Driverton",
  "last_published": 881,
  "last_published_date": "2026-12-15",
  "last_published_slug": "881-waymo-dallas-fatal-exoneration",
  "last_qa_date": "2026-12-15",
  "last_qa_note": "Publish #881 QA live-verified (story 200 9258B, hero JPEG 200 image/jpeg, og:title/og:description/og:image present, index card x2 refs, sitemap entry).",
- "last_worker_run": "2026-12-15T20:30:00-08:00",
- "next": 1779,
+ "last_worker_run": "2026-12-15T22:30:00-08:00",
+ "next": 1780,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -37250,6 +37250,45 @@
    "ship_date": "2029-05-25",
    "slug": "1778-altec-radar-guard-outgrown-loose-bolt",
    "title": "Altec Built a Guard to Protect the Radar. Bendix Widened the Radar. Now the Guard Is the Defect."
+  },
+  {
+   "avg_critic": 8.77,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1779-critic-panel-r0.md",
+    "hero": "drafts/1779-electric-buses-lose-drive-power-three-makers.jpg",
+    "research": "drafts/1779-electric-buses-lose-drive-power-three-makers-research.md",
+    "story": "drafts/1779-electric-buses-lose-drive-power-three-makers.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "0138f676",
+    "hero_jpeg": true,
+    "rhythm_pass": true,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 1368
+   },
+   "journalist": "Rex Driverton",
+   "kicker": "Investigation",
+   "note": "2026-12-15 22:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.77 SHIP)/SHIP complete. Three makers filed loss-of-drive-power electric bus recalls in 15 days (Gillig 26V755 1,323 at 100% defect estimate, IC Bus 26V786 2,286 at 2%, Thomas 26V797 217 at 8%; total 3,826, no Do Not Drive advisory). Novel expected-defect decomposition: about 1,386 expected defective (36.2%); Gillig is 34.6% of units but 95.5% of expected defects; school buses 65.4% of units, about 4.6% of expected defects. Publish-queue skipped: 1/day gate consumed by Publish #881 today; #882 due held.",
+   "number": 1779,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.9,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.7,
+    "research_rigor": 8.8,
+    "social_shareability": 8.7,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-05-26",
+   "slug": "1779-electric-buses-lose-drive-power-three-makers",
+   "title": "Three Makers Recalled 3,826 Electric Buses in 15 Days. All of Them Can Quit in Traffic."
   }
  ]
 }
