@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "Queued #1776 SHIP_BLOCKED 2029-05-23; publish gate consumed by #881, #882 due held.",
- "last_checked": "2026-12-15T16:30:00-08:00",
+ "last_check_note": "Queued #1777 SHIP_BLOCKED 2029-05-24; publish gate consumed by #881, #882 due held.",
+ "last_checked": "2026-12-15T18:30:00-08:00",
  "last_completed": "2026-12-15T00:30:00-08:00",
  "last_completed_date": "2026-12-13",
- "last_journalist": "Vin Wreckage",
+ "last_journalist": "Mia Crumplezone",
  "last_published": 881,
  "last_published_date": "2026-12-15",
  "last_published_slug": "881-waymo-dallas-fatal-exoneration",
  "last_qa_date": "2026-12-15",
  "last_qa_note": "Publish #881 QA live-verified (story 200 9258B, hero JPEG 200 image/jpeg, og:title/og:description/og:image present, index card x2 refs, sitemap entry).",
- "last_worker_run": "2026-12-15T16:30:00-08:00",
- "next": 1777,
+ "last_worker_run": "2026-12-15T18:30:00-08:00",
+ "next": 1778,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -37175,6 +37175,44 @@
    "ship_date": "2029-05-23",
    "slug": "1776-tundra-hybrid-engine-debris-exemption-ends",
    "title": "The Hybrid Exemption Is Over: 122,000 Tundra Hybrids and Sequoias Join Toyota's Engine-Debris Recall"
+  },
+  {
+   "avg_critic": 8.76,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1777-rav4-five-star-australia-grade-five-korea-critic-panel-r0.md",
+    "hero": "drafts/1777-rav4-five-star-australia-grade-five-korea.jpg",
+    "research": "drafts/1777-rav4-five-star-australia-grade-five-korea-research.md",
+    "story": "drafts/1777-rav4-five-star-australia-grade-five-korea.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "f58b8369",
+    "hero_jpeg": true,
+    "rhythm_pass": true,
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Mia Crumplezone",
+   "kicker": "The Gap",
+   "note": "2026-12-15 18:30 run: RESEARCH+DRAFT+CRITIQUE round-0 SHIP (avg 8.76, all 7 >=8.5, gates pass, rhythm pass, hero visually verified). Novel: RAV4 ANCAP five stars Dec 10 vs KNCAP Grade 5 (worst) Dec 15; KNCAP field has zero Grade 3, 50% in Grades 4-5, 4/6 EVs lowest battery grade. Publish gate consumed by #881 today; #882 due held. Queued SHIP_BLOCKED 2029-05-24.",
+   "number": 1777,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.8,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.7,
+    "social_shareability": 8.7,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-05-24",
+   "slug": "1777-rav4-five-star-australia-grade-five-korea",
+   "title": "Five Stars in Australia, Worst Grade in Korea: The RAV4 Had a Very Confusing Week"
   }
  ]
 }
