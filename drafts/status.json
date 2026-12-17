@@ -4,13 +4,13 @@
  "last_checked": "2026-12-16T14:30:00-08:00",
  "last_completed": "2026-12-16T00:30:00-08:00",
  "last_completed_date": "2026-12-13",
- "last_journalist": "Axle McScatter",
+ "last_journalist": "Mia Crumplezone",
  "last_published": 882,
  "last_published_date": "2026-12-16",
  "last_published_slug": "882-jeep-grand-cherokee-coil-spring-third-recall",
  "last_qa_date": "2026-12-16",
  "last_qa_note": "Publish #882 QA live-verified 2026-12-16 (story 200 10175B, hero JPEG 200 462121B image/jpeg, og:title/og:image present, index card, sitemap entry). Initial 404 was deploy lag.",
- "last_worker_run": "2026-12-16T14:30:00-08:00",
+ "last_worker_run": "2026-12-16T16:30:00-08:00",
  "next": 1788,
  "queue": [
   {
@@ -37616,6 +37616,48 @@
    "slug": "1787-suffolk-six-pedestrian-deaths-twenty-days",
    "started": "2026-12-16T14:30:00-08:00",
    "title": "Suffolk County Usually Loses a Pedestrian Every 11 Days. It Lost Six in 20, All After Dark."
+  },
+  {
+   "avg_critic": 8.77,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1788-critic-panel-r0.md",
+    "hero": "drafts/1788-twingo-two-stars-door-opened.jpg",
+    "research": "drafts/1788-twingo-two-stars-door-opened-research.md",
+    "story": "drafts/1788-twingo-two-stars-door-opened.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "d96a9710",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 48.1,
+    "rhythm_short_pct": 11.1,
+    "rhythm_variance": 1499.7,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 755
+   },
+   "journalist": "Mia Crumplezone",
+   "kicker": "The Gap",
+   "note": "2026-12-16 16:30 run: RESEARCH+DRAFT+CRITIQUE r0 SHIP (avg 8.77); queued SHIP_BLOCKED 2029-06-04 (day after latest blocked 2029-06-03). Angle: Euro NCAP Dec 16 year-end round, six of seven cars five stars in at least one spec, revived Twingo two stars, rear door opened in side barrier test. Original median cross-tab: Safe Driving 33 vs 57 median, Avoidance 43 vs 68.5, Protection 74 vs 91. Duplicate-screen: LA pedestrian killed (#1763), Mazda 26V809 #1768, BMW/Ineos #1772, CLA #1725, Amazon jack #1757, Twingo only #1783 pre-rating price angle. Publish-queue skipped: 1/day gate consumed by Publish #882 today, due #883 waits.",
+   "number": 1788,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.9,
+    "social_shareability": 8.7,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-06-04",
+   "slug": "1788-twingo-two-stars-door-opened",
+   "started": "2026-12-16T16:30:00-08:00",
+   "title": "Seven Cars Went to Euro NCAP. Six Earned Five Stars. The Twingo's Rear Door Opened."
   }
  ]
 }
