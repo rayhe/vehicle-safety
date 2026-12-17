@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-16 18:30 run: #1789 BMW iX3 four-car brake recall queued SHIP_BLOCKED 2029-06-05 (r0 avg 8.71, hero JPEG ready); publish gate consumed by #882 today, due #883 waits.",
- "last_checked": "2026-12-16T18:30:00-08:00",
+ "last_check_note": "2026-12-16 20:30 run: #1790 Epiq/ID.Cross fifth-star option pack queued SHIP_BLOCKED 2029-06-06 (r0 avg 8.76, hero JPEG ready); publish gate consumed by #882 today, due #883 waits.",
+ "last_checked": "2026-12-16T20:30:00-08:00",
  "last_completed": "2026-12-16T00:30:00-08:00",
  "last_completed_date": "2026-12-13",
- "last_journalist": "Clara Rollover",
+ "last_journalist": "Vin Wreckage",
  "last_published": 882,
  "last_published_date": "2026-12-16",
  "last_published_slug": "882-jeep-grand-cherokee-coil-spring-third-recall",
  "last_qa_date": "2026-12-16",
  "last_qa_note": "Publish #882 QA live-verified 2026-12-16 (story 200 10175B, hero JPEG 200 462121B image/jpeg, og:title/og:image present, index card, sitemap entry). Initial 404 was deploy lag.",
- "last_worker_run": "2026-12-16T18:30:00-08:00",
- "next": 1790,
+ "last_worker_run": "2026-12-16T20:30:00-08:00",
+ "next": 1791,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -37700,6 +37700,48 @@
    "slug": "1789-bmw-ix3-four-cars-extra-spring",
    "started": "2026-12-16T18:30:00-08:00",
    "title": "BMW Recalled Four iX3s. Every One May Have an Extra Spring in Its Brakes."
+  },
+  {
+   "avg_critic": 8.76,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1790-critic-panel-r0.md",
+    "hero": "drafts/1790-epiq-id-cross-fifth-star-optional-pack.jpg",
+    "research": "drafts/1790-epiq-id-cross-fifth-star-optional-pack-research.md",
+    "story": "drafts/1790-epiq-id-cross-fifth-star-optional-pack.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "1920x1080",
+    "hero_hash": "ff2d8c85",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 50.0,
+    "rhythm_short_pct": 10.7,
+    "rhythm_variance": 1041.8,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 686
+   },
+   "journalist": "Vin Wreckage",
+   "kicker": "Existential Dread",
+   "note": "2026-12-16 20:30 run: RESEARCH+DRAFT+CRITIQUE r0 SHIP (avg 8.76); queued SHIP_BLOCKED 2029-06-06 (day after latest blocked 2029-06-05). Angle: Euro NCAP Dec 16 2026 dual ratings, Epiq and ID.Cross 4 stars standard, 5 with Assistance Package ACC; original pillar subtraction shows pack gains only pre-crash points (Epiq +14/+11, ID.Cross +13/+11, both converge 76% Crash Avoidance) while Crash Protection 92/90 and Post Crash 95/95 unchanged. Trim trap: VW Trend and Skoda Essence need pack, Essence optional only in some markets. Duplicate-screen: ID.Polo pack #1780, Twingo #1788 covered, no Epiq/ID.Cross entries. Publish-queue skipped: 1/day gate consumed by Publish #882 today, due #883 waits.",
+   "number": 1790,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.9,
+    "research_rigor": 8.8,
+    "social_shareability": 8.6,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-06-06",
+   "slug": "1790-epiq-id-cross-fifth-star-optional-pack",
+   "started": "2026-12-16T20:30:00-08:00",
+   "title": "Two Small SUVs Crash Like Five-Star Cars. Their Fifth Star Is an Option Pack."
   }
  ]
 }
