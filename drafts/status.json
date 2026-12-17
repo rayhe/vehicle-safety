@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-16 20:30 run: #1790 Epiq/ID.Cross fifth-star option pack queued SHIP_BLOCKED 2029-06-06 (r0 avg 8.76, hero JPEG ready); publish gate consumed by #882 today, due #883 waits.",
- "last_checked": "2026-12-16T20:30:00-08:00",
+ "last_check_note": "2026-12-16 22:30 run: #1791 IIHS eight Top Safety Pick+ build-month queued SHIP_BLOCKED 2029-06-07 (r0 avg 8.73, hero JPEG ready); publish gate consumed by #882 today, due #883 waits.",
+ "last_checked": "2026-12-16T22:30:00-08:00",
  "last_completed": "2026-12-16T00:30:00-08:00",
  "last_completed_date": "2026-12-13",
- "last_journalist": "Vin Wreckage",
+ "last_journalist": "Mia Crumplezone",
  "last_published": 882,
  "last_published_date": "2026-12-16",
  "last_published_slug": "882-jeep-grand-cherokee-coil-spring-third-recall",
  "last_qa_date": "2026-12-16",
  "last_qa_note": "Publish #882 QA live-verified 2026-12-16 (story 200 10175B, hero JPEG 200 462121B image/jpeg, og:title/og:image present, index card, sitemap entry). Initial 404 was deploy lag.",
- "last_worker_run": "2026-12-16T20:30:00-08:00",
- "next": 1791,
+ "last_worker_run": "2026-12-16T22:30:00-08:00",
+ "next": 1792,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -37742,6 +37742,48 @@
    "slug": "1790-epiq-id-cross-fifth-star-optional-pack",
    "started": "2026-12-16T20:30:00-08:00",
    "title": "Two Small SUVs Crash Like Five-Star Cars. Their Fifth Star Is an Option Pack."
+  },
+  {
+   "avg_critic": 8.73,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1791-critic-panel-r0.md",
+    "hero": "drafts/1791-iihs-eight-top-safety-pick-plus-build-month.jpg",
+    "research": "drafts/1791-iihs-eight-top-safety-pick-plus-build-month-research.md",
+    "story": "drafts/1791-iihs-eight-top-safety-pick-plus-build-month.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "1920x1080",
+    "hero_hash": "035548a2",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 56.7,
+    "rhythm_short_pct": 13.3,
+    "rhythm_variance": 1051.5,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 714
+   },
+   "journalist": "Mia Crumplezone",
+   "kicker": "The Gap",
+   "note": "2026-12-16 22:30 run: RESEARCH+DRAFT+CRITIQUE r0 SHIP (avg 8.73); queued SHIP_BLOCKED 2029-06-07 (day after latest blocked 2029-06-06). Angle: IIHS Dec 17 2026 eight Top Safety Pick+ additions minus 3 upgrades (Explorer/Mach-E/Nautilus) minus 2 build-date awards (QX65 after Jul 2026, Crosstrek after Nov 2026) equals 3 new unqualified winners (iX3/GLE/Atlas); 11 of 19 tested got no award; Crosstrek on both lists, moderate overlap M to A to G across 2026 build windows, Hybrid excluded. Publish-queue skipped: 1/day gate consumed by Publish #882 today, due #883 waits.",
+   "number": 1791,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.8,
+    "social_shareability": 8.7,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-06-07",
+   "slug": "1791-iihs-eight-top-safety-pick-plus-build-month",
+   "started": "2026-12-16T22:30:00-08:00",
+   "title": "IIHS Named Eight New Top Safety Pick+ Winners. Only Three Are New, Unqualified Winners."
   }
  ]
 }
