@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-17 06:30 run: #1795 Mercedes VLE 91% Euro NCAP Crash Avoidance record queued SHIP_BLOCKED 2029-06-11 (r0 avg 8.64, hero JPEG ready); 1/day gate consumed by #883, due #884 waits for Dec 18 slot.",
- "last_checked": "2026-12-17T06:30:00-08:00",
+ "last_check_note": "2026-12-17 08:30 run: #1796 Crosstrek three build dates three ratings queued SHIP_BLOCKED 2029-06-12 (r0 avg 8.79, hero JPEG ready); 1/day gate consumed by #883, due #884 waits for Dec 18 slot.",
+ "last_checked": "2026-12-17T08:30:00-08:00",
  "last_completed": "2026-12-17T00:30:00-08:00",
  "last_completed_date": "2026-12-13",
- "last_journalist": "Mia Crumplezone",
+ "last_journalist": "Clara Rollover",
  "last_published": 883,
  "last_published_date": "2026-12-17",
  "last_published_slug": "883-nissan-nv200-drug-beats-alcohol",
  "last_qa_date": "2026-12-17",
  "last_qa_note": "Publish #883 QA live-verified 2026-12-17 (story 200 7118B byte-identical to repo, hero JPEG 200 596455B image/jpeg, og:title/og:description/og:image present, index card x2 refs, sitemap entry). Initial 404/308 was deploy lag and redirect.",
- "last_worker_run": "2026-12-17T06:30:00-08:00",
- "next": 1796,
+ "last_worker_run": "2026-12-17T08:30:00-08:00",
+ "next": 1797,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -37937,6 +37937,43 @@
    "ship_date": "2029-06-11",
    "slug": "1795-mercedes-vle-91-crash-avoidance-record",
    "title": "A 6,477-Pound Electric Van Just Set Euro NCAP's Crash-Avoidance Record"
+  },
+  {
+   "avg_critic": 8.79,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1796-crosstrek-three-build-dates-three-ratings-critic-panel-r0.md",
+    "hero": "drafts/1796-crosstrek-three-build-dates-three-ratings.jpg",
+    "research": "drafts/1796-crosstrek-three-build-dates-three-ratings-research.md",
+    "story": "drafts/1796-crosstrek-three-build-dates-three-ratings.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "f8158412",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Clara Rollover",
+   "kicker": "The Gap",
+   "note": "2026-12-17 08:30 run: IIHS Dec 17 round build-date split; Crosstrek Marginal (pre-Jul 2026) / Acceptable (Jul-Nov) / Good (2027 after Nov) after two seat-pan changes; QX65 parallel. r0 avg 8.79, gates pass, hero JPEG ready. Queued SHIP_BLOCKED 2029-06-12. Publish-queue skipped: 1/day gate consumed by #883 today; due #884 waits for Dec 18 slot.",
+   "number": 1796,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.5,
+    "ethics_reviewer": 9.0,
+    "general_editor": 8.5,
+    "legal_accuracy": 9.0,
+    "research_rigor": 9.0,
+    "social_shareability": 9.0,
+    "voice_coach": 8.5
+   },
+   "ship_date": "2029-06-12",
+   "slug": "1796-crosstrek-three-build-dates-three-ratings",
+   "title": "Three Crosstreks, Three Crash Ratings. The Difference Is the Build Month."
   }
  ]
 }
