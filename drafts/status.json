@@ -10,7 +10,7 @@
  "last_published_slug": "883-nissan-nv200-drug-beats-alcohol",
  "last_qa_date": "2026-12-17",
  "last_qa_note": "Publish #883 QA live-verified 2026-12-17 (story 200 7118B byte-identical to repo, hero JPEG 200 596455B image/jpeg, og:title/og:description/og:image present, index card x2 refs, sitemap entry). Initial 404/308 was deploy lag and redirect.",
- "last_worker_run": "2026-12-17T08:30:00-08:00",
+ "last_worker_run": "2026-12-17T10:30:00-08:00",
  "next": 1797,
  "queue": [
   {
@@ -37974,6 +37974,48 @@
    "ship_date": "2029-06-12",
    "slug": "1796-crosstrek-three-build-dates-three-ratings",
    "title": "Three Crosstreks, Three Crash Ratings. The Difference Is the Build Month."
+  },
+  {
+   "avg_critic": 8.73,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1797-miami-dade-pedestrian-crashes-up-20-total-down-critic-panel-r0.md",
+    "hero": "drafts/1797-miami-dade-pedestrian-crashes-up-20-total-down.jpg",
+    "research": "drafts/1797-miami-dade-pedestrian-crashes-up-20-total-down-research.md",
+    "story": "drafts/1797-miami-dade-pedestrian-crashes-up-20-total-down.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "d8b31db8",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 79.2,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 12.5,
+    "rhythm_variance": 745.1,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 684
+   },
+   "journalist": "Axle McScatter",
+   "kicker": "By The Numbers",
+   "note": "2026-12-17 10:30 run: Miami-Dade FLHSMV preliminary data; total crashes down 4.1% and fatal down 11.5% Jan-Nov while pedestrian crashes up 19.9% (24.0pp divergence); ped crashes 4.1% of crashes, 26.2% of deaths, 6.4x deaths per crash; hit-and-run 32.3%. r0 avg 8.73, gates pass, hero JPEG verified. Queued SHIP_BLOCKED 2029-06-13. Publish-queue skipped: 1/day gate consumed by #883 today; due #884 waits for Dec 18 slot.",
+   "number": 1797,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.8,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.7,
+    "research_rigor": 8.7,
+    "social_shareability": 8.8,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-06-13",
+   "slug": "1797-miami-dade-pedestrian-crashes-up-20-total-down",
+   "title": "Miami-Dade Crashes Fell 4%. Pedestrian Crashes Jumped 20%."
   }
  ]
 }
