@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-16 14:30 run: #1787 Suffolk pedestrian cluster queued SHIP_BLOCKED 2029-06-03 (r0 avg 8.76, hero JPEG ready); publish gate consumed by #882 today, due #883 waits.",
- "last_checked": "2026-12-16T14:30:00-08:00",
+ "last_check_note": "2026-12-16 18:30 run: #1789 BMW iX3 four-car brake recall queued SHIP_BLOCKED 2029-06-05 (r0 avg 8.71, hero JPEG ready); publish gate consumed by #882 today, due #883 waits.",
+ "last_checked": "2026-12-16T18:30:00-08:00",
  "last_completed": "2026-12-16T00:30:00-08:00",
  "last_completed_date": "2026-12-13",
- "last_journalist": "Mia Crumplezone",
+ "last_journalist": "Clara Rollover",
  "last_published": 882,
  "last_published_date": "2026-12-16",
  "last_published_slug": "882-jeep-grand-cherokee-coil-spring-third-recall",
  "last_qa_date": "2026-12-16",
  "last_qa_note": "Publish #882 QA live-verified 2026-12-16 (story 200 10175B, hero JPEG 200 462121B image/jpeg, og:title/og:image present, index card, sitemap entry). Initial 404 was deploy lag.",
- "last_worker_run": "2026-12-16T16:30:00-08:00",
- "next": 1789,
+ "last_worker_run": "2026-12-16T18:30:00-08:00",
+ "next": 1790,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -37658,6 +37658,48 @@
    "slug": "1788-twingo-two-stars-door-opened",
    "started": "2026-12-16T16:30:00-08:00",
    "title": "Seven Cars Went to Euro NCAP. Six Earned Five Stars. The Twingo's Rear Door Opened."
+  },
+  {
+   "avg_critic": 8.71,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1789-critic-panel-r0.md",
+    "hero": "drafts/1789-bmw-ix3-four-cars-extra-spring.jpg",
+    "research": "drafts/1789-bmw-ix3-four-cars-extra-spring-research.md",
+    "story": "drafts/1789-bmw-ix3-four-cars-extra-spring.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "06b148a5",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 60.9,
+    "rhythm_short_pct": 17.4,
+    "rhythm_variance": 1391.0,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 637
+   },
+   "journalist": "Clara Rollover",
+   "kicker": "The Gap",
+   "note": "2026-12-16 18:30 run: RESEARCH+DRAFT+CRITIQUE r0 SHIP (avg 8.71); queued SHIP_BLOCKED 2029-06-05 (day after latest blocked 2029-06-04). Angle: NHTSA 26V808, four 2027 iX3 50 xDrive, extra sensor spring in ZF Integrated Brake unit can disable brake assist/ABS/DSC, BMW 100% defect estimate. Original timeline math: spring found Oct 8, recall decided Dec 3 (56d), owner letters + VIN search Feb 1 2027 (60d after decision, 116d after discovery). Duplicate-screen: no iX3 in queue; Topolino #1754/#1773, Ford CO #1631-1701, Temerario #1697, Mazda 26V809 #1768 covered. Publish-queue skipped: 1/day gate consumed by Publish #882 today, due #883 waits.",
+   "number": 1789,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.8,
+    "social_shareability": 8.6,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-06-05",
+   "slug": "1789-bmw-ix3-four-cars-extra-spring",
+   "started": "2026-12-16T18:30:00-08:00",
+   "title": "BMW Recalled Four iX3s. Every One May Have an Extra Spring in Its Brakes."
   }
  ]
 }
