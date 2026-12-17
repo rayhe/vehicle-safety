@@ -2,15 +2,15 @@
  "current": null,
  "last_check_note": "2026-12-16 22:30 run: #1791 IIHS eight Top Safety Pick+ build-month queued SHIP_BLOCKED 2029-06-07 (r0 avg 8.73, hero JPEG ready); publish gate consumed by #882 today, due #883 waits.",
  "last_checked": "2026-12-16T22:30:00-08:00",
- "last_completed": "2026-12-16T00:30:00-08:00",
+ "last_completed": "2026-12-17T00:30:00-08:00",
  "last_completed_date": "2026-12-13",
  "last_journalist": "Mia Crumplezone",
- "last_published": 882,
- "last_published_date": "2026-12-16",
- "last_published_slug": "882-jeep-grand-cherokee-coil-spring-third-recall",
+ "last_published": 883,
+ "last_published_date": "2026-12-17",
+ "last_published_slug": "883-nissan-nv200-drug-beats-alcohol",
  "last_qa_date": "2026-12-16",
  "last_qa_note": "Publish #882 QA live-verified 2026-12-16 (story 200 10175B, hero JPEG 200 462121B image/jpeg, og:title/og:image present, index card, sitemap entry). Initial 404 was deploy lag.",
- "last_worker_run": "2026-12-16T22:30:00-08:00",
+ "last_worker_run": "2026-12-17T00:30:00-08:00",
  "next": 1792,
  "queue": [
   {
@@ -3221,9 +3221,9 @@
    "critique_round": 0,
    "files": {
     "critic_panel": "drafts/883-critic-panel-r0.md",
-    "draft": "drafts/883-nissan-nv200-drug-beats-alcohol.html",
-    "hero": "drafts/883-nissan-nv200-drug-beats-alcohol.jpg",
-    "research": "drafts/883-nissan-nv200-drug-beats-alcohol-research.md"
+    "hero": "images/883-nissan-nv200-drug-beats-alcohol.jpg",
+    "research": "drafts/883-nissan-nv200-drug-beats-alcohol-research.md",
+    "story": "stories/883-nissan-nv200-drug-beats-alcohol.html"
    },
    "hard_gates": {
     "banned_phrases": 0,
@@ -3242,9 +3242,9 @@
    },
    "journalist": "Dale Impactor III",
    "kicker": "Sobriety Report",
-   "note": "Round-0 panel pass (7/7 >= 8.5; avg 8.91). Novel: 2-of-307 drug>alcohol inversion cross-tab (NV200 12.7% drug vs 11.8% alc, n=212; only Grand Vitara also inverts); detection-window dissolution (THC ~30d vs alcohol hours); 27v25 margin flagged as noise. Pivot: initial TPMS-recall angle scrapped after discovering #855 already covers the identical recall.",
+   "note": "Round-0 panel pass (7/7 >= 8.5; avg 8.91). Novel: 2-of-307 drug>alcohol inversion cross-tab (NV200 12.7% drug vs 11.8% alc, n=212; only Grand Vitara also inverts); detection-window dissolution (THC ~30d vs alcohol hours); 27v25 margin flagged as noise. Pivot: initial TPMS-recall angle scrapped after discovering #855 already covers the identical recall. | 2026-12-17 00:30 run: published as #883 (earliest-due SHIP_BLOCKED, ship_date 2026-12-16; 1/day slot, 0 prior publishes today). Hero JPEG 1920x1280.",
    "number": 883,
-   "phase": "SHIP_BLOCKED",
+   "phase": "PUBLISHED",
    "scores": {
     "data_presentation": 8.8,
     "ethics_reviewer": 9.0,
