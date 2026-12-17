@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-17 00:30 run: published #883 (QA live-verified); #1792 Ram curtain fifth wave queued SHIP_BLOCKED 2029-06-08 (r0 avg 8.73, hero JPEG ready); due #884 waits for Dec 18 1/day slot.",
- "last_checked": "2026-12-17T00:30:00-08:00",
+ "last_check_note": "2026-12-17 02:30 run: #1793 Ram ESC spindle (26V807) queued SHIP_BLOCKED 2029-06-09 (r0 avg 8.69, hero JPEG ready); 1/day gate consumed by #883, due #884 waits for Dec 18 slot.",
+ "last_checked": "2026-12-17T02:30:00-08:00",
  "last_completed": "2026-12-17T00:30:00-08:00",
  "last_completed_date": "2026-12-13",
- "last_journalist": "Rex Driverton",
+ "last_journalist": "Mia Crumplezone",
  "last_published": 883,
  "last_published_date": "2026-12-17",
  "last_published_slug": "883-nissan-nv200-drug-beats-alcohol",
  "last_qa_date": "2026-12-17",
  "last_qa_note": "Publish #883 QA live-verified 2026-12-17 (story 200 7118B byte-identical to repo, hero JPEG 200 596455B image/jpeg, og:title/og:description/og:image present, index card x2 refs, sitemap entry). Initial 404/308 was deploy lag and redirect.",
- "last_worker_run": "2026-12-17T00:30:00-08:00",
- "next": 1793,
+ "last_worker_run": "2026-12-17T02:30:00-08:00",
+ "next": 1794,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -37826,6 +37826,43 @@
    "slug": "1792-ram-curtain-inflator-fifth-wave",
    "started": "2026-12-17T00:30:00-08:00",
    "title": "Ram Just Recalled 62,874 Trucks for Curtain Airbags That Can Rupture. It Is the Fifth Campaign for the Same Defect."
+  },
+  {
+   "avg_critic": 8.69,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1793-critic-panel-r0.md",
+    "hero": "drafts/1793-ram-esc-spindle-arm-no-remedy.jpg",
+    "research": "drafts/1793-ram-esc-spindle-arm-no-remedy-research.md",
+    "story": "drafts/1793-ram-esc-spindle-arm-no-remedy.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "162495c6",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Mia Crumplezone",
+   "kicker": "Investigation",
+   "note": "2026-12-17 02:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1793 (Ram 26V807 ESC spindle arm, 24,919 MY2025 Ram 1500, no remedy, round-0 8.69, queued 2029-06-09). Novel: two-generation Ram ESC-loss census 107,762 (24,919 + 82,843 Classic ABS 26V756, non-overlapping model years); inverse IIHS 33% fatal-risk framing 1.49x caveated. Rhythm fix: merged fragments, short 17.4% -> 13.6%. Publish-queue: 1/day gate consumed by #883 today; due #884 waits for Dec 18 slot.",
+   "number": 1793,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.6,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.7,
+    "research_rigor": 8.8,
+    "social_shareability": 8.6,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-06-09",
+   "slug": "1793-ram-esc-spindle-arm-no-remedy",
+   "title": "A Spindle Arm Can Switch Off Stability Control in 24,919 New Rams. Chrysler Has No Fix Yet."
   }
  ]
 }
