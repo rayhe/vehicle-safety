@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-17 04:30 run: #1794 four-Kia IIHS back-seat cluster queued SHIP_BLOCKED 2029-06-10 (r0 avg 8.70, hero JPEG ready); 1/day gate consumed by #883, due #884 waits for Dec 18 slot.",
- "last_checked": "2026-12-17T04:30:00-08:00",
+ "last_check_note": "2026-12-17 06:30 run: #1795 Mercedes VLE 91% Euro NCAP Crash Avoidance record queued SHIP_BLOCKED 2029-06-11 (r0 avg 8.64, hero JPEG ready); 1/day gate consumed by #883, due #884 waits for Dec 18 slot.",
+ "last_checked": "2026-12-17T06:30:00-08:00",
  "last_completed": "2026-12-17T00:30:00-08:00",
  "last_completed_date": "2026-12-13",
- "last_journalist": "Clara Rollover",
+ "last_journalist": "Mia Crumplezone",
  "last_published": 883,
  "last_published_date": "2026-12-17",
  "last_published_slug": "883-nissan-nv200-drug-beats-alcohol",
  "last_qa_date": "2026-12-17",
  "last_qa_note": "Publish #883 QA live-verified 2026-12-17 (story 200 7118B byte-identical to repo, hero JPEG 200 596455B image/jpeg, og:title/og:description/og:image present, index card x2 refs, sitemap entry). Initial 404/308 was deploy lag and redirect.",
- "last_worker_run": "2026-12-17T04:30:00-08:00",
- "next": 1795,
+ "last_worker_run": "2026-12-17T06:30:00-08:00",
+ "next": 1796,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -37900,6 +37900,43 @@
    "ship_date": "2029-06-10",
    "slug": "1794-kia-four-models-back-seat-moderate-overlap",
    "title": "Kia Sent Four Cars to IIHS and All Four Protected the Driver. None of Them Protected the Back Seat Well Enough."
+  },
+  {
+   "avg_critic": 8.64,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1795-critic-panel-r0.md",
+    "hero": "drafts/1795-mercedes-vle-91-crash-avoidance-record.jpg",
+    "research": "drafts/1795-mercedes-vle-91-crash-avoidance-record-research.md",
+    "story": "drafts/1795-mercedes-vle-91-crash-avoidance-record.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_hash": "53fb952b",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 551
+   },
+   "journalist": "Mia Crumplezone",
+   "kicker": "Trend Watch",
+   "note": "2026-12-17 06:30 run: Euro NCAP Dec 9 round, VLE 91% Crash Avoidance record verified against Euro NCAP press release + assessment page; round-0 panel SHIP avg 8.64; hero JPEG visually verified. 1/day gate consumed by #883 today; due #884 waits for Dec 18 slot.",
+   "number": 1795,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.6,
+    "ethics_reviewer": 8.7,
+    "general_editor": 8.6,
+    "legal_accuracy": 8.7,
+    "research_rigor": 8.7,
+    "social_shareability": 8.6,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-06-11",
+   "slug": "1795-mercedes-vle-91-crash-avoidance-record",
+   "title": "A 6,477-Pound Electric Van Just Set Euro NCAP's Crash-Avoidance Record"
   }
  ]
 }
