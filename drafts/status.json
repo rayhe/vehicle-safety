@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-17 12:30 run: #1798 rear-seat Good 49 of 200 queued SHIP_BLOCKED 2029-06-14 (r0 avg 8.74, hero JPEG ready); 1/day gate consumed by #883, due #884 waits for Dec 18 slot.",
- "last_checked": "2026-12-17T12:30:00-08:00",
+ "last_check_note": "2026-12-17 14:30 run: #1799 ANCAP zero stars queued SHIP_BLOCKED 2029-06-15 (r0 avg 8.74, hero JPEG ready); 1/day gate consumed by #883, due #884 waits for Dec 18 slot.",
+ "last_checked": "2026-12-17T14:30:00-08:00",
  "last_completed": "2026-12-17T00:30:00-08:00",
  "last_completed_date": "2026-12-13",
- "last_journalist": "Mia Crumplezone",
+ "last_journalist": "Clara Rollover",
  "last_published": 883,
  "last_published_date": "2026-12-17",
  "last_published_slug": "883-nissan-nv200-drug-beats-alcohol",
  "last_qa_date": "2026-12-17",
  "last_qa_note": "Publish #883 QA live-verified 2026-12-17 (story 200 7118B byte-identical to repo, hero JPEG 200 596455B image/jpeg, og:title/og:description/og:image present, index card x2 refs, sitemap entry). Initial 404/308 was deploy lag and redirect.",
  "last_worker_run": "2026-12-17T12:30:00-08:00",
- "next": 1799,
+ "next": 1800,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -38058,6 +38058,48 @@
    "ship_date": "2029-06-14",
    "slug": "1798-rear-seat-good-49-of-200",
    "title": "Only 49 of 200 Current Cars Earn a Good Rear-Seat Restraint Rating"
+  },
+  {
+   "avg_critic": 8.74,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1799-ancap-zero-stars-three-budget-cars-critic-panel-r0.md",
+    "hero": "drafts/1799-ancap-zero-stars-three-budget-cars.jpg",
+    "research": "drafts/1799-ancap-zero-stars-three-budget-cars-research.md",
+    "story": "drafts/1799-ancap-zero-stars-three-budget-cars.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "84b4bf31",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 60.0,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 10.0,
+    "rhythm_variance": 4211.0,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 617
+   },
+   "journalist": "Clara Rollover",
+   "kicker": "The Gap",
+   "note": "2026-12-17 14:30 run: ANCAP Dec 17 final assessments, three zero-star budget cars (Musso EV, Tunland V9, Emzoom) vs full 2026 census 23 ratings/18 five-star; avoidance mean 18.0 vs 76.6 (58.6pt gap), safe driving 17.7 vs 67.3, protection 58.3 vs 89.2. r0 avg 8.74, gates pass, hero JPEG verified. Queued SHIP_BLOCKED 2029-06-15. Publish-queue skipped: 1/day gate consumed by #883 today; due #884 waits for Dec 18 slot.",
+   "number": 1799,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.8,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.8,
+    "social_shareability": 8.7,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-06-15",
+   "slug": "1799-ancap-zero-stars-three-budget-cars",
+   "title": "Three New Cars Just Earned Zero Stars. Their Crash Avoidance Averaged 18 Percent."
   }
  ]
 }
