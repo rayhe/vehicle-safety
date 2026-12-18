@@ -1,17 +1,17 @@
 {
   "current": null,
-  "last_check_note": "2026-12-18 02:30 run: #1805 school bus illegal passing queued SHIP_BLOCKED 2029-06-21 (r0 avg 8.71, hero JPEG ready); 1/day Dec 18 consumed by #885, due #884 still hero-less and skipped.",
-  "last_checked": "2026-12-18T02:30:00-08:00",
-  "last_completed": "2026-12-18T02:30:00-08:00",
+  "last_check_note": "2026-12-18 04:30 run: #1806 NSC holiday forecast queued SHIP_BLOCKED 2029-06-22 (r0 avg 8.67, hero JPEG ready); 1/day Dec 18 consumed by #885, due #884 still hero-less and skipped.",
+  "last_checked": "2026-12-18T04:30:00-08:00",
+  "last_completed": "2026-12-18T04:30:00-08:00",
   "last_completed_date": "2026-12-13",
-  "last_journalist": "Clara Rollover",
+  "last_journalist": "Dale Impactor III",
   "last_published": 885,
   "last_published_date": "2026-12-18",
   "last_published_slug": "retraction-rankings-spark-was-never-a-death-trap",
   "last_qa_date": "2026-12-17",
   "last_qa_note": "Publish #883 QA live-verified 2026-12-17 (story 200 7118B byte-identical to repo, hero JPEG 200 596455B image/jpeg, og:title/og:description/og:image present, index card x2 refs, sitemap entry). Initial 404/308 was deploy lag and redirect.",
-  "last_worker_run": "2026-12-18T02:30:00-08:00",
-  "next": 1806,
+  "last_worker_run": "2026-12-18T04:30:00-08:00",
+  "next": 1807,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -38344,6 +38344,44 @@
       "ship_date": "2029-06-21",
       "slug": "1805-school-bus-illegal-passing-38-million-no-tickets",
       "title": "Drivers Illegally Pass School Buses 38.4 Million Times a Year. Most Bus Drivers Think Nobody Gets a Ticket."
+    },
+    {
+      "avg_critic": 8.67,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1806-holiday-624-deaths-seat-belts-152-critic-panel-r0.md",
+        "hero": "drafts/1806-holiday-624-deaths-seat-belts-152.jpg",
+        "research": "drafts/1806-holiday-624-deaths-seat-belts-152-research.md",
+        "story": "drafts/1806-holiday-624-deaths-seat-belts-152.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "2048x1152",
+        "hero_hash": "418de3c6",
+        "hero_jpeg": true,
+        "rhythm_pass": true,
+        "style_css": true,
+        "the_starters_pct": 0.0
+      },
+      "journalist": "Dale Impactor III",
+      "kicker": "Sobriety Report",
+      "note": "2026-12-18 04:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.67)+SHIP in one run. NSC Dec 2026 forecast: Christmas 299 deaths/34,100 injuries, New Year 325/37,000, combined 624; additional 152 lives with universal belts (24.4%). Original calcs per-day 92.0 vs 100.0, 11.8%/11.0% below six-year averages, 39.4% of belt-preventable toll unclaimed, illustrative 2024 alcohol-share arithmetic labeled as such. Duplicate screen killed Ram, Mustang, IIHS December, Pecos, LA Crosstown (#1763), school-bus (#1805). PUBLISH-QUEUE: 1/day Dec 18 already consumed by Publish #885; earliest-due #884 hero-less skipped, no publish this run.",
+      "number": 1806,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.6,
+        "ethics_reviewer": 8.8,
+        "general_editor": 8.7,
+        "legal_accuracy": 8.6,
+        "research_rigor": 8.7,
+        "social_shareability": 8.7,
+        "voice_coach": 8.6
+      },
+      "ship_date": "2029-06-22",
+      "slug": "1806-holiday-624-deaths-seat-belts-152",
+      "title": "NSC Expects 624 Holiday Traffic Deaths. Seat Belts Could Erase 152 of Them."
     }
   ]
 }
