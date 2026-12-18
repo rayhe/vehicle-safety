@@ -1,17 +1,17 @@
 {
   "current": null,
-  "last_check_note": "2026-12-18 06:30 run: #1807 Hongqi EHS4 queued SHIP_BLOCKED 2029-06-23 (r0 avg 8.71, hero JPEG ready); 1/day Dec 18 consumed by #885, publish-queue skipped.",
-  "last_checked": "2026-12-18T06:30:00-08:00",
-  "last_completed": "2026-12-18T06:30:00-08:00",
+  "last_check_note": "2026-12-18 08:30 run: #1808 Australia road toll queued SHIP_BLOCKED 2029-06-24 (r0 avg 8.67, hero JPEG ready); 1/day Dec 18 consumed by #885, publish-queue skipped.",
+  "last_checked": "2026-12-18T08:30:00-08:00",
+  "last_completed": "2026-12-18T08:30:00-08:00",
   "last_completed_date": "2026-12-13",
-  "last_journalist": "Mia Crumplezone",
+  "last_journalist": "Axle McScatter",
   "last_published": 885,
   "last_published_date": "2026-12-18",
   "last_published_slug": "retraction-rankings-spark-was-never-a-death-trap",
   "last_qa_date": "2026-12-17",
   "last_qa_note": "Publish #883 QA live-verified 2026-12-17 (story 200 7118B byte-identical to repo, hero JPEG 200 596455B image/jpeg, og:title/og:description/og:image present, index card x2 refs, sitemap entry). Initial 404/308 was deploy lag and redirect.",
-  "last_worker_run": "2026-12-18T06:30:00-08:00",
-  "next": 1808,
+  "last_worker_run": "2026-12-18T08:30:00-08:00",
+  "next": 1809,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -38419,6 +38419,44 @@
       "ship_date": "2029-06-23",
       "slug": "1807-hongqi-ehs4-five-stars-speed-signs-43",
       "title": "Five Stars, 94 Percent Crash Protection, and a Speed Sign Reader That Is Wrong Most of the Time"
+    },
+    {
+      "avg_critic": 8.67,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1808-australia-road-toll-flat-cyclists-young-rising-critic-panel-r0.md",
+        "hero": "drafts/1808-australia-road-toll-flat-cyclists-young-rising.jpg",
+        "research": "drafts/1808-australia-road-toll-flat-cyclists-young-rising-research.md",
+        "story": "drafts/1808-australia-road-toll-flat-cyclists-young-rising.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "2048x1152",
+        "hero_hash": "e7ecff22",
+        "hero_jpeg": true,
+        "rhythm": "PASS",
+        "style_css": true,
+        "the_starters_pct": 0.0
+      },
+      "journalist": "Axle McScatter",
+      "kicker": "By The Numbers",
+      "note": "2026-12-18 08:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.67)+SHIP in one run. Data Hub Jan-Nov 2026 1,199 vs 1,198 (+1); cyclists 52 vs 43 (+20.9%), under-25 +39 offset by 45-79 -53, unknown remoteness 126 vs 33; AAA strategy benchmarking (halving by 2030, +19.1% vs Jan 2021, 4/23 KPIs measurable). Duplicate screen killed IIHS Dec, ANCAP zero-star, NHTSA nine-month, Ram/Mustang/Mazda. PUBLISH-QUEUE: 1/day Dec 18 already consumed by Publish #885; no publish this run.",
+      "number": 1808,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.6,
+        "ethics_reviewer": 8.8,
+        "general_editor": 8.7,
+        "legal_accuracy": 8.6,
+        "research_rigor": 8.7,
+        "social_shareability": 8.7,
+        "voice_coach": 8.6
+      },
+      "ship_date": "2029-06-24",
+      "slug": "1808-australia-road-toll-flat-cyclists-young-rising",
+      "title": "Australia's Road Toll Moved by One Death in Eleven Months. Cyclist and Young Deaths Climbed Anyway."
     }
   ]
 }
