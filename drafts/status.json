@@ -2,15 +2,15 @@
   "current": null,
   "last_check_note": "2026-12-17 16:30 run: #1800 South Carolina queued SHIP_BLOCKED 2029-06-16 (r0 avg 8.70, hero JPEG ready); 1/day gate consumed by #883, due #884 waits for Dec 18 slot.",
   "last_checked": "2026-12-17T16:30:00-08:00",
-  "last_completed": "2026-12-17T00:30:00-08:00",
+  "last_completed": "2026-12-17T18:30:00-08:00",
   "last_completed_date": "2026-12-13",
-  "last_journalist": "Axle McScatter",
+  "last_journalist": "Rex Driverton",
   "last_published": 883,
   "last_published_date": "2026-12-17",
   "last_published_slug": "883-nissan-nv200-drug-beats-alcohol",
   "last_qa_date": "2026-12-17",
   "last_qa_note": "Publish #883 QA live-verified 2026-12-17 (story 200 7118B byte-identical to repo, hero JPEG 200 596455B image/jpeg, og:title/og:description/og:image present, index card x2 refs, sitemap entry). Initial 404/308 was deploy lag and redirect.",
-  "last_worker_run": "2026-12-17T16:30:00-08:00",
+  "last_worker_run": "2026-12-17T18:30:00-08:00",
   "next": 1801,
   "queue": [
     {
@@ -38142,6 +38142,48 @@
       "ship_date": "2029-06-16",
       "slug": "1800-south-carolina-deaths-down-pedestrian-share-up",
       "title": "South Carolina Traffic Deaths Are Down 7.5 Percent. Pedestrians Are a Bigger Share of It."
+    },
+    {
+      "avg_critic": 8.74,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1801-jacksonville-one-in-four-traffic-deaths-pedestrian-critic-panel-r0.md",
+        "hero": "drafts/1801-jacksonville-one-in-four-traffic-deaths-pedestrian.jpg",
+        "research": "drafts/1801-jacksonville-one-in-four-traffic-deaths-pedestrian-research.md",
+        "story": "drafts/1801-jacksonville-one-in-four-traffic-deaths-pedestrian.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "2048x1152",
+        "hero_hash": "41315eb6",
+        "hero_jpeg": true,
+        "rhythm_long_pct": 45.5,
+        "rhythm_pass": true,
+        "rhythm_short_pct": 9.1,
+        "rhythm_variance": 1372.2,
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 750
+      },
+      "journalist": "Rex Driverton",
+      "kicker": "Body Count",
+      "note": "2026-12-17 18:30 run: RESEARCH+DRAFT+CRITIQUE r0 avg 8.74 SHIP; queued SHIP_BLOCKED 2029-06-17 (day after latest blocked 2029-06-16). Angle: Jacksonville 164 traffic deaths, 41 pedestrians = exactly 25.0% vs 35/160=21.9% last year; total +4 while pedestrians +6, so non-pedestrian deaths fell 125 to 123; national share 18% implies ~30 expected vs 41 actual. Hero JPEG visually verified. Publish-queue skipped: 1/day gate consumed by Publish #883 today; due #884 waits for Dec 18 slot.",
+      "number": 1801,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.7,
+        "ethics_reviewer": 8.8,
+        "general_editor": 8.7,
+        "legal_accuracy": 8.8,
+        "research_rigor": 8.9,
+        "social_shareability": 8.7,
+        "voice_coach": 8.6
+      },
+      "ship_date": "2029-06-17",
+      "slug": "1801-jacksonville-one-in-four-traffic-deaths-pedestrian",
+      "title": "One in Four Jacksonville Traffic Deaths Was a Pedestrian. Last Year It Was Closer to One in Five."
     }
   ]
 }
