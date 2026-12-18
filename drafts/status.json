@@ -1,17 +1,17 @@
 {
   "current": null,
-  "last_check_note": "2026-12-18 08:30 run: #1808 Australia road toll queued SHIP_BLOCKED 2029-06-24 (r0 avg 8.67, hero JPEG ready); 1/day Dec 18 consumed by #885, publish-queue skipped.",
+  "last_check_note": "2026-12-18 10:30 run: #1809 IIHS final round queued SHIP_BLOCKED 2029-06-25 (r0 avg 8.67, hero JPEG ready); 1/day Dec 18 consumed by #885, publish-queue skipped, #884 due held.",
   "last_checked": "2026-12-18T08:30:00-08:00",
-  "last_completed": "2026-12-18T08:30:00-08:00",
-  "last_completed_date": "2026-12-13",
-  "last_journalist": "Axle McScatter",
+  "last_completed": "2026-12-18T10:30:00-08:00",
+  "last_completed_date": "2026-12-18",
+  "last_journalist": "Rex Driverton",
   "last_published": 885,
   "last_published_date": "2026-12-18",
   "last_published_slug": "retraction-rankings-spark-was-never-a-death-trap",
   "last_qa_date": "2026-12-17",
   "last_qa_note": "Publish #883 QA live-verified 2026-12-17 (story 200 7118B byte-identical to repo, hero JPEG 200 596455B image/jpeg, og:title/og:description/og:image present, index card x2 refs, sitemap entry). Initial 404/308 was deploy lag and redirect.",
-  "last_worker_run": "2026-12-18T08:30:00-08:00",
-  "next": 1809,
+  "last_worker_run": "2026-12-18T10:30:00-08:00",
+  "next": 1810,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -38457,6 +38457,49 @@
       "ship_date": "2029-06-24",
       "slug": "1808-australia-road-toll-flat-cyclists-young-rising",
       "title": "Australia's Road Toll Moved by One Death in Eleven Months. Cyclist and Young Deaths Climbed Anyway."
+    },
+    {
+      "avg_critic": 8.67,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1809-iihs-final-round-eight-plus-eleven-nothing-critic-panel-r0.md",
+        "hero": "drafts/1809-iihs-final-round-eight-plus-eleven-nothing.jpg",
+        "research": "drafts/1809-iihs-final-round-eight-plus-eleven-nothing-research.md",
+        "story": "drafts/1809-iihs-final-round-eight-plus-eleven-nothing.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "2048x1152",
+        "hero_hash": "c3d9053c",
+        "hero_jpeg": true,
+        "rhythm": {
+          "long_pct": 62.5,
+          "passed": true,
+          "short_pct": 12.5,
+          "variance": 2226.3
+        },
+        "style_css": true,
+        "the_starters_pct": 0.0
+      },
+      "journalist": "Rex Driverton",
+      "kicker": "Investigation",
+      "note": "2026-12-18 10:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.67)+SHIP in one run. IIHS Dec 17 final round: 19 rated, 8 Top Safety Pick+ (42.1%), 11 no award (57.9%), 0 plain; 7/8 winners SUVs, 5/8 Acceptable vehicle-to-vehicle minimum, 2/8 build-date limited, 3/8 upgrades so net +5 award models, year totals 61 plus/15 plain (80.3% plus), Kia 4/11 losers. Duplicate screen killed Mazda Takata #1768, Ram curtain #1792, Ram spindle #1802, Mustang #1804, LA Crosstown #1763. Queued SHIP_BLOCKED 2029-06-25 (1 day after latest #1808). PUBLISH-QUEUE: 1/day Dec 18 already consumed by Publish #885; earliest-due #884 (2026-12-17) held to next publish-eligible run.",
+      "number": 1809,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.6,
+        "ethics_reviewer": 8.8,
+        "general_editor": 8.7,
+        "legal_accuracy": 8.6,
+        "research_rigor": 8.7,
+        "social_shareability": 8.7,
+        "voice_coach": 8.6
+      },
+      "ship_date": "2029-06-25",
+      "slug": "1809-iihs-final-round-eight-plus-eleven-nothing",
+      "title": "IIHS Tested 19 Cars to Close 2026. Eight Got the Top Award. Eleven Got Nothing."
     }
   ]
 }
