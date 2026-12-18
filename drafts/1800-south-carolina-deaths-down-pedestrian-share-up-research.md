@@ -1,0 +1,4 @@
+# 1800 research: South Carolina deaths down, pedestrian share up
+Sources: SCDPS homepage preliminary stats as of 9am Dec 16 2026 (800 fatal crashes -61, 846 fatalities -69, 123 motorcycle -19, 155 pedestrian -5 vs 2025 YTD); SCDPS year-to-date county table thru Dec 13 (837 in 2026, 908 in 2025, 992 in 2024, 987 in 2023); SCDPS Dec 14 release (2 killed Dec 11-13 weekend); Record & Reason Dec 14 summary of Dec 11 figures.
+Calcs: fatalities -7.5% (846 vs 915 implied), fatal crashes -7.1% (800 vs 861), motorcycle -13.4% (123 vs 142), pedestrian -3.1% (155 vs 160). Ped share 18.3% (155/846) vs 17.5% (160/915). Moto share 14.5% vs 15.5%. Ped+moto 278/846=32.9%. Dec13 table -7.8% vs 2025, -15.6% vs 2024.
+Angle: decline real but uneven; motorcycle improvement drives share shift, pedestrian count barely moves so share rises. Caveats preliminary, no VMT/exposure, no cause attribution.
