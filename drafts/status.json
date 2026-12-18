@@ -1,17 +1,17 @@
 {
   "current": null,
-  "last_check_note": "2026-12-18 10:30 run: #1809 IIHS final round queued SHIP_BLOCKED 2029-06-25 (r0 avg 8.67, hero JPEG ready); 1/day Dec 18 consumed by #885, publish-queue skipped, #884 due held.",
-  "last_checked": "2026-12-18T08:30:00-08:00",
-  "last_completed": "2026-12-18T10:30:00-08:00",
+  "last_check_note": "2026-12-18 12:30 run: #1810 Oakland pedestrian two-thirds queued SHIP_BLOCKED 2029-06-26 (r0 avg 8.70, hero JPEG ready); 1/day Dec 18 consumed by #885, publish-queue skipped, #884 due held.",
+  "last_checked": "2026-12-18T12:30:00-08:00",
+  "last_completed": "2026-12-18T12:30:00-08:00",
   "last_completed_date": "2026-12-18",
-  "last_journalist": "Rex Driverton",
+  "last_journalist": "Vin Wreckage",
   "last_published": 885,
   "last_published_date": "2026-12-18",
   "last_published_slug": "retraction-rankings-spark-was-never-a-death-trap",
   "last_qa_date": "2026-12-17",
   "last_qa_note": "Publish #883 QA live-verified 2026-12-17 (story 200 7118B byte-identical to repo, hero JPEG 200 596455B image/jpeg, og:title/og:description/og:image present, index card x2 refs, sitemap entry). Initial 404/308 was deploy lag and redirect.",
-  "last_worker_run": "2026-12-18T10:30:00-08:00",
-  "next": 1810,
+  "last_worker_run": "2026-12-18T12:30:00-08:00",
+  "next": 1811,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -38500,6 +38500,43 @@
       "ship_date": "2029-06-25",
       "slug": "1809-iihs-final-round-eight-plus-eleven-nothing",
       "title": "IIHS Tested 19 Cars to Close 2026. Eight Got the Top Award. Eleven Got Nothing."
+    },
+    {
+      "avg_critic": 8.7,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1810-oakland-pedestrian-deaths-two-thirds-speed-cameras-critic-panel-r0.md",
+        "hero": "drafts/1810-oakland-pedestrian-deaths-two-thirds-speed-cameras.jpg",
+        "research": "drafts/1810-oakland-pedestrian-deaths-two-thirds-speed-cameras-research.md",
+        "story": "drafts/1810-oakland-pedestrian-deaths-two-thirds-speed-cameras.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "2048x1152",
+        "hero_hash": "bc621879",
+        "hero_jpeg": true,
+        "style_css": true,
+        "the_starters_pct": 0.0
+      },
+      "journalist": "Vin Wreckage",
+      "kicker": "Existential Dread",
+      "note": "2026-12-18 12:30 run: RESEARCH+DRAFT+CRITIQUE r0 avg 8.70, hero JPEG ready; queued SHIP_BLOCKED 2029-06-26 (day after latest blocked 2029-06-25). 1/day publish gate consumed today by #885; #884 due held.",
+      "number": 1810,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.6,
+        "ethics_reviewer": 8.8,
+        "general_editor": 8.7,
+        "legal_accuracy": 8.7,
+        "research_rigor": 8.8,
+        "social_shareability": 8.7,
+        "voice_coach": 8.6
+      },
+      "ship_date": "2029-06-26",
+      "slug": "1810-oakland-pedestrian-deaths-two-thirds-speed-cameras",
+      "title": "Oakland Slowed Its Fastest Drivers by 70 Percent. Pedestrians Became Two-Thirds of the Dead."
     }
   ]
 }
