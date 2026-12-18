@@ -1,17 +1,17 @@
 {
   "current": null,
-  "last_check_note": "2026-12-17 16:30 run: #1800 South Carolina queued SHIP_BLOCKED 2029-06-16 (r0 avg 8.70, hero JPEG ready); 1/day gate consumed by #883, due #884 waits for Dec 18 slot.",
-  "last_checked": "2026-12-17T16:30:00-08:00",
+  "last_check_note": "2026-12-17 20:30 run: #1802 Ram brake booster spindle queued SHIP_BLOCKED 2029-06-18 (r0 avg 8.74, hero JPEG ready); 1/day gate consumed by #883, due #884 waits for Dec 18 slot.",
+  "last_checked": "2026-12-17T20:30:00-08:00",
   "last_completed": "2026-12-17T18:30:00-08:00",
   "last_completed_date": "2026-12-13",
-  "last_journalist": "Rex Driverton",
+  "last_journalist": "Mia Crumplezone",
   "last_published": 883,
   "last_published_date": "2026-12-17",
   "last_published_slug": "883-nissan-nv200-drug-beats-alcohol",
   "last_qa_date": "2026-12-17",
   "last_qa_note": "Publish #883 QA live-verified 2026-12-17 (story 200 7118B byte-identical to repo, hero JPEG 200 596455B image/jpeg, og:title/og:description/og:image present, index card x2 refs, sitemap entry). Initial 404/308 was deploy lag and redirect.",
-  "last_worker_run": "2026-12-17T18:30:00-08:00",
-  "next": 1801,
+  "last_worker_run": "2026-12-17T20:30:00-08:00",
+  "next": 1803,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -38184,6 +38184,48 @@
       "ship_date": "2029-06-17",
       "slug": "1801-jacksonville-one-in-four-traffic-deaths-pedestrian",
       "title": "One in Four Jacksonville Traffic Deaths Was a Pedestrian. Last Year It Was Closer to One in Five."
+    },
+    {
+      "avg_critic": 8.74,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1802-ram-1500-brake-booster-spindle-esc-no-fix-critic-panel-r0.md",
+        "hero": "drafts/1802-ram-1500-brake-booster-spindle-esc-no-fix.jpg",
+        "research": "drafts/1802-ram-1500-brake-booster-spindle-esc-no-fix-research.md",
+        "story": "drafts/1802-ram-1500-brake-booster-spindle-esc-no-fix.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "2048x1152",
+        "hero_hash": "da7900a7",
+        "hero_jpeg": true,
+        "rhythm_long_pct": 68.4,
+        "rhythm_pass": true,
+        "rhythm_short_pct": 10.5,
+        "rhythm_variance": 2463.0,
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 667
+      },
+      "journalist": "Mia Crumplezone",
+      "kicker": "Trend Watch",
+      "note": "2026-12-17 20:30 run: RESEARCH+DRAFT+CRITIQUE r0 avg 8.74 SHIP; queued SHIP_BLOCKED 2029-06-18 (day after latest blocked 2029-06-17). Angle: NHTSA 26V807, 24,919 2025 Ram 1500, brake booster spindle fracture disables ESC, no warning before failure, no remedy; FCA 0.4% defect estimate = ~100 trucks, ~249 recalled per expected defective; 178-day investigation, interim letters Jan 28 2027 (42 days after VIN lookup opened Dec 17). Hero JPEG visually verified. Publish-queue skipped: 1/day gate consumed by Publish #883 today; due #884 waits for Dec 18 slot.",
+      "number": 1802,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.8,
+        "ethics_reviewer": 8.8,
+        "general_editor": 8.7,
+        "legal_accuracy": 8.8,
+        "research_rigor": 8.8,
+        "social_shareability": 8.7,
+        "voice_coach": 8.6
+      },
+      "ship_date": "2029-06-18",
+      "slug": "1802-ram-1500-brake-booster-spindle-esc-no-fix",
+      "title": "A Spindle Can Break and Take Stability Control With It. Ram Has No Fix Yet."
     }
   ]
 }
