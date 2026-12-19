@@ -1,16 +1,16 @@
 {
   "current": null,
-  "last_check_note": "2026-12-18 20:30 run: #1814 parked as duplicate of #1685; replacement #1815 Leaf four-stars queued SHIP_BLOCKED 2029-06-30 (r0 avg 8.70, hero JPEG ready); 1/day Dec 18 consumed by #885, publish-queue skipped, #884 due held.",
-  "last_checked": "2026-12-18T20:30:00-08:00",
+  "last_check_note": "2026-12-19 00:30 run: published #884 Ghost Fleet (due 2026-12-17, hero in images/); drafting #1817 next.",
+  "last_checked": "2026-12-19T00:30:00-08:00",
   "last_completed": "2026-12-18T22:30:00-08:00",
   "last_completed_date": "2026-12-18T22:30:00-08:00",
   "last_journalist": "Clara Rollover",
-  "last_published": 885,
-  "last_published_date": "2026-12-18",
-  "last_published_slug": "retraction-rankings-spark-was-never-a-death-trap",
+  "last_published": 884,
+  "last_published_date": "2026-12-19",
+  "last_published_slug": "ghost-fleet-deaths-before-the-nameplates-existed",
   "last_qa_date": "2026-12-17",
   "last_qa_note": "Publish #883 QA live-verified 2026-12-17 (story 200 7118B byte-identical to repo, hero JPEG 200 596455B image/jpeg, og:title/og:description/og:image present, index card x2 refs, sitemap entry). Initial 404/308 was deploy lag and redirect.",
-  "last_worker_run": "2026-12-18T22:30:00-08:00",
+  "last_worker_run": "2026-12-19T00:30:00-08:00",
   "next": 1817,
   "queue": [
     {
@@ -3262,6 +3262,12 @@
     {
       "critic_avg": 8.86,
       "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/884-ghost-fleet-deaths-before-the-nameplates-existed-critique.md",
+        "hero": "images/884-ghost-fleet-deaths-before-the-nameplates-existed.jpg",
+        "research": "drafts/884-ghost-fleet-deaths-before-the-nameplates-existed-research.md",
+        "story": "stories/884-ghost-fleet-deaths-before-the-nameplates-existed.html"
+      },
       "hard_gates": {
         "banned_phrases": 0,
         "css_class": true,
@@ -3280,9 +3286,9 @@
       },
       "journalist": "Axle McScatter",
       "kicker": "Investigation",
-      "note": "Round-0 pass 8.86 avg; 7/7 critics >= 8.5. Draft+hero+research+critique in drafts/ (884- prefix). Static make-model code map defect: FARS reuses retired MAK_MOD codes (2011 AUM vs fars_process.py); 1,466 ghost deaths across 11 nameplates coded under models not yet launched (MKC 86.7%, Spark 67.7%, Sonic 59.9%, HHR 50.9%, Encore 50.9%, Fit 23.4%, Enclave 28.4%, Equinox 5.2%, Prius 8.0%, Rogue 2.6%, Sienna 1.2%); corrected rates: HHR 2.12->1.05, Spark 1.28->0.42, Sonic 1.40->0.56, Encore 0.52->0.26, MKC 0.79->0.13; HHR also has reverse error (real pre-2019 HHRs coded 023, map omits 023 entirely); contaminates published #872 (Camry/HHR same-rate claim: 2.03 vs 1.05) + HHR/Fit/Spark toxicology rows. No publish: 1/day rule, #878 shipped 2026-09-11, queue through 2026-11-24. | 2026-12-18 00:30 run: SKIPPED in publish-queue, no hero image file in drafts/ (884-*.jpg absent); hero-less articles never ship. Next due hero-ready #885 published instead so cadence does not stall.",
+      "note": "Round-0 pass 8.86 avg; 7/7 critics >= 8.5. Draft+hero+research+critique in drafts/ (884- prefix). Static make-model code map defect: FARS reuses retired MAK_MOD codes (2011 AUM vs fars_process.py); 1,466 ghost deaths across 11 nameplates coded under models not yet launched (MKC 86.7%, Spark 67.7%, Sonic 59.9%, HHR 50.9%, Encore 50.9%, Fit 23.4%, Enclave 28.4%, Equinox 5.2%, Prius 8.0%, Rogue 2.6%, Sienna 1.2%); corrected rates: HHR 2.12->1.05, Spark 1.28->0.42, Sonic 1.40->0.56, Encore 0.52->0.26, MKC 0.79->0.13; HHR also has reverse error (real pre-2019 HHRs coded 023, map omits 023 entirely); contaminates published #872 (Camry/HHR same-rate claim: 2.03 vs 1.05) + HHR/Fit/Spark toxicology rows. No publish: 1/day rule, #878 shipped 2026-09-11, queue through 2026-11-24. | 2026-12-18 00:30 run: SKIPPED in publish-queue, no hero image file in drafts/ (884-*.jpg absent); hero-less articles never ship. Next due hero-ready #885 published instead so cadence does not stall. | 2026-12-19 00:30 run: published as #884 (earliest-due SHIP_BLOCKED, due 2026-12-17; hero JPEG 1920x1280 was already in images/, not drafts/, so prior hero-less skip was a path artifact; 1/day slot, 0 prior publishes today; gates em 0 banned 0).",
       "number": 884,
-      "phase": "SHIP_BLOCKED",
+      "phase": "PUBLISHED",
       "scores": {
         "average": 8.86,
         "data_presentation": 9.0,
