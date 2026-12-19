@@ -2,7 +2,7 @@
   "current": null,
   "last_check_note": "2026-12-19 06:30 run: #1820 AAA drunk-driving countermeasures support paradox queued SHIP_BLOCKED 2029-07-05 (r0 avg 8.74). Publish-queue skipped: 1/day Dec 19 already consumed by Publish #884; #886 due 2026-12-19 held, duplicate-topic check vs published #882 advised before its publish slot.",
   "last_checked": "2026-12-19T06:30:00-08:00",
-  "last_completed": "2026-12-19T06:30:00-08:00",
+  "last_completed": "2026-12-19T08:30:00-08:00",
   "last_completed_date": "2026-12-19T06:30:00-08:00",
   "last_journalist": "Dale Impactor III",
   "last_published": 884,
@@ -38944,6 +38944,52 @@
       "slug": "1820-drunk-tech-for-someone-elses-car",
       "started": "2026-12-19T06:30:00-08:00",
       "title": "One in Ten Drove Thinking They Were Over the Limit. They Want the Breathalyzer in Someone Else's Car."
+    },
+    {
+      "avg_critic": 8.8,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1821-nine-laws-105-speed-limiters-super-speeders-critic-panel-r0.md",
+        "draft": "drafts/1821-nine-laws-105-speed-limiters-super-speeders.html",
+        "hero": "drafts/1821-nine-laws-105-speed-limiters-super-speeders.jpg",
+        "research": "drafts/1821-nine-laws-105-speed-limiters-super-speeders-research.md"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "2048x1152",
+        "hero_hash": "49f41133",
+        "hero_jpeg": true,
+        "sentence_rhythm": {
+          "long_pct": 75.0,
+          "passed": true,
+          "short_pct": 8.3,
+          "variance": 7208.4
+        },
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 845
+      },
+      "journalist": "Axle McScatter",
+      "kicker": "By The Numbers",
+      "note": "2026-12-19 08:30 run: RESEARCH+DRAFT+CRITIQUE r0 avg 8.80, hero JPEG ready; queued SHIP_BLOCKED 2029-07-06 (day after latest blocked 2029-07-05). Novel ISA super-speeder enrollment gap: 8 states+DC laws, only VA+DC running, about 105 documented installs vs 11,288 speeding deaths 2024. 1/day publish gate consumed today by #884; #886 due 2026-12-19 held by gate.",
+      "number": 1821,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "average": 8.8,
+        "data_presentation": 8.7,
+        "ethics_reviewer": 8.9,
+        "general_editor": 8.8,
+        "legal_accuracy": 8.8,
+        "research_rigor": 8.9,
+        "social_shareability": 8.8,
+        "voice_coach": 8.7
+      },
+      "ship_date": "2029-07-06",
+      "slug": "1821-nine-laws-105-speed-limiters-super-speeders",
+      "title": "Nine Jurisdictions Passed Super-Speeder Laws. About 105 Cars Have the Device.",
+      "word_count": 845
     }
   ]
 }
