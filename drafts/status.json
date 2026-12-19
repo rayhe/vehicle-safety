@@ -1,7 +1,13 @@
 {
-  "current": null,
+  "current": {
+    "journalist": "Rex Driverton",
+    "number": 1814,
+    "phase": "DRAFT",
+    "slug": "1814-tesla-pedal-90-percent-no-braking-twice",
+    "started": "2026-12-18T20:30:00-08:00"
+  },
   "last_check_note": "2026-12-18 18:30 run: #1813 Mustang recall-fix-never-installed queued SHIP_BLOCKED 2029-06-29 (r0 avg 8.74, hero JPEG ready); 1/day Dec 18 consumed by #885, publish-queue skipped, #884 due held.",
-  "last_checked": "2026-12-18T18:30:00-08:00",
+  "last_checked": "2026-12-18T20:30:00-08:00",
   "last_completed": "2026-12-18T18:30:00-08:00",
   "last_completed_date": "2026-12-18",
   "last_journalist": "Clara Rollover",
@@ -10,7 +16,7 @@
   "last_published_slug": "retraction-rankings-spark-was-never-a-death-trap",
   "last_qa_date": "2026-12-17",
   "last_qa_note": "Publish #883 QA live-verified 2026-12-17 (story 200 7118B byte-identical to repo, hero JPEG 200 596455B image/jpeg, og:title/og:description/og:image present, index card x2 refs, sitemap entry). Initial 404/308 was deploy lag and redirect.",
-  "last_worker_run": "2026-12-18T18:30:00-08:00",
+  "last_worker_run": "2026-12-18T20:30:00-08:00",
   "next": 1814,
   "queue": [
     {
