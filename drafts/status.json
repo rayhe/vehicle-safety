@@ -1,17 +1,17 @@
 {
   "current": null,
-  "last_check_note": "2026-12-19 00:30 run: published #884 Ghost Fleet (due 2026-12-17, hero was in images/); #1817 trailer brake lockup queued SHIP_BLOCKED 2029-07-02 (r0 avg 8.71). Note #886 due 2026-12-19 overlaps published #882 Grand Cherokee coil spring topic; check duplicate before its publish slot.",
-  "last_checked": "2026-12-19T00:30:00-08:00",
-  "last_completed": "2026-12-19T00:30:00-08:00",
-  "last_completed_date": "2026-12-19T00:30:00-08:00",
-  "last_journalist": "Mia Crumplezone",
+  "last_check_note": "2026-12-19 02:30 run: #1818 e-bike label/app NTSB HIR-26-10 queued SHIP_BLOCKED 2029-07-03 (r0 avg 8.71). Publish-queue skipped: Publish #884 already shipped today (1/day); #886 due 2026-12-19 held, duplicate-topic check vs published #882 advised before its publish slot.",
+  "last_checked": "2026-12-19T02:30:00-08:00",
+  "last_completed": "2026-12-19T02:30:00-08:00",
+  "last_completed_date": "2026-12-19T02:30:00-08:00",
+  "last_journalist": "Dale Impactor III",
   "last_published": 884,
   "last_published_date": "2026-12-19",
   "last_published_slug": "ghost-fleet-deaths-before-the-nameplates-existed",
   "last_qa_date": "2026-12-19",
   "last_qa_note": "Publish #884 QA live-verified 2026-12-19 (story 200 8522B byte-identical after 308 to extensionless URL, hero JPEG 200 438281B image/jpeg, og:title/og:description/og:image present, index card x2 refs, sitemap entry). Initial 404 was deploy lag.",
-  "last_worker_run": "2026-12-19T00:30:00-08:00",
-  "next": 1818,
+  "last_worker_run": "2026-12-19T02:30:00-08:00",
+  "next": 1819,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -38818,6 +38818,49 @@
       "slug": "1817-trailer-brakes-locked-sixteen-times-unplug-to-drive",
       "started": "2026-12-19T00:30:00-08:00",
       "title": "His Trailer Brakes Locked 16 Times. Unplugging Them Was the Only Way to Drive."
+    },
+    {
+      "avg_critic": 8.71,
+      "critic_avg": 8.71,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1818-critic-panel-r0.md",
+        "hero": "drafts/1818-ebike-label-class-2-app-35-mph-teen-killed.jpg",
+        "research": "drafts/1818-ebike-label-class-2-app-35-mph-teen-killed-research.md",
+        "story": "drafts/1818-ebike-label-class-2-app-35-mph-teen-killed.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "2048x1152",
+        "hero_hash": "d333e964",
+        "hero_jpeg": true,
+        "jpeg_valid": true,
+        "rhythm_body_only_pass": true,
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 815
+      },
+      "journalist": "Dale Impactor III",
+      "kicker": "The Gap",
+      "note": "2026-12-19 02:30 run: RESEARCH+DRAFT+CRITIQUE r0 avg 8.71, all hard gates pass, hero JPEG 2048x1152 visually verified; queued SHIP_BLOCKED 2029-07-03 (day after latest blocked 2029-07-02). NTSB HIR-26-10: Segway Xyber labeled Class 2 under 20 mph, app 35 mph mode enabled, 16yo rider killed Las Vegas Apr 28 2025, THC 58.9 ng/mL (29.5x NV per se, applicability unclear), energy 3.1x at 35 vs 20, exceeds NV e-bike 28 and moped 30 ceilings, CPSC/NHTSA gap. Publish-queue: 1/day Dec 19 consumed by Publish #884, skipped; earliest-due #886 due 2026-12-19 held (duplicate-topic check vs #882 still advised before its slot).",
+      "number": 1818,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "average": 8.71,
+        "data_presentation": 8.6,
+        "ethics_reviewer": 8.8,
+        "general_editor": 8.7,
+        "legal_accuracy": 8.8,
+        "research_rigor": 8.8,
+        "social_shareability": 8.7,
+        "voice_coach": 8.6
+      },
+      "ship_date": "2029-07-03",
+      "slug": "1818-ebike-label-class-2-app-35-mph-teen-killed",
+      "started": "2026-12-19T02:30:00-08:00",
+      "title": "The Label Said Class 2. The App Said 35 MPH. A 16-Year-Old Died Riding the Difference."
     }
   ]
 }
