@@ -1,17 +1,17 @@
 {
   "current": null,
-  "last_check_note": "2026-12-19 00:30 run: published #884 Ghost Fleet (due 2026-12-17, hero in images/); drafting #1817 next.",
+  "last_check_note": "2026-12-19 00:30 run: published #884 Ghost Fleet (due 2026-12-17, hero was in images/); #1817 trailer brake lockup queued SHIP_BLOCKED 2029-07-02 (r0 avg 8.71). Note #886 due 2026-12-19 overlaps published #882 Grand Cherokee coil spring topic; check duplicate before its publish slot.",
   "last_checked": "2026-12-19T00:30:00-08:00",
-  "last_completed": "2026-12-18T22:30:00-08:00",
-  "last_completed_date": "2026-12-18T22:30:00-08:00",
-  "last_journalist": "Clara Rollover",
+  "last_completed": "2026-12-19T00:30:00-08:00",
+  "last_completed_date": "2026-12-19T00:30:00-08:00",
+  "last_journalist": "Mia Crumplezone",
   "last_published": 884,
   "last_published_date": "2026-12-19",
   "last_published_slug": "ghost-fleet-deaths-before-the-nameplates-existed",
-  "last_qa_date": "2026-12-17",
-  "last_qa_note": "Publish #883 QA live-verified 2026-12-17 (story 200 7118B byte-identical to repo, hero JPEG 200 596455B image/jpeg, og:title/og:description/og:image present, index card x2 refs, sitemap entry). Initial 404/308 was deploy lag and redirect.",
+  "last_qa_date": "2026-12-19",
+  "last_qa_note": "Publish #884 QA live-verified 2026-12-19 (story 200 8522B byte-identical after 308 to extensionless URL, hero JPEG 200 438281B image/jpeg, og:title/og:description/og:image present, index card x2 refs, sitemap entry). Initial 404 was deploy lag.",
   "last_worker_run": "2026-12-19T00:30:00-08:00",
-  "next": 1817,
+  "next": 1818,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -38779,6 +38779,45 @@
       "ship_date": "2029-07-01",
       "slug": "1816-six-in-ten-child-seats-loose-harness",
       "title": "Six in Ten Child Seats Failed Inspection. A Loose Harness Beat Every Other Mistake."
+    },
+    {
+      "critic_avg": 8.71,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1817-critic-panel-r0.md",
+        "hero": "drafts/1817-trailer-brakes-locked-sixteen-times-unplug-to-drive.jpg",
+        "research": "drafts/1817-trailer-brakes-locked-sixteen-times-unplug-to-drive-research.md",
+        "story": "drafts/1817-trailer-brakes-locked-sixteen-times-unplug-to-drive.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_hash": "b2c4c0d9",
+        "jpeg_valid": true,
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 493
+      },
+      "journalist": "Mia Crumplezone",
+      "kicker": "Investigation",
+      "note": "2026-12-19 00:30 run: RESEARCH+DRAFT+CRITIQUE r0 avg 8.71, all gates pass, hero JPEG 2048x1152 visually verified; queued SHIP_BLOCKED 2029-07-02 (day after latest blocked 2029-07-01). NHTSA petition DP26016: 5,542 Reflection trailers, 1 report, 16 alleged lockups, unplug workaround; opposite failure to recall 26V616. Publish-queue: #884 published today, 1/day consumed.",
+      "number": 1817,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "average": 8.71,
+        "data_presentation": 8.5,
+        "ethics_reviewer": 9.0,
+        "general_editor": 8.5,
+        "legal_accuracy": 9.0,
+        "research_rigor": 8.5,
+        "social_shareability": 8.5,
+        "voice_coach": 8.5
+      },
+      "ship_date": "2029-07-02",
+      "slug": "1817-trailer-brakes-locked-sixteen-times-unplug-to-drive",
+      "started": "2026-12-19T00:30:00-08:00",
+      "title": "His Trailer Brakes Locked 16 Times. Unplugging Them Was the Only Way to Drive."
     }
   ]
 }
