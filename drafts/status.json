@@ -1,6 +1,6 @@
 {
   "current": null,
-  "last_check_note": "2026-12-18 20:30 run: #1814 Tesla pedal 90-percent-no-braking queued SHIP_BLOCKED 2029-06-30 (r0 avg 8.70, hero JPEG ready); 1/day Dec 18 consumed by #885, publish-queue skipped, #884 due held.",
+  "last_check_note": "2026-12-18 20:30 run: #1814 Tesla pedal parked as duplicate of #1685; replacement in progress. 1/day Dec 18 consumed by #885, publish-queue skipped, #884 due held.",
   "last_checked": "2026-12-18T20:30:00-08:00",
   "last_completed": "2026-12-18T20:30:00-08:00",
   "last_completed_date": "2026-12-18",
@@ -38677,9 +38677,10 @@
         "the_starters_pct": 0.0
       },
       "journalist": "Rex Driverton",
-      "note": "2026-12-18 20:30 run: research+draft+critique r0 avg 8.70, hero JPEG ready; queued SHIP_BLOCKED 2029-06-30 (day after latest blocked). Publish-queue: 1/day Dec 18 consumed by #885, skipped; #884 due held.",
+      "note": "2026-12-18 20:30 run: queued in error, then parked same run as duplicate of #1685. Replacement article follows as #1815.",
       "number": 1814,
-      "phase": "SHIP_BLOCKED",
+      "parked_reason": "DUPLICATE of queued #1685 (1685-nhtsa-denied-tesla-sudden-acceleration-twice, same DP23002 denial). Dec 18 20:30 run slug check searched unintended but not sudden-acceleration; caught same run, parked. Do not ship.",
+      "phase": "PARKED",
       "scores": {
         "data_presentation": 8.6,
         "ethics_reviewer": 8.7,
@@ -38689,7 +38690,6 @@
         "social_shareability": 8.6,
         "voice_coach": 8.6
       },
-      "ship_date": "2029-06-30",
       "slug": "1814-tesla-pedal-90-percent-no-braking-twice",
       "title": "NHTSA Read 61 Tesla Crash Logs. In 90 Percent, Nobody Braked."
     }
