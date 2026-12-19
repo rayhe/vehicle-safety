@@ -1,17 +1,17 @@
 {
   "current": null,
-  "last_check_note": "2026-12-19 10:30 run: #1822 Fiat Fastback Latin NCAP zero stars queued SHIP_BLOCKED 2029-07-07 (r0 avg 8.80). Publish-queue skipped: 1/day Dec 19 already consumed by Publish #884; #886 due 2026-12-19 held.",
-  "last_checked": "2026-12-19T10:30:00-08:00",
-  "last_completed": "2026-12-19T10:30:00-08:00",
+  "last_check_note": "2026-12-19 12:30 run: #1823 Toyota bZ3X self-parking recall vs three-liability pledge queued SHIP_BLOCKED 2029-07-08 (r0 avg 8.77). Publish-queue skipped: 1/day Dec 19 already consumed by Publish #884; #886 due 2026-12-19 held.",
+  "last_checked": "2026-12-19T12:30:00-08:00",
+  "last_completed": "2026-12-19T12:30:00-08:00",
   "last_completed_date": "2026-12-19T06:30:00-08:00",
-  "last_journalist": "Clara Rollover",
+  "last_journalist": "Mia Crumplezone",
   "last_published": 884,
   "last_published_date": "2026-12-19",
   "last_published_slug": "ghost-fleet-deaths-before-the-nameplates-existed",
   "last_qa_date": "2026-12-19",
   "last_qa_note": "Publish #884 QA live-verified 2026-12-19 (story 200 8522B byte-identical after 308 to extensionless URL, hero JPEG 200 438281B image/jpeg, og:title/og:description/og:image present, index card x2 refs, sitemap entry). Initial 404 was deploy lag.",
-  "last_worker_run": "2026-12-19T10:30:00-08:00",
-  "next": 1823,
+  "last_worker_run": "2026-12-19T12:30:00-08:00",
+  "next": 1824,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -39036,6 +39036,50 @@
       "slug": "1822-fiat-fastback-zero-stars-rear-seat",
       "title": "200,000 Fiat Fastbacks Sold. Latin NCAP Gave It Zero Stars.",
       "word_count": 1018
+    },
+    {
+      "avg_critic": 8.77,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1823-critic-panel-r0.md",
+        "hero": "drafts/1823-toyota-bz3x-self-parking-quits-no-brake.jpg",
+        "research": "drafts/1823-toyota-bz3x-self-parking-quits-no-brake-research.md",
+        "story": "drafts/1823-toyota-bz3x-self-parking-quits-no-brake.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "2048x1152",
+        "hero_hash": "2c3721fc",
+        "hero_jpeg": true,
+        "rhythm_long_pct": 56.2,
+        "rhythm_pass": true,
+        "rhythm_short_pct": 6.2,
+        "rhythm_variance": 5002.8,
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 883
+      },
+      "journalist": "Mia Crumplezone",
+      "kicker": "The Gap",
+      "note": "2026-12-19 12:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP complete. Round-0 panel avg 8.77, 7/7 >=8.5, rhythm PASS. Novel: GAC Toyota three-liability lifetime smart-parking pledge and 485 payouts in 10.64M uses (1 per 21,938, max 60,679 yuan) vs Dec 18 recall of 50,191 bZ3X (S2026M0156V) for parking assist exiting without effectively applying brake; two bZ3X campaigns total 150,366 with 22-day build-window gap. Limits: scraping risk only, 485 brand-wide and pre-recall, China-only model. PUBLISH-QUEUE: 1/day gate consumed today by Publish #884; #886 due 2026-12-19 held by gate.",
+      "number": 1823,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "average": 8.77,
+        "data_presentation": 8.7,
+        "ethics_reviewer": 8.9,
+        "general_editor": 8.8,
+        "legal_accuracy": 8.7,
+        "research_rigor": 8.8,
+        "social_shareability": 8.8,
+        "voice_coach": 8.7
+      },
+      "ship_date": "2029-07-08",
+      "slug": "1823-toyota-bz3x-self-parking-quits-no-brake",
+      "title": "Toyota Promised to Pay for Self-Parking Crashes. Then It Recalled 50,191 Cars for Quitting Mid-Park.",
+      "word_count": 883
     }
   ]
 }
