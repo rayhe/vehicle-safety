@@ -2,16 +2,16 @@
   "current": null,
   "last_check_note": "2026-12-18 20:30 run: #1814 parked as duplicate of #1685; replacement #1815 Leaf four-stars queued SHIP_BLOCKED 2029-06-30 (r0 avg 8.70, hero JPEG ready); 1/day Dec 18 consumed by #885, publish-queue skipped, #884 due held.",
   "last_checked": "2026-12-18T20:30:00-08:00",
-  "last_completed": "2026-12-18T20:30:00-08:00",
-  "last_completed_date": "2026-12-18",
-  "last_journalist": "Mia Crumplezone",
+  "last_completed": "2026-12-18T22:30:00-08:00",
+  "last_completed_date": "2026-12-18T22:30:00-08:00",
+  "last_journalist": "Clara Rollover",
   "last_published": 885,
   "last_published_date": "2026-12-18",
   "last_published_slug": "retraction-rankings-spark-was-never-a-death-trap",
   "last_qa_date": "2026-12-17",
   "last_qa_note": "Publish #883 QA live-verified 2026-12-17 (story 200 7118B byte-identical to repo, hero JPEG 200 596455B image/jpeg, og:title/og:description/og:image present, index card x2 refs, sitemap entry). Initial 404/308 was deploy lag and redirect.",
-  "last_worker_run": "2026-12-18T20:30:00-08:00",
-  "next": 1816,
+  "last_worker_run": "2026-12-18T22:30:00-08:00",
+  "next": 1817,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -38729,6 +38729,50 @@
       "ship_date": "2029-06-30",
       "slug": "1815-leaf-four-stars-lowest-every-pillar",
       "title": "Nine SUVs Got Five Stars. The Leaf Finished Last in Every Category."
+    },
+    {
+      "avg_critic": 8.69,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1816-critic-panel-r0.md",
+        "hero": "drafts/1816-six-in-ten-child-seats-loose-harness.jpg",
+        "research": "drafts/1816-six-in-ten-child-seats-loose-harness-research.md",
+        "story": "drafts/1816-six-in-ten-child-seats-loose-harness.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "2048x1152",
+        "hero_hash": "af34e237",
+        "hero_jpeg": true,
+        "rhythm": {
+          "long_pct": 50.0,
+          "passed": true,
+          "short_pct": 10.0,
+          "variance": 2983.8
+        },
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 740
+      },
+      "journalist": "Clara Rollover",
+      "kicker": "The Gap",
+      "note": "2026-12-18 22:30 run: full pipeline #1816 (Good Egg Safety 8,334 checks 2024-26, 61.1% errors, loose harness 1,445/17.3%, slack belt 10.9%, loose base 10.1%; original calc about 5,092 error checks, loose harness 28.4% of error checks; NHTSA 46% overall / 61% forward-facing and J Safety Res 11.9% entirely correct as context; Clara Rollover, round-0 8.69, queued 2029-07-01). Duplicate screen killed Mustang 26V814 (#1804), Ram curtain (#1792), ANCAP zero (#1799), Pecos (#1803), IIHS final round (#1809), Twingo (#1783). PUBLISH-QUEUE: 1/day Dec 18 consumed by Publish #885, skipped; earliest-due #884 (2026-12-17) held.",
+      "number": 1816,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.6,
+        "ethics_reviewer": 8.8,
+        "general_editor": 8.7,
+        "legal_accuracy": 8.7,
+        "research_rigor": 8.7,
+        "social_shareability": 8.7,
+        "voice_coach": 8.6
+      },
+      "ship_date": "2029-07-01",
+      "slug": "1816-six-in-ten-child-seats-loose-harness",
+      "title": "Six in Ten Child Seats Failed Inspection. A Loose Harness Beat Every Other Mistake."
     }
   ]
 }
