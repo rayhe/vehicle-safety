@@ -1,24 +1,17 @@
 {
-  "current": {
-    "journalist": "Rex Driverton",
-    "number": 1814,
-    "phase": "CRITIQUE",
-    "round": 0,
-    "slug": "1814-tesla-pedal-90-percent-no-braking-twice",
-    "started": "2026-12-18T20:30:00-08:00"
-  },
-  "last_check_note": "2026-12-18 18:30 run: #1813 Mustang recall-fix-never-installed queued SHIP_BLOCKED 2029-06-29 (r0 avg 8.74, hero JPEG ready); 1/day Dec 18 consumed by #885, publish-queue skipped, #884 due held.",
+  "current": null,
+  "last_check_note": "2026-12-18 20:30 run: #1814 Tesla pedal 90-percent-no-braking queued SHIP_BLOCKED 2029-06-30 (r0 avg 8.70, hero JPEG ready); 1/day Dec 18 consumed by #885, publish-queue skipped, #884 due held.",
   "last_checked": "2026-12-18T20:30:00-08:00",
-  "last_completed": "2026-12-18T18:30:00-08:00",
+  "last_completed": "2026-12-18T20:30:00-08:00",
   "last_completed_date": "2026-12-18",
-  "last_journalist": "Clara Rollover",
+  "last_journalist": "Rex Driverton",
   "last_published": 885,
   "last_published_date": "2026-12-18",
   "last_published_slug": "retraction-rankings-spark-was-never-a-death-trap",
   "last_qa_date": "2026-12-17",
   "last_qa_note": "Publish #883 QA live-verified 2026-12-17 (story 200 7118B byte-identical to repo, hero JPEG 200 596455B image/jpeg, og:title/og:description/og:image present, index card x2 refs, sitemap entry). Initial 404/308 was deploy lag and redirect.",
   "last_worker_run": "2026-12-18T20:30:00-08:00",
-  "next": 1814,
+  "next": 1815,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -38662,6 +38655,43 @@
       "ship_date": "2029-06-29",
       "slug": "1813-mustang-recall-fix-never-installed-nine-years",
       "title": "Ford Marked 1,262 Mustangs Fixed in 2017. The Software Never Arrived."
+    },
+    {
+      "avg_critic": 8.7,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1814-critic-panel-r0.md",
+        "hero": "drafts/1814-tesla-pedal-90-percent-no-braking-twice.jpg",
+        "research": "drafts/1814-tesla-pedal-90-percent-no-braking-twice-research.md",
+        "story": "drafts/1814-tesla-pedal-90-percent-no-braking-twice.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "2048x1152",
+        "hero_hash": "c2bfaa0d",
+        "hero_jpeg": true,
+        "rhythm_pass": true,
+        "style_css": true,
+        "the_starters_pct": 0.0
+      },
+      "journalist": "Rex Driverton",
+      "note": "2026-12-18 20:30 run: research+draft+critique r0 avg 8.70, hero JPEG ready; queued SHIP_BLOCKED 2029-06-30 (day after latest blocked). Publish-queue: 1/day Dec 18 consumed by #885, skipped; #884 due held.",
+      "number": 1814,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.6,
+        "ethics_reviewer": 8.7,
+        "general_editor": 8.7,
+        "legal_accuracy": 8.9,
+        "research_rigor": 8.8,
+        "social_shareability": 8.6,
+        "voice_coach": 8.6
+      },
+      "ship_date": "2029-06-30",
+      "slug": "1814-tesla-pedal-90-percent-no-braking-twice",
+      "title": "NHTSA Read 61 Tesla Crash Logs. In 90 Percent, Nobody Braked."
     }
   ]
 }
