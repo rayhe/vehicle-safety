@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-20 00:30 run: Publish #886 (earliest-due, ship_date 2026-12-19; hero recovered from drafts/886-hero.jpg hash a2789514) + QA live pass. RESEARCH+DRAFT+CRITIQUE+SHIP #1828 (WA road toll 196 past 2016 decade high, Axle McScatter, r0 avg 8.74, queued 2029-07-13).",
- "last_checked": "2026-12-20T00:30:00-08:00",
- "last_completed": "2026-12-20T00:30:00-08:00",
+ "last_check_note": "2026-12-20 02:30 run: publish-queue skipped (Publish #886 already today, 1/day gate; earliest due #887 ship_date 2026-12-20 waits). RESEARCH+DRAFT+CRITIQUE+SHIP #1829 (Mustang dashboard fragments 26V814, Mia Crumplezone, r0 avg 8.73, queued 2029-07-14).",
+ "last_checked": "2026-12-20T02:30:00-08:00",
+ "last_completed": "2026-12-20T02:30:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Axle McScatter",
+ "last_journalist": "Mia Crumplezone",
  "last_published": 886,
  "last_published_date": "2026-12-20",
  "last_published_slug": "grand-cherokee-coil-spring-third-recall",
  "last_qa_date": "2026-12-20",
  "last_qa_note": "Publish #886 QA live-verified 2026-12-20 (story 200 8536B, hero JPEG 200 521935B image/jpeg, og:title/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-20T00:30:00-08:00",
- "next": 1829,
+ "last_worker_run": "2026-12-20T02:30:00-08:00",
+ "next": 1830,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -39267,6 +39267,38 @@
    "ship_date": "2029-07-13",
    "slug": "1828-western-australia-road-toll-decade-high",
    "title": "Western Australia Passed Its Worst Year in a Decade With 12 Days Left. Four More Deaths Make 200."
+  },
+  {
+   "critic_avg": 8.73,
+   "critique_round": 0,
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_hash": "0933b2f3",
+    "jpeg_valid": true,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 800
+   },
+   "journalist": "Mia Crumplezone",
+   "kicker": "Investigation",
+   "note": "2026-12-20 02:30 run: RESEARCH+DRAFT+CRITIQUE r0 avg 8.73, 7/7 >=8.5, rhythm PASS. Ford 26V814: 343,122 Mustangs 2018-2023, est 74% defect = ~253,910 cars, tear-seam failure fractures dash topper, 1 Canadian laceration + 19 exemplars, root cause undetermined, remedy letters May 1-Jun 7 2027. Publish-queue skipped: #886 already published today (1/day gate). Queued day after latest blocked (2029-07-13).",
+   "number": 1829,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "average": 8.73,
+    "data_presentation": 8.8,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.6,
+    "research_rigor": 8.8,
+    "social_shareability": 8.7,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-07-14",
+   "slug": "1829-mustang-dashboard-fragments-no-fix-until-may",
+   "title": "Ford Recalled 343,122 Mustangs Because the Dashboard Can Become the Shrapnel. No Fix Until May."
   }
  ]
 }
