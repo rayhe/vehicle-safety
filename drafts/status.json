@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-20 04:30 run: publish-queue skipped (Publish #886 already today, 1/day gate; earliest due #887 ship_date 2026-12-20 waits). RESEARCH+DRAFT+CRITIQUE+SHIP #1830 (NHTSA nine-month 1.05 rate ties 2014 record, +2,481 deaths vs 2014, Rex Driverton, r0 avg 8.79, queued 2029-07-15).",
- "last_checked": "2026-12-20T04:30:00-08:00",
- "last_completed": "2026-12-20T04:30:00-08:00",
+ "last_check_note": "2026-12-20 06:30 run: publish-queue skipped (Publish #886 already today, 1/day gate). RESEARCH+DRAFT+CRITIQUE+SHIP #1831 (NZ +32 road deaths, September 19 of gap, Clara Rollover, r0 avg 8.73, queued 2029-07-16).",
+ "last_checked": "2026-12-20T06:30:00-08:00",
+ "last_completed": "2026-12-20T06:30:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Rex Driverton",
+ "last_journalist": "Clara Rollover",
  "last_published": 886,
  "last_published_date": "2026-12-20",
  "last_published_slug": "grand-cherokee-coil-spring-third-recall",
  "last_qa_date": "2026-12-20",
  "last_qa_note": "Publish #886 QA live-verified 2026-12-20 (story 200 8536B, hero JPEG 200 521935B image/jpeg, og:title/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-20T04:30:00-08:00",
- "next": 1831,
+ "last_worker_run": "2026-12-20T06:30:00-08:00",
+ "next": 1832,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -39344,6 +39344,46 @@
    "slug": "1830-record-low-rate-2481-more-deaths",
    "started": "2026-12-20T04:30:00-08:00",
    "title": "America Tied Its Safest Death Rate Ever. It Still Buried 2,481 More People Than Last Time."
+  },
+  {
+   "avg_critic": 8.73,
+   "critic_avg": 8.73,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1831-critic-panel-r0.md",
+    "hero": "drafts/1831-nz-road-toll-september-surge.jpg",
+    "research": "drafts/1831-nz-road-toll-september-surge-research.md",
+    "story": "drafts/1831-nz-road-toll-september-surge.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_hash": "c56e60c3",
+    "jpeg_valid": true,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 794
+   },
+   "journalist": "Clara Rollover",
+   "kicker": "Body Count",
+   "note": "2026-12-20 06:30 run: RESEARCH+DRAFT+CRITIQUE r0 avg 8.73, 7/7 >=8.5. NZ Police Dec 17: +32 deaths vs 2025 as of Dec 15; MoT provisional 298 vs 266 by Dec 20 (+12.0%); September 27 vs 8 = 19 excess = 59% of gap; YTD table 352/322/277/266/298; Dec 2025 17 lowest in 45y vs avg 35; open roads ~half. Publish-queue skipped: Publish #886 already today (1/day gate). Queued day after latest blocked (2029-07-15).",
+   "number": 1831,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "average": 8.73,
+    "data_presentation": 8.9,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.6,
+    "research_rigor": 8.7,
+    "social_shareability": 8.7,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-07-16",
+   "slug": "1831-nz-road-toll-september-surge",
+   "started": "2026-12-20T06:30:00-08:00",
+   "title": "New Zealand Is Up 32 Road Deaths Before Christmas. September Alone Accounts for 19 of Them."
   }
  ]
 }
