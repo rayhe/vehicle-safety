@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-20 02:30 run: publish-queue skipped (Publish #886 already today, 1/day gate; earliest due #887 ship_date 2026-12-20 waits). RESEARCH+DRAFT+CRITIQUE+SHIP #1829 (Mustang dashboard fragments 26V814, Mia Crumplezone, r0 avg 8.73, queued 2029-07-14).",
- "last_checked": "2026-12-20T02:30:00-08:00",
- "last_completed": "2026-12-20T02:30:00-08:00",
+ "last_check_note": "2026-12-20 04:30 run: publish-queue skipped (Publish #886 already today, 1/day gate; earliest due #887 ship_date 2026-12-20 waits). RESEARCH+DRAFT+CRITIQUE+SHIP #1830 (NHTSA nine-month 1.05 rate ties 2014 record, +2,481 deaths vs 2014, Rex Driverton, r0 avg 8.79, queued 2029-07-15).",
+ "last_checked": "2026-12-20T04:30:00-08:00",
+ "last_completed": "2026-12-20T04:30:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Mia Crumplezone",
+ "last_journalist": "Rex Driverton",
  "last_published": 886,
  "last_published_date": "2026-12-20",
  "last_published_slug": "grand-cherokee-coil-spring-third-recall",
  "last_qa_date": "2026-12-20",
  "last_qa_note": "Publish #886 QA live-verified 2026-12-20 (story 200 8536B, hero JPEG 200 521935B image/jpeg, og:title/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-20T02:30:00-08:00",
- "next": 1830,
+ "last_worker_run": "2026-12-20T04:30:00-08:00",
+ "next": 1831,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -39299,6 +39299,51 @@
    "ship_date": "2029-07-14",
    "slug": "1829-mustang-dashboard-fragments-no-fix-until-may",
    "title": "Ford Recalled 343,122 Mustangs Because the Dashboard Can Become the Shrapnel. No Fix Until May."
+  },
+  {
+   "critic_avg": 8.79,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1830-critic-panel-r0.md",
+    "hero": "drafts/1830-record-low-rate-2481-more-deaths.jpg",
+    "research": "drafts/1830-record-low-rate-2481-more-deaths-research.md",
+    "story": "drafts/1830-record-low-rate-2481-more-deaths.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_hash": "7d1f4a28",
+    "jpeg_valid": true,
+    "sentence_rhythm": {
+     "long_pct": 70.0,
+     "passed": true,
+     "short_pct": 5.0,
+     "variance": 532.6
+    },
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 793
+   },
+   "journalist": "Rex Driverton",
+   "kicker": "The Gap",
+   "note": "Round-0 pass 8.79 avg; 7/7 critics >= 8.5. News peg: NHTSA Dec 14, 2026 nine-month estimate 26,315 deaths (-3.4%), rate 1.05 tying 2014 nine-month record low. Novel: same-rate body-count comparison vs 2014 (23,834; +2,481 deaths, +10.4%), implied VMT 2.51T vs 2.27T (+236B miles), 96.4 vs 87.3 deaths/day, 17 states + DC not decreasing, Q4 2014 seasonality scenario (~36,152 full year, labeled scenario not forecast), attribution critique of Pathways credit. Draft+hero+research+critics in drafts/ (1830- prefix). No publish: 1/day gate consumed 2026-12-20 by #886.",
+   "number": 1830,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "average": 8.79,
+    "data_presentation": 9.0,
+    "ethics_reviewer": 8.5,
+    "general_editor": 8.5,
+    "legal_accuracy": 8.5,
+    "research_rigor": 9.0,
+    "social_shareability": 9.0,
+    "voice_coach": 9.0
+   },
+   "ship_date": "2029-07-15",
+   "slug": "1830-record-low-rate-2481-more-deaths",
+   "started": "2026-12-20T04:30:00-08:00",
+   "title": "America Tied Its Safest Death Rate Ever. It Still Buried 2,481 More People Than Last Time."
   }
  ]
 }
