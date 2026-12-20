@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-19 22:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1827 (ANCAP Dec 9 Pajero split: five stars Australia, four New Zealand, Crash Protection 88/88 and Avoidance 70/70 identical, Post Crash 95 vs 76 missing 80 threshold by 4, eCall subscore 92 to 16; calc pillar averages 79.25 vs 73.5, Post Crash is 83% of gap; Clara Rollover, r0 avg 8.80, queued 2029-07-12). Publish-queue skipped: 1/day Dec 19 already consumed (Publish #884 today); earliest-due #886 due 2026-12-19 held for next slot.",
- "last_checked": "2026-12-19T22:30:00-08:00",
- "last_completed": "2026-12-19T22:30:00-08:00",
+ "last_check_note": "2026-12-20 00:30 run: Publish #886 (earliest-due, ship_date 2026-12-19; hero recovered from drafts/886-hero.jpg hash a2789514) + QA live pass. RESEARCH+DRAFT+CRITIQUE+SHIP #1828 (WA road toll 196 past 2016 decade high, Axle McScatter, r0 avg 8.74, queued 2029-07-13).",
+ "last_checked": "2026-12-20T00:30:00-08:00",
+ "last_completed": "2026-12-20T00:30:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Clara Rollover",
+ "last_journalist": "Axle McScatter",
  "last_published": 886,
  "last_published_date": "2026-12-20",
  "last_published_slug": "grand-cherokee-coil-spring-third-recall",
- "last_qa_date": "2026-12-19",
- "last_qa_note": "Publish #884 QA live-verified 2026-12-19 (story 200 8522B byte-identical after 308 to extensionless URL, hero JPEG 200 438281B image/jpeg, og:title/og:description/og:image present, index card x2 refs, sitemap entry). Initial 404 was deploy lag.",
- "last_worker_run": "2026-12-19T22:30:00-08:00",
- "next": 1828,
+ "last_qa_date": "2026-12-20",
+ "last_qa_note": "Publish #886 QA live-verified 2026-12-20 (story 200 8536B, hero JPEG 200 521935B image/jpeg, og:title/og:image present, index refs x2, sitemap entry x1).",
+ "last_worker_run": "2026-12-20T00:30:00-08:00",
+ "next": 1829,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -39235,6 +39235,38 @@
    "ship_date": "2029-07-12",
    "slug": "1827-pajero-five-stars-australia-four-new-zealand-ecall",
    "title": "Same Pajero, Same Crash Scores. Australia Gets Five Stars. New Zealand Loses One to a Missing Phone Call."
+  },
+  {
+   "critic_avg": 8.74,
+   "critique_round": 0,
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_hash": "d51a0946",
+    "jpeg_valid": true,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 648
+   },
+   "journalist": "Axle McScatter",
+   "kicker": "Body Count",
+   "note": "2026-12-20 00:30 run: RESEARCH+DRAFT+CRITIQUE r0 avg 8.74, 7/7 >=8.5. WA toll 196 by Dec 18 past 2016's 195 with 12 days left; RSC dashboard 192 to Dec 14 vs 5yr avg 165 (+16.4%), regional 113/192=58.9% implied 5.7x metro rate, 35.9% died outside a car. Valcored running-table conflict excluded in favor of ABC/RSC figures. Queued day after latest blocked (2029-07-12).",
+   "number": 1828,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "average": 8.74,
+    "data_presentation": 8.8,
+    "ethics_reviewer": 9.0,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.6,
+    "research_rigor": 8.8,
+    "social_shareability": 8.7,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-07-13",
+   "slug": "1828-western-australia-road-toll-decade-high",
+   "title": "Western Australia Passed Its Worst Year in a Decade With 12 Days Left. Four More Deaths Make 200."
   }
  ]
 }
