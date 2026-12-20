@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-20 12:30 run: publish-queue skipped (Publish #886 already today, 1/day gate). RESEARCH+DRAFT+CRITIQUE+SHIP #1834 (Maextro brake pedal bracket 1,612 N, Mia Crumplezone, r0 avg 8.71, queued 2029-07-19).",
- "last_checked": "2026-12-20T12:30:00-08:00",
+ "last_check_note": "2026-12-20 14:30 run: publish-queue skipped (Publish #886 already today, 1/day gate). RESEARCH+DRAFT+CRITIQUE+SHIP #1835 (Bangladesh two QR-coded helmets per motorcycle sale, Clara Rollover, r0 avg 8.69, queued 2029-07-20).",
+ "last_checked": "2026-12-20T14:30:00-08:00",
  "last_completed": "2026-12-20T08:30:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Mia Crumplezone",
+ "last_journalist": "Clara Rollover",
  "last_published": 886,
  "last_published_date": "2026-12-20",
  "last_published_slug": "grand-cherokee-coil-spring-third-recall",
  "last_qa_date": "2026-12-20",
  "last_qa_note": "Publish #886 QA live-verified 2026-12-20 (story 200 8536B, hero JPEG 200 521935B image/jpeg, og:title/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-20T12:30:00-08:00",
- "next": 1835,
+ "last_worker_run": "2026-12-20T14:30:00-08:00",
+ "next": 1836,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -39507,6 +39507,44 @@
    "ship_date": "2029-07-19",
    "slug": "1834-maextro-brake-pedal-bracket-1612-newtons",
    "title": "Maextro Sold Redundant Braking. One Bracket Snapped at 81 Percent of the Standard and Took the Foot Brake With It."
+  },
+  {
+   "avg_critic": 8.69,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1835-critic-panel-r0.md",
+    "hero": "drafts/1835-bangladesh-two-qr-helmets-every-motorcycle.jpg",
+    "research": "drafts/1835-bangladesh-two-qr-helmets-every-motorcycle-research.md",
+    "story": "drafts/1835-bangladesh-two-qr-helmets-every-motorcycle.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "d5433b42",
+    "hero_jpeg": true,
+    "rhythm_pass": true,
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Clara Rollover",
+   "kicker": "The Gap",
+   "note": "2026-12-20 14:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP r0 avg 8.69; publish-queue skipped (Publish #886 already today, 1/day gate; earliest due #887 ship_date 2026-12-20 waits).",
+   "number": 1835,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.6,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.7,
+    "research_rigor": 8.8,
+    "social_shareability": 8.6,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-07-20",
+   "slug": "1835-bangladesh-two-qr-helmets-every-motorcycle",
+   "title": "Bangladesh Wants Two QR-Coded Helmets in Every Motorcycle Sale, Because One Fake Helmet Per Bike Was Never Going to Protect the Passenger"
   }
  ]
 }
