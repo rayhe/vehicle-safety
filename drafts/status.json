@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-19 20:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1826 (NTSB HIR-26-09 Parrish FL: 91 mph in 35 zone, BAC 0.187, belt buckled behind driver, airbags fired on curb delta-V 11.2 then tree 49.1 0.3s later; calcs 6.8x energy, 4.4x delta-V, 166 impaired trips/arrest; Dale Impactor III, r0 avg 8.79, queued 2029-07-11). Publish-queue skipped: 1/day Dec 19 consumed by Publish #884; earliest-due #886 due 2026-12-19 held.",
- "last_checked": "2026-12-19T20:30:00-08:00",
- "last_completed": "2026-12-19T20:30:00-08:00",
+ "last_check_note": "2026-12-19 22:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1827 (ANCAP Dec 9 Pajero split: five stars Australia, four New Zealand, Crash Protection 88/88 and Avoidance 70/70 identical, Post Crash 95 vs 76 missing 80 threshold by 4, eCall subscore 92 to 16; calc pillar averages 79.25 vs 73.5, Post Crash is 83% of gap; Clara Rollover, r0 avg 8.80, queued 2029-07-12). Publish-queue skipped: 1/day Dec 19 already consumed (Publish #884 today); earliest-due #886 due 2026-12-19 held for next slot.",
+ "last_checked": "2026-12-19T22:30:00-08:00",
+ "last_completed": "2026-12-19T22:30:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Dale Impactor III",
+ "last_journalist": "Clara Rollover",
  "last_published": 884,
  "last_published_date": "2026-12-19",
  "last_published_slug": "ghost-fleet-deaths-before-the-nameplates-existed",
  "last_qa_date": "2026-12-19",
  "last_qa_note": "Publish #884 QA live-verified 2026-12-19 (story 200 8522B byte-identical after 308 to extensionless URL, hero JPEG 200 438281B image/jpeg, og:title/og:description/og:image present, index card x2 refs, sitemap entry). Initial 404 was deploy lag.",
- "last_worker_run": "2026-12-19T20:30:00-08:00",
- "next": 1827,
+ "last_worker_run": "2026-12-19T22:30:00-08:00",
+ "next": 1828,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -39161,42 +39161,80 @@
    "title": "Rhode Island's Record-Low Year Is Over. Deaths Are Up 60 Percent."
   },
   {
-   "number": 1826,
-   "slug": "1826-belt-buckled-behind-him-airbag-spent-on-curb",
-   "title": "He Buckled the Belt Behind His Back. The Airbag Fired at the Curb, Not the Tree.",
-   "journalist": "Dale Impactor III",
-   "kicker": "Sobriety Report",
-   "phase": "SHIP_BLOCKED",
-   "ship_date": "2029-07-11",
-   "critique_round": 0,
-   "scores": {
-    "general_editor": 8.8,
-    "voice_coach": 8.7,
-    "ethics_reviewer": 8.8,
-    "social_shareability": 8.9,
-    "legal_accuracy": 8.7,
-    "research_rigor": 8.8,
-    "data_presentation": 8.8,
-    "average": 8.79
-   },
    "avg_critic": 8.79,
+   "critique_round": 0,
    "files": {
-    "story": "drafts/1826-belt-buckled-behind-him-airbag-spent-on-curb.html",
-    "research": "drafts/1826-belt-buckled-behind-him-airbag-spent-on-curb-research.md",
+    "critic_panel": "drafts/1826-critic-panel-r0.md",
     "hero": "drafts/1826-belt-buckled-behind-him-airbag-spent-on-curb.jpg",
-    "critic_panel": "drafts/1826-critic-panel-r0.md"
+    "research": "drafts/1826-belt-buckled-behind-him-airbag-spent-on-curb-research.md",
+    "story": "drafts/1826-belt-buckled-behind-him-airbag-spent-on-curb.html"
    },
    "hard_gates": {
-    "em_dashes": 0,
     "banned_phrases": 0,
-    "the_starters_pct": 0.0,
     "css_class": true,
-    "style_css": true,
-    "hero_jpeg": true,
+    "em_dashes": 0,
     "hero_dim": "2048x1152",
-    "hero_hash": "438a40ea"
+    "hero_hash": "438a40ea",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 0.0
    },
-   "note": "2026-12-19 20:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1826 (NTSB HIR-26-09 Parrish FL: 91 mph in 35 zone, BAC 0.187, belt buckled behind driver, airbags fired on curb delta-V 11.2 then tree 49.1 0.3s later; calcs 6.8x energy, 4.4x delta-V, 166 impaired trips/arrest; Dale Impactor III, r0 avg 8.79, queued 2029-07-11). Publish-queue skipped: 1/day Dec 19 consumed by Publish #884; earliest-due #886 due 2026-12-19 held."
+   "journalist": "Dale Impactor III",
+   "kicker": "Sobriety Report",
+   "note": "2026-12-19 20:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1826 (NTSB HIR-26-09 Parrish FL: 91 mph in 35 zone, BAC 0.187, belt buckled behind driver, airbags fired on curb delta-V 11.2 then tree 49.1 0.3s later; calcs 6.8x energy, 4.4x delta-V, 166 impaired trips/arrest; Dale Impactor III, r0 avg 8.79, queued 2029-07-11). Publish-queue skipped: 1/day Dec 19 consumed by Publish #884; earliest-due #886 due 2026-12-19 held.",
+   "number": 1826,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "average": 8.79,
+    "data_presentation": 8.8,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.7,
+    "research_rigor": 8.8,
+    "social_shareability": 8.9,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-07-11",
+   "slug": "1826-belt-buckled-behind-him-airbag-spent-on-curb",
+   "title": "He Buckled the Belt Behind His Back. The Airbag Fired at the Curb, Not the Tree."
+  },
+  {
+   "avg_critic": 8.8,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1827-critic-panel-r0.md",
+    "hero": "drafts/1827-pajero-five-stars-australia-four-new-zealand-ecall.jpg",
+    "research": "drafts/1827-pajero-five-stars-australia-four-new-zealand-ecall-research.md",
+    "story": "drafts/1827-pajero-five-stars-australia-four-new-zealand-ecall.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "dfa5513a",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 2.0
+   },
+   "journalist": "Clara Rollover",
+   "kicker": "The Gap",
+   "note": "2026-12-19 22:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1827 (ANCAP Dec 9 Pajero split: five stars Australia, four New Zealand, Crash Protection 88/88 and Avoidance 70/70 identical, Post Crash 95 vs 76 missing 80 threshold by 4, eCall subscore 92 to 16; calc pillar averages 79.25 vs 73.5, Post Crash is 83% of gap; Clara Rollover, r0 avg 8.80, queued 2029-07-12). Publish-queue skipped: 1/day Dec 19 already consumed (Publish #884 today); earliest-due #886 due 2026-12-19 held for next slot.",
+   "number": 1827,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "average": 8.8,
+    "data_presentation": 9.0,
+    "ethics_reviewer": 8.7,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.6,
+    "research_rigor": 8.8,
+    "social_shareability": 9.0,
+    "voice_coach": 8.8
+   },
+   "ship_date": "2029-07-12",
+   "slug": "1827-pajero-five-stars-australia-four-new-zealand-ecall",
+   "title": "Same Pajero, Same Crash Scores. Australia Gets Five Stars. New Zealand Loses One to a Missing Phone Call."
   }
  ]
 }
