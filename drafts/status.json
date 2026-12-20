@@ -2,7 +2,7 @@
  "current": null,
  "last_check_note": "2026-12-20 06:30 run: publish-queue skipped (Publish #886 already today, 1/day gate). RESEARCH+DRAFT+CRITIQUE+SHIP #1831 (NZ +32 road deaths, September 19 of gap, Clara Rollover, r0 avg 8.73, queued 2029-07-16).",
  "last_checked": "2026-12-20T06:30:00-08:00",
- "last_completed": "2026-12-20T06:30:00-08:00",
+ "last_completed": "2026-12-20T08:30:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
  "last_journalist": "Clara Rollover",
  "last_published": 886,
@@ -10,7 +10,7 @@
  "last_published_slug": "grand-cherokee-coil-spring-third-recall",
  "last_qa_date": "2026-12-20",
  "last_qa_note": "Publish #886 QA live-verified 2026-12-20 (story 200 8536B, hero JPEG 200 521935B image/jpeg, og:title/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-20T06:30:00-08:00",
+ "last_worker_run": "2026-12-20T08:30:00-08:00",
  "next": 1832,
  "queue": [
   {
@@ -39384,6 +39384,53 @@
    "slug": "1831-nz-road-toll-september-surge",
    "started": "2026-12-20T06:30:00-08:00",
    "title": "New Zealand Is Up 32 Road Deaths Before Christmas. September Alone Accounts for 19 of Them."
+  },
+  {
+   "avg_critic": 8.79,
+   "critic_avg": 8.79,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1832-critic-panel-r0.md",
+    "hero": "drafts/1832-costa-rica-third-record-motorcycles.jpg",
+    "research": "drafts/1832-costa-rica-third-record-motorcycles-research.md",
+    "story": "drafts/1832-costa-rica-third-record-motorcycles.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "1920x1080",
+    "hero_hash": "ea01eda6",
+    "jpeg_valid": true,
+    "sentence_rhythm": {
+     "long_pct": 54.5,
+     "passed": true,
+     "short_pct": 30.3,
+     "variance": 357.8
+    },
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 808
+   },
+   "journalist": "Vin Wreckage",
+   "kicker": "Existential Dread",
+   "note": "2026-12-20 08:30 run: RESEARCH+DRAFT+CRITIQUE r0 avg 8.79, 7/7 >=8.5. Costa Rica 606 road deaths 2026, third straight record, 354 (58.4%) on motorcycles; COSEVI Jan-Nov 591 at-scene, night 62.6%, Sunday 144 vs Thursday 55; speeding 196/569 Traffic Police series; 2025 OIJ 903 incl. hospital deaths vs COSEVI 572 at-scene and 873 homicides. Series kept separate, exposure counterargument included. Publish-queue skipped: Publish #886 already today (1/day gate); earliest due #887 ship 2026-12-20 held. Queued day after latest blocked (2029-07-16).",
+   "number": 1832,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "average": 8.79,
+    "data_presentation": 8.9,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.6,
+    "research_rigor": 8.8,
+    "social_shareability": 8.9,
+    "voice_coach": 8.8
+   },
+   "ship_date": "2029-07-17",
+   "slug": "1832-costa-rica-third-record-motorcycles",
+   "started": "2026-12-20T08:30:00-08:00",
+   "title": "Costa Rica Broke Its Road-Death Record for a Third Straight Year. Motorcycles Are 58 Percent of It."
   }
  ]
 }
