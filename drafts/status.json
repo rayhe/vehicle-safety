@@ -1,17 +1,17 @@
 {
   "current": null,
-  "last_check_note": "2026-12-19 14:30 run: #1824 Cybercab barrier + Beachwalk vs frozen zeros queued SHIP_BLOCKED 2029-07-09 (r0 avg 8.74). Publish-queue skipped: 1/day Dec 19 already consumed by Publish #884; #886 due 2026-12-19 held.",
-  "last_checked": "2026-12-19T14:30:00-08:00",
-  "last_completed": "2026-12-19T14:30:00-08:00",
+  "last_check_note": "2026-12-19 16:30 run: #1825 Rhode Island record-low rebound (+60%) queued SHIP_BLOCKED 2029-07-10 (r0 avg 8.76). Publish-queue skipped: 1/day Dec 19 already consumed by Publish #884; #886 due 2026-12-19 held.",
+  "last_checked": "2026-12-19T16:30:00-08:00",
+  "last_completed": "2026-12-19T16:30:00-08:00",
   "last_completed_date": "2026-12-19T06:30:00-08:00",
-  "last_journalist": "Vin Wreckage",
+  "last_journalist": "Axle McScatter",
   "last_published": 884,
   "last_published_date": "2026-12-19",
   "last_published_slug": "ghost-fleet-deaths-before-the-nameplates-existed",
   "last_qa_date": "2026-12-19",
   "last_qa_note": "Publish #884 QA live-verified 2026-12-19 (story 200 8522B byte-identical after 308 to extensionless URL, hero JPEG 200 438281B image/jpeg, og:title/og:description/og:image present, index card x2 refs, sitemap entry). Initial 404 was deploy lag.",
-  "last_worker_run": "2026-12-19T14:30:00-08:00",
-  "next": 1825,
+  "last_worker_run": "2026-12-19T16:30:00-08:00",
+  "next": 1826,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -39117,6 +39117,48 @@
       "ship_date": "2029-07-09",
       "slug": "1824-cybercab-two-days-barrier-beachwalk-zero-frozen",
       "title": "A Cybercab Hit a Barrier Tuesday. Another Drove the Beachwalk Wednesday. Tesla's Safety Page Still Says Zero."
+    },
+    {
+      "avg_critic": 8.76,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1825-critic-panel-r0.md",
+        "hero": "drafts/1825-rhode-island-record-low-rebound.jpg",
+        "research": "drafts/1825-rhode-island-record-low-rebound-research.md",
+        "story": "drafts/1825-rhode-island-record-low-rebound.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "2048x1152",
+        "hero_hash": "45754252",
+        "hero_jpeg": true,
+        "rhythm_long_pct": 56.0,
+        "rhythm_pass": true,
+        "rhythm_short_pct": 4.0,
+        "rhythm_variance": 7227.8,
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 902
+      },
+      "journalist": "Axle McScatter",
+      "kicker": "By The Numbers",
+      "note": "2026-12-19 16:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1825 (Rhode Island +60% Jan-Sep 2026 per NHTSA state table vs national -3.4%, one year after historic-low 37 in 2025; RIDOT 36 fatalities by Sep 30, motorcyclists 10 + pedestrians 9 = 52.8%; Providence+Pawtucket 28.3% of crashes, 5.6% of deaths; Axle McScatter, round-0 avg 8.76, queued 2029-07-10). Publish-queue skipped: 1/day gate consumed Dec 19 by Publish #884; earliest-due #886 (2026-12-19) held.",
+      "number": 1825,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.9,
+        "ethics_reviewer": 8.7,
+        "general_editor": 8.7,
+        "legal_accuracy": 8.6,
+        "research_rigor": 8.8,
+        "social_shareability": 8.8,
+        "voice_coach": 8.8
+      },
+      "ship_date": "2029-07-10",
+      "slug": "1825-rhode-island-record-low-rebound",
+      "title": "Rhode Island's Record-Low Year Is Over. Deaths Are Up 60 Percent."
     }
   ]
 }
