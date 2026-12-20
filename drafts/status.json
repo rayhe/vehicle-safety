@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-20 06:30 run: publish-queue skipped (Publish #886 already today, 1/day gate). RESEARCH+DRAFT+CRITIQUE+SHIP #1831 (NZ +32 road deaths, September 19 of gap, Clara Rollover, r0 avg 8.73, queued 2029-07-16).",
- "last_checked": "2026-12-20T06:30:00-08:00",
+ "last_check_note": "2026-12-20 10:30 run: publish-queue skipped (Publish #886 already today, 1/day gate). RESEARCH+DRAFT+CRITIQUE+SHIP #1833 (GM Drive Mode $100M, Dale Impactor III, r0 avg 8.71, queued 2029-07-18).",
+ "last_checked": "2026-12-20T10:30:00-08:00",
  "last_completed": "2026-12-20T08:30:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Clara Rollover",
+ "last_journalist": "Dale Impactor III",
  "last_published": 886,
  "last_published_date": "2026-12-20",
  "last_published_slug": "grand-cherokee-coil-spring-third-recall",
  "last_qa_date": "2026-12-20",
  "last_qa_note": "Publish #886 QA live-verified 2026-12-20 (story 200 8536B, hero JPEG 200 521935B image/jpeg, og:title/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-20T08:30:00-08:00",
- "next": 1832,
+ "last_worker_run": "2026-12-20T10:30:00-08:00",
+ "next": 1834,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -39431,6 +39431,44 @@
    "slug": "1832-costa-rica-third-record-motorcycles",
    "started": "2026-12-20T08:30:00-08:00",
    "title": "Costa Rica Broke Its Road-Death Record for a Third Straight Year. Motorcycles Are 58 Percent of It."
+  },
+  {
+   "avg_critic": 8.71,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1833-critic-panel-r0.md",
+    "draft": "drafts/1833-gm-drive-mode-100-million-distraction.html",
+    "hero": "drafts/1833-gm-drive-mode-100-million-distraction.jpg",
+    "research": "drafts/1833-gm-drive-mode-100-million-distraction-research.md"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "7b4c9f63",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 882
+   },
+   "journalist": "Dale Impactor III",
+   "kicker": "Sobriety Report",
+   "note": "2026-12-20 10:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.71, 7/7 >=8.5, gates pass, hero JPEG visually verified)+SHIP in one run. GM Drive Mode $100M/3yr = $33.3M/yr = 1.1% of $3.1B ad spend, $10,391 per 2024 distraction death, cellphone share 13.6%, 59.5% victims not the distracted driver, awareness-campaign decay retained 31.7% at 1yr. Dup screen killed Mazda/Honda Takata, IIHS Dec17, Ram spindle/curtain, LA Crosstown, Euro NCAP Dec16, Jeep 26V363. Publish-queue skipped: Publish #886 already today, 1/day gate.",
+   "number": 1833,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.6,
+    "ethics_reviewer": 8.6,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.7,
+    "research_rigor": 8.8,
+    "social_shareability": 8.8,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-07-18",
+   "slug": "1833-gm-drive-mode-100-million-distraction",
+   "title": "GM Will Spend $100 Million Telling Drivers to Put the Phone Down. That Is 1 Percent of Its Ad Budget."
   }
  ]
 }
