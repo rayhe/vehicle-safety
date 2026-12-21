@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-21 06:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1843 (Accelera ELFA 3.1 inverter fastener: 26V824 13 unsold Hino Le 100% Do Not Drive/Park Outside replace; 26V797 217 Jouley buses 8% = about 17 expected, no advisory, remedy TBD, letters Feb 1 2027; Vin Wreckage, r0 avg 8.76, queued 2029-07-28). PUBLISH-QUEUE: 1/day gate consumed today (Publish #887); earliest-due #888 (ship_date 2026-12-21) held to next publish-eligible run.",
- "last_checked": "2026-12-21T06:31:53-08:00",
- "last_completed": "2026-12-21T06:31:53-08:00",
+ "last_check_note": "2026-12-21 08:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1844 (Vietnam crashes -34.8% in two years, deaths -14.7%, injuries -47.9%; deaths per 100 reported accidents 46.8->61.3, injured per death 0.96; Dale Impactor III, r0 avg 8.84, queued 2029-07-29). PUBLISH-QUEUE: 1/day gate consumed today (Publish #887); earliest-due #888 (ship_date 2026-12-21) held to next publish-eligible run.",
+ "last_checked": "2026-12-21T08:32:48-08:00",
+ "last_completed": "2026-12-21T08:32:48-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Vin Wreckage",
+ "last_journalist": "Dale Impactor III",
  "last_published": 887,
  "last_published_date": "2026-12-21",
  "last_published_slug": "cybercab-self-certified-no-pedal",
  "last_qa_date": "2026-12-21",
  "last_qa_note": "Publish #887 QA live-verified 2026-12-21 (story 200 8257B, hero JPEG 200 391097B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-21T06:31:53-08:00",
- "next": 1844,
+ "last_worker_run": "2026-12-21T08:32:48-08:00",
+ "next": 1845,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -39857,6 +39857,45 @@
    "slug": "1843-unsold-trucks-do-not-drive-school-buses-february-letter",
    "started": "2026-12-21T06:30:00-08:00",
    "title": "Thirteen Unsold Trucks Got a Do Not Drive Order. 217 School Buses With the Same Inverter Family Got a February Letter."
+  },
+  {
+   "avg_critic": 8.84,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1844-critic-panel-r0.md",
+    "hero": "drafts/1844-vietnam-crashes-down-deaths-per-crash-up.jpg",
+    "research": "drafts/1844-vietnam-crashes-down-deaths-per-crash-up-research.md",
+    "story": "drafts/1844-vietnam-crashes-down-deaths-per-crash-up.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "60b22566",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 770
+   },
+   "journalist": "Dale Impactor III",
+   "kicker": "By The Numbers",
+   "note": "2026-12-21 08:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP. Vietnam Traffic Police year to Dec 14 2026: 15,601 accidents, 9,560 deaths, 9,162 injuries; three Dec15-Dec14 windows give deaths per 100 reported accidents 46.8 -> 56.4 -> 61.3 (+31% in two years), accidents -34.8%, deaths -14.7%, injuries -47.9%, injured per death 0.96. r0 avg 8.84, gates pass. PUBLISH-QUEUE: 1/day gate consumed today (Publish #887); earliest-due #888 (2026-12-21) held to next publish-eligible run.",
+   "number": 1844,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 9.0,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.7,
+    "research_rigor": 9.0,
+    "social_shareability": 8.7,
+    "voice_coach": 8.9
+   },
+   "ship_date": "2029-07-29",
+   "slug": "1844-vietnam-crashes-down-deaths-per-crash-up",
+   "started": "2026-12-21T08:30:00-08:00",
+   "title": "Vietnam Cut Reported Crashes by a Third in Two Years. Deaths per Crash Rose 31 Percent."
   }
  ]
 }
