@@ -1,23 +1,17 @@
 {
- "current": {
-  "journalist": "Axle McScatter",
-  "number": 1847,
-  "phase": "DRAFT",
-  "slug": "1847-honduras-motorcycle-share-denominator",
-  "started": "2026-12-21T14:30:00-08:00"
- },
- "last_check_note": "2026-12-21 12:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1846 (Greece -7.92% to Dec 14 vs Crete 41 by Dec 10 above full-2025 38, 65.7/million, 14/41 after 2 a.m.; Clara Rollover, r0 avg 8.76, queued 2029-07-31). PUBLISH-QUEUE: 1/day gate consumed today (Publish #887); earliest-due #888 (ship_date 2026-12-21) held to next publish-eligible run.",
- "last_checked": "2026-12-21T14:30:00-08:00",
- "last_completed": "2026-12-21T12:33:09-08:00",
+ "current": null,
+ "last_check_note": "2026-12-21 14:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1847 (Honduras 1,926 deaths to Dec 13 past full-2025 1,894; 895 motorcyclists printed 42.31% vs actual 46.5%, implied denominator 2,115; Axle McScatter, r0 avg 8.77, queued 2029-08-01). PUBLISH-QUEUE: 1/day gate consumed today (Publish #887); earliest-due #888 (ship_date 2026-12-21) held to next publish-eligible run.",
+ "last_checked": "2026-12-21T14:42:00-08:00",
+ "last_completed": "2026-12-21T14:42:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Clara Rollover",
+ "last_journalist": "Axle McScatter",
  "last_published": 887,
  "last_published_date": "2026-12-21",
  "last_published_slug": "cybercab-self-certified-no-pedal",
  "last_qa_date": "2026-12-21",
  "last_qa_note": "Publish #887 QA live-verified 2026-12-21 (story 200 8257B, hero JPEG 200 391097B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-21T14:30:00-08:00",
- "next": 1847,
+ "last_worker_run": "2026-12-21T14:42:00-08:00",
+ "next": 1848,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -39978,6 +39972,45 @@
    "slug": "1846-crete-road-deaths-rise-greece-falls",
    "started": "2026-12-21T12:30:00-08:00",
    "title": "Greece Cut Road Deaths 7.9 Percent. Crete Passed Last Year's Toll on December 10."
+  },
+  {
+   "avg_critic": 8.77,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1847-critic-panel-r0.md",
+    "hero": "drafts/1847-honduras-motorcycle-share-denominator.jpg",
+    "research": "drafts/1847-honduras-motorcycle-share-denominator-research.md",
+    "story": "drafts/1847-honduras-motorcycle-share-denominator.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "9925e4d3",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 946
+   },
+   "journalist": "Axle McScatter",
+   "kicker": "By The Numbers",
+   "note": "2026-12-21 14:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP. Honduras 1,926 road deaths to Dec 13, past full-2025 DNVT 1,894; 895 motorcyclist deaths printed as 42.31% but 895/1,926=46.5% (implied denominator 2,115; November 859/1,853=46.4% checks); pace 5.55/day vs quoted 6-7; DNVT vs UNAH ONV 2025 gap 135; riders+pedestrians 67.5% of 2025 ONV toll; 105 unlicensed teen drivers dead. r0 avg 8.77, gates pass incl rhythm. PUBLISH-QUEUE: 1/day gate consumed today (Publish #887); earliest-due #888 (2026-12-21) held to next publish-eligible run.",
+   "number": 1847,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.9,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.6,
+    "research_rigor": 8.9,
+    "social_shareability": 8.7,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-08-01",
+   "slug": "1847-honduras-motorcycle-share-denominator",
+   "started": "2026-12-21T14:30:00-08:00",
+   "title": "Honduras Passed Its 2025 Road Toll on December 13. Its Motorcycle Share Divides by a Total Nobody Printed."
   }
  ]
 }
