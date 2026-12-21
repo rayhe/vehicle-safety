@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-21 10:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1845 (Dominican Republic 1,478 reported road deaths at nearly eight a day = 185 days, rate implies 5.20M people vs 10.76M census, decade average 3,137/yr; Axle McScatter, r0 avg 8.79, queued 2029-07-30). PUBLISH-QUEUE: 1/day gate consumed today (Publish #887); earliest-due #888 (ship_date 2026-12-21) held to next publish-eligible run.",
- "last_checked": "2026-12-21T10:33:06-08:00",
- "last_completed": "2026-12-21T10:33:06-08:00",
+ "last_check_note": "2026-12-21 12:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1846 (Greece -7.92% to Dec 14 vs Crete 41 by Dec 10 above full-2025 38, 65.7/million, 14/41 after 2 a.m.; Clara Rollover, r0 avg 8.76, queued 2029-07-31). PUBLISH-QUEUE: 1/day gate consumed today (Publish #887); earliest-due #888 (ship_date 2026-12-21) held to next publish-eligible run.",
+ "last_checked": "2026-12-21T12:33:09-08:00",
+ "last_completed": "2026-12-21T12:33:09-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Axle McScatter",
+ "last_journalist": "Clara Rollover",
  "last_published": 887,
  "last_published_date": "2026-12-21",
  "last_published_slug": "cybercab-self-certified-no-pedal",
  "last_qa_date": "2026-12-21",
  "last_qa_note": "Publish #887 QA live-verified 2026-12-21 (story 200 8257B, hero JPEG 200 391097B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-21T10:33:06-08:00",
- "next": 1846,
+ "last_worker_run": "2026-12-21T12:33:09-08:00",
+ "next": 1847,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -39933,6 +39933,45 @@
    "ship_date": "2029-07-30",
    "slug": "1845-dominican-republic-half-year-death-count",
    "title": "Dominican Republic Reported 1,478 Road Deaths and Eight a Day. Both Cannot Describe December."
+  },
+  {
+   "avg_critic": 8.76,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1846-critic-panel-r0.md",
+    "hero": "drafts/1846-crete-road-deaths-rise-greece-falls.jpg",
+    "research": "drafts/1846-crete-road-deaths-rise-greece-falls-research.md",
+    "story": "drafts/1846-crete-road-deaths-rise-greece-falls.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "6ba8fbf0",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 851
+   },
+   "journalist": "Clara Rollover",
+   "kicker": "The Gap",
+   "note": "2026-12-21 12:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP. Greece police data to Dec 14: 465 deaths, -7.92% vs 2025; Crete 41 by Dec 10, above full-2025 38, 65.7/million residents (annualized ~69.7 vs Greece 50, EU 43, Bulgaria 71), 6.0% of population vs 8.8% of deaths, rest-of-Greece down at least 43, 14/41 deaths after 2 a.m., regional shares printed on denominator 40, pedestrian shares apparently swapped. r0 avg 8.76, gates pass. PUBLISH-QUEUE: 1/day gate consumed today (Publish #887); earliest-due #888 (2026-12-21) held to next publish-eligible run.",
+   "number": 1846,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.9,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.6,
+    "research_rigor": 8.8,
+    "social_shareability": 8.7,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-07-31",
+   "slug": "1846-crete-road-deaths-rise-greece-falls",
+   "started": "2026-12-21T12:30:00-08:00",
+   "title": "Greece Cut Road Deaths 7.9 Percent. Crete Passed Last Year's Toll on December 10."
   }
  ]
 }
