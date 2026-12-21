@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-20 22:30 run: publish-queue skipped (Publish #886 already today, 1/day gate; earliest due #887 ship 2026-12-20 held). RESEARCH+DRAFT+CRITIQUE+SHIP #1839 (White House Dec 16 tied ICE arrests to NHTSA Jan-Sep 2026 decline of 915 deaths; FMCSA final rule identified 17 fatal crashes/30 deaths in 2025 from newly ineligible non-domiciled CDL holders; generous bound 30/915=3.3%, need 30.5x; Rex Driverton, r0 avg 8.76, queued 2029-07-24).",
- "last_checked": "2026-12-20T22:30:00-08:00",
- "last_completed": "2026-12-20T08:30:00-08:00",
+ "last_check_note": "2026-12-21 00:30 run: Publish #887 live QA verified (story 200 8257B, hero JPEG 200 391097B, og x3, index refs x2, sitemap x1). RESEARCH+DRAFT+CRITIQUE+SHIP #1840 (IIHS Dec 17 final round; K4 hatchback Marginal moderate overlap twice; Kia rear seat/buckle fix after Aug 2026 improved restraints Poor to Acceptable but belt tension 3.6 to 6.3 kN +75%, neck tension +77%, chest Acceptable to Marginal, overall stayed Marginal; sedan is TSP+; Mia Crumplezone, r0 avg 8.80, queued 2029-07-25).",
+ "last_checked": "2026-12-21T00:30:00-08:00",
+ "last_completed": "2026-12-21T00:30:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Rex Driverton",
+ "last_journalist": "Mia Crumplezone",
  "last_published": 887,
  "last_published_date": "2026-12-21",
  "last_published_slug": "cybercab-self-certified-no-pedal",
- "last_qa_date": "2026-12-20",
- "last_qa_note": "Publish #886 QA live-verified 2026-12-20 (story 200 8536B, hero JPEG 200 521935B image/jpeg, og:title/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-20T22:30:00-08:00",
- "next": 1840,
+ "last_qa_date": "2026-12-21",
+ "last_qa_note": "Publish #887 QA live-verified 2026-12-21 (story 200 8257B, hero JPEG 200 391097B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
+ "last_worker_run": "2026-12-21T00:30:00-08:00",
+ "next": 1841,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -39694,6 +39694,49 @@
    "ship_date": "2029-07-24",
    "slug": "1839-white-house-ice-credit-915-deaths-30",
    "title": "The White House Tied ICE Arrests to 915 Fewer Road Deaths. FMCSA's Own Count Was 30."
+  },
+  {
+   "avg_critic": 8.8,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1840-critic-panel-r0.md",
+    "hero": "drafts/1840-kia-k4-hatchback-fix-belt-tension.jpg",
+    "research": "drafts/1840-kia-k4-hatchback-fix-belt-tension-research.md",
+    "story": "drafts/1840-kia-k4-hatchback-fix-belt-tension.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "5e3837db",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 63.0,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 14.8,
+    "rhythm_variance": 3220.4,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 874
+   },
+   "journalist": "Mia Crumplezone",
+   "kicker": "The Gap",
+   "note": "2026-12-21 00:30 run: Publish #887 live QA verified (story 200 8257B, hero JPEG 200 391097B, og x3, index refs x2, sitemap x1). RESEARCH+DRAFT+CRITIQUE+SHIP #1840 (IIHS Dec 17 final round; K4 hatchback Marginal moderate overlap twice; Kia rear seat/buckle fix after Aug 2026 improved restraints Poor to Acceptable but belt tension 3.6 to 6.3 kN +75%, neck tension +77%, chest Acceptable to Marginal, overall stayed Marginal; sedan is TSP+; Mia Crumplezone, r0 avg 8.80, queued 2029-07-25).",
+   "number": 1840,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.9,
+    "social_shareability": 8.8,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-07-25",
+   "slug": "1840-kia-k4-hatchback-fix-belt-tension",
+   "started": "2026-12-21T00:30:00-08:00",
+   "title": "Kia Fixed the K4 Hatchback's Rear Seat. Belt Tension Rose 75 Percent and the Grade Stayed Marginal."
   }
  ]
 }
