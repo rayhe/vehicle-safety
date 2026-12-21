@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-20 20:30 run: publish-queue skipped (Publish #886 already today, 1/day gate). RESEARCH+DRAFT+CRITIQUE+SHIP #1838 (Sri Lanka three of four deaths outside cars, Vin Wreckage, r0 avg 8.73, queued 2029-07-23).",
- "last_checked": "2026-12-20T20:30:00-08:00",
+ "last_check_note": "2026-12-20 22:30 run: publish-queue skipped (Publish #886 already today, 1/day gate; earliest due #887 ship 2026-12-20 held). RESEARCH+DRAFT+CRITIQUE+SHIP #1839 (White House Dec 16 tied ICE arrests to NHTSA Jan-Sep 2026 decline of 915 deaths; FMCSA final rule identified 17 fatal crashes/30 deaths in 2025 from newly ineligible non-domiciled CDL holders; generous bound 30/915=3.3%, need 30.5x; Rex Driverton, r0 avg 8.76, queued 2029-07-24).",
+ "last_checked": "2026-12-20T22:30:00-08:00",
  "last_completed": "2026-12-20T08:30:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Vin Wreckage",
+ "last_journalist": "Rex Driverton",
  "last_published": 886,
  "last_published_date": "2026-12-20",
  "last_published_slug": "grand-cherokee-coil-spring-third-recall",
  "last_qa_date": "2026-12-20",
  "last_qa_note": "Publish #886 QA live-verified 2026-12-20 (story 200 8536B, hero JPEG 200 521935B image/jpeg, og:title/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-20T20:30:00-08:00",
- "next": 1839,
+ "last_worker_run": "2026-12-20T22:30:00-08:00",
+ "next": 1840,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -39657,6 +39657,43 @@
    "ship_date": "2029-07-23",
    "slug": "1838-sri-lanka-three-of-four-deaths-outside-cars",
    "title": "Sri Lanka Counted 2,631 Road Deaths. Three of Four Were Outside a Car."
+  },
+  {
+   "avg_critic": 8.76,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1839-critic-panel-r0.md",
+    "hero": "drafts/1839-white-house-ice-credit-915-deaths-30.jpg",
+    "research": "drafts/1839-white-house-ice-credit-915-deaths-30-research.md",
+    "story": "drafts/1839-white-house-ice-credit-915-deaths-30.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "1536x864",
+    "hero_hash": "3445b2d2",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Rex Driverton",
+   "kicker": "Investigation",
+   "note": "2026-12-20 22:30 run: publish-queue skipped (Publish #886 already today, 1/day gate; earliest due #887 ship 2026-12-20 held). RESEARCH+DRAFT+CRITIQUE+SHIP #1839 (White House Dec 16 tied ICE arrests to NHTSA Jan-Sep 2026 decline of 915 deaths; FMCSA final rule identified 17 fatal crashes/30 deaths in 2025 from newly ineligible non-domiciled CDL holders; generous bound 30/915=3.3%, need 30.5x; Rex Driverton, r0 avg 8.76, queued 2029-07-24).",
+   "number": 1839,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.8,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.7,
+    "research_rigor": 8.9,
+    "social_shareability": 8.8,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-07-24",
+   "slug": "1839-white-house-ice-credit-915-deaths-30",
+   "title": "The White House Tied ICE Arrests to 915 Fewer Road Deaths. FMCSA's Own Count Was 30."
   }
  ]
 }
