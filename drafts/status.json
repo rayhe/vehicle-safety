@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-21 00:30 run: Publish #887 live QA verified (story 200 8257B, hero JPEG 200 391097B, og x3, index refs x2, sitemap x1). RESEARCH+DRAFT+CRITIQUE+SHIP #1840 (IIHS Dec 17 final round; K4 hatchback Marginal moderate overlap twice; Kia rear seat/buckle fix after Aug 2026 improved restraints Poor to Acceptable but belt tension 3.6 to 6.3 kN +75%, neck tension +77%, chest Acceptable to Marginal, overall stayed Marginal; sedan is TSP+; Mia Crumplezone, r0 avg 8.80, queued 2029-07-25).",
- "last_checked": "2026-12-21T00:30:00-08:00",
- "last_completed": "2026-12-21T00:30:00-08:00",
+ "last_check_note": "2026-12-21 02:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1841 (Ford 26V815 Super Duty CHMSL: 1,772 trucks, 5% defect = about 89 expected, 40 reports by Dec 5 = 45% of expected; excessive installation force detached solder joint, no warning; wider than 80in trucks with same condition excluded as supplemental under FMVSS 108, excluded population undisclosed; NHTSA long-term CHMSL benefit 4.3%; Axle McScatter, r0 avg 8.79, queued 2029-07-26). PUBLISH-QUEUE: 1/day gate consumed today (Publish #887 at 00:29 PT); earliest-due #888 (ship_date 2026-12-21) held to next publish-eligible run.",
+ "last_checked": "2026-12-21T02:30:00-08:00",
+ "last_completed": "2026-12-21T02:30:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Mia Crumplezone",
+ "last_journalist": "Axle McScatter",
  "last_published": 887,
  "last_published_date": "2026-12-21",
  "last_published_slug": "cybercab-self-certified-no-pedal",
  "last_qa_date": "2026-12-21",
  "last_qa_note": "Publish #887 QA live-verified 2026-12-21 (story 200 8257B, hero JPEG 200 391097B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-21T00:30:00-08:00",
- "next": 1841,
+ "last_worker_run": "2026-12-21T02:30:00-08:00",
+ "next": 1842,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -39737,6 +39737,49 @@
    "slug": "1840-kia-k4-hatchback-fix-belt-tension",
    "started": "2026-12-21T00:30:00-08:00",
    "title": "Kia Fixed the K4 Hatchback's Rear Seat. Belt Tension Rose 75 Percent and the Grade Stayed Marginal."
+  },
+  {
+   "avg_critic": 8.79,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1841-critic-panel-r0.md",
+    "hero": "drafts/1841-ford-super-duty-brake-light-width-loophole.jpg",
+    "research": "drafts/1841-ford-super-duty-brake-light-width-loophole-research.md",
+    "story": "drafts/1841-ford-super-duty-brake-light-width-loophole.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "85553ad4",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 57.1,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 4.8,
+    "rhythm_variance": 5374.3,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 869
+   },
+   "journalist": "Axle McScatter",
+   "kicker": "The Gap",
+   "note": "2026-12-21 02:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1841 (Ford 26V815 Super Duty CHMSL: 1,772 trucks, 5% defect = about 89 expected, 40 reports by Dec 5 = 45% of expected; excessive installation force detached solder joint, no warning; wider than 80in trucks with same condition excluded as supplemental under FMVSS 108, excluded population undisclosed; NHTSA long-term CHMSL benefit 4.3%; Axle McScatter, r0 avg 8.79, queued 2029-07-26). PUBLISH-QUEUE: 1/day gate consumed today (Publish #887 at 00:29 PT); earliest-due #888 (ship_date 2026-12-21) held to next publish-eligible run.",
+   "number": 1841,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.9,
+    "social_shareability": 8.7,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-07-26",
+   "slug": "1841-ford-super-duty-brake-light-width-loophole",
+   "started": "2026-12-21T02:30:00-08:00",
+   "title": "Ford Broke Super Duty Brake Lights Installing Them. Wider Trucks With the Same Dead Lamp Are Not Recalled."
   }
  ]
 }
