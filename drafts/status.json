@@ -1,24 +1,17 @@
 {
- "current": {
-  "journalist": "Axle McScatter",
-  "number": 1845,
-  "phase": "CRITIQUE",
-  "round": 0,
-  "slug": "1845-dominican-republic-half-year-death-count",
-  "started": "2026-12-21T10:29:53-08:00"
- },
- "last_check_note": "2026-12-21 08:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1844 (Vietnam crashes -34.8% in two years, deaths -14.7%, injuries -47.9%; deaths per 100 reported accidents 46.8->61.3, injured per death 0.96; Dale Impactor III, r0 avg 8.84, queued 2029-07-29). PUBLISH-QUEUE: 1/day gate consumed today (Publish #887); earliest-due #888 (ship_date 2026-12-21) held to next publish-eligible run.",
- "last_checked": "2026-12-21T10:32:34-08:00",
- "last_completed": "2026-12-21T08:32:48-08:00",
+ "current": null,
+ "last_check_note": "2026-12-21 10:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1845 (Dominican Republic 1,478 reported road deaths at nearly eight a day = 185 days, rate implies 5.20M people vs 10.76M census, decade average 3,137/yr; Axle McScatter, r0 avg 8.79, queued 2029-07-30). PUBLISH-QUEUE: 1/day gate consumed today (Publish #887); earliest-due #888 (ship_date 2026-12-21) held to next publish-eligible run.",
+ "last_checked": "2026-12-21T10:33:06-08:00",
+ "last_completed": "2026-12-21T10:33:06-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Dale Impactor III",
+ "last_journalist": "Axle McScatter",
  "last_published": 887,
  "last_published_date": "2026-12-21",
  "last_published_slug": "cybercab-self-certified-no-pedal",
  "last_qa_date": "2026-12-21",
  "last_qa_note": "Publish #887 QA live-verified 2026-12-21 (story 200 8257B, hero JPEG 200 391097B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-21T10:32:34-08:00",
- "next": 1845,
+ "last_worker_run": "2026-12-21T10:33:06-08:00",
+ "next": 1846,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -39903,6 +39896,43 @@
    "slug": "1844-vietnam-crashes-down-deaths-per-crash-up",
    "started": "2026-12-21T08:30:00-08:00",
    "title": "Vietnam Cut Reported Crashes by a Third in Two Years. Deaths per Crash Rose 31 Percent."
+  },
+  {
+   "avg_critic": 8.79,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1845-critic-panel-r0.md",
+    "hero": "drafts/1845-dominican-republic-half-year-death-count.jpg",
+    "research": "drafts/1845-dominican-republic-half-year-death-count-research.md",
+    "story": "drafts/1845-dominican-republic-half-year-death-count.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "9bdd9043",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Axle McScatter",
+   "kicker": "By The Numbers",
+   "note": "2026-12-21 10:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP. Opsevi Dec 12 balance 1,478 deaths/3,318 injured at 28.4 per 100k and nearly eight a day cannot describe Dec YTD (4.3/day over 346 days; 185 days at eight/day; implied population 5.20M vs census 10.76M; decade avg 3,137/yr; Oct report carried identical totals). Shares verified (motorcycles 66.2%, night 35.0%). r0 avg 8.79, queued 2029-07-30.",
+   "number": 1845,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 9.0,
+    "ethics_reviewer": 8.7,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.6,
+    "research_rigor": 8.9,
+    "social_shareability": 8.7,
+    "voice_coach": 8.8
+   },
+   "ship_date": "2029-07-30",
+   "slug": "1845-dominican-republic-half-year-death-count",
+   "title": "Dominican Republic Reported 1,478 Road Deaths and Eight a Day. Both Cannot Describe December."
   }
  ]
 }
