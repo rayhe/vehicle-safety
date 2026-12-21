@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-20 18:30 run: publish-queue skipped (Publish #886 already today, 1/day gate). RESEARCH+DRAFT+CRITIQUE+SHIP #1837 (Honda NC750X do-not-ride, Rex Driverton, r0 avg 8.79, queued 2029-07-22).",
- "last_checked": "2026-12-20T18:30:00-08:00",
+ "last_check_note": "2026-12-20 20:30 run: publish-queue skipped (Publish #886 already today, 1/day gate). RESEARCH+DRAFT+CRITIQUE+SHIP #1838 (Sri Lanka three of four deaths outside cars, Vin Wreckage, r0 avg 8.73, queued 2029-07-23).",
+ "last_checked": "2026-12-20T20:30:00-08:00",
  "last_completed": "2026-12-20T08:30:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Rex Driverton",
+ "last_journalist": "Vin Wreckage",
  "last_published": 886,
  "last_published_date": "2026-12-20",
  "last_published_slug": "grand-cherokee-coil-spring-third-recall",
  "last_qa_date": "2026-12-20",
  "last_qa_note": "Publish #886 QA live-verified 2026-12-20 (story 200 8536B, hero JPEG 200 521935B image/jpeg, og:title/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-20T18:30:00-08:00",
- "next": 1838,
+ "last_worker_run": "2026-12-20T20:30:00-08:00",
+ "next": 1839,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -39620,6 +39620,43 @@
    "ship_date": "2029-07-22",
    "slug": "1837-honda-nc750x-do-not-ride-16-bikes",
    "title": "Honda Told 1,634 NC750X Owners Not to Ride, Hunting About 16 Bad Crimps"
+  },
+  {
+   "avg_critic": 8.73,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1838-critic-panel-r0.md",
+    "hero": "drafts/1838-sri-lanka-three-of-four-deaths-outside-cars.jpg",
+    "research": "drafts/1838-sri-lanka-three-of-four-deaths-outside-cars-research.md",
+    "story": "drafts/1838-sri-lanka-three-of-four-deaths-outside-cars.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "9eaa22b8",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Vin Wreckage",
+   "kicker": "Existential Dread",
+   "note": "2026-12-20 20:30 run: publish-queue skipped (Publish #886 already today, 1/day gate). RESEARCH+DRAFT+CRITIQUE+SHIP #1838 (Sri Lanka Police Dec 16, 2026: 2,631 deaths Jan 1-Dec 15; motorcycle users plus pedestrians 1,983 = 75.4%, 4.35x occupants; Vin Wreckage, r0 avg 8.73, queued 2029-07-23).",
+   "number": 1838,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.9,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.6,
+    "legal_accuracy": 8.6,
+    "research_rigor": 8.8,
+    "social_shareability": 8.7,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-07-23",
+   "slug": "1838-sri-lanka-three-of-four-deaths-outside-cars",
+   "title": "Sri Lanka Counted 2,631 Road Deaths. Three of Four Were Outside a Car."
   }
  ]
 }
