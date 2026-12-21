@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-21 04:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1842 (MCI 26V818: 3,882 coaches, 100% defect, Braun lift pendants missing DEPLOY word, cause regulatory misinterpretation, remedy TBD, stop-sale, letters Feb 5 2027; MCI holds 39% of Braun 26E083 10,016 lifts; Clara Rollover, r0 avg 8.77, queued 2029-07-27). PUBLISH-QUEUE: 1/day gate consumed today (Publish #887); earliest-due #888 (ship_date 2026-12-21) held to next publish-eligible run.",
- "last_checked": "2026-12-21T04:34:15-08:00",
- "last_completed": "2026-12-21T04:34:15-08:00",
+ "last_check_note": "2026-12-21 06:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1843 (Accelera ELFA 3.1 inverter fastener: 26V824 13 unsold Hino Le 100% Do Not Drive/Park Outside replace; 26V797 217 Jouley buses 8% = about 17 expected, no advisory, remedy TBD, letters Feb 1 2027; Vin Wreckage, r0 avg 8.76, queued 2029-07-28). PUBLISH-QUEUE: 1/day gate consumed today (Publish #887); earliest-due #888 (ship_date 2026-12-21) held to next publish-eligible run.",
+ "last_checked": "2026-12-21T06:31:53-08:00",
+ "last_completed": "2026-12-21T06:31:53-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Clara Rollover",
+ "last_journalist": "Vin Wreckage",
  "last_published": 887,
  "last_published_date": "2026-12-21",
  "last_published_slug": "cybercab-self-certified-no-pedal",
  "last_qa_date": "2026-12-21",
  "last_qa_note": "Publish #887 QA live-verified 2026-12-21 (story 200 8257B, hero JPEG 200 391097B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-21T04:34:15-08:00",
- "next": 1843,
+ "last_worker_run": "2026-12-21T06:31:53-08:00",
+ "next": 1844,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -39818,6 +39818,45 @@
    "ship_date": "2029-07-27",
    "slug": "1842-coach-wheelchair-lift-missing-deploy-word",
    "title": "3,882 Coaches Have a Wheelchair Lift Button Missing One Word. That Word Is the Whole Point."
+  },
+  {
+   "avg_critic": 8.76,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1843-critic-panel-r0.md",
+    "hero": "drafts/1843-unsold-trucks-do-not-drive-school-buses-february-letter.jpg",
+    "research": "drafts/1843-unsold-trucks-do-not-drive-school-buses-february-letter-research.md",
+    "story": "drafts/1843-unsold-trucks-do-not-drive-school-buses-february-letter.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "2bf9ffd4",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 2.9,
+    "word_count": 888
+   },
+   "journalist": "Vin Wreckage",
+   "kicker": "Existential Dread",
+   "note": "2026-12-21 06:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP. Accelera ELFA 3.1 inverter fastener: Hexagon Purus 26V824 13 unsold Hino Le trucks 100% Do Not Drive/Park Outside, replace remedy; DTNA 26V797 217 Jouley school buses 8% (about 17 expected, exceeding whole truck fleet), no advisory, remedy TBD, letters Feb 1 2027. r0 avg 8.76, gates pass. PUBLISH-QUEUE: 1/day gate consumed today (Publish #887); earliest-due #888 (2026-12-21) held to next publish-eligible run.",
+   "number": 1843,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.8,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.6,
+    "research_rigor": 8.7,
+    "social_shareability": 8.8,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-07-28",
+   "slug": "1843-unsold-trucks-do-not-drive-school-buses-february-letter",
+   "started": "2026-12-21T06:30:00-08:00",
+   "title": "Thirteen Unsold Trucks Got a Do Not Drive Order. 217 School Buses With the Same Inverter Family Got a February Letter."
   }
  ]
 }
