@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-21 22:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1850 (El Salvador crashes flat, deaths +23.5%, motorcycle deaths 63% of increase; Rex Driverton, r0 avg 8.79, queued 2029-08-04). PUBLISH-QUEUE: 1/day gate consumed today (Publish #887); earliest-due #888 (ship_date 2026-12-21) held to next publish-eligible run.",
- "last_checked": "2026-12-21T22:45:00-08:00",
- "last_completed": "2026-12-21T22:45:00-08:00",
+ "last_check_note": "2026-12-22 00:30 run: published #888 (earliest-due SHIP_BLOCKED ship_date 2026-12-21, QA live-verified story/hero 200, og x3, index x2, sitemap x1) + RESEARCH+DRAFT+CRITIQUE+SHIP #1851 (Subaru China horn clock-spring recall 196,494, Vin Wreckage, r0 avg 8.74, queued 2029-08-05). Earliest-due now #889 (2026-12-22) held to next publish-eligible run (1/day).",
+ "last_checked": "2026-12-22T00:45:00-08:00",
+ "last_completed": "2026-12-22T00:45:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Rex Driverton",
+ "last_journalist": "Vin Wreckage",
  "last_published": 888,
  "last_published_date": "2026-12-22",
  "last_published_slug": "888-tesla-lateral-link-blame-the-driver-probe",
- "last_qa_date": "2026-12-21",
- "last_qa_note": "Publish #887 QA live-verified 2026-12-21 (story 200 8257B, hero JPEG 200 391097B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-22T00:30:00-08:00",
- "next": 1851,
+ "last_qa_date": "2026-12-22",
+ "last_qa_note": "Publish #888 QA live-verified 2026-12-22 after deploy lag (initial 404s, then story 200 9033B, hero JPEG 200 322288B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
+ "last_worker_run": "2026-12-22T00:45:00-08:00",
+ "next": 1852,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -40130,6 +40130,49 @@
    "slug": "1850-el-salvador-same-crashes-quarter-more-deaths",
    "started": "2026-12-21T22:30:00-08:00",
    "title": "El Salvador Had the Same Number of Crashes. It Buried 23 Percent More People."
+  },
+  {
+   "avg_critic": 8.74,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1851-critic-panel-r0.md",
+    "hero": "drafts/1851-subaru-china-horn-clock-spring-196494.jpg",
+    "research": "drafts/1851-subaru-china-horn-clock-spring-196494-research.md",
+    "story": "drafts/1851-subaru-china-horn-clock-spring-196494.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "9bfadacd",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 72.2,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 5.6,
+    "rhythm_variance": 4634.4,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 800
+   },
+   "journalist": "Vin Wreckage",
+   "kicker": "Investigation",
+   "note": "2026-12-22 00:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.74 SHIP)/SHIP complete for #1851 (Subaru China S2026M0135I began Dec 21: 196,494 imports 2011-2016, spiral cable wear silences horn, filing silent on airbag circuit vs 2010 US 10V283 horn+airbag; 269 inspections/day over 730-day window; Vin Wreckage). Gates: em 0, banned 0, The 0.0%, rhythm PASS variance 4634.4, hero JPEG 2048x1152 ?v=9bfadacd. Ship date 2029-08-05 (latest queue 2029-08-04 + 1 day). PUBLISH-QUEUE: published #888 today (earliest-due, ship_date 2026-12-21), QA live-verified; earliest-due now #889 (2026-12-22) held to next publish-eligible run.",
+   "number": 1851,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.9,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.5,
+    "research_rigor": 8.8,
+    "social_shareability": 8.7,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-08-05",
+   "slug": "1851-subaru-china-horn-clock-spring-196494",
+   "started": "2026-12-22T00:30:00-08:00",
+   "title": "Subaru Recalled 196,494 Cars in China Because the Horn May Go Silent. Its Filing Never Mentions the Airbag on the Same Cable."
   }
  ]
 }
