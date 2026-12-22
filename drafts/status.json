@@ -1,7 +1,13 @@
 {
- "current": null,
+ "current": {
+  "journalist": "Axle McScatter",
+  "number": 1853,
+  "phase": "DRAFT",
+  "slug": "1853-kenya-5181-road-deaths-88-percent-men",
+  "started": "2026-12-22T04:30:00-08:00"
+ },
  "last_check_note": "2026-12-22 02:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1852 (MINI cluster recall 26V821, Korea rejected warranty extension, Clara Rollover, r0 avg 8.71, queued SHIP_BLOCKED 2029-08-06). Publish-queue skipped: 1/day slot used by Publish #888 earlier Dec 22; earliest-due #889 (2026-12-22) held to next publish-eligible run.",
- "last_checked": "2026-12-22T02:45:00-08:00",
+ "last_checked": "2026-12-22T04:30:00-08:00",
  "last_completed": "2026-12-22T02:45:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
  "last_journalist": "Clara Rollover",
@@ -10,7 +16,7 @@
  "last_published_slug": "888-tesla-lateral-link-blame-the-driver-probe",
  "last_qa_date": "2026-12-22",
  "last_qa_note": "Publish #888 QA live-verified 2026-12-22 after deploy lag (initial 404s, then story 200 9033B, hero JPEG 200 322288B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-22T02:45:00-08:00",
+ "last_worker_run": "2026-12-22T04:30:00-08:00",
  "next": 1853,
  "queue": [
   {
