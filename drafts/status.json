@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-22 00:30 run: published #888 (earliest-due SHIP_BLOCKED ship_date 2026-12-21, QA live-verified story/hero 200, og x3, index x2, sitemap x1) + RESEARCH+DRAFT+CRITIQUE+SHIP #1851 (Subaru China horn clock-spring recall 196,494, Vin Wreckage, r0 avg 8.74, queued 2029-08-05). Earliest-due now #889 (2026-12-22) held to next publish-eligible run (1/day).",
- "last_checked": "2026-12-22T00:45:00-08:00",
- "last_completed": "2026-12-22T00:45:00-08:00",
+ "last_check_note": "2026-12-22 02:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1852 (MINI cluster recall 26V821, Korea rejected warranty extension, Clara Rollover, r0 avg 8.71, queued SHIP_BLOCKED 2029-08-06). Publish-queue skipped: 1/day slot used by Publish #888 earlier Dec 22; earliest-due #889 (2026-12-22) held to next publish-eligible run.",
+ "last_checked": "2026-12-22T02:45:00-08:00",
+ "last_completed": "2026-12-22T02:45:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Vin Wreckage",
+ "last_journalist": "Clara Rollover",
  "last_published": 888,
  "last_published_date": "2026-12-22",
  "last_published_slug": "888-tesla-lateral-link-blame-the-driver-probe",
  "last_qa_date": "2026-12-22",
  "last_qa_note": "Publish #888 QA live-verified 2026-12-22 after deploy lag (initial 404s, then story 200 9033B, hero JPEG 200 322288B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-22T00:45:00-08:00",
- "next": 1852,
+ "last_worker_run": "2026-12-22T02:45:00-08:00",
+ "next": 1853,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -40173,6 +40173,49 @@
    "slug": "1851-subaru-china-horn-clock-spring-196494",
    "started": "2026-12-22T00:30:00-08:00",
    "title": "Subaru Recalled 196,494 Cars in China Because the Horn May Go Silent. Its Filing Never Mentions the Airbag on the Same Cable."
+  },
+  {
+   "avg_critic": 8.71,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1852-critic-panel-r0.md",
+    "hero": "drafts/1852-mini-cluster-recall-korea-warranty-rejected.jpg",
+    "research": "drafts/1852-mini-cluster-recall-korea-warranty-rejected-research.md",
+    "story": "drafts/1852-mini-cluster-recall-korea-warranty-rejected.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "78d1586a",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 66.7,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 11.1,
+    "rhythm_variance": 4711.6,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 831
+   },
+   "journalist": "Clara Rollover",
+   "kicker": "The Gap",
+   "note": "2026-12-22 02:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.71 SHIP)/SHIP complete for #1852 (MINI cluster recall 26V821: 106,405 cars, BMW offered Korea warranty extension Oct 22, KATRI rejected Nov 5, recall decided Dec 9; 0.7% defect estimate = about 745 cars, 143 recalled per expected defective; VINs unsearchable until Feb 5 2027; blank Part 573 fields, amended report required; Clara Rollover). Duplicate screen killed Ram 26V805/26V807, Mustang 26V814, IIHS Dec 17 round, Honda NC750X, BMW iX3 (all already queued). Gates: em 0, banned 0, The 0.0%, rhythm PASS, hero JPEG 2048x1152 ?v=78d1586a. Ship date 2029-08-06 (latest queue 2029-08-05 + 1 day). PUBLISH-QUEUE skipped: 1/day slot used by Publish #888 earlier Dec 22; earliest-due #889 (2026-12-22) held to next publish-eligible run.",
+   "number": 1852,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.8,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.6,
+    "research_rigor": 8.7,
+    "social_shareability": 8.7,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-08-06",
+   "slug": "1852-mini-cluster-recall-korea-warranty-rejected",
+   "started": "2026-12-22T02:30:00-08:00",
+   "title": "BMW Offered a Warranty Extension for 106,405 MINIs With Vanishing Speedometers. South Korea Said Recall Them."
   }
  ]
 }
