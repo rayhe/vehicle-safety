@@ -1,23 +1,17 @@
 {
- "current": {
-  "slug": "1848-togo-pedestrian-one-in-three-involved-dies",
-  "phase": "DRAFT",
-  "journalist": "Mia Crumplezone",
-  "started": "2026-12-21T16:30:00-08:00",
-  "number": 1848
- },
- "last_check_note": "2026-12-21 14:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1847 (Honduras 1,926 deaths to Dec 13 past full-2025 1,894; 895 motorcyclists printed 42.31% vs actual 46.5%, implied denominator 2,115; Axle McScatter, r0 avg 8.77, queued 2029-08-01). PUBLISH-QUEUE: 1/day gate consumed today (Publish #887); earliest-due #888 (ship_date 2026-12-21) held to next publish-eligible run.",
- "last_checked": "2026-12-21T14:42:00-08:00",
- "last_completed": "2026-12-21T14:42:00-08:00",
+ "current": null,
+ "last_check_note": "2026-12-21 16:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1848 (Togo 529 deaths to mid-Dec; pedestrians 96/265 recorded involvements died = 36.2%, 6.5x two-wheel rate; deaths per 100 crashes 9.26 up despite totals down; Mia Crumplezone, r0 avg 8.80, queued 2029-08-02). PUBLISH-QUEUE: 1/day gate consumed today (Publish #887); earliest-due #888 (ship_date 2026-12-21) held to next publish-eligible run.",
+ "last_checked": "2026-12-21T16:42:00-08:00",
+ "last_completed": "2026-12-21T16:42:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Axle McScatter",
+ "last_journalist": "Mia Crumplezone",
  "last_published": 887,
  "last_published_date": "2026-12-21",
  "last_published_slug": "cybercab-self-certified-no-pedal",
  "last_qa_date": "2026-12-21",
  "last_qa_note": "Publish #887 QA live-verified 2026-12-21 (story 200 8257B, hero JPEG 200 391097B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-21T16:30:00-08:00",
- "next": 1848,
+ "last_worker_run": "2026-12-21T16:42:00-08:00",
+ "next": 1849,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -40017,6 +40011,49 @@
    "slug": "1847-honduras-motorcycle-share-denominator",
    "started": "2026-12-21T14:30:00-08:00",
    "title": "Honduras Passed Its 2025 Road Toll on December 13. Its Motorcycle Share Divides by a Total Nobody Printed."
+  },
+  {
+   "avg_critic": 8.8,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1848-critic-panel-r0.md",
+    "hero": "drafts/1848-togo-pedestrian-one-in-three-involved-dies.jpg",
+    "research": "drafts/1848-togo-pedestrian-one-in-three-involved-dies-research.md",
+    "story": "drafts/1848-togo-pedestrian-one-in-three-involved-dies.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "a1864073",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 66.7,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 9.5,
+    "rhythm_variance": 8647.4,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 910
+   },
+   "journalist": "Mia Crumplezone",
+   "kicker": "The Gap",
+   "note": "2026-12-21 16:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP. Togo ministry balance Dec 17: 5,713 crashes, 445 fatal, 529 deaths, 8,433 injured to mid-Dec; pedestrians 96 deaths among 265 recorded involvements = 36.2%, 6.5x two-wheel rate (295/5,306 = 5.6%, 55.8% of deaths); cyclists 35.0%, heavy goods 19.8%, light vehicles 3.1%; deaths per 100 crashes 9.26 vs 2025 ceiling 9.19 and 2022-24 8.72, improvement concentrated Aug-mid-Dec (8.07); two mass-casualty crashes 24 deaths = 4.5% of toll; WHO 2021 estimate 1,961 vs 680 reported. r0 avg 8.80, gates pass incl rhythm after fragment merges. PUBLISH-QUEUE: 1/day gate consumed today (Publish #887); earliest-due #888 (2026-12-21) held to next publish-eligible run.",
+   "number": 1848,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 9.0,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.6,
+    "research_rigor": 8.9,
+    "social_shareability": 8.8,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-08-02",
+   "slug": "1848-togo-pedestrian-one-in-three-involved-dies",
+   "started": "2026-12-21T16:30:00-08:00",
+   "title": "Togo Counted 265 Pedestrians in Crashes. Ninety-Six of Them Died."
   }
  ]
 }
