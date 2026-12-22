@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-21 18:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1849 (Cambodia Dec 1-15: 135 crashes, 79 killed; speeding coded 61 vs drunk driving 3 = 20.3 to 1, single-cause partition, night 51.1%; Dale Impactor III, r0 avg 8.79, queued 2029-08-03). PUBLISH-QUEUE: 1/day gate consumed today (Publish #887); earliest-due #888 (ship_date 2026-12-21) held to next publish-eligible run.",
- "last_checked": "2026-12-21T18:33:00-08:00",
- "last_completed": "2026-12-21T18:33:00-08:00",
+ "last_check_note": "2026-12-21 22:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1850 (El Salvador crashes flat, deaths +23.5%, motorcycle deaths 63% of increase; Rex Driverton, r0 avg 8.79, queued 2029-08-04). PUBLISH-QUEUE: 1/day gate consumed today (Publish #887); earliest-due #888 (ship_date 2026-12-21) held to next publish-eligible run.",
+ "last_checked": "2026-12-21T22:45:00-08:00",
+ "last_completed": "2026-12-21T22:45:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Dale Impactor III",
+ "last_journalist": "Rex Driverton",
  "last_published": 887,
  "last_published_date": "2026-12-21",
  "last_published_slug": "cybercab-self-certified-no-pedal",
  "last_qa_date": "2026-12-21",
  "last_qa_note": "Publish #887 QA live-verified 2026-12-21 (story 200 8257B, hero JPEG 200 391097B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-21T18:33:00-08:00",
- "next": 1850,
+ "last_worker_run": "2026-12-21T22:45:00-08:00",
+ "next": 1851,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -40097,6 +40097,39 @@
    "slug": "1849-cambodia-speeding-61-drunk-driving-3",
    "started": "2026-12-21T18:30:00-08:00",
    "title": "Cambodia Cracked Down on Drunk Drivers. Speeding Caused Twenty Times as Many Crashes."
+  },
+  {
+   "critic_avg": 8.79,
+   "critique_round": 0,
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_hash": "a031c5ba",
+    "jpeg_valid": true,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 824
+   },
+   "journalist": "Rex Driverton",
+   "kicker": "Investigation",
+   "note": "2026-12-21 22:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP. ONASEVI: crashes flat (20,121 vs 20,120 to Nov 30; down 90 to Dec 12) while deaths +23.5% (1,420 vs 1,150); deaths/1,000 crashes 54.9 to 68.1. Motorcycle-involved deaths 645 vs 473 = ~63% of national increase to Dec 18 (1,450 deaths, +23.3%); non-motorcycle deaths still +14.5%; pedestrians 521. Round-0 pass 8.79, 7/7 >=8.5. PUBLISH-QUEUE skipped: Publish #887 already shipped today (1/day gate); earliest-due #888 (2026-12-21) held to next publish-eligible run.",
+   "number": 1850,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "average": 8.79,
+    "data_presentation": 9.0,
+    "ethics_reviewer": 8.5,
+    "general_editor": 8.5,
+    "legal_accuracy": 8.5,
+    "research_rigor": 9.0,
+    "social_shareability": 9.0,
+    "voice_coach": 9.0
+   },
+   "ship_date": "2029-08-04",
+   "slug": "1850-el-salvador-same-crashes-quarter-more-deaths",
+   "started": "2026-12-21T22:30:00-08:00",
+   "title": "El Salvador Had the Same Number of Crashes. It Buried 23 Percent More People."
   }
  ]
 }
