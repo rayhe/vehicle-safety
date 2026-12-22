@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-22 12:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1857 (India same crashes as 2015, 38,214 more deaths, Vin Wreckage, r0 avg 8.79, queued SHIP_BLOCKED 2029-08-11). Publish-queue skipped: 1/day slot used by Publish #888 earlier Dec 22; earliest-due #889 (2026-12-22) held to next publish-eligible run.",
- "last_checked": "2026-12-22T12:30:00-08:00",
- "last_completed": "2026-12-22T12:30:00-08:00",
+ "last_check_note": "2026-12-22 14:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1858 (Queensland down 5 statewide, Brisbane down 15, rest up 10, Clara Rollover, r0 avg 8.77, queued SHIP_BLOCKED 2029-08-12). Publish-queue skipped: 1/day slot used by Publish #888 earlier Dec 22; earliest-due #889 (2026-12-22) held to next publish-eligible run.",
+ "last_checked": "2026-12-22T14:30:00-08:00",
+ "last_completed": "2026-12-22T14:30:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Vin Wreckage",
+ "last_journalist": "Clara Rollover",
  "last_published": 888,
  "last_published_date": "2026-12-22",
  "last_published_slug": "888-tesla-lateral-link-blame-the-driver-probe",
  "last_qa_date": "2026-12-22",
  "last_qa_note": "Publish #888 QA live-verified 2026-12-22 after deploy lag (initial 404s, then story 200 9033B, hero JPEG 200 322288B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-22T12:30:00-08:00",
- "next": 1858,
+ "last_worker_run": "2026-12-22T14:30:00-08:00",
+ "next": 1859,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -40406,6 +40406,42 @@
    "ship_date": "2029-08-11",
    "slug": "1857-india-same-crashes-38214-more-deaths",
    "title": "India Had About as Many Crashes as in 2015. They Killed 38,214 More People."
+  },
+  {
+   "avg_critic": 8.77,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1858-critic-panel-r0.md",
+    "hero": "drafts/1858-queensland-brisbane-down-15-rest-up-10.jpg",
+    "research": "drafts/1858-queensland-brisbane-down-15-rest-up-10-research.md",
+    "story": "drafts/1858-queensland-brisbane-down-15-rest-up-10.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_hash": "aa2448e4",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Clara Rollover",
+   "kicker": "The Gap",
+   "note": "2026-12-22 14:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP r0 avg 8.77, queued SHIP_BLOCKED 2029-08-12. Publish-queue skipped: 1/day slot used by Publish #888 earlier Dec 22; earliest-due #889 held to next publish-eligible run.",
+   "number": 1858,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.9,
+    "social_shareability": 8.6,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-08-12",
+   "slug": "1858-queensland-brisbane-down-15-rest-up-10",
+   "title": "Queensland Road Deaths Fell by Five. Brisbane Fell by Fifteen, So the Rest of the State Rose by Ten."
   }
  ]
 }
