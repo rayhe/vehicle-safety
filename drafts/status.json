@@ -1,24 +1,17 @@
 {
- "current": {
-  "journalist": "Axle McScatter",
-  "number": 1853,
-  "phase": "CRITIQUE",
-  "round": 0,
-  "slug": "1853-kenya-5181-road-deaths-88-percent-men",
-  "started": "2026-12-22T04:30:00-08:00"
- },
- "last_check_note": "2026-12-22 02:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1852 (MINI cluster recall 26V821, Korea rejected warranty extension, Clara Rollover, r0 avg 8.71, queued SHIP_BLOCKED 2029-08-06). Publish-queue skipped: 1/day slot used by Publish #888 earlier Dec 22; earliest-due #889 (2026-12-22) held to next publish-eligible run.",
- "last_checked": "2026-12-22T04:30:00-08:00",
- "last_completed": "2026-12-22T02:45:00-08:00",
+ "current": null,
+ "last_check_note": "2026-12-22 04:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1853 (Kenya NTSA 5,181 deaths, 88% men, Axle McScatter, r0 avg 8.67, queued SHIP_BLOCKED 2029-08-07). Publish-queue skipped: 1/day slot used by Publish #888 earlier Dec 22; earliest-due #889 (2026-12-22) held to next publish-eligible run.",
+ "last_checked": "2026-12-22T04:40:00-08:00",
+ "last_completed": "2026-12-22T04:40:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Clara Rollover",
+ "last_journalist": "Axle McScatter",
  "last_published": 888,
  "last_published_date": "2026-12-22",
  "last_published_slug": "888-tesla-lateral-link-blame-the-driver-probe",
  "last_qa_date": "2026-12-22",
  "last_qa_note": "Publish #888 QA live-verified 2026-12-22 after deploy lag (initial 404s, then story 200 9033B, hero JPEG 200 322288B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-22T04:35:00-08:00",
- "next": 1853,
+ "last_worker_run": "2026-12-22T04:40:00-08:00",
+ "next": 1854,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -40223,6 +40216,42 @@
    "slug": "1852-mini-cluster-recall-korea-warranty-rejected",
    "started": "2026-12-22T02:30:00-08:00",
    "title": "BMW Offered a Warranty Extension for 106,405 MINIs With Vanishing Speedometers. South Korea Said Recall Them."
+  },
+  {
+   "avg_critic": 8.67,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1853-critic-panel-r0.md",
+    "hero": "drafts/1853-kenya-5181-road-deaths-88-percent-men.jpg",
+    "research": "drafts/1853-kenya-5181-road-deaths-88-percent-men-research.md",
+    "story": "drafts/1853-kenya-5181-road-deaths-88-percent-men.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_hash": "3c56e57d",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Axle McScatter",
+   "kicker": "By The Numbers",
+   "note": "2026-12-22 04:30 run: RESEARCH+DRAFT+CRITIQUE r0 avg 8.67, queued SHIP_BLOCKED 2029-08-07. Publish-queue skipped: Publish #888 already shipped Dec 22 (1/day); earliest-due #889 held to next publish-eligible run.",
+   "number": 1853,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.8,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.5,
+    "research_rigor": 8.6,
+    "social_shareability": 8.7,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-08-07",
+   "slug": "1853-kenya-5181-road-deaths-88-percent-men",
+   "title": "Kenya Counted 5,181 Road Deaths Before Christmas. About 4,559 of Them Were Men."
   }
  ]
 }
