@@ -1,24 +1,17 @@
 {
- "current": {
-  "journalist": "Dale Impactor III",
-  "number": 1849,
-  "phase": "CRITIQUE",
-  "round": 0,
-  "slug": "1849-cambodia-speeding-61-drunk-driving-3",
-  "started": "2026-12-21T18:30:00-08:00"
- },
- "last_check_note": "2026-12-21 16:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1848 (Togo 529 deaths to mid-Dec; pedestrians 96/265 recorded involvements died = 36.2%, 6.5x two-wheel rate; deaths per 100 crashes 9.26 up despite totals down; Mia Crumplezone, r0 avg 8.80, queued 2029-08-02). PUBLISH-QUEUE: 1/day gate consumed today (Publish #887); earliest-due #888 (ship_date 2026-12-21) held to next publish-eligible run.",
- "last_checked": "2026-12-21T16:42:00-08:00",
- "last_completed": "2026-12-21T16:42:00-08:00",
+ "current": null,
+ "last_check_note": "2026-12-21 18:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1849 (Cambodia Dec 1-15: 135 crashes, 79 killed; speeding coded 61 vs drunk driving 3 = 20.3 to 1, single-cause partition, night 51.1%; Dale Impactor III, r0 avg 8.79, queued 2029-08-03). PUBLISH-QUEUE: 1/day gate consumed today (Publish #887); earliest-due #888 (ship_date 2026-12-21) held to next publish-eligible run.",
+ "last_checked": "2026-12-21T18:33:00-08:00",
+ "last_completed": "2026-12-21T18:33:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Mia Crumplezone",
+ "last_journalist": "Dale Impactor III",
  "last_published": 887,
  "last_published_date": "2026-12-21",
  "last_published_slug": "cybercab-self-certified-no-pedal",
  "last_qa_date": "2026-12-21",
  "last_qa_note": "Publish #887 QA live-verified 2026-12-21 (story 200 8257B, hero JPEG 200 391097B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-21T18:30:00-08:00",
- "next": 1849,
+ "last_worker_run": "2026-12-21T18:33:00-08:00",
+ "next": 1850,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -40061,6 +40054,49 @@
    "slug": "1848-togo-pedestrian-one-in-three-involved-dies",
    "started": "2026-12-21T16:30:00-08:00",
    "title": "Togo Counted 265 Pedestrians in Crashes. Ninety-Six of Them Died."
+  },
+  {
+   "avg_critic": 8.79,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1849-critic-panel-r0.md",
+    "hero": "drafts/1849-cambodia-speeding-61-drunk-driving-3.jpg",
+    "research": "drafts/1849-cambodia-speeding-61-drunk-driving-3-research.md",
+    "story": "drafts/1849-cambodia-speeding-61-drunk-driving-3.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "89ca08e3",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 81.8,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 9.1,
+    "rhythm_variance": 5638.7,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 1076
+   },
+   "journalist": "Dale Impactor III",
+   "kicker": "Sobriety Report",
+   "note": "2026-12-21 18:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP. Cambodia Interior Ministry Dec 1-15: 135 crashes, 79 killed, 205 injured; speeding coded 61 (45.2%) vs drunk driving 3 (2.2%), ratio 20.3 to 1, night 69 (51.1%); cause tables partition exactly in Dec and Nov (single-cause coding); Nov speeding 128/260 vs drunk 15/260; crashes/day Oct 7.06 to Dec 9.00 while deaths/crash fell 0.671 to 0.585; Dec 8-15 by subtraction 68 crashes, 42 deaths, 125 injuries, speeding share 47.1% after Dec 10 drunk-driving directive; WHO 2021 estimate about 3,100 vs about 1,700 national. r0 avg 8.79, gates pass incl rhythm. PUBLISH-QUEUE: 1/day gate consumed today (Publish #887); earliest-due #888 (2026-12-21) held to next publish-eligible run.",
+   "number": 1849,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 9.0,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.6,
+    "research_rigor": 8.9,
+    "social_shareability": 8.8,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-08-03",
+   "slug": "1849-cambodia-speeding-61-drunk-driving-3",
+   "started": "2026-12-21T18:30:00-08:00",
+   "title": "Cambodia Cracked Down on Drunk Drivers. Speeding Caused Twenty Times as Many Crashes."
   }
  ]
 }
