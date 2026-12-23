@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-23 12:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.79)/SHIP in one run. PBOT Dec 23 2026: 43 deaths thru Dec 22, motorcycle 16 vs pedestrian 13; ped down 7 from Dec 22 2025 snapshot (20 to 13), motorcycle up 9 from full-year 2025 (7 to 16, nine-day mismatch disclosed). Original: motorcycle share 37.2% vs NHTSA national 16% in 2024 (2.3x), combined ped+moto 67.4%, motorcycle excess 225% of net +4 increase, counterfactual total 34 if moto held at 7, non-moto 27 vs 32 full-year 2025. Hero JPEG visually verified. Publish-queue: 1/day gate consumed by #889 on 2026-12-23 PT; #890 due 2026-12-23 held by gate, no publish. Killed: Toyota Tundra/Sequoia hybrid recalls Dec 23 (debris #1776, camshaft #1507), MINI display (#1852), Ford CO lawsuits (#1631/#1662/#1683/#1684/#1701), Kenya toll (#1853), IIHS Dec 17 round (#1791/#1809).",
- "last_checked": "2026-12-23T12:30:00-08:00",
- "last_completed": "2026-12-23T12:30:00-08:00",
+ "last_check_note": "2026-12-23 14:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.76)/SHIP in one run. NHTSA ODI opened defect petition DP26017 Dec 22, 2026: 2021 Kia Seltos IVT loss/delay of motive power, 8 complaints, 0 crashes/injuries, estimated population 80,991. Original: 0.0099% cited rate, 1 per 10,124 vehicles; 8 cited = 11.4% of 70 powertrain-tagged complaints (409 total, 254 engine); petition received Oct 19, opened day 64, 120-day notice deadline Feb 16, 2027; SC199 emissions campaign vs two piston-ring safety recalls framing gap. Gates: em 0, banned 0, The 0.0%, rhythm PASS, hero JPEG 2048x1152 ?v=3ffab5c5 visually verified. Publish-queue: 1/day gate consumed by #889 on 2026-12-23 PT; #890 due 2026-12-23 held by gate, no publish. Killed: Toyota hybrid recalls Dec 23 (debris #1776, camshaft #1507), MINI display (#1852), Ford CO lawsuits, Lucid airbag (#1724/#1741), Mustang airbag door (#1804), North Dakota (#1861), Delaware (#1864), Ram brake booster (#1802), LA speed cameras (#1307).",
+ "last_checked": "2026-12-23T14:30:00-08:00",
+ "last_completed": "2026-12-23T14:30:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Axle McScatter",
+ "last_journalist": "Vin Wreckage",
  "last_published": 889,
  "last_published_date": "2026-12-23",
  "last_published_slug": "889-waymo-redacted-answers-santa-monica",
  "last_qa_date": "2026-12-23",
  "last_qa_note": "Publish #889 QA live-verified 2026-12-23 after deploy lag (initial 404s, then story 200 10882B via 308 to extensionless URL, hero JPEG 200 546850B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-23T12:30:00-08:00",
- "next": 1870,
+ "last_worker_run": "2026-12-23T14:30:00-08:00",
+ "next": 1871,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -40890,6 +40890,47 @@
    "ship_date": "2029-08-23",
    "slug": "1869-portland-motorcycle-deaths-pedestrian-flip",
    "title": "Portland Cut Pedestrian Deaths by Seven. Motorcycle Deaths Rose by Nine and Erased It."
+  },
+  {
+   "avg_critic": 8.76,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1870-kia-seltos-ivt-eight-complaints-80991-critic-panel-r0.md",
+    "hero": "drafts/1870-kia-seltos-ivt-eight-complaints-80991.jpg",
+    "research": "drafts/1870-kia-seltos-ivt-eight-complaints-80991-research.md",
+    "story": "drafts/1870-kia-seltos-ivt-eight-complaints-80991.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "3ffab5c5",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 63.0,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 14.8,
+    "rhythm_variance": 3858.1,
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Vin Wreckage",
+   "kicker": "Existential Dread",
+   "note": "2026-12-23 14:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.76)/SHIP in one run. NHTSA ODI opened defect petition DP26017 Dec 22, 2026: 2021 Kia Seltos IVT loss/delay of motive power, 8 complaints, 0 crashes/injuries, estimated population 80,991. Original: 0.0099% cited rate, 1 per 10,124 vehicles; 8 cited = 11.4% of 70 powertrain-tagged complaints (409 total, 254 engine); petition received Oct 19, opened day 64, 120-day notice deadline Feb 16, 2027; SC199 emissions campaign vs two piston-ring safety recalls framing gap. Gates: em 0, banned 0, The 0.0%, rhythm PASS, hero JPEG 2048x1152 ?v=3ffab5c5 visually verified. Publish-queue: 1/day gate consumed by #889 on 2026-12-23 PT; #890 due 2026-12-23 held by gate, no publish. Killed: Toyota hybrid recalls Dec 23 (debris #1776, camshaft #1507), MINI display (#1852), Ford CO lawsuits, Lucid airbag (#1724/#1741), Mustang airbag door (#1804), North Dakota (#1861), Delaware (#1864), Ram brake booster (#1802), LA speed cameras (#1307).",
+   "number": 1870,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.6,
+    "research_rigor": 8.8,
+    "social_shareability": 8.9,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-08-24",
+   "slug": "1870-kia-seltos-ivt-eight-complaints-80991",
+   "title": "Eight Owners Say Their Kia Seltos Transmissions Quit. NHTSA Must Decide on 80,991 SUVs by February 16."
   }
  ]
 }
