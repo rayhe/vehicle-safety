@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-23 10:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.77)/SHIP in one run. Mazda 26V809 (8126L), 142,024 cars, Takata PSPI-D desiccated PSAN remedy inflators installed 2016-2019 now recalled; Mazda6 63.7%. Original: remedy parts 7.4-10.8 years old, cars 16-24 years old, ten campaign filings touched population (4 install + 5 non-PSAN successor + this), Mazda followed shorter TK Global safe-life model it cannot validate vs Northrop Grumman, no other degradation evidence, 1% is portal placeholder not estimate, zero accidents/injuries, VINs searchable Dec 15 2026, letters by Feb 8 2027. Hero JPEG visually verified. Publish-queue: 1/day gate consumed by #889 on 2026-12-23 PT; #890 due 2026-12-23 held by gate, no publish. Killed: Toyota Tundra hybrid debris (#1776), MINI display (#1852), Ram curtain/ESC (#1792/#1793/#1836), Ford CO (#1631/#1662/#1684), IIHS Dec 17 round (#1791), Honda NC750X (#1837), Super Duty brake light (#1841).",
- "last_checked": "2026-12-23T10:30:00-08:00",
- "last_completed": "2026-12-23T10:30:00-08:00",
+ "last_check_note": "2026-12-23 12:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.79)/SHIP in one run. PBOT Dec 23 2026: 43 deaths thru Dec 22, motorcycle 16 vs pedestrian 13; ped down 7 from Dec 22 2025 snapshot (20 to 13), motorcycle up 9 from full-year 2025 (7 to 16, nine-day mismatch disclosed). Original: motorcycle share 37.2% vs NHTSA national 16% in 2024 (2.3x), combined ped+moto 67.4%, motorcycle excess 225% of net +4 increase, counterfactual total 34 if moto held at 7, non-moto 27 vs 32 full-year 2025. Hero JPEG visually verified. Publish-queue: 1/day gate consumed by #889 on 2026-12-23 PT; #890 due 2026-12-23 held by gate, no publish. Killed: Toyota Tundra/Sequoia hybrid recalls Dec 23 (debris #1776, camshaft #1507), MINI display (#1852), Ford CO lawsuits (#1631/#1662/#1683/#1684/#1701), Kenya toll (#1853), IIHS Dec 17 round (#1791/#1809).",
+ "last_checked": "2026-12-23T12:30:00-08:00",
+ "last_completed": "2026-12-23T12:30:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Mia Crumplezone",
+ "last_journalist": "Axle McScatter",
  "last_published": 889,
  "last_published_date": "2026-12-23",
  "last_published_slug": "889-waymo-redacted-answers-santa-monica",
  "last_qa_date": "2026-12-23",
  "last_qa_note": "Publish #889 QA live-verified 2026-12-23 after deploy lag (initial 404s, then story 200 10882B via 308 to extensionless URL, hero JPEG 200 546850B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-23T10:30:00-08:00",
- "next": 1869,
+ "last_worker_run": "2026-12-23T12:30:00-08:00",
+ "next": 1870,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -40848,6 +40848,48 @@
    "ship_date": "2029-08-22",
    "slug": "1868-mazda-takata-fix-recall-two-models",
    "title": "Mazda Recalled 142,024 Cars Because the Takata Fix Aged Out. It Picked the Shorter of Two Expiration Dates."
+  },
+  {
+   "avg_critic": 8.79,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1869-portland-motorcycle-deaths-pedestrian-flip-critic-panel-r0.md",
+    "hero": "drafts/1869-portland-motorcycle-deaths-pedestrian-flip.jpg",
+    "research": "drafts/1869-portland-motorcycle-deaths-pedestrian-flip-research.md",
+    "story": "drafts/1869-portland-motorcycle-deaths-pedestrian-flip.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "1920x1080",
+    "hero_hash": "f6927e14",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 66.7,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 8.3,
+    "rhythm_variance": 1738.0,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 914
+   },
+   "journalist": "Axle McScatter",
+   "kicker": "By The Numbers",
+   "note": "2026-12-23 12:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.79)/SHIP in one run. PBOT Dec 23 2026: 43 deaths thru Dec 22, motorcycle 16 vs pedestrian 13; ped down 7 from Dec 22 2025 snapshot (20 to 13), motorcycle up 9 from full-year 2025 (7 to 16, nine-day mismatch disclosed). Original: motorcycle share 37.2% vs NHTSA national 16% in 2024 (2.3x), combined ped+moto 67.4%, motorcycle excess 225% of net +4 increase, counterfactual total 34 if moto held at 7, non-moto 27 vs 32 full-year 2025. Hero JPEG visually verified. Publish-queue: 1/day gate consumed by #889 on 2026-12-23 PT; #890 due 2026-12-23 held by gate, no publish. Killed: Toyota Tundra/Sequoia hybrid recalls Dec 23 (debris #1776, camshaft #1507), MINI display (#1852), Ford CO lawsuits (#1631/#1662/#1683/#1684/#1701), Kenya toll (#1853), IIHS Dec 17 round (#1791/#1809).",
+   "number": 1869,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.8,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.9,
+    "social_shareability": 8.7,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-08-23",
+   "slug": "1869-portland-motorcycle-deaths-pedestrian-flip",
+   "title": "Portland Cut Pedestrian Deaths by Seven. Motorcycle Deaths Rose by Nine and Erased It."
   }
  ]
 }
