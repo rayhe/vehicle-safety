@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-22 22:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1862 (Canada 9.0% / US 9.7% over-limit confessions, home drinking 36.2%, Dale Impactor III, r0 avg 8.80, queued SHIP_BLOCKED 2029-08-16). Publish-queue skipped: 1/day slot used by Publish #888 earlier Dec 22; earliest-due #889 (2026-12-22) held to next publish-eligible run.",
- "last_checked": "2026-12-22T22:30:00-08:00",
- "last_completed": "2026-12-22T22:30:00-08:00",
+ "last_check_note": "2026-12-23 00:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP r0 avg 8.77, queued SHIP_BLOCKED 2029-08-17 (day after #1862). Angle: 13 Hino Le electric trucks, 100% defect estimate, Do Not Drive + Park Outside, all 13 unsold at dealers with title held by Hino; MINI 26V821 angle killed as exact duplicate of #1852. Publish-queue: #889 due 2026-12-22 published this run (0 prior publishes Dec 23 PT).",
+ "last_checked": "2026-12-23T00:30:00-08:00",
+ "last_completed": "2026-12-23T00:30:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Dale Impactor III",
+ "last_journalist": "Vin Wreckage",
  "last_published": 888,
  "last_published_date": "2026-12-22",
  "last_published_slug": "888-tesla-lateral-link-blame-the-driver-probe",
  "last_qa_date": "2026-12-22",
  "last_qa_note": "Publish #888 QA live-verified 2026-12-22 after deploy lag (initial 404s, then story 200 9033B, hero JPEG 200 322288B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-22T22:30:00-08:00",
- "next": 1863,
+ "last_worker_run": "2026-12-23T00:30:00-08:00",
+ "next": 1864,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -40601,6 +40601,47 @@
    "ship_date": "2029-08-16",
    "slug": "1862-one-in-ten-drivers-over-limit-home",
    "title": "One in Ten Drivers in Two Countries Admit Driving Over the Limit. More of Them Drank at Home Than at a Bar."
+  },
+  {
+   "avg_critic": 8.77,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1863-critic-panel-r0.md",
+    "hero": "drafts/1863-thirteen-electric-trucks-do-not-drive-no-drivers.jpg",
+    "research": "drafts/1863-thirteen-electric-trucks-do-not-drive-no-drivers-research.md",
+    "story": "drafts/1863-thirteen-electric-trucks-do-not-drive-no-drivers.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "e02c69ef",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 64.7,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 11.8,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 880
+   },
+   "journalist": "Vin Wreckage",
+   "kicker": "Existential Dread",
+   "note": "2026-12-23 00:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP r0 avg 8.77, queued SHIP_BLOCKED 2029-08-17 (day after #1862). Angle: 13 Hino Le electric trucks, 100% defect estimate, Do Not Drive + Park Outside, all 13 unsold at dealers with title held by Hino; MINI 26V821 angle killed as exact duplicate of #1852. Publish-queue: #889 due 2026-12-22 published this run (0 prior publishes Dec 23 PT).",
+   "number": 1863,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.7,
+    "research_rigor": 8.8,
+    "social_shareability": 8.7,
+    "voice_coach": 8.8
+   },
+   "ship_date": "2029-08-17",
+   "slug": "1863-thirteen-electric-trucks-do-not-drive-no-drivers",
+   "title": "Thirteen Electric Trucks Were Told Not to Drive. None of Them Has a Driver Yet."
   }
  ]
 }
