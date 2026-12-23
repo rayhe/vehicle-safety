@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-22 20:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1861 (ND deaths +13, speed deaths +13, Mia Crumplezone, r0 avg 8.79, queued SHIP_BLOCKED 2029-08-15). Publish-queue skipped: 1/day slot used by Publish #888 earlier Dec 22; earliest-due #889 (2026-12-22) held to next publish-eligible run.",
- "last_checked": "2026-12-22T20:30:00-08:00",
- "last_completed": "2026-12-22T20:30:00-08:00",
+ "last_check_note": "2026-12-22 22:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1862 (Canada 9.0% / US 9.7% over-limit confessions, home drinking 36.2%, Dale Impactor III, r0 avg 8.80, queued SHIP_BLOCKED 2029-08-16). Publish-queue skipped: 1/day slot used by Publish #888 earlier Dec 22; earliest-due #889 (2026-12-22) held to next publish-eligible run.",
+ "last_checked": "2026-12-22T22:30:00-08:00",
+ "last_completed": "2026-12-22T22:30:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Mia Crumplezone",
+ "last_journalist": "Dale Impactor III",
  "last_published": 888,
  "last_published_date": "2026-12-22",
  "last_published_slug": "888-tesla-lateral-link-blame-the-driver-probe",
  "last_qa_date": "2026-12-22",
  "last_qa_note": "Publish #888 QA live-verified 2026-12-22 after deploy lag (initial 404s, then story 200 9033B, hero JPEG 200 322288B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-22T20:30:00-08:00",
- "next": 1862,
+ "last_worker_run": "2026-12-22T22:30:00-08:00",
+ "next": 1863,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -40560,6 +40560,47 @@
    "ship_date": "2029-08-15",
    "slug": "1861-north-dakota-speed-deaths-entire-increase",
    "title": "North Dakota Traffic Deaths Rose by 13 This Year. Speed-Related Deaths Rose by Exactly 13."
+  },
+  {
+   "avg_critic": 8.8,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1862-critic-panel-r0.md",
+    "hero": "drafts/1862-one-in-ten-drivers-over-limit-home.jpg",
+    "research": "drafts/1862-one-in-ten-drivers-over-limit-home-research.md",
+    "story": "drafts/1862-one-in-ten-drivers-over-limit-home.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "f74e9385",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 71.4,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 9.5,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 912
+   },
+   "journalist": "Dale Impactor III",
+   "kicker": "Sobriety Report",
+   "note": "2026-12-22 22:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP r0 avg 8.80, queued SHIP_BLOCKED 2029-08-16 (day after #1861). Angle: Canada 9.0% and US 9.7% admit driving over limit (TIRF Dec 11, AAA Dec 14); Canadian concern 68.5% lowest in 20 years, below cellphones 72.1%; home drinking 36.2% vs bars 15.7%; support gradient police breath 92% vs own-car breath mandate 55%. Publish-queue skipped: 1/day slot used by Publish #888 earlier Dec 22; earliest-due #889 (2026-12-22) held to next publish-eligible run.",
+   "number": 1862,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.8,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.7,
+    "research_rigor": 8.9,
+    "social_shareability": 8.8,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-08-16",
+   "slug": "1862-one-in-ten-drivers-over-limit-home",
+   "title": "One in Ten Drivers in Two Countries Admit Driving Over the Limit. More of Them Drank at Home Than at a Bar."
   }
  ]
 }
