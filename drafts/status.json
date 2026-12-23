@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-22 18:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1860 (Ireland cyclist deaths 28 in 2025+2026-to-Dec-15 vs 14 across 2021+2022, Rex Driverton, r0 avg 8.81, queued SHIP_BLOCKED 2029-08-14). Publish-queue skipped: 1/day slot used by Publish #888 earlier Dec 22; earliest-due #889 (2026-12-22) held to next publish-eligible run.",
- "last_checked": "2026-12-22T18:30:00-08:00",
- "last_completed": "2026-12-22T18:30:00-08:00",
+ "last_check_note": "2026-12-22 20:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1861 (ND deaths +13, speed deaths +13, Mia Crumplezone, r0 avg 8.79, queued SHIP_BLOCKED 2029-08-15). Publish-queue skipped: 1/day slot used by Publish #888 earlier Dec 22; earliest-due #889 (2026-12-22) held to next publish-eligible run.",
+ "last_checked": "2026-12-22T20:30:00-08:00",
+ "last_completed": "2026-12-22T20:30:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Rex Driverton",
+ "last_journalist": "Mia Crumplezone",
  "last_published": 888,
  "last_published_date": "2026-12-22",
  "last_published_slug": "888-tesla-lateral-link-blame-the-driver-probe",
  "last_qa_date": "2026-12-22",
  "last_qa_note": "Publish #888 QA live-verified 2026-12-22 after deploy lag (initial 404s, then story 200 9033B, hero JPEG 200 322288B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-22T18:30:00-08:00",
- "next": 1861,
+ "last_worker_run": "2026-12-22T20:30:00-08:00",
+ "next": 1862,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -40519,6 +40519,47 @@
    "ship_date": "2029-08-14",
    "slug": "1860-ireland-cyclist-deaths-doubled-seven-to-fourteen",
    "title": "Ireland Lost Seven Cyclists in 2021 and Seven in 2022. It Has Lost Fourteen This Year, Matching All of 2025."
+  },
+  {
+   "avg_critic": 8.79,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1861-critic-panel-r0.md",
+    "hero": "drafts/1861-north-dakota-speed-deaths-entire-increase.jpg",
+    "research": "drafts/1861-north-dakota-speed-deaths-entire-increase-research.md",
+    "story": "drafts/1861-north-dakota-speed-deaths-entire-increase.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "f19bc65a",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 70.8,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 12.5,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 758
+   },
+   "journalist": "Mia Crumplezone",
+   "kicker": "Trend Watch",
+   "note": "2026-12-22 20:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP r0 avg 8.79, queued SHIP_BLOCKED 2029-08-15 (day after #1860). Angle: ND deaths 85 to 98 by Dec 17 (+13) and speed-related deaths 15 to 28 (+13), exact identity with causal caveat; interstate 80 mph vs two-lane geometry. Publish-queue skipped: 1/day slot used by Publish #888 earlier Dec 22; earliest-due #889 held to next publish-eligible run.",
+   "number": 1861,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.8,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.9,
+    "social_shareability": 8.6,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-08-15",
+   "slug": "1861-north-dakota-speed-deaths-entire-increase",
+   "title": "North Dakota Traffic Deaths Rose by 13 This Year. Speed-Related Deaths Rose by Exactly 13."
   }
  ]
 }
