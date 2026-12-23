@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-23 08:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP r0 avg 8.74, queued SHIP_BLOCKED 2029-08-21 (day after #1866). Angle: Hyundai 26V825, 14,801 vehicles, rear lower control arm crack/fracture; 98.4% Palisade/Palisade Hybrid built in 72-day window; 1% defect est (~148), 3 incidents, no crashes/injuries; Part 573 chronology dates triggering incident July 2025, before Oct 16 2025 production start, treated as likely clerical error; letters Feb 14 2027, VINs searchable Dec 21 2026. Hero JPEG visually verified. Publish-queue: 1/day gate already consumed by #889 on 2026-12-23 PT; #890 due 2026-12-23 held by gate, no publish.",
- "last_checked": "2026-12-23T08:30:00-08:00",
- "last_completed": "2026-12-23T08:30:00-08:00",
+ "last_check_note": "2026-12-23 10:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.77)/SHIP in one run. Mazda 26V809 (8126L), 142,024 cars, Takata PSPI-D desiccated PSAN remedy inflators installed 2016-2019 now recalled; Mazda6 63.7%. Original: remedy parts 7.4-10.8 years old, cars 16-24 years old, ten campaign filings touched population (4 install + 5 non-PSAN successor + this), Mazda followed shorter TK Global safe-life model it cannot validate vs Northrop Grumman, no other degradation evidence, 1% is portal placeholder not estimate, zero accidents/injuries, VINs searchable Dec 15 2026, letters by Feb 8 2027. Hero JPEG visually verified. Publish-queue: 1/day gate consumed by #889 on 2026-12-23 PT; #890 due 2026-12-23 held by gate, no publish. Killed: Toyota Tundra hybrid debris (#1776), MINI display (#1852), Ram curtain/ESC (#1792/#1793/#1836), Ford CO (#1631/#1662/#1684), IIHS Dec 17 round (#1791), Honda NC750X (#1837), Super Duty brake light (#1841).",
+ "last_checked": "2026-12-23T10:30:00-08:00",
+ "last_completed": "2026-12-23T10:30:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Rex Driverton",
+ "last_journalist": "Mia Crumplezone",
  "last_published": 889,
  "last_published_date": "2026-12-23",
  "last_published_slug": "889-waymo-redacted-answers-santa-monica",
  "last_qa_date": "2026-12-23",
  "last_qa_note": "Publish #889 QA live-verified 2026-12-23 after deploy lag (initial 404s, then story 200 10882B via 308 to extensionless URL, hero JPEG 200 546850B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-23T08:30:00-08:00",
- "next": 1868,
+ "last_worker_run": "2026-12-23T10:30:00-08:00",
+ "next": 1869,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -40808,6 +40808,46 @@
    "ship_date": "2029-08-21",
    "slug": "1867-hyundai-control-arm-timeline-before-cars-existed",
    "title": "Hyundai Recalled 14,801 Cars for Suspension Arms That Can Snap. Its Timeline Starts Before the Cars Existed."
+  },
+  {
+   "avg_critic": 8.77,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1868-critic-panel-r0.md",
+    "hero": "drafts/1868-mazda-takata-fix-recall-two-models.jpg",
+    "research": "drafts/1868-mazda-takata-fix-recall-two-models-research.md",
+    "story": "drafts/1868-mazda-takata-fix-recall-two-models.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "1920x1080",
+    "hero_hash": "de38e4e4",
+    "hero_jpeg": true,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 12.1,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 933
+   },
+   "journalist": "Mia Crumplezone",
+   "kicker": "Forensic Analysis",
+   "note": "2026-12-23 10:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.77)/SHIP in one run. Mazda 26V809 (8126L), 142,024 cars, Takata PSPI-D desiccated PSAN remedy inflators installed 2016-2019 now recalled; Mazda6 63.7%. Original: remedy parts 7.4-10.8 years old, cars 16-24 years old, ten campaign filings touched population (4 install + 5 non-PSAN successor + this), Mazda followed shorter TK Global safe-life model it cannot validate vs Northrop Grumman, no other degradation evidence, 1% is portal placeholder not estimate, zero accidents/injuries, VINs searchable Dec 15 2026, letters by Feb 8 2027. Hero JPEG visually verified. Publish-queue: 1/day gate consumed by #889 on 2026-12-23 PT; #890 due 2026-12-23 held by gate, no publish. Killed: Toyota Tundra hybrid debris (#1776), MINI display (#1852), Ram curtain/ESC (#1792/#1793/#1836), Ford CO (#1631/#1662/#1684), IIHS Dec 17 round (#1791), Honda NC750X (#1837), Super Duty brake light (#1841).",
+   "number": 1868,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.9,
+    "research_rigor": 8.8,
+    "social_shareability": 8.6,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-08-22",
+   "slug": "1868-mazda-takata-fix-recall-two-models",
+   "title": "Mazda Recalled 142,024 Cars Because the Takata Fix Aged Out. It Picked the Shorter of Two Expiration Dates."
   }
  ]
 }
