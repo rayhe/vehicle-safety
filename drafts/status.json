@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-22 16:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1859 (NZ deaths 298 vs 266 to Dec 20, September 27 vs 8 supplied 19 of 32 excess, Axle McScatter, r0 avg 8.76, queued SHIP_BLOCKED 2029-08-13). Publish-queue skipped: 1/day slot used by Publish #888 earlier Dec 22; earliest-due #889 (2026-12-22) held to next publish-eligible run.",
- "last_checked": "2026-12-22T16:30:00-08:00",
- "last_completed": "2026-12-22T16:30:00-08:00",
+ "last_check_note": "2026-12-22 18:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1860 (Ireland cyclist deaths 28 in 2025+2026-to-Dec-15 vs 14 across 2021+2022, Rex Driverton, r0 avg 8.81, queued SHIP_BLOCKED 2029-08-14). Publish-queue skipped: 1/day slot used by Publish #888 earlier Dec 22; earliest-due #889 (2026-12-22) held to next publish-eligible run.",
+ "last_checked": "2026-12-22T18:30:00-08:00",
+ "last_completed": "2026-12-22T18:30:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Axle McScatter",
+ "last_journalist": "Rex Driverton",
  "last_published": 888,
  "last_published_date": "2026-12-22",
  "last_published_slug": "888-tesla-lateral-link-blame-the-driver-probe",
  "last_qa_date": "2026-12-22",
  "last_qa_note": "Publish #888 QA live-verified 2026-12-22 after deploy lag (initial 404s, then story 200 9033B, hero JPEG 200 322288B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-22T16:30:00-08:00",
- "next": 1860,
+ "last_worker_run": "2026-12-22T18:30:00-08:00",
+ "next": 1861,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -40478,6 +40478,47 @@
    "ship_date": "2029-08-13",
    "slug": "1859-new-zealand-september-19-of-32-excess-deaths",
    "title": "New Zealand Road Deaths Rose by 32. September Alone Supplied 19 of Them."
+  },
+  {
+   "avg_critic": 8.81,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1860-critic-panel-r0.md",
+    "hero": "drafts/1860-ireland-cyclist-deaths-doubled-seven-to-fourteen.jpg",
+    "research": "drafts/1860-ireland-cyclist-deaths-doubled-seven-to-fourteen-research.md",
+    "story": "drafts/1860-ireland-cyclist-deaths-doubled-seven-to-fourteen.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "4fe9ae96",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 62.5,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 8.3,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 741
+   },
+   "journalist": "Rex Driverton",
+   "kicker": "The Gap",
+   "note": "2026-12-22 18:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP r0 avg 8.81, queued SHIP_BLOCKED 2029-08-14 (day after #1859). Angle: Ireland cyclist deaths 7 in 2021 and 7 in 2022, 14 in 2025 and 14 by Dec 15 2026, two-year windows 28 vs 14 exactly double with 2026 unfinished; Dublin exposure counterargument quantified. Publish-queue skipped: 1/day slot used by Publish #888 earlier Dec 22; earliest-due #889 held to next publish-eligible run.",
+   "number": 1860,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.9,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.9,
+    "social_shareability": 8.7,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-08-14",
+   "slug": "1860-ireland-cyclist-deaths-doubled-seven-to-fourteen",
+   "title": "Ireland Lost Seven Cyclists in 2021 and Seven in 2022. It Has Lost Fourteen This Year, Matching All of 2025."
   }
  ]
 }
