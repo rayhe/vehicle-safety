@@ -2,15 +2,15 @@
  "current": null,
  "last_check_note": "2026-12-23 02:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP r0 avg 8.80, queued SHIP_BLOCKED 2029-08-18 (day after #1863). Angle: Delaware deaths Jan1-Dec16 fell 114 to 110 while recorded belted occupant deaths fell 41 to 27 and unbelted rose 23 to 31 (unknown 1 to 6); unbelted share of known belt status 35.9% to 53.4% vs national 48% (2024); alcohol asterisk flagged as unusable trend. Hero JPEG visually verified. Publish-queue: 1/day gate already consumed by #889 on 2026-12-23 PT; #890 due 2026-12-23 held by gate, no publish.",
  "last_checked": "2026-12-23T02:30:00-08:00",
- "last_completed": "2026-12-23T02:30:00-08:00",
+ "last_completed": "2026-12-23T04:30:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Clara Rollover",
+ "last_journalist": "Axle McScatter",
  "last_published": 889,
  "last_published_date": "2026-12-23",
  "last_published_slug": "889-waymo-redacted-answers-santa-monica",
  "last_qa_date": "2026-12-23",
  "last_qa_note": "Publish #889 QA live-verified 2026-12-23 after deploy lag (initial 404s, then story 200 10882B via 308 to extensionless URL, hero JPEG 200 546850B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-23T02:30:00-08:00",
+ "last_worker_run": "2026-12-23T04:30:00-08:00",
  "next": 1865,
  "queue": [
   {
@@ -40684,6 +40684,48 @@
    "ship_date": "2029-08-18",
    "slug": "1864-delaware-unbelted-deaths-pass-belted",
    "title": "Delaware Traffic Deaths Fell by Four. Recorded Unbelted Occupants Now Outnumber Belted Ones Among the Dead."
+  },
+  {
+   "avg_critic": 8.81,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1865-critic-panel-r0.md",
+    "hero": "drafts/1865-south-carolina-deaths-fell-68-counties-rose.jpg",
+    "research": "drafts/1865-south-carolina-deaths-fell-68-counties-rose-research.md",
+    "story": "drafts/1865-south-carolina-deaths-fell-68-counties-rose.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "a54f7530",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 36.4,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 27.3,
+    "rhythm_variance": 8225.5,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 848
+   },
+   "journalist": "Axle McScatter",
+   "kicker": "The Gap",
+   "note": "2026-12-23 04:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP r0 avg 8.81, queued SHIP_BLOCKED 2029-08-19 (day after #1864). Angle: SC deaths Jan1-Dec20 fell 930 to 862 (-68) while 20 of 46 counties rose (+77) vs 24 down (-145); Spartanburg 68 still leads state despite 5th population, 17.9/100k vs Greenville 9.4; Darlington -21 is 31% of net decline; Clarendon doubled 10 to 21. Hero JPEG visually verified. Publish-queue: 1/day gate already consumed by #889 on 2026-12-23 PT; #890 due 2026-12-23 held by gate, no publish.",
+   "number": 1865,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.9,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.9,
+    "social_shareability": 8.7,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-08-19",
+   "slug": "1865-south-carolina-deaths-fell-68-counties-rose",
+   "title": "South Carolina Traffic Deaths Fell by 68. Twenty of Its 46 Counties Went the Other Way."
   }
  ]
 }
