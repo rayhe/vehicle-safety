@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-23 00:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP r0 avg 8.77, queued SHIP_BLOCKED 2029-08-17 (day after #1862). Angle: 13 Hino Le electric trucks, 100% defect estimate, Do Not Drive + Park Outside, all 13 unsold at dealers with title held by Hino; MINI 26V821 angle killed as exact duplicate of #1852. Publish-queue: #889 due 2026-12-22 published this run (0 prior publishes Dec 23 PT).",
- "last_checked": "2026-12-23T00:30:00-08:00",
- "last_completed": "2026-12-23T00:30:00-08:00",
+ "last_check_note": "2026-12-23 02:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP r0 avg 8.80, queued SHIP_BLOCKED 2029-08-18 (day after #1863). Angle: Delaware deaths Jan1-Dec16 fell 114 to 110 while recorded belted occupant deaths fell 41 to 27 and unbelted rose 23 to 31 (unknown 1 to 6); unbelted share of known belt status 35.9% to 53.4% vs national 48% (2024); alcohol asterisk flagged as unusable trend. Hero JPEG visually verified. Publish-queue: 1/day gate already consumed by #889 on 2026-12-23 PT; #890 due 2026-12-23 held by gate, no publish.",
+ "last_checked": "2026-12-23T02:30:00-08:00",
+ "last_completed": "2026-12-23T02:30:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Vin Wreckage",
+ "last_journalist": "Clara Rollover",
  "last_published": 889,
  "last_published_date": "2026-12-23",
  "last_published_slug": "889-waymo-redacted-answers-santa-monica",
  "last_qa_date": "2026-12-23",
  "last_qa_note": "Publish #889 QA live-verified 2026-12-23 after deploy lag (initial 404s, then story 200 10882B via 308 to extensionless URL, hero JPEG 200 546850B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-23T00:30:00-08:00",
- "next": 1864,
+ "last_worker_run": "2026-12-23T02:30:00-08:00",
+ "next": 1865,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -40642,6 +40642,48 @@
    "ship_date": "2029-08-17",
    "slug": "1863-thirteen-electric-trucks-do-not-drive-no-drivers",
    "title": "Thirteen Electric Trucks Were Told Not to Drive. None of Them Has a Driver Yet."
+  },
+  {
+   "avg_critic": 8.8,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1864-critic-panel-r0.md",
+    "hero": "drafts/1864-delaware-unbelted-deaths-pass-belted.jpg",
+    "research": "drafts/1864-delaware-unbelted-deaths-pass-belted-research.md",
+    "story": "drafts/1864-delaware-unbelted-deaths-pass-belted.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "bdfc2387",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 63.0,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 7.4,
+    "rhythm_variance": 6873.7,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 797
+   },
+   "journalist": "Clara Rollover",
+   "kicker": "The Ledger",
+   "note": "2026-12-23 02:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP r0 avg 8.80, queued SHIP_BLOCKED 2029-08-18 (day after #1863). Angle: Delaware deaths Jan1-Dec16 fell 114 to 110 while recorded belted occupant deaths fell 41 to 27 and unbelted rose 23 to 31 (unknown 1 to 6); unbelted share of known belt status 35.9% to 53.4% vs national 48% (2024); alcohol asterisk flagged as unusable trend. Hero JPEG visually verified. Publish-queue: 1/day gate already consumed by #889 on 2026-12-23 PT; #890 due 2026-12-23 held by gate, no publish.",
+   "number": 1864,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.9,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.8,
+    "social_shareability": 8.7,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-08-18",
+   "slug": "1864-delaware-unbelted-deaths-pass-belted",
+   "title": "Delaware Traffic Deaths Fell by Four. Recorded Unbelted Occupants Now Outnumber Belted Ones Among the Dead."
   }
  ]
 }
