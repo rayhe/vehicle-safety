@@ -1,24 +1,17 @@
 {
- "current": {
-  "journalist": "Clara Rollover",
-  "number": 1881,
-  "phase": "CRITIQUE",
-  "round": 0,
-  "slug": "1881-keystone-cooktop-flame-inverts-furnace-1180",
-  "started": "2026-12-24T12:30:00-08:00"
- },
- "last_check_note": "2026-12-24 10:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. Malaysia police figures to Parliament: drunk-driver fatal crashes 12/6,068 in 2024 (0.198%), 2/6,108 in 2025 (0.033%), 9/4,003 Jan-Aug 2026 (0.225%, 6.9x the 2025 rate). WHO/MIROS Kuala Lumpur alcohol involvement 23% of road deaths (2010 urban) and Hospital KL toxicology 127/523 sampled RTC deaths alcohol-only positive (24.3%, 2014-2016), both flagged as old selected samples, not national estimates. Even 1% true share = about 61 crashes, 30x recorded. Motorcyclists 4,542/6,581 deaths 2025 (69%), speeds 129-149 vs 110 limit, 2030 halving target about 3,084 vs 6,581 actual. Counterargument: 79% abstainers, 0.92L per capita, Section 44 10-15 years. R0 panel avg 8.71, all gates pass incl rhythm, hero JPEG visually verified. Queued SHIP_BLOCKED 2029-09-03 (day after latest). Publish-queue: 1/day gate already consumed by #890 today, skipped; earliest due #891 (2026-12-24) held by gate. Killed: Kenya 5,181 (#1853), MINI cluster (#1852), Palisade control arms (#1867), GM airbag 309 (#1866), Colorado impairment (#1714), NHTSA nine months (#1764).",
- "last_checked": "2026-12-24T10:30:00-08:00",
- "last_completed": "2026-12-24T10:30:00-08:00",
+ "current": null,
+ "last_check_note": "2026-12-24 12:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. Keystone 26V829/27-484: 1,180 2027 Coleman (745), Springdale (308) and Hideout (127) trailers, InVision cooktop directly above furnace in same cabinet, recess cabinet not entirely sealed from furnace cavity, simultaneous use may invert burner flame and raise fire risk. Estimated 95% with defect (about 1,121 units); 8 inverted-flame warranty claims Nov 24-Dec 10 (0.68% of population, 0.71% of estimated defective). Report Nov 24 to filing Dec 17 = 23 days, unshipped units held Dec 2, but owner letters planned Jan 20, 2027 (57 days after first report) and VINs searchable Jan 21, with no interim simultaneous-use instruction in the Dec 21 NHTSA acknowledgement. USFA 2018-2020: 4,200 RV fires/yr, 15 deaths, 125 injuries, 85% not self-propelled, cooking-area origin 7.7% (about 323/yr), equipment/heat-source cause 14.7% (about 617/yr, origin and cause not additive); NFPA 2018-2022 camper/RV 3,722 fires/yr cross-check. Filing states no fire/injury count. R0 panel avg 8.70, all gates pass incl rhythm after merging short punches, hero JPEG visually verified. Queued SHIP_BLOCKED 2029-09-04 (day after latest). Publish-queue: 1/day gate already consumed by Publish #890 today, skipped; earliest due #891 (2026-12-24, hero present) held by gate. Killed: Ford CO Dec 23 guidance (five queued Ford CO articles), Kenya 5,181 (#1853), IIHS Dec 17 TSP+ (prior kills), MINI cluster (#1852), Palisade arms (#1867), IC Bus 26V831 (prior IC Bus loss-of-power), BMW CE 02 labels 26V827, Hexagon Hino 26V824.",
+ "last_checked": "2026-12-24T12:30:00-08:00",
+ "last_completed": "2026-12-24T12:30:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Dale Impactor III",
+ "last_journalist": "Clara Rollover",
  "last_published": 890,
  "last_published_date": "2026-12-24",
  "last_published_slug": "890-ride-in-freedom-act",
  "last_qa_date": "2026-12-24",
  "last_qa_note": "Publish #890 QA live-verified 2026-12-24 after deploy lag (initial 404s, then story 200 9986B, hero JPEG 200 352349B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
  "last_worker_run": "2026-12-24T12:30:00-08:00",
- "next": 1881,
+ "next": 1882,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -41367,6 +41360,46 @@
    "ship_date": "2029-09-03",
    "slug": "1880-malaysia-two-drunk-driver-fatal-crashes-6108",
    "title": "Malaysia Recorded Two Drunk-Driver Fatal Crashes in 6,108. Toxicology Studies Found Alcohol in About One Death in Four."
+  },
+  {
+   "avg_critic": 8.7,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1881-keystone-cooktop-flame-inverts-furnace-1180-critic-panel-r0.md",
+    "hero": "drafts/1881-keystone-cooktop-flame-inverts-furnace-1180.jpg",
+    "research": "drafts/1881-keystone-cooktop-flame-inverts-furnace-1180-research.md",
+    "story": "drafts/1881-keystone-cooktop-flame-inverts-furnace-1180.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "9729677f",
+    "hero_jpeg": true,
+    "rhythm": "PASS var 2637.8/short 4.0%/long 60.0%",
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 1110
+   },
+   "journalist": "Clara Rollover",
+   "kicker": "Investigation",
+   "note": "2026-12-24 12:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. Keystone 26V829/27-484: 1,180 2027 Coleman (745), Springdale (308) and Hideout (127) trailers, InVision cooktop directly above furnace in same cabinet, recess cabinet not entirely sealed from furnace cavity, simultaneous use may invert burner flame and raise fire risk. Estimated 95% with defect (about 1,121 units); 8 inverted-flame warranty claims Nov 24-Dec 10 (0.68% of population, 0.71% of estimated defective). Report Nov 24 to filing Dec 17 = 23 days, unshipped units held Dec 2, but owner letters planned Jan 20, 2027 (57 days after first report) and VINs searchable Jan 21, with no interim simultaneous-use instruction in the Dec 21 NHTSA acknowledgement. USFA 2018-2020: 4,200 RV fires/yr, 15 deaths, 125 injuries, 85% not self-propelled, cooking-area origin 7.7% (about 323/yr), equipment/heat-source cause 14.7% (about 617/yr, origin and cause not additive); NFPA 2018-2022 camper/RV 3,722 fires/yr cross-check. Filing states no fire/injury count. R0 panel avg 8.70, all gates pass incl rhythm after merging short punches, hero JPEG visually verified. Queued SHIP_BLOCKED 2029-09-04 (day after latest). Publish-queue: 1/day gate already consumed by Publish #890 today, skipped; earliest due #891 (2026-12-24, hero present) held by gate. Killed: Ford CO Dec 23 guidance (five queued Ford CO articles), Kenya 5,181 (#1853), IIHS Dec 17 TSP+ (prior kills), MINI cluster (#1852), Palisade arms (#1867), IC Bus 26V831 (prior IC Bus loss-of-power), BMW CE 02 labels 26V827, Hexagon Hino 26V824.",
+   "number": 1881,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "average": 8.7,
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.6,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.7,
+    "social_shareability": 8.7,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-09-04",
+   "slug": "1881-keystone-cooktop-flame-inverts-furnace-1180",
+   "title": "Keystone Put the Cooktop Over the Furnace and Never Sealed the Cabinet. In 1,180 New Trailers, Running Both Can Flip the Flame."
   }
  ]
 }
