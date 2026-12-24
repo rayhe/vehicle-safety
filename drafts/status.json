@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-23 16:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.86)/SHIP in one run. NHTSA ODI opened audit query AQ26004 Dec 22, 2026 into UPPAbaby Mesa Max: 4 VOQs alleging cardiorespiratory distress / chin-to-chest slump in 2022-2024 seats, 3 of 4 after infant inlay removal; Aug 2024 two-piece foam kit mailed to all registered owners under comfort/fit language, kit linked from recalls page, ODI says no communications submitted to NHTSA. Original: 75% post-inlay share; 579.5 copy due Sep 9, 2024 if covered, 834 days before AQ opened; AQ21001 Knox audit opened Feb 23, 2021, 2,128 days earlier, closing noted no corrective actions; insert 4-11 lb is about 23% of 4-35 lb rated span. Gates: em 0, banned 0, The 0.0%, rhythm PASS (var 3007.9, short 12.5%, long 54.2%), hero JPEG 2048x1152 ?v=205d739b visually verified. Publish-queue: 1/day gate consumed by Publish #889 on 2026-12-23 PT; #890 due 2026-12-23 held by gate, no publish. Killed: IIHS Dec 17 round (#1791/#1796), Honda NC750X (#1837), Tesla DP23002 (#1685), Ford CO 704,152 (#1631/#1662), Ram curtain (#1792), MINI display (#1852), Hyundai control arms (#1867), Grand Design DP26016 (#1659), Iowa deaths (#1720), Sri Lanka (#1838), Kenya (#1853).",
- "last_checked": "2026-12-23T16:30:00-08:00",
- "last_completed": "2026-12-23T16:30:00-08:00",
+ "last_check_note": "2026-12-23 18:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.79)/SHIP in one run. Nissan recall 26V823: 13 US 2026 Rogues built Sep 1-4 2026, left cross-member bolts under-torqued, driver airbag may displace, FMVSS 208, 12-min 2-bolt fix. Yard audit Sep 8 found 139/609 loose (22.8%); recalled 13 = 9.4% of loose, 2.1% of audited; filing never states disposition of other yard cars. Stop-ship Sep 9, decision Dec 10 (93 days), letters Feb 5 2027 (150 days), outreach Dec 20; fleet remedy 26 bolts/2.6 dealer-hours. Gates: em 0, banned 0, The 0.0%, rhythm PASS (var 2335.3, short 14.8%, long 59.3%), hero JPEG 2048x1152 ?v=c44b9d4a visually verified. Publish-queue: 1/day gate consumed by Publish #889 on 2026-12-23 PT; #890 due 2026-12-23 held by gate, no publish. Killed: Toyota camshaft/debris (#1507/#1776), Ram curtain/ESC (#1792/#1793/#1802/#1836), MINI display (#1852), Hyundai arms (#1867), Mustang dash (#1829), Jeep coil, Takata desiccant, IIHS Dec 17, NSC holiday (#1806).",
+ "last_checked": "2026-12-23T18:30:00-08:00",
+ "last_completed": "2026-12-23T18:30:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Clara Rollover",
+ "last_journalist": "Mia Crumplezone",
  "last_published": 889,
  "last_published_date": "2026-12-23",
  "last_published_slug": "889-waymo-redacted-answers-santa-monica",
  "last_qa_date": "2026-12-23",
  "last_qa_note": "Publish #889 QA live-verified 2026-12-23 after deploy lag (initial 404s, then story 200 10882B via 308 to extensionless URL, hero JPEG 200 546850B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-23T16:30:00-08:00",
- "next": 1872,
+ "last_worker_run": "2026-12-23T18:30:00-08:00",
+ "next": 1873,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -40974,6 +40974,49 @@
    "ship_date": "2029-08-25",
    "slug": "1871-uppababy-mesa-max-foam-kit-audit",
    "title": "UPPAbaby Mailed Foam Pads for Babies Slumping Chin-to-Chest. It Never Told NHTSA."
+  },
+  {
+   "avg_critic": 8.79,
+   "critique_round": 0,
+   "files": [
+    "drafts/1872-nissan-rogue-139-loose-13-recalled.html",
+    "drafts/1872-nissan-rogue-139-loose-13-recalled.jpg",
+    "drafts/1872-nissan-rogue-139-loose-13-recalled-research.md",
+    "drafts/1872-nissan-rogue-139-loose-13-recalled-critic-panel-r0.md"
+   ],
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_hash": "c44b9d4a",
+    "jpeg_valid": true,
+    "sentence_rhythm": {
+     "long_pct": 59.3,
+     "passed": true,
+     "short_pct": 14.8,
+     "variance": 2335.3
+    },
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Mia Crumplezone",
+   "kicker": "Investigation",
+   "note": "2026-12-23 18:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.79)/SHIP in one run. Nissan recall 26V823: 13 US 2026 Rogues built Sep 1-4 2026, left cross-member bolts under-torqued, driver airbag may displace, FMVSS 208, 12-min 2-bolt fix. Yard audit Sep 8 found 139/609 loose (22.8%); recalled 13 = 9.4% of loose, 2.1% of audited; filing never states disposition of other yard cars. Stop-ship Sep 9, decision Dec 10 (93 days), letters Feb 5 2027 (150 days), outreach Dec 20; fleet remedy 26 bolts/2.6 dealer-hours. Gates: em 0, banned 0, The 0.0%, rhythm PASS (var 2335.3, short 14.8%, long 59.3%), hero JPEG 2048x1152 ?v=c44b9d4a visually verified. Publish-queue: 1/day gate consumed by Publish #889 on 2026-12-23 PT; #890 due 2026-12-23 held by gate, no publish. Killed: Toyota camshaft/debris (#1507/#1776), Ram curtain/ESC (#1792/#1793/#1802/#1836), MINI display (#1852), Hyundai arms (#1867), Mustang dash (#1829), Jeep coil, Takata desiccant, IIHS Dec 17, NSC holiday (#1806).",
+   "number": 1872,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "average": 8.79,
+    "data_presentation": 8.6,
+    "ethics_reviewer": 9.0,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.9,
+    "research_rigor": 8.9,
+    "social_shareability": 8.6,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-08-26",
+   "slug": "1872-nissan-rogue-139-loose-13-recalled",
+   "title": "Nissan Found 139 Rogues With Loose Dashboard Bolts in Its Own Yard. It Recalled 13."
   }
  ]
 }
