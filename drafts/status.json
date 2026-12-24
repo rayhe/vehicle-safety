@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-23 22:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. BMW 26V820: 97 MY2027 X5 40 xDrive, 2.5% defect estimate (about 2.4 vehicles), rear seat backrest bracket may not be attached to spec (Yanfeng, bolt 9 148 299); loose bracket found at plant Nov 12 2026, delivery stop Dec 4, recall decision Dec 9, filed Dec 16, owner letters/VIN search Feb 5 2027 (85 days after detection). Angle: three production windows in BMW paperwork (Part 573 Jul 8-Nov 22 2026; delivery stop Aug 31-Nov 22; SIB 52 08 26 table Aug 31-Nov 11), blank cause/warning fields, FAQ says keep driving and do not wait. R0 panel avg 8.67. Publish-queue: 1/day gate consumed by Publish #889 on 2026-12-23 PT; #890 due 2026-12-23 held by gate, no publish.",
- "last_checked": "2026-12-23T22:30:00-08:00",
- "last_completed": "2026-12-23T22:30:00-08:00",
+ "last_check_note": "2026-12-24 00:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. Winnebago 26V837: 1,568 Ekko/Navion/View, 100% estimated defect, sourced FAKRA extension cable omitted connector seal Mercedes-Benz guidelines specify; 71 warranty claims (4.5% of population), no crashes/injuries known, remedy under development, owner letters Feb 16 2027 (109 days after Oct 30 customer contact, exactly 60 days after filing). R0 panel avg 8.71, rhythm fixed pre-score (short 21.4% to 5.7%). Queued SHIP_BLOCKED 2029-08-29 (day after latest). Publish-queue: published #890 today (earliest due 2026-12-23, hero-ready); 1/day gate now consumed.",
+ "last_checked": "2026-12-24T00:30:00-08:00",
+ "last_completed": "2026-12-24T00:30:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Rex Driverton",
+ "last_journalist": "Mia Crumplezone",
  "last_published": 890,
  "last_published_date": "2026-12-24",
  "last_published_slug": "890-ride-in-freedom-act",
  "last_qa_date": "2026-12-23",
  "last_qa_note": "Publish #889 QA live-verified 2026-12-23 after deploy lag (initial 404s, then story 200 10882B via 308 to extensionless URL, hero JPEG 200 546850B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-23T22:30:00-08:00",
- "next": 1875,
+ "last_worker_run": "2026-12-24T00:30:00-08:00",
+ "next": 1876,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -41104,6 +41104,50 @@
    "ship_date": "2029-08-28",
    "slug": "1874-bmw-x5-three-production-windows-one-loose-bracket",
    "title": "BMW Recalled 97 X5s for a Loose Seat Bracket. Its Own Paperwork Gives Three Different Build Windows."
+  },
+  {
+   "avg_critic": 8.71,
+   "created": "2026-12-24",
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1875-winnebago-camera-cable-missing-seal-1568-critic-panel-r0.md",
+    "hero": "drafts/1875-winnebago-camera-cable-missing-seal-1568.jpg",
+    "research": "drafts/1875-winnebago-camera-cable-missing-seal-1568-research.md",
+    "story": "drafts/1875-winnebago-camera-cable-missing-seal-1568.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "18ae99ca",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 54.3,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 5.7,
+    "rhythm_variance": 639.9,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 912
+   },
+   "journalist": "Mia Crumplezone",
+   "kicker": "Investigation",
+   "note": "2026-12-24 00:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. Winnebago 26V837: 1,568 Ekko/Navion/View, 100% estimated defect, sourced FAKRA extension cable omitted connector seal Mercedes-Benz guidelines specify; 71 warranty claims (4.5% of population), no crashes/injuries known, remedy under development, owner letters Feb 16 2027 (109 days after Oct 30 customer contact, exactly 60 days after filing). R0 panel avg 8.71, rhythm fixed pre-score (short 21.4% to 5.7%). Queued SHIP_BLOCKED 2029-08-29 (day after latest). Publish-queue: published #890 today (earliest due 2026-12-23, hero-ready); 1/day gate now consumed.",
+   "number": 1875,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "average": 8.71,
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.8,
+    "social_shareability": 8.5,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-08-29",
+   "slug": "1875-winnebago-camera-cable-missing-seal-1568",
+   "title": "Mercedes Specified the Seal. Winnebago's Camera Cable Left It Out in 1,568 Motorhomes."
   }
  ]
 }
