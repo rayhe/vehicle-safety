@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-24 00:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. Winnebago 26V837: 1,568 Ekko/Navion/View, 100% estimated defect, sourced FAKRA extension cable omitted connector seal Mercedes-Benz guidelines specify; 71 warranty claims (4.5% of population), no crashes/injuries known, remedy under development, owner letters Feb 16 2027 (109 days after Oct 30 customer contact, exactly 60 days after filing). R0 panel avg 8.71, rhythm fixed pre-score (short 21.4% to 5.7%). Queued SHIP_BLOCKED 2029-08-29 (day after latest). Publish-queue: published #890 today (earliest due 2026-12-23, hero-ready); 1/day gate now consumed.",
- "last_checked": "2026-12-24T00:30:00-08:00",
- "last_completed": "2026-12-24T00:30:00-08:00",
+ "last_check_note": "2026-12-24 02:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. Autocar 26V832: 738 ACX Xpeditor refuse trucks, 100% estimated defect, side radar false positives train operators to ignore real warnings; factory test failure Mar 26 2026, investigation Sep 9 (167 days later), whole truck shipped to ZF Oct 21, recall decision Dec 10 (259 days), root cause undetermined, option discontinued Dec 17, owner letters Feb 12-15 2027 (323 days after first failure), no known complaints/claims. R0 panel avg 8.73, rhythm fixed pre-score (short 18.8% to 12.9%). Queued SHIP_BLOCKED 2029-08-30 (day after latest). Publish-queue: 1/day gate already consumed by #890 today, skipped.",
+ "last_checked": "2026-12-24T02:30:00-08:00",
+ "last_completed": "2026-12-24T02:30:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Mia Crumplezone",
+ "last_journalist": "Axle McScatter",
  "last_published": 890,
  "last_published_date": "2026-12-24",
  "last_published_slug": "890-ride-in-freedom-act",
  "last_qa_date": "2026-12-24",
  "last_qa_note": "Publish #890 QA live-verified 2026-12-24 after deploy lag (initial 404s, then story 200 9986B, hero JPEG 200 352349B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-24T00:30:00-08:00",
- "next": 1876,
+ "last_worker_run": "2026-12-24T02:30:00-08:00",
+ "next": 1877,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -41148,6 +41148,50 @@
    "ship_date": "2029-08-29",
    "slug": "1875-winnebago-camera-cable-missing-seal-1568",
    "title": "Mercedes Specified the Seal. Winnebago's Camera Cable Left It Out in 1,568 Motorhomes."
+  },
+  {
+   "avg_critic": 8.73,
+   "created": "2026-12-24",
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1876-autocar-radar-cried-wolf-738-critic-panel-r0.md",
+    "hero": "drafts/1876-autocar-radar-cried-wolf-738.jpg",
+    "research": "drafts/1876-autocar-radar-cried-wolf-738-research.md",
+    "story": "drafts/1876-autocar-radar-cried-wolf-738.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "4a919387",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 58.1,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 12.9,
+    "rhythm_variance": 925.8,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 905
+   },
+   "journalist": "Axle McScatter",
+   "kicker": "Investigation",
+   "note": "2026-12-24 02:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. Autocar 26V832: 738 ACX Xpeditor refuse trucks, 100% estimated defect, side radar false positives train operators to ignore real warnings; factory test failure Mar 26 2026, investigation Sep 9 (167 days later), whole truck shipped to ZF Oct 21, recall decision Dec 10 (259 days), root cause undetermined, option discontinued Dec 17, owner letters Feb 12-15 2027 (323 days after first failure), no known complaints/claims. R0 panel avg 8.73, rhythm fixed pre-score (short 18.8% to 12.9%). Queued SHIP_BLOCKED 2029-08-30 (day after latest). Publish-queue: 1/day gate already consumed by #890 today, skipped.",
+   "number": 1876,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "average": 8.73,
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.8,
+    "social_shareability": 8.6,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-08-30",
+   "slug": "1876-autocar-radar-cried-wolf-738",
+   "title": "The Radar Cried Wolf on 738 Garbage Trucks. Autocar Still Does Not Know Why."
   }
  ]
 }
