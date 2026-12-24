@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-23 20:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.76)/SHIP in one run. Volvo recall 26V828: 2 VNRE trucks (2024 built Aug 9 2023, 2025 built Mar 12 2024), 100% defect estimate, BorgWarner Akasol Gen 3 remedy batteries from 23V280 with liquid residue. Oct 2026 recertification paperwork review found 5 suspect packs; Nov borescope videos confirmed; 3 under supplier/OEM control, 2 (40%) in customer trucks. May 6 2026 parked thermal event to Dec 17 filing 225 days, filing to Feb 12 2027 owner letters 57 days, total 282. Per-pack 86.4 kWh from filed 600V/144Ah. Filing never links May 6 event to recalled trucks or moisture cause; no accidents/injuries. Gates: em 0, banned 0, The 1.9%, rhythm PASS (var 1819.0, short 7.7%, long 65.4%), hero JPEG 2048x1152 ?v=a4e15636 visually verified. Publish-queue: 1/day gate consumed by Publish #889 on 2026-12-23 PT; #890 due 2026-12-23 held by gate, no publish. Killed: BMW X5 97 rear-seat brackets 26V820 (held as alternate), Toyota camshaft/debris, Ram curtain/ESC, Jeep coil, IIHS Dec 17, Tesla sudden-acceleration (covered #1658/#1685).",
- "last_checked": "2026-12-23T20:30:00-08:00",
- "last_completed": "2026-12-23T20:30:00-08:00",
+ "last_check_note": "2026-12-23 22:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. BMW 26V820: 97 MY2027 X5 40 xDrive, 2.5% defect estimate (about 2.4 vehicles), rear seat backrest bracket may not be attached to spec (Yanfeng, bolt 9 148 299); loose bracket found at plant Nov 12 2026, delivery stop Dec 4, recall decision Dec 9, filed Dec 16, owner letters/VIN search Feb 5 2027 (85 days after detection). Angle: three production windows in BMW paperwork (Part 573 Jul 8-Nov 22 2026; delivery stop Aug 31-Nov 22; SIB 52 08 26 table Aug 31-Nov 11), blank cause/warning fields, FAQ says keep driving and do not wait. R0 panel avg 8.67. Publish-queue: 1/day gate consumed by Publish #889 on 2026-12-23 PT; #890 due 2026-12-23 held by gate, no publish.",
+ "last_checked": "2026-12-23T22:30:00-08:00",
+ "last_completed": "2026-12-23T22:30:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Vin Wreckage",
+ "last_journalist": "Rex Driverton",
  "last_published": 889,
  "last_published_date": "2026-12-23",
  "last_published_slug": "889-waymo-redacted-answers-santa-monica",
  "last_qa_date": "2026-12-23",
  "last_qa_note": "Publish #889 QA live-verified 2026-12-23 after deploy lag (initial 404s, then story 200 10882B via 308 to extensionless URL, hero JPEG 200 546850B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-23T20:30:00-08:00",
- "next": 1874,
+ "last_worker_run": "2026-12-23T22:30:00-08:00",
+ "next": 1875,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -41060,6 +41060,49 @@
    "ship_date": "2029-08-27",
    "slug": "1873-volvo-five-suspect-batteries-two-customer-trucks",
    "title": "Volvo Found Five Suspect Batteries From Its Last Recall. Two Were Already in Customer Trucks."
+  },
+  {
+   "avg_critic": 8.67,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1874-bmw-x5-three-production-windows-one-loose-bracket-critic-panel-r0.md",
+    "hero": "drafts/1874-bmw-x5-three-production-windows-one-loose-bracket.jpg",
+    "research": "drafts/1874-bmw-x5-three-production-windows-one-loose-bracket-research.md",
+    "story": "drafts/1874-bmw-x5-three-production-windows-one-loose-bracket.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "f54b2179",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 65.5,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 10.3,
+    "rhythm_variance": 1015.7,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 1097
+   },
+   "journalist": "Rex Driverton",
+   "kicker": "Investigation",
+   "note": "2026-12-23 22:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. BMW 26V820: 97 MY2027 X5 40 xDrive, 2.5% defect estimate (about 2.4 vehicles), rear seat backrest bracket may not be attached to spec (Yanfeng, bolt 9 148 299); loose bracket found at plant Nov 12 2026, delivery stop Dec 4, recall decision Dec 9, filed Dec 16, owner letters/VIN search Feb 5 2027 (85 days after detection). Angle: three production windows in BMW paperwork (Part 573 Jul 8-Nov 22 2026; delivery stop Aug 31-Nov 22; SIB 52 08 26 table Aug 31-Nov 11), blank cause/warning fields, FAQ says keep driving and do not wait. R0 panel avg 8.67. Publish-queue: 1/day gate consumed by Publish #889 on 2026-12-23 PT; #890 due 2026-12-23 held by gate, no publish.",
+   "number": 1874,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "average": 8.67,
+    "data_presentation": 8.6,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.7,
+    "social_shareability": 8.5,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-08-28",
+   "slug": "1874-bmw-x5-three-production-windows-one-loose-bracket",
+   "title": "BMW Recalled 97 X5s for a Loose Seat Bracket. Its Own Paperwork Gives Three Different Build Windows."
   }
  ]
 }
