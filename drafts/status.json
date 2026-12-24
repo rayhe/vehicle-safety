@@ -1,7 +1,13 @@
 {
- "current": null,
+ "current": {
+  "journalist": "Dale Impactor III",
+  "number": 1880,
+  "phase": "DRAFT",
+  "slug": "1880-malaysia-two-drunk-driver-fatal-crashes-6108",
+  "started": "2026-12-24T10:30:00-08:00"
+ },
  "last_check_note": "2026-12-24 08:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. Finland 2025 road deaths counted three official ways: OTI 170 excl medical emergencies (154 crashes, +15 vs 2024), StatFin preliminary 180, EC final 193; spread 23 = 13.5% of low count, definitions differ (3-day vs 30-day vs CARE final). 43/105 dead car/van occupants unbelted (41.0%), boards estimate ~20 survivable belted, more than the +15 increase; helmet counterfactual ~6 more. Jan-Nov 2026 preliminary deaths 162 (-8) but injured 2,896 (+40), injured per death 16.8 to 17.9; e-bike 6 of 12 cyclist deaths vs 2 of 20 full-2025, small numbers flagged. R0 panel avg 8.74, all gates pass, hero JPEG visually verified. Queued SHIP_BLOCKED 2029-09-02 (day after latest). Publish-queue: 1/day gate already consumed by #890 today, skipped; earliest due #891 (2026-12-24) held by gate. Killed: Ram curtain/booster (#1792/#1793/#1802/#1836), NC750X (#1837), Mustang airbag door (#1804), IIHS Dec17 eight TSP+ (#1791/#1809), Maryland Nov (#1713/#1729), Nevada Nov (#1760), Seltos IVT (#1870), Volvo batteries (#1873).",
- "last_checked": "2026-12-24T08:30:00-08:00",
+ "last_checked": "2026-12-24T10:30:00-08:00",
  "last_completed": "2026-12-24T08:30:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
  "last_journalist": "Rex Driverton",
@@ -10,7 +16,7 @@
  "last_published_slug": "890-ride-in-freedom-act",
  "last_qa_date": "2026-12-24",
  "last_qa_note": "Publish #890 QA live-verified 2026-12-24 after deploy lag (initial 404s, then story 200 9986B, hero JPEG 200 352349B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-24T08:30:00-08:00",
+ "last_worker_run": "2026-12-24T10:30:00-08:00",
  "next": 1880,
  "queue": [
   {
