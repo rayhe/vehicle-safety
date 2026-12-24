@@ -1,17 +1,10 @@
 {
- "current": {
-  "journalist": "Mia Crumplezone",
-  "number": 1882,
-  "phase": "CRITIQUE",
-  "round": 0,
-  "slug": "1882-lucid-air-passenger-airbag-stud-joint-27826",
-  "started": "2026-12-24T14:30:00-08:00"
- },
- "last_check_note": "2026-12-24 12:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. Keystone 26V829/27-484: 1,180 2027 Coleman (745), Springdale (308) and Hideout (127) trailers, InVision cooktop directly above furnace in same cabinet, recess cabinet not entirely sealed from furnace cavity, simultaneous use may invert burner flame and raise fire risk. Estimated 95% with defect (about 1,121 units); 8 inverted-flame warranty claims Nov 24-Dec 10 (0.68% of population, 0.71% of estimated defective). Report Nov 24 to filing Dec 17 = 23 days, unshipped units held Dec 2, but owner letters planned Jan 20, 2027 (57 days after first report) and VINs searchable Jan 21, with no interim simultaneous-use instruction in the Dec 21 NHTSA acknowledgement. USFA 2018-2020: 4,200 RV fires/yr, 15 deaths, 125 injuries, 85% not self-propelled, cooking-area origin 7.7% (about 323/yr), equipment/heat-source cause 14.7% (about 617/yr, origin and cause not additive); NFPA 2018-2022 camper/RV 3,722 fires/yr cross-check. Filing states no fire/injury count. R0 panel avg 8.70, all gates pass incl rhythm after merging short punches, hero JPEG visually verified. Queued SHIP_BLOCKED 2029-09-04 (day after latest). Publish-queue: 1/day gate already consumed by Publish #890 today, skipped; earliest due #891 (2026-12-24, hero present) held by gate. Killed: Ford CO Dec 23 guidance (five queued Ford CO articles), Kenya 5,181 (#1853), IIHS Dec 17 TSP+ (prior kills), MINI cluster (#1852), Palisade arms (#1867), IC Bus 26V831 (prior IC Bus loss-of-power), BMW CE 02 labels 26V827, Hexagon Hino 26V824.",
- "last_checked": "2026-12-24T12:30:00-08:00",
- "last_completed": "2026-12-24T12:30:00-08:00",
- "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Clara Rollover",
+ "current": null,
+ "last_check_note": "2026-12-24 14:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1882 (Lucid 26V803/SR-26-07-0: 27,826 Air 2022-2026 built Oct 2021-Jul 23 2026, Joyson passenger airbag modules May 2021-Jun 2026, excess residual stud length from out-of-spec clinch force, est 16% defective = about 4,452, 6.25 inspections per expected defective, no warning, no known claims/crashes/injuries. Found May-Jun 2026 deployment-testing a new instrument panel wrap; July tests with production panels pointed to joint; containment Jul 20-23, PSWG Aug-Nov, decision Dec 1, filing Dec 8, phased, owner letters Feb 1 2027 = 55 days post-filing, VIN-search date blank in filing. Mia Crumplezone, r0 avg 8.69, all hard gates pass incl rhythm, hero JPEG visually verified. Queued SHIP_BLOCKED 2029-09-05 (day after latest). Publish-queue: 1/day gate already consumed by Publish #890 today, skipped; earliest due #891 (2026-12-24, hero present) held by gate. Killed as duplicates: Toyota hybrid 26V816/817 (#1776), Honda NC750X 26V819 (#1837), MINI 26V821 (#1852), Palisade arms 26V825 (#1867), Mustang 26V814 (#1829), Ram 26V805/807 (#1792/#1793), Topolino 26V802 (#1754), WA toll (#1828), Kenya 5,181 (#1853).",
+ "last_checked": "2026-12-24T14:30:00-08:00",
+ "last_completed": "2026-12-24T14:30:00-08:00",
+ "last_completed_date": "2026-12-24",
+ "last_journalist": "Mia Crumplezone",
  "last_published": 890,
  "last_published_date": "2026-12-24",
  "last_published_slug": "890-ride-in-freedom-act",
@@ -41407,6 +41400,52 @@
    "ship_date": "2029-09-04",
    "slug": "1881-keystone-cooktop-flame-inverts-furnace-1180",
    "title": "Keystone Put the Cooktop Over the Furnace and Never Sealed the Cabinet. In 1,180 New Trailers, Running Both Can Flip the Flame."
+  },
+  {
+   "avg_critic": 8.69,
+   "created": "2026-12-24",
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1882-lucid-air-passenger-airbag-stud-joint-27826-critic-panel-r0.md",
+    "hero": "drafts/1882-lucid-air-passenger-airbag-stud-joint-27826.jpg",
+    "research": "drafts/1882-lucid-air-passenger-airbag-stud-joint-27826-research.md",
+    "story": "drafts/1882-lucid-air-passenger-airbag-stud-joint-27826.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "1920x1080",
+    "hero_hash": "979e3835",
+    "hero_jpeg": true,
+    "sentence_rhythm": {
+     "long_pct": 68.0,
+     "passed": true,
+     "short_pct": 8.0,
+     "variance": 4188.0
+    },
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 1274
+   },
+   "journalist": "Mia Crumplezone",
+   "kicker": "Investigation",
+   "note": "2026-12-24 14:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1882 (Lucid 26V803/SR-26-07-0: 27,826 Air 2022-2026 built Oct 2021-Jul 23 2026, Joyson passenger airbag modules May 2021-Jun 2026, excess residual stud length from out-of-spec clinch force, est 16% defective = about 4,452, 6.25 inspections per expected defective, no warning, no known claims/crashes/injuries. Found May-Jun 2026 deployment-testing a new instrument panel wrap; July tests with production panels pointed to joint; containment Jul 20-23, PSWG Aug-Nov, decision Dec 1, filing Dec 8, phased, owner letters Feb 1 2027 = 55 days post-filing, VIN-search date blank in filing. Mia Crumplezone, r0 avg 8.69, all hard gates pass incl rhythm, hero JPEG visually verified. Queued SHIP_BLOCKED 2029-09-05 (day after latest). Publish-queue: 1/day gate already consumed by Publish #890 today, skipped; earliest due #891 (2026-12-24, hero present) held by gate. Killed as duplicates: Toyota hybrid 26V816/817 (#1776), Honda NC750X 26V819 (#1837), MINI 26V821 (#1852), Palisade arms 26V825 (#1867), Mustang 26V814 (#1829), Ram 26V805/807 (#1792/#1793), Topolino 26V802 (#1754), WA toll (#1828), Kenya 5,181 (#1853).",
+   "number": 1882,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "average": 8.69,
+    "data_presentation": 8.6,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.6,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.7,
+    "social_shareability": 8.6,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-09-05",
+   "slug": "1882-lucid-air-passenger-airbag-stud-joint-27826",
+   "title": "Lucid Found the Airbag Defect Testing a New Dashboard Wrap. It Had Been Shipping Since 2021, in 27,826 Cars."
   }
  ]
 }
