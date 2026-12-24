@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-24 02:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. Autocar 26V832: 738 ACX Xpeditor refuse trucks, 100% estimated defect, side radar false positives train operators to ignore real warnings; factory test failure Mar 26 2026, investigation Sep 9 (167 days later), whole truck shipped to ZF Oct 21, recall decision Dec 10 (259 days), root cause undetermined, option discontinued Dec 17, owner letters Feb 12-15 2027 (323 days after first failure), no known complaints/claims. R0 panel avg 8.73, rhythm fixed pre-score (short 18.8% to 12.9%). Queued SHIP_BLOCKED 2029-08-30 (day after latest). Publish-queue: 1/day gate already consumed by #890 today, skipped.",
- "last_checked": "2026-12-24T02:30:00-08:00",
- "last_completed": "2026-12-24T02:30:00-08:00",
+ "last_check_note": "2026-12-24 04:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. Altec 26V836: 176 AN (2018-2026) and AA (2020-2022) aerial devices, nylon hose protection sleeve may cross insulating section and conduct electricity; letters Feb 12 2027 (56 days after Dec 18 report), no park-it advisory, remedy inspect/remove covering. R0 panel avg 8.70, rhythm fixed pre-score (short 16.7% to 9.1%). Queued SHIP_BLOCKED 2029-08-31 (day after latest). Publish-queue: 1/day gate already consumed by #890 today, skipped; earliest due #891 (2026-12-24) held by gate.",
+ "last_checked": "2026-12-24T04:30:00-08:00",
+ "last_completed": "2026-12-24T04:30:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Axle McScatter",
+ "last_journalist": "Vin Wreckage",
  "last_published": 890,
  "last_published_date": "2026-12-24",
  "last_published_slug": "890-ride-in-freedom-act",
  "last_qa_date": "2026-12-24",
  "last_qa_note": "Publish #890 QA live-verified 2026-12-24 after deploy lag (initial 404s, then story 200 9986B, hero JPEG 200 352349B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-24T02:30:00-08:00",
- "next": 1877,
+ "last_worker_run": "2026-12-24T04:30:00-08:00",
+ "next": 1878,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -41192,6 +41192,50 @@
    "ship_date": "2029-08-30",
    "slug": "1876-autocar-radar-cried-wolf-738",
    "title": "The Radar Cried Wolf on 738 Garbage Trucks. Autocar Still Does Not Know Why."
+  },
+  {
+   "avg_critic": 8.7,
+   "created": "2026-12-24",
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1877-altec-sleeve-bridges-insulation-176-critic-panel-r0.md",
+    "hero": "drafts/1877-altec-sleeve-bridges-insulation-176.jpg",
+    "research": "drafts/1877-altec-sleeve-bridges-insulation-176-research.md",
+    "story": "drafts/1877-altec-sleeve-bridges-insulation-176.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "f0f72d40",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 68.2,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 9.1,
+    "rhythm_variance": 1180.9,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 720
+   },
+   "journalist": "Vin Wreckage",
+   "kicker": "Existential Dread",
+   "note": "2026-12-24 04:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. Altec 26V836: 176 AN (2018-2026) and AA (2020-2022) aerial devices, nylon hose protection sleeve may cross insulating section and conduct electricity; letters Feb 12 2027 (56 days after Dec 18 report), no park-it advisory, remedy inspect/remove covering. R0 panel avg 8.70, rhythm fixed pre-score (short 16.7% to 9.1%). Queued SHIP_BLOCKED 2029-08-31 (day after latest). Publish-queue: 1/day gate already consumed by #890 today, skipped; earliest due #891 (2026-12-24) held by gate.",
+   "number": 1877,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "average": 8.7,
+    "data_presentation": 8.6,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.7,
+    "social_shareability": 8.6,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-08-31",
+   "slug": "1877-altec-sleeve-bridges-insulation-176",
+   "title": "A Protective Sleeve Was Supposed to Guard the Hoses. On 176 Bucket Trucks It Bridges the Insulation."
   }
  ]
 }
