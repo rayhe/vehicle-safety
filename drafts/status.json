@@ -1,24 +1,17 @@
 {
- "current": {
-  "journalist": "Dale Impactor III",
-  "number": 1880,
-  "phase": "CRITIQUE",
-  "round": 0,
-  "slug": "1880-malaysia-two-drunk-driver-fatal-crashes-6108",
-  "started": "2026-12-24T10:30:00-08:00"
- },
- "last_check_note": "2026-12-24 08:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. Finland 2025 road deaths counted three official ways: OTI 170 excl medical emergencies (154 crashes, +15 vs 2024), StatFin preliminary 180, EC final 193; spread 23 = 13.5% of low count, definitions differ (3-day vs 30-day vs CARE final). 43/105 dead car/van occupants unbelted (41.0%), boards estimate ~20 survivable belted, more than the +15 increase; helmet counterfactual ~6 more. Jan-Nov 2026 preliminary deaths 162 (-8) but injured 2,896 (+40), injured per death 16.8 to 17.9; e-bike 6 of 12 cyclist deaths vs 2 of 20 full-2025, small numbers flagged. R0 panel avg 8.74, all gates pass, hero JPEG visually verified. Queued SHIP_BLOCKED 2029-09-02 (day after latest). Publish-queue: 1/day gate already consumed by #890 today, skipped; earliest due #891 (2026-12-24) held by gate. Killed: Ram curtain/booster (#1792/#1793/#1802/#1836), NC750X (#1837), Mustang airbag door (#1804), IIHS Dec17 eight TSP+ (#1791/#1809), Maryland Nov (#1713/#1729), Nevada Nov (#1760), Seltos IVT (#1870), Volvo batteries (#1873).",
+ "current": null,
+ "last_check_note": "2026-12-24 10:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. Malaysia police figures to Parliament: drunk-driver fatal crashes 12/6,068 in 2024 (0.198%), 2/6,108 in 2025 (0.033%), 9/4,003 Jan-Aug 2026 (0.225%, 6.9x the 2025 rate). WHO/MIROS Kuala Lumpur alcohol involvement 23% of road deaths (2010 urban) and Hospital KL toxicology 127/523 sampled RTC deaths alcohol-only positive (24.3%, 2014-2016), both flagged as old selected samples, not national estimates. Even 1% true share = about 61 crashes, 30x recorded. Motorcyclists 4,542/6,581 deaths 2025 (69%), speeds 129-149 vs 110 limit, 2030 halving target about 3,084 vs 6,581 actual. Counterargument: 79% abstainers, 0.92L per capita, Section 44 10-15 years. R0 panel avg 8.71, all gates pass incl rhythm, hero JPEG visually verified. Queued SHIP_BLOCKED 2029-09-03 (day after latest). Publish-queue: 1/day gate already consumed by #890 today, skipped; earliest due #891 (2026-12-24) held by gate. Killed: Kenya 5,181 (#1853), MINI cluster (#1852), Palisade control arms (#1867), GM airbag 309 (#1866), Colorado impairment (#1714), NHTSA nine months (#1764).",
  "last_checked": "2026-12-24T10:30:00-08:00",
- "last_completed": "2026-12-24T08:30:00-08:00",
+ "last_completed": "2026-12-24T10:30:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Rex Driverton",
+ "last_journalist": "Dale Impactor III",
  "last_published": 890,
  "last_published_date": "2026-12-24",
  "last_published_slug": "890-ride-in-freedom-act",
  "last_qa_date": "2026-12-24",
  "last_qa_note": "Publish #890 QA live-verified 2026-12-24 after deploy lag (initial 404s, then story 200 9986B, hero JPEG 200 352349B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
  "last_worker_run": "2026-12-24T10:30:00-08:00",
- "next": 1880,
+ "next": 1881,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -41327,6 +41320,46 @@
    "ship_date": "2029-09-02",
    "slug": "1879-finland-three-counts-170-180-193-seatbelts",
    "title": "Finland Counted 2025 Road Deaths Three Ways: 170, 180 and 193. Seatbelts Alone Could Have Erased the Increase."
+  },
+  {
+   "avg_critic": 8.71,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1880-malaysia-two-drunk-driver-fatal-crashes-6108-critic-panel-r0.md",
+    "hero": "drafts/1880-malaysia-two-drunk-driver-fatal-crashes-6108.jpg",
+    "research": "drafts/1880-malaysia-two-drunk-driver-fatal-crashes-6108-research.md",
+    "story": "drafts/1880-malaysia-two-drunk-driver-fatal-crashes-6108.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "4851ce73",
+    "hero_jpeg": true,
+    "rhythm": "PASS var 3920/short 4.3%/long 69.6%",
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 910
+   },
+   "journalist": "Dale Impactor III",
+   "kicker": "Sobriety Report",
+   "note": "2026-12-24 10:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. Malaysia police figures to Parliament: drunk-driver fatal crashes 12/6,068 in 2024 (0.198%), 2/6,108 in 2025 (0.033%), 9/4,003 Jan-Aug 2026 (0.225%, 6.9x the 2025 rate). WHO/MIROS Kuala Lumpur alcohol involvement 23% of road deaths (2010 urban) and Hospital KL toxicology 127/523 sampled RTC deaths alcohol-only positive (24.3%, 2014-2016), both flagged as old selected samples, not national estimates. Even 1% true share = about 61 crashes, 30x recorded. Motorcyclists 4,542/6,581 deaths 2025 (69%), speeds 129-149 vs 110 limit, 2030 halving target about 3,084 vs 6,581 actual. Counterargument: 79% abstainers, 0.92L per capita, Section 44 10-15 years. R0 panel avg 8.71, all gates pass incl rhythm, hero JPEG visually verified. Queued SHIP_BLOCKED 2029-09-03 (day after latest). Publish-queue: 1/day gate already consumed by #890 today, skipped; earliest due #891 (2026-12-24) held by gate. Killed: Kenya 5,181 (#1853), MINI cluster (#1852), Palisade control arms (#1867), GM airbag 309 (#1866), Colorado impairment (#1714), NHTSA nine months (#1764).",
+   "number": 1880,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "average": 8.71,
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.6,
+    "research_rigor": 8.8,
+    "social_shareability": 8.8,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-09-03",
+   "slug": "1880-malaysia-two-drunk-driver-fatal-crashes-6108",
+   "title": "Malaysia Recorded Two Drunk-Driver Fatal Crashes in 6,108. Toxicology Studies Found Alcohol in About One Death in Four."
   }
  ]
 }
