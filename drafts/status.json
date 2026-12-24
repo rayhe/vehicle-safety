@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-24 06:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. Land Rover 26V830/D178: 15,107 MY2027 Range Rover (6,924) and Sport (8,183, 54.2%) built Aug 10-Nov 11 2026 (93 days, about 162/day scale), rear toe links missed heat treatment at Tier-2 under ZF Lemforder, quarantine leaked, ZF alert Nov 16, escape confirmed Dec 10, filed Dec 17, VINs searchable Dec 31, letters Feb 12 2027 (57 days), zero US claims/crashes/injuries, no park-it. Original: three-campaign structural chain 25V514 knuckles 121,509 + 26V613 subframe 1,073 + 26V830 toe links, different components/generations stated. R0 panel avg 8.70. Queued SHIP_BLOCKED 2029-09-01 (day after latest). Publish-queue: 1/day gate already consumed by #890 today, skipped; earliest due #891 (2026-12-24) held by gate. Killed: IC Bus EVSB 26V831 (fifth recall, duplicates queued #1645 four-recall piece), BMW CE 02 labels 26V827, Keystone cooktop 26V829, Jayco/Highland labels 26V834/835.",
- "last_checked": "2026-12-24T06:30:00-08:00",
- "last_completed": "2026-12-24T06:30:00-08:00",
+ "last_check_note": "2026-12-24 08:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. Finland 2025 road deaths counted three official ways: OTI 170 excl medical emergencies (154 crashes, +15 vs 2024), StatFin preliminary 180, EC final 193; spread 23 = 13.5% of low count, definitions differ (3-day vs 30-day vs CARE final). 43/105 dead car/van occupants unbelted (41.0%), boards estimate ~20 survivable belted, more than the +15 increase; helmet counterfactual ~6 more. Jan-Nov 2026 preliminary deaths 162 (-8) but injured 2,896 (+40), injured per death 16.8 to 17.9; e-bike 6 of 12 cyclist deaths vs 2 of 20 full-2025, small numbers flagged. R0 panel avg 8.74, all gates pass, hero JPEG visually verified. Queued SHIP_BLOCKED 2029-09-02 (day after latest). Publish-queue: 1/day gate already consumed by #890 today, skipped; earliest due #891 (2026-12-24) held by gate. Killed: Ram curtain/booster (#1792/#1793/#1802/#1836), NC750X (#1837), Mustang airbag door (#1804), IIHS Dec17 eight TSP+ (#1791/#1809), Maryland Nov (#1713/#1729), Nevada Nov (#1760), Seltos IVT (#1870), Volvo batteries (#1873).",
+ "last_checked": "2026-12-24T08:30:00-08:00",
+ "last_completed": "2026-12-24T08:30:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Clara Rollover",
+ "last_journalist": "Rex Driverton",
  "last_published": 890,
  "last_published_date": "2026-12-24",
  "last_published_slug": "890-ride-in-freedom-act",
  "last_qa_date": "2026-12-24",
  "last_qa_note": "Publish #890 QA live-verified 2026-12-24 after deploy lag (initial 404s, then story 200 9986B, hero JPEG 200 352349B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-24T06:30:00-08:00",
- "next": 1879,
+ "last_worker_run": "2026-12-24T08:30:00-08:00",
+ "next": 1880,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -41280,6 +41280,46 @@
    "ship_date": "2029-09-01",
    "slug": "1878-range-rover-toe-links-skipped-heat-treatment-15107",
    "title": "A Supplier Skipped Heat Treatment on 15,107 New Range Rovers. Their Rear Toe Links Can Bend or Break."
+  },
+  {
+   "avg_critic": 8.74,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1879-finland-three-counts-170-180-193-seatbelts-critic-panel-r0.md",
+    "hero": "drafts/1879-finland-three-counts-170-180-193-seatbelts.jpg",
+    "research": "drafts/1879-finland-three-counts-170-180-193-seatbelts-research.md",
+    "story": "drafts/1879-finland-three-counts-170-180-193-seatbelts.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "1920x1280",
+    "hero_hash": "e176d8ec",
+    "hero_jpeg": true,
+    "rhythm": "PASS var 3206/short 12.0%/long 64.0%",
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 924
+   },
+   "journalist": "Rex Driverton",
+   "kicker": "By The Numbers",
+   "note": "2026-12-24 08:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. Finland 2025 road deaths counted three official ways: OTI 170 excl medical emergencies (154 crashes, +15 vs 2024), StatFin preliminary 180, EC final 193; spread 23 = 13.5% of low count, definitions differ (3-day vs 30-day vs CARE final). 43/105 dead car/van occupants unbelted (41.0%), boards estimate ~20 survivable belted, more than the +15 increase; helmet counterfactual ~6 more. Jan-Nov 2026 preliminary deaths 162 (-8) but injured 2,896 (+40), injured per death 16.8 to 17.9; e-bike 6 of 12 cyclist deaths vs 2 of 20 full-2025, small numbers flagged. R0 panel avg 8.74, all gates pass, hero JPEG visually verified. Queued SHIP_BLOCKED 2029-09-02 (day after latest). Publish-queue: 1/day gate already consumed by #890 today, skipped; earliest due #891 (2026-12-24) held by gate. Killed: Ram curtain/booster (#1792/#1793/#1802/#1836), NC750X (#1837), Mustang airbag door (#1804), IIHS Dec17 eight TSP+ (#1791/#1809), Maryland Nov (#1713/#1729), Nevada Nov (#1760), Seltos IVT (#1870), Volvo batteries (#1873).",
+   "number": 1879,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "average": 8.74,
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.8,
+    "social_shareability": 8.7,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-09-02",
+   "slug": "1879-finland-three-counts-170-180-193-seatbelts",
+   "title": "Finland Counted 2025 Road Deaths Three Ways: 170, 180 and 193. Seatbelts Alone Could Have Erased the Increase."
   }
  ]
 }
