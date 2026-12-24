@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-23 18:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.79)/SHIP in one run. Nissan recall 26V823: 13 US 2026 Rogues built Sep 1-4 2026, left cross-member bolts under-torqued, driver airbag may displace, FMVSS 208, 12-min 2-bolt fix. Yard audit Sep 8 found 139/609 loose (22.8%); recalled 13 = 9.4% of loose, 2.1% of audited; filing never states disposition of other yard cars. Stop-ship Sep 9, decision Dec 10 (93 days), letters Feb 5 2027 (150 days), outreach Dec 20; fleet remedy 26 bolts/2.6 dealer-hours. Gates: em 0, banned 0, The 0.0%, rhythm PASS (var 2335.3, short 14.8%, long 59.3%), hero JPEG 2048x1152 ?v=c44b9d4a visually verified. Publish-queue: 1/day gate consumed by Publish #889 on 2026-12-23 PT; #890 due 2026-12-23 held by gate, no publish. Killed: Toyota camshaft/debris (#1507/#1776), Ram curtain/ESC (#1792/#1793/#1802/#1836), MINI display (#1852), Hyundai arms (#1867), Mustang dash (#1829), Jeep coil, Takata desiccant, IIHS Dec 17, NSC holiday (#1806).",
- "last_checked": "2026-12-23T18:30:00-08:00",
- "last_completed": "2026-12-23T18:30:00-08:00",
+ "last_check_note": "2026-12-23 20:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.76)/SHIP in one run. Volvo recall 26V828: 2 VNRE trucks (2024 built Aug 9 2023, 2025 built Mar 12 2024), 100% defect estimate, BorgWarner Akasol Gen 3 remedy batteries from 23V280 with liquid residue. Oct 2026 recertification paperwork review found 5 suspect packs; Nov borescope videos confirmed; 3 under supplier/OEM control, 2 (40%) in customer trucks. May 6 2026 parked thermal event to Dec 17 filing 225 days, filing to Feb 12 2027 owner letters 57 days, total 282. Per-pack 86.4 kWh from filed 600V/144Ah. Filing never links May 6 event to recalled trucks or moisture cause; no accidents/injuries. Gates: em 0, banned 0, The 1.9%, rhythm PASS (var 1819.0, short 7.7%, long 65.4%), hero JPEG 2048x1152 ?v=a4e15636 visually verified. Publish-queue: 1/day gate consumed by Publish #889 on 2026-12-23 PT; #890 due 2026-12-23 held by gate, no publish. Killed: BMW X5 97 rear-seat brackets 26V820 (held as alternate), Toyota camshaft/debris, Ram curtain/ESC, Jeep coil, IIHS Dec 17, Tesla sudden-acceleration (covered #1658/#1685).",
+ "last_checked": "2026-12-23T20:30:00-08:00",
+ "last_completed": "2026-12-23T20:30:00-08:00",
  "last_completed_date": "2026-12-19T06:30:00-08:00",
- "last_journalist": "Mia Crumplezone",
+ "last_journalist": "Vin Wreckage",
  "last_published": 889,
  "last_published_date": "2026-12-23",
  "last_published_slug": "889-waymo-redacted-answers-santa-monica",
  "last_qa_date": "2026-12-23",
  "last_qa_note": "Publish #889 QA live-verified 2026-12-23 after deploy lag (initial 404s, then story 200 10882B via 308 to extensionless URL, hero JPEG 200 546850B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-23T18:30:00-08:00",
- "next": 1873,
+ "last_worker_run": "2026-12-23T20:30:00-08:00",
+ "next": 1874,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -41017,6 +41017,49 @@
    "ship_date": "2029-08-26",
    "slug": "1872-nissan-rogue-139-loose-13-recalled",
    "title": "Nissan Found 139 Rogues With Loose Dashboard Bolts in Its Own Yard. It Recalled 13."
+  },
+  {
+   "avg_critic": 8.76,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1873-volvo-five-suspect-batteries-two-customer-trucks-critic-panel-r0.md",
+    "hero": "drafts/1873-volvo-five-suspect-batteries-two-customer-trucks.jpg",
+    "research": "drafts/1873-volvo-five-suspect-batteries-two-customer-trucks-research.md",
+    "story": "drafts/1873-volvo-five-suspect-batteries-two-customer-trucks.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_hash": "a4e15636",
+    "jpeg_valid": true,
+    "sentence_rhythm": {
+     "long_pct": 65.4,
+     "passed": true,
+     "short_pct": 7.7,
+     "variance": 1819.0
+    },
+    "style_css": true,
+    "the_starters_pct": 1.9
+   },
+   "journalist": "Vin Wreckage",
+   "kicker": "Existential Dread",
+   "note": "2026-12-23 20:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.76)/SHIP in one run. Volvo recall 26V828: 2 VNRE trucks (2024 built Aug 9 2023, 2025 built Mar 12 2024), 100% defect estimate, BorgWarner Akasol Gen 3 remedy batteries from 23V280 with liquid residue. Oct 2026 recertification paperwork review found 5 suspect packs; Nov borescope videos confirmed; 3 under supplier/OEM control, 2 (40%) in customer trucks. May 6 2026 parked thermal event to Dec 17 filing 225 days, filing to Feb 12 2027 owner letters 57 days, total 282. Per-pack 86.4 kWh from filed 600V/144Ah. Filing never links May 6 event to recalled trucks or moisture cause; no accidents/injuries. Gates: em 0, banned 0, The 1.9%, rhythm PASS (var 1819.0, short 7.7%, long 65.4%), hero JPEG 2048x1152 ?v=a4e15636 visually verified. Publish-queue: 1/day gate consumed by Publish #889 on 2026-12-23 PT; #890 due 2026-12-23 held by gate, no publish. Killed: BMW X5 97 rear-seat brackets 26V820 (held as alternate), Toyota camshaft/debris, Ram curtain/ESC, Jeep coil, IIHS Dec 17, Tesla sudden-acceleration (covered #1658/#1685).",
+   "number": 1873,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "average": 8.76,
+    "data_presentation": 8.6,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.9,
+    "research_rigor": 8.8,
+    "social_shareability": 8.6,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-08-27",
+   "slug": "1873-volvo-five-suspect-batteries-two-customer-trucks",
+   "title": "Volvo Found Five Suspect Batteries From Its Last Recall. Two Were Already in Customer Trucks."
   }
  ]
 }
