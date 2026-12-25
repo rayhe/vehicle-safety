@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-25 06:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1890 label recalls 737 queued 2029-09-13. Publish-queue skipped, 1/day gate consumed by Publish #893 today; #894 due 2026-12-26.",
- "last_checked": "2026-12-25T06:30:00-08:00",
- "last_completed": "2026-12-25T06:30:00-08:00",
+ "last_check_note": "2026-12-25 08:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1891 IIHS final round queued 2029-09-14. Publish-queue skipped, 1/day gate consumed by Publish #893 today; #894 due 2026-12-26.",
+ "last_checked": "2026-12-25T08:30:00-08:00",
+ "last_completed": "2026-12-25T08:30:00-08:00",
  "last_completed_date": "2026-12-25",
- "last_journalist": "Vin Wreckage",
+ "last_journalist": "Axle McScatter",
  "last_published": 893,
  "last_published_date": "2026-12-25",
  "last_published_slug": "893-bluecruise-ntsb-toxicology-report",
  "last_qa_date": "2026-12-25",
  "last_qa_note": "Publish #893 QA live-verified 2026-12-25: story 200 (9834B, via 308 to extensionless URL), hero JPEG 200 382951B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
- "last_worker_run": "2026-12-25T06:30:00-08:00",
- "next": 1891,
+ "last_worker_run": "2026-12-25T08:30:00-08:00",
+ "next": 1892,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -41754,6 +41754,45 @@
    "ship_date": "2029-09-13",
    "slug": "1890-label-recalls-737-bmw-jayco",
    "title": "737 Vehicles Were Recalled for Their Labels. BMW Printed the Truth Too Small. Jayco Printed the Wrong Numbers."
+  },
+  {
+   "avg_critic": 8.73,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1891-critic-panel-r0.md",
+    "hero": "drafts/1891-iihs-final-round-eight-plus-eleven-nothing.jpg",
+    "research": "drafts/1891-iihs-final-round-eight-plus-eleven-nothing-research.md",
+    "story": "drafts/1891-iihs-final-round-eight-plus-eleven-nothing.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "5921ed8a",
+    "hero_jpeg": true,
+    "rhythm_pass": true,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 889
+   },
+   "journalist": "Axle McScatter",
+   "kicker": "By The Numbers",
+   "note": "2026-12-25 08:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.73, all gates pass, rhythm pass, hero JPEG visually verified)+SHIP #1891 IIHS final 2026 round: 19 rated, 8 Top Safety Pick+ (42.1%), 11 no award (57.9%), 0 plain; 8 headline additions net 5 new winners (71 to 76, plain tier 18 to 15); 8 of 11 non-winners short in moderate overlap; QX65/Crosstrek build-date conditions. Publish-queue: 1/day gate consumed by Publish #893 today, no publish; #894 due 2026-12-26.",
+   "number": 1891,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.8,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.7,
+    "research_rigor": 8.8,
+    "social_shareability": 8.6,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-09-14",
+   "slug": "1891-iihs-final-round-eight-plus-eleven-nothing",
+   "title": "IIHS Rated 19 Cars to Close 2026, and Eight Got the Top Award. Eleven Got Nothing, and Nobody Got the Middle One."
   }
  ]
 }
