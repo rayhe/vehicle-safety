@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-25 08:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1891 IIHS final round queued 2029-09-14. Publish-queue skipped, 1/day gate consumed by Publish #893 today; #894 due 2026-12-26.",
- "last_checked": "2026-12-25T08:30:00-08:00",
- "last_completed": "2026-12-25T08:30:00-08:00",
+ "last_check_note": "2026-12-25 10:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1892 NHTSA low-speed contact queued 2029-09-15. Publish-queue skipped, 1/day gate consumed by Publish #893 today; #894 due 2026-12-26.",
+ "last_checked": "2026-12-25T10:30:00-08:00",
+ "last_completed": "2026-12-25T10:30:00-08:00",
  "last_completed_date": "2026-12-25",
- "last_journalist": "Axle McScatter",
+ "last_journalist": "Clara Rollover",
  "last_published": 893,
  "last_published_date": "2026-12-25",
  "last_published_slug": "893-bluecruise-ntsb-toxicology-report",
  "last_qa_date": "2026-12-25",
  "last_qa_note": "Publish #893 QA live-verified 2026-12-25: story 200 (9834B, via 308 to extensionless URL), hero JPEG 200 382951B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
- "last_worker_run": "2026-12-25T08:30:00-08:00",
- "next": 1892,
+ "last_worker_run": "2026-12-25T10:30:00-08:00",
+ "next": 1893,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -41793,6 +41793,45 @@
    "ship_date": "2029-09-14",
    "slug": "1891-iihs-final-round-eight-plus-eleven-nothing",
    "title": "IIHS Rated 19 Cars to Close 2026, and Eight Got the Top Award. Eleven Got Nothing, and Nobody Got the Middle One."
+  },
+  {
+   "avg_critic": 8.8,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1892-critic-panel-r0.md",
+    "hero": "drafts/1892-nhtsa-bumper-standard-pedestrian-contact.jpg",
+    "research": "drafts/1892-nhtsa-bumper-standard-pedestrian-contact-research.md",
+    "story": "drafts/1892-nhtsa-bumper-standard-pedestrian-contact.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "566ce6ef",
+    "hero_jpeg": true,
+    "rhythm_pass": true,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 1152
+   },
+   "journalist": "Clara Rollover",
+   "kicker": "The Gap",
+   "note": "2026-12-25 10:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.80, all gates pass, rhythm pass, hero JPEG visually verified)+SHIP #1892 NHTSA low-speed contact question in FMVSS 127 NPRM: only numeric example 2.5 mph from bumper standard 49 CFR part 581 (Hyundai rationale occupants/damage); 2024 denial injury band 0-5 mph sums 80.1% any injury, contact priced +2,192 minor/+31 moderate/+3 serious/+1 fatal annually ($179.1M, 4.9% PAEB benefits); energy ratios 6.2x/38x; obstructed NCAP split 5/3/2. Publish-queue: 1/day gate consumed by Publish #893 today, no publish; #894 due 2026-12-26.",
+   "number": 1892,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.8,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.9,
+    "research_rigor": 8.8,
+    "social_shareability": 8.7,
+    "voice_coach": 8.8
+   },
+   "ship_date": "2029-09-15",
+   "slug": "1892-nhtsa-bumper-standard-pedestrian-contact",
+   "title": "NHTSA Is Asking Whether a Car May Hit a Pedestrian at 2.5 MPH and Still Pass. Its Only Example Comes From a Bumper Rule."
   }
  ]
 }
