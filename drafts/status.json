@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-25 10:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1892 NHTSA low-speed contact queued 2029-09-15. Publish-queue skipped, 1/day gate consumed by Publish #893 today; #894 due 2026-12-26.",
- "last_checked": "2026-12-25T10:30:00-08:00",
- "last_completed": "2026-12-25T10:30:00-08:00",
+ "last_check_note": "2026-12-25 12:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1893 Ford CO guidance reversal queued 2029-09-16. Publish-queue skipped, 1/day gate consumed by Publish #893 today; #894 due 2026-12-26.",
+ "last_checked": "2026-12-25T12:32:00-08:00",
+ "last_completed": "2026-12-25T12:32:00-08:00",
  "last_completed_date": "2026-12-25",
- "last_journalist": "Clara Rollover",
+ "last_journalist": "Dale Impactor III",
  "last_published": 893,
  "last_published_date": "2026-12-25",
  "last_published_slug": "893-bluecruise-ntsb-toxicology-report",
  "last_qa_date": "2026-12-25",
  "last_qa_note": "Publish #893 QA live-verified 2026-12-25: story 200 (9834B, via 308 to extensionless URL), hero JPEG 200 382951B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
- "last_worker_run": "2026-12-25T10:30:00-08:00",
- "next": 1893,
+ "last_worker_run": "2026-12-25T12:32:00-08:00",
+ "next": 1894,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -41832,6 +41832,45 @@
    "ship_date": "2029-09-15",
    "slug": "1892-nhtsa-bumper-standard-pedestrian-contact",
    "title": "NHTSA Is Asking Whether a Car May Hit a Pedestrian at 2.5 MPH and Still Pass. Its Only Example Comes From a Bumper Rule."
+  },
+  {
+   "avg_critic": 8.76,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1893-critic-panel-r0.md",
+    "hero": "drafts/1893-ford-carbon-monoxide-driving-warning-reversal-21-days.jpg",
+    "research": "drafts/1893-ford-carbon-monoxide-driving-warning-reversal-21-days-research.md",
+    "story": "drafts/1893-ford-carbon-monoxide-driving-warning-reversal-21-days.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "d17fa575",
+    "hero_jpeg": true,
+    "rhythm_pass": true,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 1103
+   },
+   "journalist": "Dale Impactor III",
+   "kicker": "Sobriety Report",
+   "note": "2026-12-25 12:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.76, 7/7 >=8.5, rhythm pass after fragment merges, hero JPEG visually verified)+SHIP #1893 Ford 26V782 guidance reversal: Dec 2 no-risk-while-driving to Dec 23 moving-vehicle fume warning (21 days, 2 days after wrongful-death suits, 8 days after interim mailing completion); 704,152 SUVs at 18% est defect = 126,747 expected defective, 18.5x 6,843 field-report vehicles; remedy letters Aug 1 2027, 221 days after advisory. Publish-queue skipped: 1/day gate consumed by Publish #893 today; #894 due 2026-12-26.",
+   "number": 1893,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.8,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.7,
+    "research_rigor": 8.8,
+    "social_shareability": 8.8,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-09-16",
+   "slug": "1893-ford-carbon-monoxide-driving-warning-reversal-21-days",
+   "title": "Ford Said Carbon Monoxide Was Not a Risk While Driving. Twenty-One Days Later, It Warned Drivers to Seek Medical Help."
   }
  ]
 }
