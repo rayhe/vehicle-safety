@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-24 22:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.83 SHIP)+SHIP #1886 Hyundai Palisade control-arm casting recall 26V825 (14,801; 98.4% Palisade; remedy not available, loaners offered; letters Feb 14, 2027). Ship date 2029-09-09. Publish-queue: 1/day gate consumed (2 Publish commits today), earliest due #891 (2026-12-24) held by gate.",
+ "last_check_note": "2026-12-25 00:30 run: Publish #893 (due today; #891 parked duplicate of #847) + RESEARCH/DRAFT/CRITIQUE/SHIP #1887 IC Bus inverter 26V831 queued 2029-09-10.",
  "last_checked": "2026-12-25T00:30:00-08:00",
- "last_completed": "2026-12-24T22:30:00-08:00",
- "last_completed_date": "2026-12-24",
- "last_journalist": "Mia Crumplezone",
+ "last_completed": "2026-12-25T00:30:00-08:00",
+ "last_completed_date": "2026-12-25",
+ "last_journalist": "Clara Rollover",
  "last_published": 893,
  "last_published_date": "2026-12-25",
  "last_published_slug": "893-bluecruise-ntsb-toxicology-report",
  "last_qa_date": "2026-12-24",
  "last_qa_note": "Publish #890 QA live-verified 2026-12-24 after deploy lag (initial 404s, then story 200 9986B, hero JPEG 200 352349B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
  "last_worker_run": "2026-12-25T00:30:00-08:00",
- "next": 1887,
+ "next": 1888,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -41612,6 +41612,35 @@
    "ship_date": "2029-09-09",
    "slug": "1886-hyundai-palisade-control-arm-casting-loaner",
    "title": "Hyundai Recalled 14,801 Cars for Suspension Arms That Can Snap. The Fix Does Not Exist Yet, So Dealers Are Offering Loaners."
+  },
+  {
+   "critic_avg": 8.74,
+   "critique_round": 0,
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_hash": "6df6716c",
+    "hero_jpeg": true,
+    "style_css": true
+   },
+   "journalist": "Clara Rollover",
+   "kicker": "Investigation",
+   "note": "2026-12-25 00:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.74 SHIP)+SHIP #1887 IC Bus EVSB inverter misses off command, 2,510 buses 26V831 (Dana TPIM, 7% est, 5 of 13 fault buses needed motor, 514 loose modules reprogrammed at Tulsa before recall declared, owner letters Feb 15 2027). Duplicate screen killed Ford 26V782 (#1631), MINI 26V821 (#1852), IIHS Dec 17 round (queued twice), Toyota hybrid debris (#1776). Ship date 2029-09-10, 1 day after latest blocked 2029-09-09. Publish-queue: published #893 today (due 2026-12-25); #891 parked as duplicate of published #847.",
+   "number": 1887,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.6,
+    "ethics_reviewer": 9.0,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.7,
+    "social_shareability": 8.7,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-09-10",
+   "slug": "1887-ic-bus-inverter-misses-off-command-2510",
+   "title": "2,510 Electric School Buses Have an Inverter That Misses the Word Off"
   }
  ]
 }

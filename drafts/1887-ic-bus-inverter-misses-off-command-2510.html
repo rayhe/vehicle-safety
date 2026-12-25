@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>2,510 Electric School Buses Have an Inverter That Misses the Word &ldquo;Off&rdquo; &mdash; The Crash Report</title>
+  <meta name="description" content="International Motors recalled 2,510 IC Bus electric school buses because the traction inverter can miss off commands, damage the motor, and leave a bus full of kids with low or no power in live traffic.">
+  <meta property="og:title" content="2,510 Electric School Buses Have an Inverter That Misses the Word Off">
+  <meta property="og:description" content="A hardware defect, a software remedy, and a warning field that says None. Plant inventory got reprogrammed in November. Buses carrying kids get letters in February.">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="../images/1887-ic-bus-inverter-misses-off-command-2510.jpg?v=6df6716c">
+  <script>
+    (function(){var t=localStorage.getItem('theme');
+    if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme: dark)').matches))
+    document.documentElement.classList.add('dark');})();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a href="../" class="back">&larr; The Crash Report</a>
+    </header>
+
+    <article class="story">
+      <div class="story-kicker">Investigation</div>
+      <h1>2,510 Electric School Buses Have an Inverter That Misses the Word &ldquo;Off&rdquo;</h1>
+      <div class="byline">Clara Rollover &bull; Clautomotive Desk</div>
+      <div class="dateline">December 25, 2026</div>
+
+      <img src="../images/1887-ic-bus-inverter-misses-off-command-2510.jpg?v=6df6716c" alt="A yellow school bus stopped on a wet rural road at dawn with hazard lights on and a warning triangle behind it" class="story-hero" loading="eager">
+
+      <div class="story-body">
+      <p>International Motors just recalled <strong>2,510 IC Bus EVSB electric school buses</strong> because the traction power inverter module can miss an &ldquo;off&rdquo; command, and missing it often enough cooks the drive motor it was supposed to be switching off.<sup class="ref-link"><a href="#ref-1">[1]</a></sup> Read that again slowly: a school bus, full of somebody else's children, losing power because a box built by Dana cannot reliably hear the simplest instruction in electronics.</p>
+
+      <div class="pull-stat">38.5%</div>
+      <div class="pull-label">Share of the 13 fault-code buses that eventually needed a new inverter and a new drive motor (5 of 13)</div>
+
+      <p>Covered buses are model years 2022 through 2026, built between June 7, 2021 and November 9, 2026, and the filing is admirably blunt about where a failure ends: damaged motor windings can drop the bus into a low-power or no-power state, and a disabled school bus &ldquo;may require an evacuation procedure in an uncontrolled traffic situation.&rdquo;<sup class="ref-link"><a href="#ref-1">[1]</a></sup> Uncontrolled traffic is regulator for cars going past while kids climb down the steps. Ask what warning the driver gets first and the defect section of the filing answers with one word: &ldquo;None.&rdquo; Buried later in the chronology, a December 8 analysis found two warning lights do activate once the motor is already in its low-power state, which is a bit like a smoke alarm that waits for visible flames before clearing its throat.<sup class="ref-link"><a href="#ref-1">[1]</a></sup><sup class="ref-link"><a href="#ref-3">[3]</a></sup></p>
+
+      <p>Now the timeline, because the timeline is where this stops being an engineering story and becomes a priorities story. Dana and International sat down on October 22 to review a motor that had already failed from winding damage, and between November 3 and November 13 Dana reprogrammed 514 loose inverter modules sitting in inventory at the Tulsa Bus Plant, a pile equal to about a fifth of the entire recalled fleet, while IC Bus reprogrammed ten buses at the plant to establish a clean point.<sup class="ref-link"><a href="#ref-1">[1]</a></sup> Inventory first, while meanwhile thirteen buses in the field had set a similar fault code, five of them repeatedly enough that both the inverter and the drive motor had to be replaced, and only on December 10, forty-nine days after that first October meeting, did the company declare a safety recall.<sup class="ref-link"><a href="#ref-1">[1]</a></sup><sup class="ref-link"><a href="#ref-4">[4]</a></sup> Owners get letters on February 15, 2027. Sixty-seven days after declaration. Kids keep riding in the meantime, on routes that cannot simply pause until the mail arrives.</p>
+
+      <p>International estimates about 7 percent of the 2,510 buses actually carry the defect, roughly 176 buses, which works out to about fourteen buses recalled for every one expected to be defective.<sup class="ref-link"><a href="#ref-3">[3]</a></sup> Fine, recall them all, that ratio is the system working. What deserves a harder look is the remedy itself: the filing describes a hardware problem, a module whose hardware misses a signal, and then prescribes new software as the cure, without showing its work on how code compensates for a signal the hardware never received.<sup class="ref-link"><a href="#ref-4">[4]</a></sup> Maybe it does. Software can poll, retry, and sanity-check in ways the original logic apparently did not. But parents and school districts are being asked to take that on faith, in February, for a defect discovered in October.</p>
+
+      <p>If your district runs 2022 to 2026 IC Bus EVSB electrics, do not wait for the February letter to start asking questions. Campaign 26V831, International recall 26518, covers buses built through November 9, 2026; call International at 1-331-332-5000, check each VIN at <a href="https://www.nhtsa.gov/recalls" target="_blank" rel="noopener">nhtsa.gov/recalls</a>, and ask specifically whether any of your buses has set the repetitive fault code the December 2 analysis tied to winding failure, because five of the thirteen that did needed a motor, not just a reflash.<sup class="ref-link"><a href="#ref-1">[1]</a></sup><sup class="ref-link"><a href="#ref-2">[2]</a></sup> A bus that has already thrown that code more than once should not be carrying a route while everyone waits for mail.</p>
+
+      <p><strong>Limitations:</strong> No crashes or injuries are reported in the filing or the coverage read for this piece, and the 7 percent defect estimate is the manufacturer's, not an independent measurement. Whether the software remedy fully neutralizes a hardware signal miss cannot be judged from the Part 573 report alone; no validation testing is described in it. Warning-light behavior cuts both ways, since lights in the low-power state may give a driver time to reach a shoulder, and how often a failure actually strands a bus in a live lane is unknown.</p>
+
+      <p><strong>The strongest counterargument:</strong> International found a subtle intermittent fault, traced it with its supplier in under two months, fixed plant inventory before more defective buses shipped, and recalled the whole population at a fourteen-to-one ratio over the expected defect count, all with zero reported injuries. That is, on paper, exactly what a recall system is for. It is also true that the buses already carrying children were the last in line for the fix, behind loose parts on a shelf in Tulsa, and nobody has explained that ordering to the districts still running routes.</p>
+      </div>
+
+      <section class="story-references">
+        <h3>Sources &amp; References</h3>
+        <ol>
+          <li id="ref-1">International Motors, LLC, <em>Part 573 Safety Recall Report 26V831</em>, submitted December 17, 2026. <a href="https://static.nhtsa.gov/odi/rcl/2026/RCLRPT-26V831-1239.pdf" target="_blank" rel="noopener">static.nhtsa.gov</a></li>
+          <li id="ref-2">NHTSA, recall acknowledgment letter 26V831, December 22, 2026. <a href="https://static.nhtsa.gov/odi/rcl/2026/RCAK-26V831-0343.pdf" target="_blank" rel="noopener">static.nhtsa.gov</a></li>
+          <li id="ref-3">The EV Report, &ldquo;IC Bus Recalls 2,510 Electric School Buses Over Motor Damage Risk,&rdquo; December 23, 2026. <a href="https://theevreport.com/ic-bus-electric-school-bus-recall-inverter" target="_blank" rel="noopener">theevreport.com</a></li>
+          <li id="ref-4">SDV Sector, &ldquo;International recalls 2,510 IC Bus electric school buses for an inverter software update,&rdquo; December 24, 2026. <a href="https://sdvsector.com/news/2026-12-24-ic-bus-electric-school-bus-inverter-software-recall-26v831" target="_blank" rel="noopener">sdvsector.com</a></li>
+        </ol>
+      </section>
+    </article>
+
+    <p class="story-disclaimer"><strong>Source:</strong> NHTSA recall 26V831 filings and linked coverage. Defect-rate and timeline figures are the manufacturer's; ratios computed from filing counts as shown. See <a href="../#method">methodology</a> for caveats.</p>
+
+    <footer class="site-footer">
+      <a href="https://github.com/rayhe/vehicle-safety" target="_blank">GitHub &rarr;</a> &mdash; Pull requests welcome.
+    </footer>
+  </div>
+</body>
+</html>
