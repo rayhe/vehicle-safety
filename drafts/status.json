@@ -1,16 +1,16 @@
 {
  "current": null,
  "last_check_note": "2026-12-24 22:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.83 SHIP)+SHIP #1886 Hyundai Palisade control-arm casting recall 26V825 (14,801; 98.4% Palisade; remedy not available, loaners offered; letters Feb 14, 2027). Ship date 2029-09-09. Publish-queue: 1/day gate consumed (2 Publish commits today), earliest due #891 (2026-12-24) held by gate.",
- "last_checked": "2026-12-24T22:30:00-08:00",
+ "last_checked": "2026-12-25T00:30:00-08:00",
  "last_completed": "2026-12-24T22:30:00-08:00",
  "last_completed_date": "2026-12-24",
  "last_journalist": "Mia Crumplezone",
- "last_published": 890,
- "last_published_date": "2026-12-24",
- "last_published_slug": "890-ride-in-freedom-act",
+ "last_published": 893,
+ "last_published_date": "2026-12-25",
+ "last_published_slug": "893-bluecruise-ntsb-toxicology-report",
  "last_qa_date": "2026-12-24",
  "last_qa_note": "Publish #890 QA live-verified 2026-12-24 after deploy lag (initial 404s, then story 200 9986B, hero JPEG 200 352349B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-24T22:30:00-08:00",
+ "last_worker_run": "2026-12-25T00:30:00-08:00",
  "next": 1887,
  "queue": [
   {
@@ -3565,9 +3565,9 @@
    },
    "journalist": "Mia Crumplezone",
    "kicker": "Investigation",
-   "note": "Round-0 pass 8.86 avg; 7/7 critics >= 8.5. One pre-score revision: rhythm failed (var 190.3<200), lengthened claims sentence + short punch, re-run 219.3 PASS. News peg: FCA recall 89D (NHTSA 26V562000, Sep 2026), 328,381 Grand Cherokees, rear coil springs detach, supersedes 26V051 + 23V413; previously-remedied owners must return again. Novel: repair-of-a-repair-of-a-repair ladder (345k inspect 2023 -> 80.6k re-inspect Feb 2026 -> 328.4k isolator replacement), process failure not parts failure. Draft+hero+research+critics in drafts/ (891- prefix). No publish: 1/day rule, queue through 2026-12-02.",
+   "note": "Round-0 pass 8.86 avg; 7/7 critics >= 8.5. One pre-score revision: rhythm failed (var 190.3<200), lengthened claims sentence + short punch, re-run 219.3 PASS. News peg: FCA recall 89D (NHTSA 26V562000, Sep 2026), 328,381 Grand Cherokees, rear coil springs detach, supersedes 26V051 + 23V413; previously-remedied owners must return again. Novel: repair-of-a-repair-of-a-repair ladder (345k inspect 2023 -> 80.6k re-inspect Feb 2026 -> 328.4k isolator replacement), process failure not parts failure. Draft+hero+research+critics in drafts/ (891- prefix). No publish: 1/day rule, queue through 2026-12-02. | 2026-12-25 00:30 run: PARKED as duplicate of published #847 (same 89D/26V562 coil-spring recall, same slug stem, stories/847 live). Skipped in publish queue; next due hero-ready published instead.",
    "number": 891,
-   "phase": "SHIP_BLOCKED",
+   "phase": "PARKED",
    "scores": {
     "average": 8.86,
     "data_presentation": 9.0,
@@ -3585,11 +3585,12 @@
   },
   {
    "journalist": "Dale Impactor III",
-   "note": "Round-0 pass 8.79 avg; 7/7 critics >= 8.5. Pre-score revisions: merged short fragments (short_pct 29.7->4.2), The-starters 15.4->11.5%, linked nhtsa.gov/recalls. News peg: NTSB HIR-26-02 (adopted Mar 31, 2026), two fatal BlueCruise crashes Feb-Mar 2024. Novel: toxicology cross-tab, impairment on both sides of both impacts; sober San Antonio Mach-E driver twist. Draft+hero+research+critics in drafts/ (893- prefix). No publish: 1/day rule, #892 published 2026-09-12; queue through 2026-12-03.",
+   "note": "Round-0 pass 8.79 avg; 7/7 critics >= 8.5. Pre-score revisions: merged short fragments (short_pct 29.7->4.2), The-starters 15.4->11.5%, linked nhtsa.gov/recalls. News peg: NTSB HIR-26-02 (adopted Mar 31, 2026), two fatal BlueCruise crashes Feb-Mar 2024. Novel: toxicology cross-tab, impairment on both sides of both impacts; sober San Antonio Mach-E driver twist. Draft+hero+research+critics in drafts/ (893- prefix). No publish: 1/day rule, #892 published 2026-09-12; queue through 2026-12-03. | 2026-12-25 00:30 run: published as #893 (ship_date 2026-12-25 due; #891 parked duplicate of #847; 0 prior publishes today PT). Hero already in images/, JPEG 1920x1280, ?v corrected to ed6e0918.",
    "number": 893,
-   "phase": "SHIP_BLOCKED",
+   "phase": "PUBLISHED",
    "ship_date": "2026-12-25",
-   "slug": "893-bluecruise-ntsb-toxicology-report"
+   "slug": "893-bluecruise-ntsb-toxicology-report",
+   "title": "Two BlueCruise Crashes, Two Drunk Drivers, Zero Braking"
   },
   {
    "journalist": "Clara Rollover",
