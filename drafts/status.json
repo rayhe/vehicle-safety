@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-24 20:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.74 SHIP)+SHIP in one run. LA traffic deaths 293 up 14% YTD (Crosstown/LAPD Dec 14) vs national -3.4% Jan-Sep (NHTSA est 26,315, rate 1.05) = 17.4pp divergence; pedestrians 151/293=51.5% up 21%, hit-and-run 78/293=26.6%, DUI 19 vs 6 but 21 in 2024 first 11mo, cyclists 18 vs 12; Vision Zero zero-by-2025 missed, half of actions completed; LAPD collision location data missing 19+ months. Publish-queue: 1/day gate consumed by Publish #890 today; earliest due #891 (2026-12-24) held by gate.",
- "last_checked": "2026-12-24T20:30:00-08:00",
- "last_completed": "2026-12-24T20:30:00-08:00",
+ "last_check_note": "2026-12-24 22:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.83 SHIP)+SHIP #1886 Hyundai Palisade control-arm casting recall 26V825 (14,801; 98.4% Palisade; remedy not available, loaners offered; letters Feb 14, 2027). Ship date 2029-09-09. Publish-queue: 1/day gate consumed (2 Publish commits today), earliest due #891 (2026-12-24) held by gate.",
+ "last_checked": "2026-12-24T22:30:00-08:00",
+ "last_completed": "2026-12-24T22:30:00-08:00",
  "last_completed_date": "2026-12-24",
- "last_journalist": "Axle McScatter",
+ "last_journalist": "Mia Crumplezone",
  "last_published": 890,
  "last_published_date": "2026-12-24",
  "last_published_slug": "890-ride-in-freedom-act",
  "last_qa_date": "2026-12-24",
  "last_qa_note": "Publish #890 QA live-verified 2026-12-24 after deploy lag (initial 404s, then story 200 9986B, hero JPEG 200 352349B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-24T20:30:00-08:00",
- "next": 1885,
+ "last_worker_run": "2026-12-24T22:30:00-08:00",
+ "next": 1887,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -41574,6 +41574,43 @@
    "ship_date": "2029-09-08",
    "slug": "1885-los-angeles-traffic-deaths-up-14-nation-down",
    "title": "America's Roads Got Safer in 2026. Los Angeles Went the Other Way, and Pedestrians Are Most of the Dead."
+  },
+  {
+   "avg_critic": 8.83,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1886-critic-panel-r0.md",
+    "hero": "drafts/1886-hyundai-palisade-control-arm-casting-loaner.jpg",
+    "research": "drafts/1886-hyundai-palisade-control-arm-casting-loaner-research.md",
+    "story": "drafts/1886-hyundai-palisade-control-arm-casting-loaner.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "e5ad078e",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Mia Crumplezone",
+   "kicker": "Investigation",
+   "note": "2026-12-24 22:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.83 SHIP)+SHIP in one run. Hyundai 26V825: 14,801 recalled, 98.4% Palisade (14,571), remedy not available, dealers offer loaners, letters Feb 14 2027 (60 days after filing), 3 US + 2 Canada incidents, no crashes. Publish-queue: 1/day gate consumed (2 Publish commits today); earliest due #891 held.",
+   "number": 1886,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 9.0,
+    "ethics_reviewer": 9.0,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.9,
+    "social_shareability": 8.6,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-09-09",
+   "slug": "1886-hyundai-palisade-control-arm-casting-loaner",
+   "title": "Hyundai Recalled 14,801 Cars for Suspension Arms That Can Snap. The Fix Does Not Exist Yet, So Dealers Are Offering Loaners."
   }
  ]
 }
