@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-25 04:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1889 MINI 26V821 queued 2029-09-12. Publish-queue skipped, 1/day gate consumed by Publish #893 today; #894 due 2026-12-26.",
- "last_checked": "2026-12-25T04:30:00-08:00",
- "last_completed": "2026-12-25T04:30:00-08:00",
+ "last_check_note": "2026-12-25 06:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1890 label recalls 737 queued 2029-09-13. Publish-queue skipped, 1/day gate consumed by Publish #893 today; #894 due 2026-12-26.",
+ "last_checked": "2026-12-25T06:30:00-08:00",
+ "last_completed": "2026-12-25T06:30:00-08:00",
  "last_completed_date": "2026-12-25",
- "last_journalist": "Mia Crumplezone",
+ "last_journalist": "Vin Wreckage",
  "last_published": 893,
  "last_published_date": "2026-12-25",
  "last_published_slug": "893-bluecruise-ntsb-toxicology-report",
  "last_qa_date": "2026-12-25",
  "last_qa_note": "Publish #893 QA live-verified 2026-12-25: story 200 (9834B, via 308 to extensionless URL), hero JPEG 200 382951B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
- "last_worker_run": "2026-12-25T04:30:00-08:00",
- "next": 1890,
+ "last_worker_run": "2026-12-25T06:30:00-08:00",
+ "next": 1891,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -41716,6 +41716,44 @@
    "ship_date": "2029-09-12",
    "slug": "1889-mini-cluster-korea-rejected-warranty-106405",
    "title": "BMW Offered a Warranty for Blank MINI Dashboards. Korea Said Recall Them, All 106,405."
+  },
+  {
+   "avg_critic": 8.71,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1890-critic-panel-r0.md",
+    "hero": "drafts/1890-label-recalls-737-bmw-jayco.jpg",
+    "research": "drafts/1890-label-recalls-737-bmw-jayco-research.md",
+    "story": "drafts/1890-label-recalls-737-bmw-jayco.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "bdae901f",
+    "hero_jpeg": true,
+    "rhythm_pass": true,
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Vin Wreckage",
+   "kicker": "Existential Dread",
+   "note": "2026-12-25 06:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.71, all gates pass, rhythm pass, hero JPEG visually verified)+SHIP #1890 December label recalls: 737 total (468 BMW CE 02 26V827 correct info possibly undersized type, NHTSA-caught; 269 Jayco trailers across 26V798/26V834/26V835 wrong tire/axle data, earlier GAWR overstated 500 lb/14.3%, four committees in 27 days, VIN searchable Jan 22/Feb 8 2027). Publish-queue: 1/day gate consumed by Publish #893 today, no publish; #894 due 2026-12-26.",
+   "number": 1890,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.6,
+    "ethics_reviewer": 8.7,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.8,
+    "social_shareability": 8.6,
+    "voice_coach": 8.8
+   },
+   "ship_date": "2029-09-13",
+   "slug": "1890-label-recalls-737-bmw-jayco",
+   "title": "737 Vehicles Were Recalled for Their Labels. BMW Printed the Truth Too Small. Jayco Printed the Wrong Numbers."
   }
  ]
 }
