@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-25 02:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1888 Winnebago 26V811 queued 2029-09-11. Publish-queue skipped, 1/day gate consumed by Publish #893 today.",
- "last_checked": "2026-12-25T02:30:00-08:00",
- "last_completed": "2026-12-25T02:30:00-08:00",
+ "last_check_note": "2026-12-25 04:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1889 MINI 26V821 queued 2029-09-12. Publish-queue skipped, 1/day gate consumed by Publish #893 today; #894 due 2026-12-26.",
+ "last_checked": "2026-12-25T04:30:00-08:00",
+ "last_completed": "2026-12-25T04:30:00-08:00",
  "last_completed_date": "2026-12-25",
- "last_journalist": "Rex Driverton",
+ "last_journalist": "Mia Crumplezone",
  "last_published": 893,
  "last_published_date": "2026-12-25",
  "last_published_slug": "893-bluecruise-ntsb-toxicology-report",
  "last_qa_date": "2026-12-25",
  "last_qa_note": "Publish #893 QA live-verified 2026-12-25: story 200 (9834B, via 308 to extensionless URL), hero JPEG 200 382951B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
- "last_worker_run": "2026-12-25T02:30:00-08:00",
- "next": 1889,
+ "last_worker_run": "2026-12-25T04:30:00-08:00",
+ "next": 1890,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -41679,6 +41679,43 @@
    "ship_date": "2029-09-11",
    "slug": "1888-winnebago-seats-untorqued-197-days",
    "title": "Winnebago Fixed the Loose Seats in Production on Day One. Owners Get Told 197 Days Later."
+  },
+  {
+   "avg_critic": 8.73,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1889-critic-panel-r0.md",
+    "hero": "drafts/1889-mini-cluster-korea-rejected-warranty-106405.jpg",
+    "research": "drafts/1889-mini-cluster-korea-rejected-warranty-106405-research.md",
+    "story": "drafts/1889-mini-cluster-korea-rejected-warranty-106405.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "6aed2824",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Mia Crumplezone",
+   "kicker": "The Gap",
+   "note": "2026-12-25 04:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.73, all gates pass, hero JPEG visually verified)+SHIP #1889 MINI 26V821: 106,405 cars, 0.7% defect estimate (~745 expected), Korea KATRI rejected BMW extended warranty Nov 5 (14 days after offer), recall decided Dec 9 (160 days after Jul 2 inquiry), cause/warning/FMVSS/manufacturer-number fields blank, NHTSA demanded amended 573 Dec 21, owner letters/VIN searchable Feb 5 2027 (51 days after filing). Publish-queue: 1/day gate consumed by Publish #893 today, no publish; #894 due 2026-12-26.",
+   "number": 1889,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.8,
+    "social_shareability": 8.6,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-09-12",
+   "slug": "1889-mini-cluster-korea-rejected-warranty-106405",
+   "title": "BMW Offered a Warranty for Blank MINI Dashboards. Korea Said Recall Them, All 106,405."
   }
  ]
 }
