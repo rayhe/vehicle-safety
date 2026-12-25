@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-24 16:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1883 (GM 26V826/N262580820: 309 Cadillac/Buick 2013-2018 built Jun 2013-Mar 2018 incl one 2014 ELR, ARC driver inflators delayed >30 days between friction welding and gas-fill closure, two field inflators >100 days with corrosion + low-density propellant found via 23V334 field collection and Oct 8 2026 Speak Up For Safety report, est 1% defective = about 3 cars, 103 modules per expected defective, no warning, no advisory, interim letters Feb 1 2027, remedy letters Nov 15 2027 = 333 days post-filing, VINs searchable Dec 17 2026. Rex Driverton, r0 avg 8.69, all hard gates pass incl rhythm, hero JPEG visually verified. Queued SHIP_BLOCKED 2029-09-06 (day after latest). Publish-queue: 1/day gate already consumed by Publish #890 today, skipped; earliest due #891 (2026-12-24, hero present) held by gate. Killed as duplicates: Ford CO 26V782, Toyota hybrid 26V816/817, MINI 26V821, Palisade 26V825, Rogue 26V823, Volvo battery, BMW X5 26V820, Winnebago 26V837, Altec 26V836, Range Rover 26V830, Kia back seat, BMW iX3 26V808, Lucid 26V803.",
- "last_checked": "2026-12-24T16:30:00-08:00",
- "last_completed": "2026-12-24T16:30:00-08:00",
+ "last_check_note": "2026-12-24 18:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.69 SHIP)+SHIP in one run. Greenball 26T019: 272 Kanati Navpoint LT285/75R16 LR E date code 4124 only, est 100% defective, DOT endurance compliance test large sidewall rupture then second failure on retest, cause believed possible mounting bead damage vs bead package redesign, warning loud popping noise, letters Dec 11 2026. Publish-queue: 1/day gate consumed by Publish #890 today; earliest due #891 (2026-12-24) held by gate. Killed duplicates: Ram booster/curtain, NC750X, Mustang door, wheelchair lift, Kia back seat.",
+ "last_checked": "2026-12-24T18:30:00-08:00",
+ "last_completed": "2026-12-24T18:30:00-08:00",
  "last_completed_date": "2026-12-24",
- "last_journalist": "Rex Driverton",
+ "last_journalist": "Mia Crumplezone",
  "last_published": 890,
  "last_published_date": "2026-12-24",
  "last_published_slug": "890-ride-in-freedom-act",
  "last_qa_date": "2026-12-24",
  "last_qa_note": "Publish #890 QA live-verified 2026-12-24 after deploy lag (initial 404s, then story 200 9986B, hero JPEG 200 352349B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-24T16:30:00-08:00",
- "next": 1883,
+ "last_worker_run": "2026-12-24T18:30:00-08:00",
+ "next": 1884,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -41492,6 +41492,47 @@
    "ship_date": "2029-09-06",
    "slug": "1883-gm-arc-inflators-sat-100-days-309",
    "title": "GM Is Recalling 309 Cars Because Their Airbag Inflators Sat on a Shelf Too Long. Two Sat for More Than 100 Days."
+  },
+  {
+   "avg_critic": 8.69,
+   "critic_avg": 8.69,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1884-critic-panel-r0.md",
+    "hero": "drafts/1884-kanati-navpoint-failed-dot-test-twice.jpg",
+    "research": "drafts/1884-kanati-navpoint-failed-dot-test-twice-research.md",
+    "story": "drafts/1884-kanati-navpoint-failed-dot-test-twice.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "2e13e1a4",
+    "hero_jpeg": true,
+    "rhythm_pass": true,
+    "rhythm_variance": 262.1,
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Mia Crumplezone",
+   "kicker": "Forensics",
+   "note": "2026-12-24 18:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.69 SHIP)+SHIP in one run. Greenball 26T019: 272 Kanati Navpoint LT285/75R16 LR E date code 4124 only, est 100% defective, DOT endurance compliance test large sidewall rupture then second failure on retest, cause believed possible mounting bead damage vs bead package redesign, warning loud popping noise, letters Dec 11 2026. Publish-queue: 1/day gate consumed by Publish #890 today; earliest due #891 (2026-12-24) held by gate. Killed duplicates: Ram booster/curtain, NC750X, Mustang door, wheelchair lift, Kia back seat.",
+   "number": 1884,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "average": 8.69,
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.7,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.6,
+    "research_rigor": 8.7,
+    "social_shareability": 8.6,
+    "voice_coach": 8.8
+   },
+   "ship_date": "2029-09-07",
+   "slug": "1884-kanati-navpoint-failed-dot-test-twice",
+   "title": "A Federal Test Ruptured This Tire's Sidewall. It Failed Again on Retest. Greenball Blames the Mounting."
   }
  ]
 }
