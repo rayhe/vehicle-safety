@@ -1,5 +1,11 @@
 {
- "current": null,
+ "current": {
+  "journalist": "Rex Driverton",
+  "number": 1883,
+  "phase": "DRAFT",
+  "slug": "1883-gm-arc-inflators-sat-100-days-309",
+  "started": "2026-12-24T16:30:00-08:00"
+ },
  "last_check_note": "2026-12-24 14:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1882 (Lucid 26V803/SR-26-07-0: 27,826 Air 2022-2026 built Oct 2021-Jul 23 2026, Joyson passenger airbag modules May 2021-Jun 2026, excess residual stud length from out-of-spec clinch force, est 16% defective = about 4,452, 6.25 inspections per expected defective, no warning, no known claims/crashes/injuries. Found May-Jun 2026 deployment-testing a new instrument panel wrap; July tests with production panels pointed to joint; containment Jul 20-23, PSWG Aug-Nov, decision Dec 1, filing Dec 8, phased, owner letters Feb 1 2027 = 55 days post-filing, VIN-search date blank in filing. Mia Crumplezone, r0 avg 8.69, all hard gates pass incl rhythm, hero JPEG visually verified. Queued SHIP_BLOCKED 2029-09-05 (day after latest). Publish-queue: 1/day gate already consumed by Publish #890 today, skipped; earliest due #891 (2026-12-24, hero present) held by gate. Killed as duplicates: Toyota hybrid 26V816/817 (#1776), Honda NC750X 26V819 (#1837), MINI 26V821 (#1852), Palisade arms 26V825 (#1867), Mustang 26V814 (#1829), Ram 26V805/807 (#1792/#1793), Topolino 26V802 (#1754), WA toll (#1828), Kenya 5,181 (#1853).",
  "last_checked": "2026-12-24T14:30:00-08:00",
  "last_completed": "2026-12-24T14:30:00-08:00",
@@ -11,7 +17,7 @@
  "last_qa_date": "2026-12-24",
  "last_qa_note": "Publish #890 QA live-verified 2026-12-24 after deploy lag (initial 404s, then story 200 9986B, hero JPEG 200 352349B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
  "last_worker_run": "2026-12-24T14:30:00-08:00",
- "next": 1882,
+ "next": 1883,
  "queue": [
   {
    "journalist": "Rex Driverton",
