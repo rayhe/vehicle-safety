@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-25 00:30 run: Publish #893 (due today; #891 parked duplicate of #847) + RESEARCH/DRAFT/CRITIQUE/SHIP #1887 IC Bus inverter 26V831 queued 2029-09-10.",
- "last_checked": "2026-12-25T00:30:00-08:00",
- "last_completed": "2026-12-25T00:30:00-08:00",
+ "last_check_note": "2026-12-25 02:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1888 Winnebago 26V811 queued 2029-09-11. Publish-queue skipped, 1/day gate consumed by Publish #893 today.",
+ "last_checked": "2026-12-25T02:30:00-08:00",
+ "last_completed": "2026-12-25T02:30:00-08:00",
  "last_completed_date": "2026-12-25",
- "last_journalist": "Clara Rollover",
+ "last_journalist": "Rex Driverton",
  "last_published": 893,
  "last_published_date": "2026-12-25",
  "last_published_slug": "893-bluecruise-ntsb-toxicology-report",
  "last_qa_date": "2026-12-25",
  "last_qa_note": "Publish #893 QA live-verified 2026-12-25: story 200 (9834B, via 308 to extensionless URL), hero JPEG 200 382951B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
- "last_worker_run": "2026-12-25T00:30:00-08:00",
- "next": 1888,
+ "last_worker_run": "2026-12-25T02:30:00-08:00",
+ "next": 1889,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -41641,6 +41641,44 @@
    "ship_date": "2029-09-10",
    "slug": "1887-ic-bus-inverter-misses-off-command-2510",
    "title": "2,510 Electric School Buses Have an Inverter That Misses the Word Off"
+  },
+  {
+   "avg_critic": 8.7,
+   "critic_avg": 8.7,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1888-critic-panel-r0.md",
+    "hero": "drafts/1888-winnebago-seats-untorqued-197-days.jpg",
+    "research": "drafts/1888-winnebago-seats-untorqued-197-days-research.md",
+    "story": "drafts/1888-winnebago-seats-untorqued-197-days.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "be35e663",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 3.3
+   },
+   "journalist": "Rex Driverton",
+   "kicker": "Investigation",
+   "note": "2026-12-25 02:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.70 SHIP)+SHIP #1888 Winnebago 26V811: 15 commercial vehicles, 100% defect estimate, seats not re-torqued after reinstallation, production fixed same day Jul 27 2026, recall decision Dec 4 (130 days), owner letters Feb 9 2027 (197 days), remedy torque + torque marks. Publish-queue: 1/day gate consumed by Publish #893 today, no publish.",
+   "number": 1888,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.6,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.7,
+    "social_shareability": 8.6,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-09-11",
+   "slug": "1888-winnebago-seats-untorqued-197-days",
+   "title": "Winnebago Fixed the Loose Seats in Production on Day One. Owners Get Told 197 Days Later."
   }
  ]
 }
