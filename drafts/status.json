@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-25 12:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1893 Ford CO guidance reversal queued 2029-09-16. Publish-queue skipped, 1/day gate consumed by Publish #893 today; #894 due 2026-12-26.",
- "last_checked": "2026-12-25T12:32:00-08:00",
- "last_completed": "2026-12-25T12:32:00-08:00",
+ "last_check_note": "2026-12-25 14:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1894 Renault Twingo two stars queued 2029-09-17. Publish-queue skipped, 1/day gate consumed by Publish #893 today; #894 due 2026-12-26.",
+ "last_checked": "2026-12-25T14:35:00-08:00",
+ "last_completed": "2026-12-25T14:35:00-08:00",
  "last_completed_date": "2026-12-25",
- "last_journalist": "Dale Impactor III",
+ "last_journalist": "Mia Crumplezone",
  "last_published": 893,
  "last_published_date": "2026-12-25",
  "last_published_slug": "893-bluecruise-ntsb-toxicology-report",
  "last_qa_date": "2026-12-25",
  "last_qa_note": "Publish #893 QA live-verified 2026-12-25: story 200 (9834B, via 308 to extensionless URL), hero JPEG 200 382951B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
- "last_worker_run": "2026-12-25T12:32:00-08:00",
- "next": 1894,
+ "last_worker_run": "2026-12-25T14:35:00-08:00",
+ "next": 1895,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -41871,6 +41871,45 @@
    "ship_date": "2029-09-16",
    "slug": "1893-ford-carbon-monoxide-driving-warning-reversal-21-days",
    "title": "Ford Said Carbon Monoxide Was Not a Risk While Driving. Twenty-One Days Later, It Warned Drivers to Seek Medical Help."
+  },
+  {
+   "avg_critic": 8.8,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1894-critic-panel-r0.md",
+    "hero": "drafts/1894-renault-twingo-two-stars-expected-door-opened.jpg",
+    "research": "drafts/1894-renault-twingo-two-stars-expected-door-opened-research.md",
+    "story": "drafts/1894-renault-twingo-two-stars-expected-door-opened.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "b091e183",
+    "hero_jpeg": true,
+    "rhythm_pass": true,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 1267
+   },
+   "journalist": "Mia Crumplezone",
+   "kicker": "The Gap",
+   "note": "2026-12-25 14:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.80, 7/7 >=8.5, rhythm pass after fragment merges, hero JPEG visually verified)+SHIP #1894 Renault Twingo Euro NCAP two stars: 33/43/74/87, 22 points behind next car in both assistance stages, 7 short of 3-star lines, rear door opened in side test, Renault expected result and priced missing hardware at EUR2,000-3,000 (10.3-15.4% of EUR19,490 entry); retail kit EUR2,400 unrated. Publish-queue skipped: 1/day gate consumed by Publish #893 today; #894 due 2026-12-26.",
+   "number": 1894,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.8,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.7,
+    "research_rigor": 8.9,
+    "social_shareability": 8.8,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-09-17",
+   "slug": "1894-renault-twingo-two-stars-expected-door-opened",
+   "title": "Renault Expected Two Stars for the Twingo. Euro NCAP Also Watched Its Rear Door Open."
   }
  ]
 }
