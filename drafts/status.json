@@ -1,23 +1,16 @@
 {
- "current": {
-  "journalist": "Rex Driverton",
-  "number": 1883,
-  "phase": "CRITIQUE",
-  "round": 0,
-  "slug": "1883-gm-arc-inflators-sat-100-days-309",
-  "started": "2026-12-24T16:30:00-08:00"
- },
- "last_check_note": "2026-12-24 14:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1882 (Lucid 26V803/SR-26-07-0: 27,826 Air 2022-2026 built Oct 2021-Jul 23 2026, Joyson passenger airbag modules May 2021-Jun 2026, excess residual stud length from out-of-spec clinch force, est 16% defective = about 4,452, 6.25 inspections per expected defective, no warning, no known claims/crashes/injuries. Found May-Jun 2026 deployment-testing a new instrument panel wrap; July tests with production panels pointed to joint; containment Jul 20-23, PSWG Aug-Nov, decision Dec 1, filing Dec 8, phased, owner letters Feb 1 2027 = 55 days post-filing, VIN-search date blank in filing. Mia Crumplezone, r0 avg 8.69, all hard gates pass incl rhythm, hero JPEG visually verified. Queued SHIP_BLOCKED 2029-09-05 (day after latest). Publish-queue: 1/day gate already consumed by Publish #890 today, skipped; earliest due #891 (2026-12-24, hero present) held by gate. Killed as duplicates: Toyota hybrid 26V816/817 (#1776), Honda NC750X 26V819 (#1837), MINI 26V821 (#1852), Palisade arms 26V825 (#1867), Mustang 26V814 (#1829), Ram 26V805/807 (#1792/#1793), Topolino 26V802 (#1754), WA toll (#1828), Kenya 5,181 (#1853).",
- "last_checked": "2026-12-24T14:30:00-08:00",
- "last_completed": "2026-12-24T14:30:00-08:00",
+ "current": null,
+ "last_check_note": "2026-12-24 16:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1883 (GM 26V826/N262580820: 309 Cadillac/Buick 2013-2018 built Jun 2013-Mar 2018 incl one 2014 ELR, ARC driver inflators delayed >30 days between friction welding and gas-fill closure, two field inflators >100 days with corrosion + low-density propellant found via 23V334 field collection and Oct 8 2026 Speak Up For Safety report, est 1% defective = about 3 cars, 103 modules per expected defective, no warning, no advisory, interim letters Feb 1 2027, remedy letters Nov 15 2027 = 333 days post-filing, VINs searchable Dec 17 2026. Rex Driverton, r0 avg 8.69, all hard gates pass incl rhythm, hero JPEG visually verified. Queued SHIP_BLOCKED 2029-09-06 (day after latest). Publish-queue: 1/day gate already consumed by Publish #890 today, skipped; earliest due #891 (2026-12-24, hero present) held by gate. Killed as duplicates: Ford CO 26V782, Toyota hybrid 26V816/817, MINI 26V821, Palisade 26V825, Rogue 26V823, Volvo battery, BMW X5 26V820, Winnebago 26V837, Altec 26V836, Range Rover 26V830, Kia back seat, BMW iX3 26V808, Lucid 26V803.",
+ "last_checked": "2026-12-24T16:30:00-08:00",
+ "last_completed": "2026-12-24T16:30:00-08:00",
  "last_completed_date": "2026-12-24",
- "last_journalist": "Mia Crumplezone",
+ "last_journalist": "Rex Driverton",
  "last_published": 890,
  "last_published_date": "2026-12-24",
  "last_published_slug": "890-ride-in-freedom-act",
  "last_qa_date": "2026-12-24",
  "last_qa_note": "Publish #890 QA live-verified 2026-12-24 after deploy lag (initial 404s, then story 200 9986B, hero JPEG 200 352349B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-24T14:30:00-08:00",
+ "last_worker_run": "2026-12-24T16:30:00-08:00",
  "next": 1883,
  "queue": [
   {
@@ -41453,6 +41446,52 @@
    "ship_date": "2029-09-05",
    "slug": "1882-lucid-air-passenger-airbag-stud-joint-27826",
    "title": "Lucid Found the Airbag Defect Testing a New Dashboard Wrap. It Had Been Shipping Since 2021, in 27,826 Cars."
+  },
+  {
+   "avg_critic": 8.69,
+   "created": "2026-12-24",
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1883-gm-arc-inflators-sat-100-days-309-critic-panel-r0.md",
+    "hero": "drafts/1883-gm-arc-inflators-sat-100-days-309.jpg",
+    "research": "drafts/1883-gm-arc-inflators-sat-100-days-309-research.md",
+    "story": "drafts/1883-gm-arc-inflators-sat-100-days-309.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "a99e3a59",
+    "hero_jpeg": true,
+    "sentence_rhythm": {
+     "long_pct": 63.3,
+     "passed": true,
+     "short_pct": 13.3,
+     "variance": 3828.2
+    },
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 1482
+   },
+   "journalist": "Rex Driverton",
+   "kicker": "Investigation",
+   "note": "2026-12-24 16:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1883 (GM 26V826/N262580820: 309 Cadillac/Buick 2013-2018 built Jun 2013-Mar 2018 incl one 2014 ELR, ARC driver inflators delayed >30 days between friction welding and gas-fill closure, two field inflators >100 days with corrosion + low-density propellant found via 23V334 field collection and Oct 8 2026 Speak Up For Safety report, est 1% defective = about 3 cars, 103 modules per expected defective, no warning, no advisory, interim letters Feb 1 2027, remedy letters Nov 15 2027 = 333 days post-filing, VINs searchable Dec 17 2026. Rex Driverton, r0 avg 8.69, all hard gates pass incl rhythm, hero JPEG visually verified. Queued SHIP_BLOCKED 2029-09-06 (day after latest). Publish-queue: 1/day gate already consumed by Publish #890 today, skipped; earliest due #891 (2026-12-24, hero present) held by gate. Killed as duplicates: Ford CO 26V782, Toyota hybrid 26V816/817, MINI 26V821, Palisade 26V825, Rogue 26V823, Volvo battery, BMW X5 26V820, Winnebago 26V837, Altec 26V836, Range Rover 26V830, Kia back seat, BMW iX3 26V808, Lucid 26V803.",
+   "number": 1883,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "average": 8.69,
+    "data_presentation": 8.6,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.6,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.7,
+    "social_shareability": 8.6,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-09-06",
+   "slug": "1883-gm-arc-inflators-sat-100-days-309",
+   "title": "GM Is Recalling 309 Cars Because Their Airbag Inflators Sat on a Shelf Too Long. Two Sat for More Than 100 Days."
   }
  ]
 }
