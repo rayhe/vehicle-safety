@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-24 18:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.69 SHIP)+SHIP in one run. Greenball 26T019: 272 Kanati Navpoint LT285/75R16 LR E date code 4124 only, est 100% defective, DOT endurance compliance test large sidewall rupture then second failure on retest, cause believed possible mounting bead damage vs bead package redesign, warning loud popping noise, letters Dec 11 2026. Publish-queue: 1/day gate consumed by Publish #890 today; earliest due #891 (2026-12-24) held by gate. Killed duplicates: Ram booster/curtain, NC750X, Mustang door, wheelchair lift, Kia back seat.",
- "last_checked": "2026-12-24T18:30:00-08:00",
- "last_completed": "2026-12-24T18:30:00-08:00",
+ "last_check_note": "2026-12-24 20:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.74 SHIP)+SHIP in one run. LA traffic deaths 293 up 14% YTD (Crosstown/LAPD Dec 14) vs national -3.4% Jan-Sep (NHTSA est 26,315, rate 1.05) = 17.4pp divergence; pedestrians 151/293=51.5% up 21%, hit-and-run 78/293=26.6%, DUI 19 vs 6 but 21 in 2024 first 11mo, cyclists 18 vs 12; Vision Zero zero-by-2025 missed, half of actions completed; LAPD collision location data missing 19+ months. Publish-queue: 1/day gate consumed by Publish #890 today; earliest due #891 (2026-12-24) held by gate.",
+ "last_checked": "2026-12-24T20:30:00-08:00",
+ "last_completed": "2026-12-24T20:30:00-08:00",
  "last_completed_date": "2026-12-24",
- "last_journalist": "Mia Crumplezone",
+ "last_journalist": "Axle McScatter",
  "last_published": 890,
  "last_published_date": "2026-12-24",
  "last_published_slug": "890-ride-in-freedom-act",
  "last_qa_date": "2026-12-24",
  "last_qa_note": "Publish #890 QA live-verified 2026-12-24 after deploy lag (initial 404s, then story 200 9986B, hero JPEG 200 352349B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1).",
- "last_worker_run": "2026-12-24T18:30:00-08:00",
- "next": 1884,
+ "last_worker_run": "2026-12-24T20:30:00-08:00",
+ "next": 1885,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -41533,6 +41533,47 @@
    "ship_date": "2029-09-07",
    "slug": "1884-kanati-navpoint-failed-dot-test-twice",
    "title": "A Federal Test Ruptured This Tire's Sidewall. It Failed Again on Retest. Greenball Blames the Mounting."
+  },
+  {
+   "avg_critic": 8.74,
+   "critic_avg": 8.74,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1885-critic-panel-r0.md",
+    "hero": "drafts/1885-los-angeles-traffic-deaths-up-14-nation-down.jpg",
+    "research": "drafts/1885-los-angeles-traffic-deaths-up-14-nation-down-research.md",
+    "story": "drafts/1885-los-angeles-traffic-deaths-up-14-nation-down.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "70017ff9",
+    "hero_jpeg": true,
+    "rhythm_pass": true,
+    "rhythm_variance": 1705.1,
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Axle McScatter",
+   "kicker": "By The Numbers",
+   "note": "2026-12-24 20:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.74 SHIP)+SHIP in one run. LA traffic deaths 293 up 14% YTD (Crosstown/LAPD Dec 14) vs national -3.4% Jan-Sep (NHTSA est 26,315, rate 1.05) = 17.4pp divergence; pedestrians 151/293=51.5% up 21%, hit-and-run 78/293=26.6%, DUI 19 vs 6 but 21 in 2024 first 11mo, cyclists 18 vs 12; Vision Zero zero-by-2025 missed, half of actions completed; LAPD collision location data missing 19+ months. Publish-queue: 1/day gate consumed by Publish #890 today; earliest due #891 (2026-12-24) held by gate.",
+   "number": 1885,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "average": 8.74,
+    "data_presentation": 8.9,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.6,
+    "research_rigor": 8.7,
+    "social_shareability": 8.8,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-09-08",
+   "slug": "1885-los-angeles-traffic-deaths-up-14-nation-down",
+   "title": "America's Roads Got Safer in 2026. Los Angeles Went the Other Way, and Pedestrians Are Most of the Dead."
   }
  ]
 }
