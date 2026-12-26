@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-25 20:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1897 VW steering bolt expansion queued 2029-09-20. Publish-queue skipped, 1/day gate consumed by Publish #893 today; #894 due 2026-12-26.",
- "last_checked": "2026-12-25T20:30:00-08:00",
- "last_completed": "2026-12-25T20:30:00-08:00",
+ "last_check_note": "2026-12-25 22:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1898 Reflection brake lockup petition queued 2029-09-21. Publish-queue skipped, 1/day gate consumed by Publish #893 today; #894 due 2026-12-26.",
+ "last_checked": "2026-12-25T22:30:00-08:00",
+ "last_completed": "2026-12-25T22:30:00-08:00",
  "last_completed_date": "2026-12-25",
- "last_journalist": "Clara Rollover",
+ "last_journalist": "Axle McScatter",
  "last_published": 893,
  "last_published_date": "2026-12-25",
  "last_published_slug": "893-bluecruise-ntsb-toxicology-report",
  "last_qa_date": "2026-12-25",
  "last_qa_note": "Publish #893 QA live-verified 2026-12-25: story 200 (9834B, via 308 to extensionless URL), hero JPEG 200 382951B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
- "last_worker_run": "2026-12-25T20:30:00-08:00",
- "next": 1898,
+ "last_worker_run": "2026-12-25T22:30:00-08:00",
+ "next": 1899,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -42033,6 +42033,49 @@
    "ship_date": "2029-09-20",
    "slug": "1897-vw-steering-bolt-expansion-26230",
    "title": "VW Recalled 208,724 SUVs for a Steering Bolt. One Car Outside the List Added 26,230 More."
+  },
+  {
+   "avg_critic": 8.8,
+   "critic_avg": 8.8,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1898-critic-panel-r0.md",
+    "draft": "drafts/1898-reflection-brake-lockups-16-petition-5542.html",
+    "hero": "drafts/1898-reflection-brake-lockups-16-petition-5542.jpg",
+    "research": "drafts/1898-reflection-brake-lockups-16-petition-5542-research.md"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "00bf7b4b",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 47.4,
+    "rhythm_short_pct": 13.2,
+    "rhythm_variance": 1275.8,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 1180
+   },
+   "journalist": "Axle McScatter",
+   "kicker": "Investigation",
+   "note": "2026-12-25 22:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.80, 7/7 >=8.5, rhythm pass, hero JPEG visually verified)+SHIP #1898 Grand Design Reflection brake lockup petition DP26016: one owner counted about 16 lockups and unplugged trailer in traffic, 1 ODI report vs estimated 5,542 trailers, Feb 25 2027 decision clock, opposite-direction 26V616 recall 16,128. Publish-queue skipped: 1/day gate consumed by Publish #893 today; next due publish #894 on 2026-12-26.",
+   "number": 1898,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.8,
+    "ethics_reviewer": 9.0,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.9,
+    "research_rigor": 8.8,
+    "social_shareability": 8.6,
+    "voice_coach": 8.8
+   },
+   "ship_date": "2029-09-21",
+   "slug": "1898-reflection-brake-lockups-16-petition-5542",
+   "started": "2026-12-25T22:30:00-08:00",
+   "title": "One Owner Counted 16 Trailer Brake Lockups. NHTSA Must Decide on 5,542 Reflections by February 25."
   }
  ]
 }
