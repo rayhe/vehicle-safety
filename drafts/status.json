@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-26 08:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1903 Louisiana brake tag QR sticker queued 2029-09-26; 1/day gate consumed by Publish #894, earliest due #895 on 2026-12-27, no publish.",
- "last_checked": "2026-12-26T08:30:00-08:00",
- "last_completed": "2026-12-26T08:30:00-08:00",
+ "last_check_note": "2026-12-26 10:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1904 Alpine A390 three counts queued 2029-09-27; 1/day gate consumed by Publish #894, earliest due #895 on 2026-12-27, no publish.",
+ "last_checked": "2026-12-26T10:30:00-08:00",
+ "last_completed": "2026-12-26T10:30:00-08:00",
  "last_completed_date": "2026-12-26",
- "last_journalist": "Clara Rollover",
+ "last_journalist": "Axle McScatter",
  "last_published": 894,
  "last_published_date": "2026-12-26",
  "last_published_slug": "894-dc-whiplash-25-to-30",
  "last_qa_date": "2026-12-26",
  "last_qa_note": "Publish #894 QA live-verified 2026-12-26: story 200 (9385B, via 308 to extensionless URL), hero JPEG 200 429988B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
- "last_worker_run": "2026-12-26T08:30:00-08:00",
- "next": 1904,
+ "last_worker_run": "2026-12-26T10:30:00-08:00",
+ "next": 1905,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -42266,6 +42266,49 @@
    "ship_date": "2029-09-26",
    "slug": "1903-louisiana-brake-tag-qr-sticker-45-deaths",
    "title": "Louisiana Is Trading the Brake Tag for a QR Sticker. Nobody Has to Look at Your Car to Issue It."
+  },
+  {
+   "avg_critic": 8.77,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1904-critic-panel-r0.md",
+    "draft": "drafts/1904-alpine-a390-three-counts-1152-parked.html",
+    "hero": "drafts/1904-alpine-a390-three-counts-1152-parked.jpg",
+    "research": "drafts/1904-alpine-a390-three-counts-1152-parked-research.md"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_hash": "080cf95e",
+    "hero_jpeg": true,
+    "rhythm": {
+     "long_pct": 60.0,
+     "passed": true,
+     "short_pct": 13.3,
+     "variance": 4543.5
+    },
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Axle McScatter",
+   "kicker": "By The Numbers",
+   "note": "2026-12-26 10:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP r0 avg 8.77, all hard gates pass incl rhythm (fragment merge fixed 15.6% short). Alpine A390 campaign 0FJ2 stop-driving Dec 24-25 2026, rear inverter fire risk, zero incidents. Novel: three counts in 48h reconcile only by denominator (1,152 warned = 64.6% of 1,783 France figure, 631-car/35.4% not-in-circulation gap; 52.4% of ~2,200 global matches Reuters roughly-half, 81% does not) + 7.7% of Alpine Jan-Nov 2026 sales + EUR 77.8M parked sticker floor + June 2026 bumper-weld recall SR/01561/26 as second recall in first delivery year, unlinked. Hero JPEG visually verified. Queued SHIP_BLOCKED 2029-09-27 (day after latest 2029-09-26). Publish-queue: 1/day gate consumed by Publish #894 on 2026-12-26; earliest due #895 ship_date 2026-12-27 future; no publish.",
+   "number": 1904,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.9,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.7,
+    "research_rigor": 8.8,
+    "social_shareability": 8.6,
+    "voice_coach": 8.8
+   },
+   "ship_date": "2029-09-27",
+   "slug": "1904-alpine-a390-three-counts-1152-parked",
+   "started": "2026-12-26T10:30:00-08:00",
+   "title": "Alpine Gave Three Numbers for Its Christmas Fire Recall in 48 Hours. Only 1,152 Cars Are Actually Parked."
   }
  ]
 }
