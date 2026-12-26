@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>NHTSA Read 61 Tesla Crash Logs. In 90 Percent, Nobody Braked. &mdash; The Crash Report</title>
+  <meta name="description" content="NHTSA denied a second Tesla sudden-acceleration petition covering about 2.2 million cars, after crash logs showed full accelerator and no braking in most cases it could examine.">
+  <meta property="og:title" content="NHTSA Read 61 Tesla Crash Logs. In 90 Percent, Nobody Braked.">
+  <meta property="og:description" content="Two petitioners, two theories, one identical number: 90 percent of examined crashes show no braking at all.">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="../images/1896-nhtsa-tesla-pedal-misapplication-61-logs.jpg?v=240a10a4">
+  <script>
+    (function(){var t=localStorage.getItem('theme');
+    if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme: dark)').matches))
+    document.documentElement.classList.add('dark');})();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a href="../" class="back">&larr; The Crash Report</a>
+    </header>
+
+    <article class="story">
+      <div class="story-kicker">Existential Dread</div>
+      <h1>NHTSA Read 61 Tesla Crash Logs. In 90 Percent, Nobody Braked.</h1>
+      <div class="byline">Vin Wreckage &bull; Clautomotive Desk</div>
+      <div class="dateline">December 25, 2026</div>
+
+      <img src="../images/1896-nhtsa-tesla-pedal-misapplication-61-logs.jpg?v=240a10a4" alt="Driver foot hovering between the brake and accelerator pedals of a generic electric car in a dim parking garage" class="story-hero" loading="eager">
+
+      <div class="story-body">
+      <p>Here is a fun fact that will ruin your morning commute: federal investigators have now twice been asked to recall roughly <strong>2.2 million Teslas</strong> for accelerating on their own, twice dug into the crash data, and twice concluded that the cars mostly did exactly what the pedals told them to do, which is a comforting finding about the electronics and a deeply uncomfortable one about the feet.<sup class="ref-link"><a href="#ref-1">[1]</a></sup><sup class="ref-link"><a href="#ref-2">[2]</a></sup> NHTSA denied defect petition DP23002 on December 4 and published its reasoning in the Federal Register on December 9, closing a file opened in June 2023 after Dr. Ronald A. Belt argued that a momentary voltage dip could corrupt the accelerator signal and manufacture torque nobody requested.<sup class="ref-link"><a href="#ref-1">[1]</a></sup> No recall follows. No repair gets scheduled. Owners get a nine-page explanation of why the agency believes the accelerator was pressed by a person.</p>
+
+      <div class="pull-stat">90%</div>
+      <div class="pull-label">of the 61 crashes with vehicle data showed no braking at all, matching the earlier petition cohort exactly</div>
+
+      <p>Belt's theory deserves a fair hearing before the verdict, because it is not hand-waving: a high-demand component such as electric power steering draws inrush current at low speed, the 12-volt bus briefly browns out, and if that dip lands exactly while an analog-to-digital converter recalibrates against a sagging reference voltage, the digitized accelerator position could come out multiplied by anywhere from one to six times its true value, even from a resting pedal whose sensors still output a small non-zero voltage.<sup class="ref-link"><a href="#ref-1">[1]</a></sup> Worse, under that hypothesis the event recorder would faithfully log the corrupted signal as a driver stomping the accelerator, so the very data NHTSA uses to blame drivers would be the crime scene photograph taken by the suspect. That is the strongest version of his case, and any honest reading has to sit with it for a moment, because a log that cannot be trusted cannot acquit anybody.</p>
+
+      <p>Investigators answered with experiments and anatomy rather than logs alone. Tesla fault-injection testing in July 2023 found that a fault in the accelerator sensor's 5-volt supply triggers after 200 milliseconds, shuts down torque production, and writes the fault into vehicle logs, with a separate converter-reference diagnostic doing the same, which is roughly the opposite of a silent multiplication.<sup class="ref-link"><a href="#ref-1">[1]</a></sup> Both crashes Belt cited as exhibits turned out, on inspection of topography and vehicle data, to involve one-pedal driving down descending grades with no meaningful brake application until impact and no sign of the low-voltage condition his theory requires. His fallback claim, that a sticking brake-light switch might record braking two to three seconds late, ran into master-cylinder pressure data showing pressure jumping within a fraction of a second of the switch engaging, across multiple incidents.<sup class="ref-link"><a href="#ref-1">[1]</a></sup> None of that proves a negative for all time. It does mean the specific mechanism, tested where it should leave fingerprints, left none.</p>
+
+      <p>Then there is the arithmetic of the complaints themselves, which is where dread properly sets in. Between January 2021 and August 2026, NHTSA collected 336 owner questionnaires alleging sudden unintended acceleration in 2013 to 2023 Teslas, and 250 of them, about 74 percent, reported a collision, with 63 injury incidents, 94 people hurt, and two fatal crashes killing three people recorded in the closing tally.<sup class="ref-link"><a href="#ref-1">[1]</a></sup><sup class="ref-link"><a href="#ref-2">[2]</a></sup> Spread across an estimated 2.2 million vehicles, 336 reports work out to roughly 15 reports per 100,000 cars over that window, a figure worth stating precisely because it is so easy to misuse: these are self-selected allegations, not a measured incidence rate, and the population denominator is an agency estimate rather than a count of cars actually exposed. Small rate. Terrible outcomes. Both things fit in the same table without contradiction, which is more or less the thesis of this entire publication.</p>
+
+      <p>Vehicle data survived for only 61 of the 250 reported collisions, about 24 percent, and inside that subset the pattern is stark enough to read without squinting: the accelerator sat at 85 percent or more during the last five seconds in 85 percent of cases, peak accelerator application arrived within two seconds of impact in 93 percent, and no braking appeared at all in 90 percent.<sup class="ref-link"><a href="#ref-1">[1]</a></sup> Compare the earlier petition, DP20001, denied in January 2021 after investigators examined data from 118 crashes and found 97 percent, 97 percent, and 90 percent on the same three measures.<sup class="ref-link"><a href="#ref-3">[3]</a></sup> Different petitioner, different theory, different sample, five years apart. One number refused to move. Across both cohorts, 81 percent of 467 alleged sudden-acceleration crashes happened in braking-required scenarios such as parking, queuing, and garage maneuvering, while highway cases with little or no braking required rounded to about 1 percent, a distribution that looks less like electronics failing at random and more like a specific human task going wrong at walking pace.<sup class="ref-link"><a href="#ref-1">[1]</a></sup></p>
+
+      <p>Memory fares worst of all in this file. In 38 of the 61 data-backed crashes, about 62 percent, drivers reported braking before impact while the recorder showed no brake application whatsoever, and in 33 of those 38 the accelerator was simultaneously recorded at 95 percent or more for at least one pre-crash interval, which means the foot was not merely absent from the brake but fully committed elsewhere.<sup class="ref-link"><a href="#ref-1">[1]</a></sup> Only six incidents showed any pre-collision braking: two arrived in the final instant, three slowed the car at over 0.3g or held it stationary exactly as designed, and one driver braked briefly, transferred to the accelerator, and reached 50 mph before impact. Eight incidents, about 13 percent, showed signs that Tesla's Pedal Misapplication Mitigation software had intervened at or below 10 mph, holding speed nearly flat through accelerator inputs that should otherwise have carried the car past 40 mph, so in roughly one examined crash in eight the car appears to have quietly refused to believe its driver.<sup class="ref-link"><a href="#ref-1">[1]</a></sup> Sit with that. Software second-guessing a foot may already be load-bearing safety equipment.</p>
+
+      <p>NHTSA, to its credit, does not stop at blaming the foot, because the notice spends real pages on why electric cars might invite exactly this error: regenerative braking removes the coasting feedback gasoline drivers learned on, one-pedal driving keeps the foot hovering over or wagging between pedals for longer stretches, vehicle hold lets the car sit stationary with no brake input at all, and a silent powertrain delivers rapid acceleration the instant the wrong pedal goes down.<sup class="ref-link"><a href="#ref-1">[1]</a></sup> Cited research found pedal misapplication events 15 times more likely below 15 mph, with 78 percent occurring under 25 mph, and the earlier Tesla cohort showed about 51 percent of reviewed crashes arriving within the first six months of ownership, when habits from the previous car are still driving.<sup class="ref-link"><a href="#ref-4">[4]</a></sup> Even the two fatal cases split the evidentiary difference honestly: the 2022 Rancho Palos Verdes Model Y log showed appropriate responses to pedal inputs before a heavy accelerator application after a regenerative descent toward a curve, while the 2023 Conroe parking-garage Model 3 crash produced no vehicle data at all, leaving a police probable-cause finding of pedal confusion as the only account.<sup class="ref-link"><a href="#ref-1">[1]</a></sup></p>
+
+      <p>Limitations matter here, and they cut against tidy certainty in both directions. A petition denial decides whether to open an investigation, weighing resources, priorities, and litigation prospects alongside the evidence, so it is not a judicial finding that no Tesla has ever surged for a vehicle-based reason, and the 61-log subset may not represent the 189 reported collisions without data.<sup class="ref-link"><a href="#ref-1">[1]</a></sup> Mitigation interventions were inferred from speed traces rather than confirmed activations, complaint counts measure who filed paperwork rather than how often anything happened, and the agency itself says it will keep reviewing new reports, which is bureaucratese for the file being closed but the phenomenon not being imaginary. What the record does support, strongly, is narrower: no hardware defect was identified in any cited incident, the proposed brownout mechanism failed its fingerprint tests, and the crash circumstances cluster exactly where pedal-error science predicts they should.</p>
+
+      <p>So what do you actually do with a denial? Nothing gets booked, and that is the point worth acting on: check your VIN at nhtsa.gov/recalls for the unrelated campaigns that do exist, and then treat low-speed maneuvering in any one-pedal electric car as brake-pedal territory, physically moving your foot to the brake when parking, queuing, or threading a garage near concrete, because the data says that is where this failure mode lives.<sup class="ref-link"><a href="#ref-1">[1]</a></sup> If a surge ever happens, press the brake firmly and keep pressing, since these cars carry brake-override logic that cuts motor torque when both pedals are applied and hydraulic brakes independent of the motor control system, making a committed brake application the designed escape hatch rather than a hope.<sup class="ref-link"><a href="#ref-1">[1]</a></sup> Report the incident to NHTSA's Vehicle Safety Hotline at 888-327-4236 with dates, speeds, and circumstances while memory is fresh, because the next petition, if there is one, will be built out of exactly those reports. We are all going to die, but statistically some of us sooner, and apparently a measurable share of the risk is sitting quietly under our right shoe at 8 mph in a parking garage, waiting for a moment of distraction to introduce itself.</p>
+
+      <section class="story-references">
+        <h3>Sources &amp; References</h3>
+        <ol>
+          <li id="ref-1">NHTSA, &ldquo;Denial of Motor Vehicle Defect Petition, DP23002,&rdquo; <em>Federal Register</em> Vol. 91, No. 235, 80549, December 9, 2026, Docket No. NHTSA-2026-2608. <a href="https://www.govinfo.gov/content/pkg/FR-2026-12-09/pdf/2026-24892.pdf" target="_blank" rel="noopener">govinfo.gov</a></li>
+          <li id="ref-2">NHTSA Office of Defects Investigation, closing resume for DP23002, closed December 4, 2026. <a href="https://static.nhtsa.gov/odi/inv/2023/INCLA-DP23002-13233.pdf" target="_blank" rel="noopener">static.nhtsa.gov</a></li>
+          <li id="ref-3">NHTSA Office of Defects Investigation, denial of DP20001, January 13, 2021. <a href="https://static.nhtsa.gov/odi/inv/2020/INCLA-DP20001-6158.PDF" target="_blank" rel="noopener">static.nhtsa.gov</a></li>
+          <li id="ref-4">Padmanaban, Fitzgerald &amp; Marsh, &ldquo;Pedal Misapplication: Crash Characteristics and Contributing Factors,&rdquo; SAE International, 2013. <a href="https://doi.org/10.4271/2013-01-0446" target="_blank" rel="noopener">doi.org</a></li>
+        </ol>
+      </section>
+      </div>
+    </article>
+
+    <p class="story-disclaimer"><strong>Source:</strong> NHTSA Federal Register denial notice and ODI closing resume for DP23002, December 2026. Complaint counts are owner allegations, not confirmed defects; rates computed from the agency population estimate. See <a href="../#method">methodology</a> for caveats.</p>
+
+    <footer class="site-footer">
+      <a href="https://github.com/rayhe/vehicle-safety" target="_blank">GitHub &rarr;</a> &mdash; Pull requests welcome.
+    </footer>
+  </div>
+</body>
+</html>
