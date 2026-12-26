@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-26 04:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1901 Takata 30M denominator queued 2029-09-24; 1/day gate consumed by Publish #894, earliest due #895 on 2026-12-27, no publish.",
- "last_checked": "2026-12-26T04:30:00-08:00",
- "last_completed": "2026-12-26T04:30:00-08:00",
+ "last_check_note": "2026-12-26 06:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1902 Britax handle decade queued 2029-09-25; 1/day gate consumed by Publish #894, earliest due #895 on 2026-12-27, no publish.",
+ "last_checked": "2026-12-26T06:30:00-08:00",
+ "last_completed": "2026-12-26T06:30:00-08:00",
  "last_completed_date": "2026-12-26",
- "last_journalist": "Rex Driverton",
+ "last_journalist": "Vin Wreckage",
  "last_published": 894,
  "last_published_date": "2026-12-26",
  "last_published_slug": "894-dc-whiplash-25-to-30",
  "last_qa_date": "2026-12-26",
  "last_qa_note": "Publish #894 QA live-verified 2026-12-26: story 200 (9385B, via 308 to extensionless URL), hero JPEG 200 429988B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
- "last_worker_run": "2026-12-26T04:30:00-08:00",
- "next": 1902,
+ "last_worker_run": "2026-12-26T06:30:00-08:00",
+ "next": 1903,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -42190,6 +42190,45 @@
    "ship_date": "2029-09-24",
    "slug": "1901-takata-30-million-four-percent-recalled",
    "title": "NHTSA Met 18 Automakers About 30 Million Takata Inflators. Recalls So Far Cover 4.2 Percent of Them."
+  },
+  {
+   "avg_critic": 8.7,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1902-critic-panel-r0.md",
+    "hero": "drafts/1902-britax-handle-529-reports-decade.jpg",
+    "research": "drafts/1902-britax-handle-529-reports-decade-research.md",
+    "story": "drafts/1902-britax-handle-529-reports-decade.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "e2f73bba",
+    "hero_jpeg": true,
+    "rhythm": "PASS var 544.8 short 11.1% long 70.4%",
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 1050
+   },
+   "journalist": "Vin Wreckage",
+   "kicker": "Existential Dread",
+   "note": "2026-12-26 06:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.70 SHIP)/SHIP #1902 (Britax 26C006 Aug 2026: 114,660 infant seats, hub screw loosens, retrospective review over 10+ years found 217 detachment + 312 looseness reports = 529, 4 minor injuries, no serious/fatal; vs Jan 2016 16C-001: 71,454 seats, 74 fracture reports, 1 bump; report density 10 vs 19 detachment / 46 all per 10k recalled seats with range caveat; seats made 2020-2023 so letters miss second owners). Gates: em 0, banned 0, The 0.0%, rhythm PASS, hero JPEG visually verified. Queued SHIP_BLOCKED 2029-09-25 (1 day after latest 2029-09-24). Publish-queue: 1/day gate consumed by Publish #894 on 2026-12-26 and earliest due #895 ship_date 2026-12-27 is future; no publish this run. Duplicate-screen: Britax only #1255, Evenflo 26C005 #1383, AB435 #1747, IIHS Dec 17 #1791/#1809/#1891, Palisade 26V825 #1867/#1886, Seltos DP26017 #1870.",
+   "number": 1902,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.6,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.6,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.8,
+    "social_shareability": 8.7,
+    "voice_coach": 8.5
+   },
+   "ship_date": "2029-09-25",
+   "slug": "1902-britax-handle-529-reports-decade",
+   "title": "Britax Recalled the Baby Seat Handle in 2016. A Decade Later It Recalled the Handle Again, With 529 Reports in the File."
   }
  ]
 }
