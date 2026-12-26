@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-26 02:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1900 AAA one-in-ten queued 2029-09-23; 1/day gate consumed by Publish #894, no publish.",
- "last_checked": "2026-12-26T02:30:00-08:00",
- "last_completed": "2026-12-26T02:30:00-08:00",
+ "last_check_note": "2026-12-26 04:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1901 Takata 30M denominator queued 2029-09-24; 1/day gate consumed by Publish #894, earliest due #895 on 2026-12-27, no publish.",
+ "last_checked": "2026-12-26T04:30:00-08:00",
+ "last_completed": "2026-12-26T04:30:00-08:00",
  "last_completed_date": "2026-12-26",
- "last_journalist": "Dale Impactor III",
+ "last_journalist": "Rex Driverton",
  "last_published": 894,
  "last_published_date": "2026-12-26",
  "last_published_slug": "894-dc-whiplash-25-to-30",
  "last_qa_date": "2026-12-26",
  "last_qa_note": "Publish #894 QA live-verified 2026-12-26: story 200 (9385B, via 308 to extensionless URL), hero JPEG 200 429988B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
- "last_worker_run": "2026-12-26T02:30:00-08:00",
- "next": 1901,
+ "last_worker_run": "2026-12-26T04:30:00-08:00",
+ "next": 1902,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -42152,6 +42152,44 @@
    "ship_date": "2029-09-23",
    "slug": "1900-one-in-ten-drove-thinking-over-limit",
    "title": "One in Ten Drivers Drove Last Year Thinking They Might Be Over the Limit. Most Cannot Count the Drinks Either."
+  },
+  {
+   "avg_critic": 8.74,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1901-critic-panel-r0.md",
+    "hero": "drafts/1901-takata-30-million-four-percent-recalled.jpg",
+    "research": "drafts/1901-takata-30-million-four-percent-recalled-research.md",
+    "story": "drafts/1901-takata-30-million-four-percent-recalled.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "dfae6dc8",
+    "hero_jpeg": true,
+    "rhythm": "PASS var 2544.2 short 9.1% long 40.9%",
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Rex Driverton",
+   "kicker": "Investigation",
+   "note": "2026-12-26 04:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.74 SHIP)/SHIP #1901 (NHTSA Dec 7 2026 meeting with 18 automakers on desiccated Takata inflators; filed Honda 810,592 + Toyota 314,029 + Mazda 142,024 = 1,266,645, only 4.22% of roughly 30M EA21-002 population, remainder about 28.7M or 22.7x filed; zero desiccated ruptures, coalition reconvened Jan 2026, investigation 1,907 days old at meeting). Gates: em 0, banned 0, The 0.0%, rhythm PASS, hero JPEG visually verified. Queued SHIP_BLOCKED 2029-09-24 (1 day after latest 2029-09-23). Publish-queue: 1/day gate consumed by Publish #894 on 2026-12-26 and earliest due #895 ship_date 2026-12-27 is future; no publish this run. Duplicate-screen: Honda #1550/#1583, Mazda #1768/#1868, Toyota #1493 individual recalls; Cadillac 26V826 #1866/#1883, BMW X5 26V820 #1874, Ram curtain #1792, Palisade #1886.",
+   "number": 1901,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.8,
+    "social_shareability": 8.7,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-09-24",
+   "slug": "1901-takata-30-million-four-percent-recalled",
+   "title": "NHTSA Met 18 Automakers About 30 Million Takata Inflators. Recalls So Far Cover 4.2 Percent of Them."
   }
  ]
 }
