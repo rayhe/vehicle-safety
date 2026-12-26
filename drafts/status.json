@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-26 12:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1905 seat-belt-only 81.7% under 57 inches queued 2029-09-28; 1/day gate consumed by Publish #894, earliest due #895 on 2026-12-27, no publish.",
- "last_checked": "2026-12-26T12:30:00-08:00",
- "last_completed": "2026-12-26T12:30:00-08:00",
+ "last_check_note": "2026-12-26 14:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1906 same inverter 8% buses vs 100% trucks queued 2029-09-29; 1/day gate consumed by Publish #894, earliest due #895 on 2026-12-27, no publish.",
+ "last_checked": "2026-12-26T14:30:00-08:00",
+ "last_completed": "2026-12-26T14:30:00-08:00",
  "last_completed_date": "2026-12-26",
- "last_journalist": "Mia Crumplezone",
+ "last_journalist": "Dale Impactor III",
  "last_published": 894,
  "last_published_date": "2026-12-26",
  "last_published_slug": "894-dc-whiplash-25-to-30",
  "last_qa_date": "2026-12-26",
  "last_qa_note": "Publish #894 QA live-verified 2026-12-26: story 200 (9385B, via 308 to extensionless URL), hero JPEG 200 429988B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
- "last_worker_run": "2026-12-26T12:30:00-08:00",
- "next": 1906,
+ "last_worker_run": "2026-12-26T14:30:00-08:00",
+ "next": 1907,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -42351,6 +42351,48 @@
    "slug": "1905-seat-belt-alone-817-too-short-57-inches",
    "started": "2026-12-26T12:30:00-08:00",
    "title": "Four in Five Kids Riding on Seat Belts Alone Are Too Short for Them. Their Caregivers Graduated Them Anyway."
+  },
+  {
+   "avg_critic": 8.7,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1906-critic-panel-r0.md",
+    "hero": "drafts/1906-same-inverter-8-percent-buses-100-percent-trucks.jpg",
+    "research": "drafts/1906-same-inverter-8-percent-buses-100-percent-trucks-research.md",
+    "story": "drafts/1906-same-inverter-8-percent-buses-100-percent-trucks.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "1920x1080",
+    "hero_hash": "ac9bfea5",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 60.0,
+    "rhythm_short_pct": 4.0,
+    "rhythm_variance": 5658.8,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 1267
+   },
+   "journalist": "Dale Impactor III",
+   "kicker": "By The Numbers",
+   "note": "2026-12-26 14:30 run: RESEARCH+DRAFT+CRITIQUE r0 SHIP (avg 8.70); queued SHIP_BLOCKED 2029-09-29 (day after latest blocked 2029-09-28). Angle: same Accelera ELFA 3.1 inverter family and Dec 2024-Dec 2025 suspect window in two Dec 2026 filings, Daimler 26V797 recalling 217 Jouley school buses at estimated 8% defective with remedy under development and Feb 1 2027 letters, Hexagon 26V824 recalling 13 Hino Le trucks at estimated 100% with replacement remedy and dealer custody; combined expectation about 30.4 defective of 230, buses 94.3% of population but about 57% of expected defects; four heat sink screws loosened by control board assembly per Hexagon filing only; no crashes or injuries in either filing. Publish-queue skipped: 1/day gate consumed by Publish #894 today, earliest due #895 ship_date 2026-12-27 future.",
+   "number": 1906,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.7,
+    "research_rigor": 8.8,
+    "social_shareability": 8.6,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-09-29",
+   "slug": "1906-same-inverter-8-percent-buses-100-percent-trucks",
+   "started": "2026-12-26T14:30:00-08:00",
+   "title": "The Same Loose Screws Recalled 217 School Buses at 8 Percent and 13 Trucks at 100 Percent"
   }
  ]
 }
