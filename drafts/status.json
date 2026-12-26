@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-25 14:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1894 Renault Twingo two stars queued 2029-09-17. Publish-queue skipped, 1/day gate consumed by Publish #893 today; #894 due 2026-12-26.",
- "last_checked": "2026-12-25T14:35:00-08:00",
- "last_completed": "2026-12-25T14:35:00-08:00",
+ "last_check_note": "2026-12-25 16:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1895 Toyota hybrid shoulder theory queued 2029-09-18. Publish-queue skipped, 1/day gate consumed by Publish #893 today; #894 due 2026-12-26.",
+ "last_checked": "2026-12-25T16:34:00-08:00",
+ "last_completed": "2026-12-25T16:34:00-08:00",
  "last_completed_date": "2026-12-25",
- "last_journalist": "Mia Crumplezone",
+ "last_journalist": "Rex Driverton",
  "last_published": 893,
  "last_published_date": "2026-12-25",
  "last_published_slug": "893-bluecruise-ntsb-toxicology-report",
  "last_qa_date": "2026-12-25",
  "last_qa_note": "Publish #893 QA live-verified 2026-12-25: story 200 (9834B, via 308 to extensionless URL), hero JPEG 200 382951B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
- "last_worker_run": "2026-12-25T14:35:00-08:00",
- "next": 1895,
+ "last_worker_run": "2026-12-25T16:34:00-08:00",
+ "next": 1896,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -41910,6 +41910,47 @@
    "ship_date": "2029-09-17",
    "slug": "1894-renault-twingo-two-stars-expected-door-opened",
    "title": "Renault Expected Two Stars for the Twingo. Euro NCAP Also Watched Its Rear Door Open."
+  },
+  {
+   "avg_critic": 8.8,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1895-critic-panel-r0.md",
+    "hero": "drafts/1895-toyota-hybrid-shoulder-theory-146819.jpg",
+    "research": "drafts/1895-toyota-hybrid-shoulder-theory-146819-research.md",
+    "story": "drafts/1895-toyota-hybrid-shoulder-theory-146819.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "113c4aa3",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 62.2,
+    "rhythm_short_pct": 10.8,
+    "rhythm_variance": 1326.0,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 1463
+   },
+   "journalist": "Rex Driverton",
+   "kicker": "Investigation",
+   "note": "2026-12-25 16:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.80, 7/7 >=8.5, rhythm pass, hero JPEG visually verified)+SHIP #1895 Toyota hybrid shoulder theory: 26V816 debris 122,407 (83.4% of 146,819, no remedy yet) + 26V817 camshaft 24,412 (about 300 affected, about 81 inspections per bad camshaft); hybrids excluded from four gas-only campaigns, both recalled Dec 9 decision after NHTSA feedback while Toyota maintains its assessment. Publish-queue skipped: 1/day gate consumed by Publish #893 today; #894 due 2026-12-26.",
+   "number": 1895,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.8,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.9,
+    "social_shareability": 8.7,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-09-18",
+   "slug": "1895-toyota-hybrid-shoulder-theory-146819",
+   "title": "Toyota Said the Battery Could Reach the Shoulder. NHTSA Asked About the Rest of the Highway."
   }
  ]
 }
