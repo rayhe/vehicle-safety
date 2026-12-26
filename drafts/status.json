@@ -1,23 +1,17 @@
 {
- "current": {
-  "journalist": "Clara Rollover",
-  "number": 1903,
-  "phase": "DRAFT",
-  "slug": "1903-louisiana-brake-tag-qr-sticker-45-deaths",
-  "started": "2026-12-26T08:30:00-08:00"
- },
- "last_check_note": "2026-12-26 06:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1902 Britax handle decade queued 2029-09-25; 1/day gate consumed by Publish #894, earliest due #895 on 2026-12-27, no publish.",
+ "current": null,
+ "last_check_note": "2026-12-26 08:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1903 Louisiana brake tag QR sticker queued 2029-09-26; 1/day gate consumed by Publish #894, earliest due #895 on 2026-12-27, no publish.",
  "last_checked": "2026-12-26T08:30:00-08:00",
- "last_completed": "2026-12-26T06:30:00-08:00",
+ "last_completed": "2026-12-26T08:30:00-08:00",
  "last_completed_date": "2026-12-26",
- "last_journalist": "Vin Wreckage",
+ "last_journalist": "Clara Rollover",
  "last_published": 894,
  "last_published_date": "2026-12-26",
  "last_published_slug": "894-dc-whiplash-25-to-30",
  "last_qa_date": "2026-12-26",
  "last_qa_note": "Publish #894 QA live-verified 2026-12-26: story 200 (9385B, via 308 to extensionless URL), hero JPEG 200 429988B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
  "last_worker_run": "2026-12-26T08:30:00-08:00",
- "next": 1903,
+ "next": 1904,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -42235,6 +42229,43 @@
    "ship_date": "2029-09-25",
    "slug": "1902-britax-handle-529-reports-decade",
    "title": "Britax Recalled the Baby Seat Handle in 2016. A Decade Later It Recalled the Handle Again, With 529 Reports in the File."
+  },
+  {
+   "avg_critic": 8.61,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1903-critic-panel-r0.md",
+    "hero": "drafts/1903-louisiana-brake-tag-qr-sticker-45-deaths.jpg",
+    "research": "drafts/1903-louisiana-brake-tag-qr-sticker-45-deaths-research.md",
+    "story": "drafts/1903-louisiana-brake-tag-qr-sticker-45-deaths.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "7bac4705",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Clara Rollover",
+   "kicker": "The Gap",
+   "note": "2026-12-26 08:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP round 0, queued 2029-09-26 (1 day after #1902). Louisiana Act 701 brake-tag repeal; duplicate-screened, no Louisiana/inspection entries in queue. 1/day publish gate already consumed by Publish #894 today; earliest due #895 on 2026-12-27, no publish this run.",
+   "number": 1903,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.5,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.5,
+    "legal_accuracy": 8.7,
+    "research_rigor": 8.6,
+    "social_shareability": 8.6,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-09-26",
+   "slug": "1903-louisiana-brake-tag-qr-sticker-45-deaths",
+   "title": "Louisiana Is Trading the Brake Tag for a QR Sticker. Nobody Has to Look at Your Car to Issue It."
   }
  ]
 }
