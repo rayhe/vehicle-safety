@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-26 10:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1904 Alpine A390 three counts queued 2029-09-27; 1/day gate consumed by Publish #894, earliest due #895 on 2026-12-27, no publish.",
- "last_checked": "2026-12-26T10:30:00-08:00",
- "last_completed": "2026-12-26T10:30:00-08:00",
+ "last_check_note": "2026-12-26 12:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1905 seat-belt-only 81.7% under 57 inches queued 2029-09-28; 1/day gate consumed by Publish #894, earliest due #895 on 2026-12-27, no publish.",
+ "last_checked": "2026-12-26T12:30:00-08:00",
+ "last_completed": "2026-12-26T12:30:00-08:00",
  "last_completed_date": "2026-12-26",
- "last_journalist": "Axle McScatter",
+ "last_journalist": "Mia Crumplezone",
  "last_published": 894,
  "last_published_date": "2026-12-26",
  "last_published_slug": "894-dc-whiplash-25-to-30",
  "last_qa_date": "2026-12-26",
  "last_qa_note": "Publish #894 QA live-verified 2026-12-26: story 200 (9385B, via 308 to extensionless URL), hero JPEG 200 429988B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
- "last_worker_run": "2026-12-26T10:30:00-08:00",
- "next": 1905,
+ "last_worker_run": "2026-12-26T12:30:00-08:00",
+ "next": 1906,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -42309,6 +42309,48 @@
    "slug": "1904-alpine-a390-three-counts-1152-parked",
    "started": "2026-12-26T10:30:00-08:00",
    "title": "Alpine Gave Three Numbers for Its Christmas Fire Recall in 48 Hours. Only 1,152 Cars Are Actually Parked."
+  },
+  {
+   "avg_critic": 8.74,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1905-critic-panel-r0.md",
+    "hero": "drafts/1905-seat-belt-alone-817-too-short-57-inches.jpg",
+    "research": "drafts/1905-seat-belt-alone-817-too-short-57-inches-research.md",
+    "story": "drafts/1905-seat-belt-alone-817-too-short-57-inches.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "1920x1080",
+    "hero_hash": "f7e525e3",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 76.7,
+    "rhythm_short_pct": 10.0,
+    "rhythm_variance": 2605.1,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 1289
+   },
+   "journalist": "Mia Crumplezone",
+   "kicker": "The Gap",
+   "note": "2026-12-26 12:30 run: RESEARCH+DRAFT+CRITIQUE r0 SHIP (avg 8.74); queued SHIP_BLOCKED 2029-09-28 (day after latest blocked 2029-09-27). Angle: Ohio State booster survey presented Dec 4 2026, 3,026 caregivers of kids 4-10; belt-only 26.0% and 81.7% of those under recommended 57 inches, so 21.2% of all surveyed kids belt-only under height, 25.1% floor with 3.9% unrestrained, premature vs height-ready belt-only 4.5-to-1; two failure modes (inappropriate restraint: non-parent caregivers, lower SES, Black Non-Hispanic families; front row: parents, especially highly educated males); trauma cohort 39,993 with selection bias stated, inappropriate peak 39.36% at age 7. Publish-queue skipped: 1/day gate consumed by Publish #894 today, earliest due #895 ship_date 2026-12-27 future.",
+   "number": 1905,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.8,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.6,
+    "research_rigor": 8.8,
+    "social_shareability": 8.6,
+    "voice_coach": 8.8
+   },
+   "ship_date": "2029-09-28",
+   "slug": "1905-seat-belt-alone-817-too-short-57-inches",
+   "started": "2026-12-26T12:30:00-08:00",
+   "title": "Four in Five Kids Riding on Seat Belts Alone Are Too Short for Them. Their Caregivers Graduated Them Anyway."
   }
  ]
 }
