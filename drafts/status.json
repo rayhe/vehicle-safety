@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-26 00:30 run: Publish #894 live QA-verified; RESEARCH/DRAFT/CRITIQUE/SHIP #1899 Rogue loose bolts queued 2029-09-22.",
- "last_checked": "2026-12-26T00:30:00-08:00",
- "last_completed": "2026-12-26T00:30:00-08:00",
+ "last_check_note": "2026-12-26 02:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1900 AAA one-in-ten queued 2029-09-23; 1/day gate consumed by Publish #894, no publish.",
+ "last_checked": "2026-12-26T02:30:00-08:00",
+ "last_completed": "2026-12-26T02:30:00-08:00",
  "last_completed_date": "2026-12-26",
- "last_journalist": "Mia Crumplezone",
+ "last_journalist": "Dale Impactor III",
  "last_published": 894,
  "last_published_date": "2026-12-26",
  "last_published_slug": "894-dc-whiplash-25-to-30",
  "last_qa_date": "2026-12-26",
  "last_qa_note": "Publish #894 QA live-verified 2026-12-26: story 200 (9385B, via 308 to extensionless URL), hero JPEG 200 429988B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
- "last_worker_run": "2026-12-26T00:30:00-08:00",
- "next": 1900,
+ "last_worker_run": "2026-12-26T02:30:00-08:00",
+ "next": 1901,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -42114,6 +42114,44 @@
    "ship_date": "2029-09-22",
    "slug": "1899-rogue-loose-bolts-139-of-609",
    "title": "Nissan Found Loose Dashboard Bolts in 139 of 609 New Rogues. Thirteen Had Already Escaped."
+  },
+  {
+   "avg_critic": 8.73,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1900-critic-panel-r0.md",
+    "hero": "drafts/1900-one-in-ten-drove-thinking-over-limit.jpg",
+    "research": "drafts/1900-one-in-ten-drove-thinking-over-limit-research.md",
+    "story": "drafts/1900-one-in-ten-drove-thinking-over-limit.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "b1273188",
+    "hero_jpeg": true,
+    "rhythm": "PASS var 2498.1 short 10.5% long 57.9%",
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Dale Impactor III",
+   "kicker": "Sobriety Report",
+   "note": "2026-12-26 02:30 run: RESEARCH/DRAFT/CRITIQUE(r0 avg 8.73 SHIP)/SHIP #1900 (AAA Foundation Dec 2026 survey of 4,445 adults: 9.7% drove past year suspecting over limit, 31.1% ever; novel recency share 31.2%, conservative drink-count error >5:1, support lowest among past-month drinkers, 0.05 payoff 500-1,000/yr vs 934 Dec 2024 deaths). Gates: em 0, banned 0, The 0.0%, rhythm PASS, hero JPEG visually verified. Queued SHIP_BLOCKED 2029-09-23 (1 day after latest). Publish-queue: 1/day gate consumed by Publish #894 on 2026-12-26; no publish this run. Killed: Seltos DP26017 #1870, Range Rover toe links #1878, Mustang 26V813 #1813, IIHS Dec 17 #1891.",
+   "number": 1900,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.6,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.7,
+    "social_shareability": 8.6,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-09-23",
+   "slug": "1900-one-in-ten-drove-thinking-over-limit",
+   "title": "One in Ten Drivers Drove Last Year Thinking They Might Be Over the Limit. Most Cannot Count the Drinks Either."
   }
  ]
 }
