@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-25 18:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1896 NHTSA Tesla pedal misapplication queued 2029-09-19. Publish-queue skipped, 1/day gate consumed by Publish #893 today; #894 due 2026-12-26.",
- "last_checked": "2026-12-25T18:45:00-08:00",
- "last_completed": "2026-12-25T18:45:00-08:00",
+ "last_check_note": "2026-12-25 20:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1897 VW steering bolt expansion queued 2029-09-20. Publish-queue skipped, 1/day gate consumed by Publish #893 today; #894 due 2026-12-26.",
+ "last_checked": "2026-12-25T20:30:00-08:00",
+ "last_completed": "2026-12-25T20:30:00-08:00",
  "last_completed_date": "2026-12-25",
- "last_journalist": "Vin Wreckage",
+ "last_journalist": "Clara Rollover",
  "last_published": 893,
  "last_published_date": "2026-12-25",
  "last_published_slug": "893-bluecruise-ntsb-toxicology-report",
  "last_qa_date": "2026-12-25",
  "last_qa_note": "Publish #893 QA live-verified 2026-12-25: story 200 (9834B, via 308 to extensionless URL), hero JPEG 200 382951B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
- "last_worker_run": "2026-12-25T18:45:00-08:00",
- "next": 1897,
+ "last_worker_run": "2026-12-25T20:30:00-08:00",
+ "next": 1898,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -41992,6 +41992,47 @@
    "ship_date": "2029-09-19",
    "slug": "1896-nhtsa-tesla-pedal-misapplication-61-logs",
    "title": "NHTSA Read 61 Tesla Crash Logs. In 90 Percent, Nobody Braked."
+  },
+  {
+   "avg_critic": 8.84,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1897-critic-panel-r0.md",
+    "hero": "drafts/1897-vw-steering-bolt-expansion-26230.jpg",
+    "research": "drafts/1897-vw-steering-bolt-expansion-26230-research.md",
+    "story": "drafts/1897-vw-steering-bolt-expansion-26230.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "1792x1344",
+    "hero_hash": "6ad7f31c",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 60.0,
+    "rhythm_short_pct": 10.0,
+    "rhythm_variance": 2061.6,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 1321
+   },
+   "journalist": "Clara Rollover",
+   "kicker": "The Gap",
+   "note": "2026-12-25 20:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.84, 7/7 >=8.5, rhythm pass, hero JPEG visually verified)+SHIP #1897 VW steering bolt recall expansion: one foreign-market case outside original 26V590 population (learned Sep 15) added 20,042 US + 6,188 Canada = 26,230 in December, 93.5% of US additions Tiguans, 27 Atlas Cross Sports, owner letters mailed Nov 10 before Dec 9 expansion decision. Follow-up to #953. Publish-queue skipped: 1/day gate consumed by Publish #893 today; next due publish #894 on 2026-12-26.",
+   "number": 1897,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.7,
+    "ethics_reviewer": 9.0,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.9,
+    "research_rigor": 8.9,
+    "social_shareability": 8.8,
+    "voice_coach": 8.8
+   },
+   "ship_date": "2029-09-20",
+   "slug": "1897-vw-steering-bolt-expansion-26230",
+   "title": "VW Recalled 208,724 SUVs for a Steering Bolt. One Car Outside the List Added 26,230 More."
   }
  ]
 }
