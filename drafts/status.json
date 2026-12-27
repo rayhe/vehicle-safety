@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-26 16:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1907 France parked Takata car EUR 4 to 17.93/day vs Italy EUR 17.24 queued 2029-09-30; 1/day gate consumed by Publish #894, earliest due #895 on 2026-12-27, no publish.",
- "last_checked": "2026-12-26T16:30:00-08:00",
- "last_completed": "2026-12-26T16:30:00-08:00",
+ "last_check_note": "2026-12-26 18:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1908 BMW starter two-million Germany Jan 15 deadline queued 2029-10-01; 1/day gate consumed by Publish #894, earliest due #895 on 2026-12-27, no publish.",
+ "last_checked": "2026-12-26T18:30:00-08:00",
+ "last_completed": "2026-12-26T18:30:00-08:00",
  "last_completed_date": "2026-12-26",
- "last_journalist": "Clara Rollover",
+ "last_journalist": "Rex Driverton",
  "last_published": 894,
  "last_published_date": "2026-12-26",
  "last_published_slug": "894-dc-whiplash-25-to-30",
  "last_qa_date": "2026-12-26",
  "last_qa_note": "Publish #894 QA live-verified 2026-12-26: story 200 (9385B, via 308 to extensionless URL), hero JPEG 200 429988B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
- "last_worker_run": "2026-12-26T16:30:00-08:00",
- "next": 1908,
+ "last_worker_run": "2026-12-26T18:30:00-08:00",
+ "next": 1909,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -42435,6 +42435,48 @@
    "slug": "1907-france-parked-takata-car-4-to-1793-a-day",
    "started": "2026-12-26T16:30:00-08:00",
    "title": "France Priced a Parked Takata Car at \u20ac4 to \u20ac17.93 a Day. Italy Said \u20ac17.24 for Everyone."
+  },
+  {
+   "avg_critic": 8.67,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1908-critic-panel-r0.md",
+    "hero": "drafts/1908-bmw-starter-two-million-germany-deadline.jpg",
+    "research": "drafts/1908-bmw-starter-two-million-germany-deadline-research.md",
+    "story": "drafts/1908-bmw-starter-two-million-germany-deadline.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "f5891778",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 60.0,
+    "rhythm_short_pct": 6.7,
+    "rhythm_variance": 15676.7,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 1091
+   },
+   "journalist": "Rex Driverton",
+   "kicker": "Investigation",
+   "note": "2026-12-26 18:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1908 (BMW starter fire recalls, WirtschaftsWoche Dec 26: up to ~2M global, 213,600 Germany, 52,637 pending vs reported Jan 15 2027 KBA deadline, parts disputed, Valeo damages claim; US five-campaign census 779,784 populations / 347,555 repaired to Sep 30 with VIN-overlap caveat, park-outside pair 85,594 unrepaired at last count; round-0 8.67, queued 2029-10-01). Publish-queue: 1/day gate consumed by Publish #894 today; earliest due #895 ship_date 2026-12-27 future, no publish.",
+   "number": 1908,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.7,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.6,
+    "research_rigor": 8.8,
+    "social_shareability": 8.6,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-10-01",
+   "slug": "1908-bmw-starter-two-million-germany-deadline",
+   "started": "2026-12-26T18:30:00-08:00",
+   "title": "Germany Gave BMW Owners Until January 15. About 52,637 Starters Still Need Replacing, and Some Workshops Have None."
   }
  ]
 }
