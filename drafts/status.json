@@ -1,24 +1,17 @@
 {
- "current": {
-  "critique_round": 0,
-  "journalist": "Dale Impactor III",
-  "number": 1912,
-  "phase": "CRITIQUE",
-  "slug": "1912-arkansas-new-mexico-seat-belt-gap",
-  "started": "2026-12-27T02:30:00-08:00"
- },
- "last_check_note": "2026-12-26 20:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1909 Arizona Prop 319 camera freeze queued 2029-10-02; 1/day gate consumed by Publish #894, earliest due #895 on 2026-12-27, no publish.",
- "last_checked": "2026-12-26T20:30:00-08:00",
- "last_completed": "2026-12-27T00:30:00-08:00",
+ "current": null,
+ "last_check_note": "2026-12-27 02:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1912 Arkansas vs New Mexico seat belt gap queued 2029-10-05; 1/day gate consumed by Publish #895, earliest due #896 on 2026-12-28, no publish.",
+ "last_checked": "2026-12-27T02:30:00-08:00",
+ "last_completed": "2026-12-27T02:30:00-08:00",
  "last_completed_date": "2026-12-27",
- "last_journalist": "Vin Wreckage",
+ "last_journalist": "Dale Impactor III",
  "last_published": 895,
  "last_published_date": "2026-12-27",
  "last_published_slug": "895-ford-f150-fuel-tank-trilogy",
  "last_qa_date": "2026-12-27",
  "last_qa_note": "Publish #895 QA live-verified 2026-12-27: story 200 (9478B), hero JPEG 200 369502B image/jpeg 1920x1280, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
  "last_worker_run": "2026-12-27T02:30:00-08:00",
- "next": 1910,
+ "next": 1913,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -42609,6 +42602,49 @@
    "slug": "1911-nc-pa-186-of-413",
    "started": "2026-12-27T00:30:00-08:00",
    "title": "America's Traffic Deaths Fell by 915. North Carolina and Pennsylvania Added 186 Back."
+  },
+  {
+   "avg_critic": 8.73,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1912-critic-panel-r0.md",
+    "hero": "drafts/1912-arkansas-new-mexico-seat-belt-gap.jpg",
+    "research": "drafts/1912-arkansas-new-mexico-seat-belt-gap-research.md",
+    "story": "drafts/1912-arkansas-new-mexico-seat-belt-gap.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "57981f40",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 55.6,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 11.1,
+    "rhythm_variance": 2052.0,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 956
+   },
+   "journalist": "Dale Impactor III",
+   "kicker": "By The Numbers",
+   "note": "2026-12-27 02:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1912 (2026 state seat belt surveys: NM record 94.7% vs AR ~80%, unbelted share 5.3% vs ~20% = 3.8x; CO 90.8% n=125,870 and ID 88.9% n=29,134; CO county spread Pueblo 73.92 to Grand 98.81 = 24.9pt exceeds 14.7pt state gap; pickup penalty replicates CO 7.1pt and ID 8.0pt; Thanksgiving 2024 unrestrained 45% of occupant deaths, 50% at night; r0 avg 8.73, gates pass, hero JPEG verified). Queued SHIP_BLOCKED 2029-10-05. Publish-queue skipped: 1/day gate consumed by Publish #895 today; earliest due #896 on 2026-12-28.",
+   "number": 1912,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.8,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.7,
+    "social_shareability": 8.7,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-10-05",
+   "slug": "1912-arkansas-new-mexico-seat-belt-gap",
+   "started": "2026-12-27T02:30:00-08:00",
+   "title": "Arkansas Leaves One in Five People Unbuckled. New Mexico Leaves One in Nineteen."
   }
  ]
 }
