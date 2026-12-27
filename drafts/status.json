@@ -2,15 +2,15 @@
  "current": null,
  "last_check_note": "2026-12-26 20:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1909 Arizona Prop 319 camera freeze queued 2029-10-02; 1/day gate consumed by Publish #894, earliest due #895 on 2026-12-27, no publish.",
  "last_checked": "2026-12-26T20:30:00-08:00",
- "last_completed": "2026-12-26T22:30:00-08:00",
- "last_completed_date": "2026-12-26",
- "last_journalist": "Axle McScatter",
+ "last_completed": "2026-12-27T00:30:00-08:00",
+ "last_completed_date": "2026-12-27",
+ "last_journalist": "Vin Wreckage",
  "last_published": 895,
  "last_published_date": "2026-12-27",
  "last_published_slug": "895-ford-f150-fuel-tank-trilogy",
  "last_qa_date": "2026-12-26",
  "last_qa_note": "Publish #894 QA live-verified 2026-12-26: story 200 (9385B, via 308 to extensionless URL), hero JPEG 200 429988B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
- "last_worker_run": "2026-12-26T22:30:00-08:00",
+ "last_worker_run": "2026-12-27T00:30:00-08:00",
  "next": 1910,
  "queue": [
   {
@@ -42559,6 +42559,49 @@
    "slug": "1910-palisade-rear-arm-two-ioniq-n",
    "started": "2026-12-26T22:30:00-08:00",
    "title": "14,801 Hyundais Can Lose a Rear Control Arm. Two of Them Are Ioniq 6 Ns, and There Is No Fix Yet."
+  },
+  {
+   "avg_critic": 8.7,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1911-critic-panel-r0.md",
+    "hero": "drafts/1911-nc-pa-186-of-413.jpg",
+    "research": "drafts/1911-nc-pa-186-of-413-research.md",
+    "story": "drafts/1911-nc-pa-186-of-413.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "e1f4b75a",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 65.0,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 15.0,
+    "rhythm_variance": 2629.8,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 832
+   },
+   "journalist": "Vin Wreckage",
+   "kicker": "By The Numbers",
+   "note": "2026-12-27 00:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1911 (NHTSA DOT HS 813 912 Jan-Sep 2026: US -915, gross increase 413 across 16 states+DC, NC +108 and PA +78 = 186 = 45.0%, both +10.3% and rate 1.05 to 1.14/1.15 vs national 1.05; excluding both decline is -1,101/-4.3%; PennDOT count 805 vs NHTSA est 835 discrepancy; PA 2025 lowest since 1928 and NC 2025 down ~12% base effect; r0 avg 8.70, queued 2029-10-04). Publish-queue: PUBLISHED #895 today (ship_date 2026-12-27 due, 0 prior publishes PT).",
+   "number": 1911,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.6,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.7,
+    "research_rigor": 8.8,
+    "social_shareability": 8.7,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-10-04",
+   "slug": "1911-nc-pa-186-of-413",
+   "started": "2026-12-27T00:30:00-08:00",
+   "title": "America's Traffic Deaths Fell by 915. North Carolina and Pennsylvania Added 186 Back."
   }
  ]
 }
