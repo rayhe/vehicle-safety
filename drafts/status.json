@@ -2,15 +2,15 @@
  "current": null,
  "last_check_note": "2026-12-27 10:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1916 Honda NC750X stator crimp queued 2029-10-09; 1/day gate consumed by Publish #895, earliest due #896 on 2026-12-28, no publish.",
  "last_checked": "2026-12-27T10:30:00-08:00",
- "last_completed": "2026-12-27T10:30:00-08:00",
+ "last_completed": "2026-12-27T12:30:00-08:00",
  "last_completed_date": "2026-12-27",
- "last_journalist": "Mia Crumplezone",
+ "last_journalist": "Clara Rollover",
  "last_published": 895,
  "last_published_date": "2026-12-27",
  "last_published_slug": "895-ford-f150-fuel-tank-trilogy",
  "last_qa_date": "2026-12-27",
  "last_qa_note": "Publish #895 QA live-verified 2026-12-27: story 200 (9478B), hero JPEG 200 369502B image/jpeg 1920x1280, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
- "last_worker_run": "2026-12-27T10:30:00-08:00",
+ "last_worker_run": "2026-12-27T12:30:00-08:00",
  "next": 1917,
  "queue": [
   {
@@ -42817,6 +42817,46 @@
    "slug": "1916-honda-nc750x-do-not-ride-stator-crimp",
    "started": "2026-12-27T10:30:00-08:00",
    "title": "Honda Fixed the Crimp in March. It Told 1,634 Riders Not to Ride in December, and Their Letters Come in February."
+  },
+  {
+   "avg_critic": 8.76,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1917-critic-panel-r0.md",
+    "hero": "drafts/1917-mustang-recall-fixed-on-paper.jpg",
+    "research": "drafts/1917-mustang-recall-fixed-on-paper-research.md",
+    "story": "drafts/1917-mustang-recall-fixed-on-paper.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "d2ec9d8e",
+    "hero_jpeg": true,
+    "rhythm_pass": true,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 1225
+   },
+   "journalist": "Clara Rollover",
+   "kicker": "Investigation",
+   "note": "2026-12-27 12:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.76)+SHIP #1917 (Ford 26V813/26C56, 1,262 2018 Mustangs recorded repaired under 17V814/17C21 but software wrong or unverifiable; 60.1% of original 2,100 population; audit count 1,299 leaves 37 unexplained; IDS records purged after 12 months, backups only to 2023; 3,284 days approval to re-approval; letter-date conflict in filing; gates pass, hero JPEG visually verified). Queued SHIP_BLOCKED 2029-10-10. Publish-queue skipped: 1/day gate consumed by Publish #895 today; earliest due #896 on 2026-12-28.",
+   "number": 1917,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.6,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.9,
+    "research_rigor": 8.8,
+    "social_shareability": 8.7,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-10-10",
+   "slug": "1917-mustang-recall-fixed-on-paper",
+   "started": "2026-12-27T12:30:00-08:00",
+   "title": "Ford Marked the Mustang Recall Fixed in 2018. Nine Years Later, 1,262 Cars Are Back Because Nobody Can Prove It."
   }
  ]
 }
