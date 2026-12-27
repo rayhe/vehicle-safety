@@ -2,15 +2,15 @@
  "current": null,
  "last_check_note": "2026-12-27 02:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1912 Arkansas vs New Mexico seat belt gap queued 2029-10-05; 1/day gate consumed by Publish #895, earliest due #896 on 2026-12-28, no publish.",
  "last_checked": "2026-12-27T02:30:00-08:00",
- "last_completed": "2026-12-27T02:30:00-08:00",
+ "last_completed": "2026-12-27T04:30:00-08:00",
  "last_completed_date": "2026-12-27",
- "last_journalist": "Dale Impactor III",
+ "last_journalist": "Clara Rollover",
  "last_published": 895,
  "last_published_date": "2026-12-27",
  "last_published_slug": "895-ford-f150-fuel-tank-trilogy",
  "last_qa_date": "2026-12-27",
  "last_qa_note": "Publish #895 QA live-verified 2026-12-27: story 200 (9478B), hero JPEG 200 369502B image/jpeg 1920x1280, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
- "last_worker_run": "2026-12-27T02:30:00-08:00",
+ "last_worker_run": "2026-12-27T04:30:00-08:00",
  "next": 1913,
  "queue": [
   {
@@ -42645,6 +42645,49 @@
    "slug": "1912-arkansas-new-mexico-seat-belt-gap",
    "started": "2026-12-27T02:30:00-08:00",
    "title": "Arkansas Leaves One in Five People Unbuckled. New Mexico Leaves One in Nineteen."
+  },
+  {
+   "avg_critic": 8.76,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1913-critic-panel-r0.md",
+    "hero": "drafts/1913-ancap-five-star-bar-rises-2027.jpg",
+    "research": "drafts/1913-ancap-five-star-bar-rises-2027-research.md",
+    "story": "drafts/1913-ancap-five-star-bar-rises-2027.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "b6aa46a4",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 59.3,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 14.8,
+    "rhythm_variance": 2437.8,
+    "style_css": true,
+    "the_starters_pct": 3.1,
+    "word_count": 965
+   },
+   "journalist": "Clara Rollover",
+   "kicker": "The Gap",
+   "note": "2026-12-27 04:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1913 (ANCAP five-star soft-landing thresholds rise Jan 1 2027: Safe Driving 60 to 70, Crash Avoidance 70 to 80; re-scored all 18 2026 five-star cars with compensation rule, method reproduces 18/18 for 2026, only 4/18 clear 2027 (iX3, GLE, BYD M9, BYD Sealion 8), 0/18 clear 2028 all-80 bar; stage means SD 67.3 CA 76.6 CP 89.3 PC 92.7; ratings valid to Dec 2034, no revocation; r0 avg 8.76, gates pass, hero JPEG verified). Queued SHIP_BLOCKED 2029-10-06. Publish-queue skipped: 1/day gate consumed by Publish #895 today; earliest due #896 on 2026-12-28.",
+   "number": 1913,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.8,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.7,
+    "research_rigor": 8.8,
+    "social_shareability": 8.8,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-10-06",
+   "slug": "1913-ancap-five-star-bar-rises-2027",
+   "started": "2026-12-27T04:30:00-08:00",
+   "title": "Eighteen Cars Earned Five ANCAP Stars in 2026. Four Would Clear the Bar That Starts Friday."
   }
  ]
 }
