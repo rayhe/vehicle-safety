@@ -35,6 +35,6 @@ Strongest counter: rider conduct caused this crash on NTSB probable cause: ran t
 Parents/owners: read the physical label and the app mode, not the product name; if throttle speed can exceed 20 or assist exceeds 28, treat as motorcycle/OHV under state law, check license/registration/insurance/helmet rules before public-road use; lock speed mode, no passengers unless rated, helmet always, age floor from manual. Buyers: ask seller which class as configured, not as shipped. Policymakers: NJ/Utah models.
 
 ## Headline options
-- "The Label Said Class 2. The App Said 35. A 16-Year-Old Died Between the Two."
+- "A Class 2 Label Said Under 20 MPH, the App Unlocked 35, and a 16-Year-Old Died Between the Two"
 - "Segway Labeled It a 20-MPH Bicycle. Its Own App Unlocked 35. Nevada Had No Category for the Result."
 Pick first, shorter.
