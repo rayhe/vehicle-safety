@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-26 18:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1908 BMW starter two-million Germany Jan 15 deadline queued 2029-10-01; 1/day gate consumed by Publish #894, earliest due #895 on 2026-12-27, no publish.",
- "last_checked": "2026-12-26T18:30:00-08:00",
- "last_completed": "2026-12-26T18:30:00-08:00",
+ "last_check_note": "2026-12-26 20:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1909 Arizona Prop 319 camera freeze queued 2029-10-02; 1/day gate consumed by Publish #894, earliest due #895 on 2026-12-27, no publish.",
+ "last_checked": "2026-12-26T20:30:00-08:00",
+ "last_completed": "2026-12-26T20:30:00-08:00",
  "last_completed_date": "2026-12-26",
- "last_journalist": "Rex Driverton",
+ "last_journalist": "Axle McScatter",
  "last_published": 894,
  "last_published_date": "2026-12-26",
  "last_published_slug": "894-dc-whiplash-25-to-30",
  "last_qa_date": "2026-12-26",
  "last_qa_note": "Publish #894 QA live-verified 2026-12-26: story 200 (9385B, via 308 to extensionless URL), hero JPEG 200 429988B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
- "last_worker_run": "2026-12-26T18:30:00-08:00",
- "next": 1909,
+ "last_worker_run": "2026-12-26T20:30:00-08:00",
+ "next": 1910,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -42477,6 +42477,49 @@
    "slug": "1908-bmw-starter-two-million-germany-deadline",
    "started": "2026-12-26T18:30:00-08:00",
    "title": "Germany Gave BMW Owners Until January 15. About 52,637 Starters Still Need Replacing, and Some Workshops Have None."
+  },
+  {
+   "avg_critic": 8.69,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1909-critic-panel-r0.md",
+    "hero": "drafts/1909-arizona-prop-319-camera-freeze.jpg",
+    "research": "drafts/1909-arizona-prop-319-camera-freeze-research.md",
+    "story": "drafts/1909-arizona-prop-319-camera-freeze.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "6b78abab",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 57.1,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 9.5,
+    "rhythm_variance": 13974.6,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 1127
+   },
+   "journalist": "Axle McScatter",
+   "kicker": "By The Numbers",
+   "note": "2026-12-26 20:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1909 (Arizona Prop 319 camera freeze, certified 62.44 percent yes, Dec 31 2026 contract deadline, 11 municipalities, camera cities 57-65 percent yes, Scottsdale 49 percent severe/fatal reduction claim with limits, Nov 2027 vs 2028 election reporting unresolved; round-0 8.69, queued 2029-10-02). Publish-queue: 1/day gate consumed by Publish #894 today; earliest due #895 ship_date 2026-12-27 future, no publish.",
+   "number": 1909,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.8,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.6,
+    "research_rigor": 8.7,
+    "social_shareability": 8.6,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-10-02",
+   "slug": "1909-arizona-prop-319-camera-freeze",
+   "started": "2026-12-26T20:30:00-08:00",
+   "title": "Arizona Voted 62 Percent to Freeze Traffic Cameras. Cities With Cameras Voted Yes Too, and Nobody Agrees When They Die."
   }
  ]
 }
