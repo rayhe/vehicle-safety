@@ -1,25 +1,17 @@
 {
- "current": {
-  "journalist": "Mia Crumplezone",
-  "kicker": "Investigation",
-  "number": 1916,
-  "phase": "CRITIQUE",
-  "round": 0,
-  "slug": "1916-honda-nc750x-do-not-ride-stator-crimp",
-  "started": "2026-12-27T10:30:00-08:00"
- },
- "last_check_note": "2026-12-27 08:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1915 Xyber Class 2 label vs 35 mph app queued 2029-10-08; 1/day gate consumed by Publish #895, earliest due #896 on 2026-12-28, no publish.",
+ "current": null,
+ "last_check_note": "2026-12-27 10:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1916 Honda NC750X stator crimp queued 2029-10-09; 1/day gate consumed by Publish #895, earliest due #896 on 2026-12-28, no publish.",
  "last_checked": "2026-12-27T10:30:00-08:00",
- "last_completed": "2026-12-27T08:30:00-08:00",
+ "last_completed": "2026-12-27T10:30:00-08:00",
  "last_completed_date": "2026-12-27",
- "last_journalist": "Rex Driverton",
+ "last_journalist": "Mia Crumplezone",
  "last_published": 895,
  "last_published_date": "2026-12-27",
  "last_published_slug": "895-ford-f150-fuel-tank-trilogy",
  "last_qa_date": "2026-12-27",
  "last_qa_note": "Publish #895 QA live-verified 2026-12-27: story 200 (9478B), hero JPEG 200 369502B image/jpeg 1920x1280, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
  "last_worker_run": "2026-12-27T10:30:00-08:00",
- "next": 1916,
+ "next": 1917,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -42782,6 +42774,49 @@
    "slug": "1915-xyber-class-2-label-35-mph-app",
    "started": "2026-12-27T08:30:00-08:00",
    "title": "A Class 2 Label Said Under 20 MPH, the App Unlocked 35, and a 16-Year-Old Died Between the Two"
+  },
+  {
+   "avg_critic": 8.76,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1916-critic-panel-r0.md",
+    "hero": "drafts/1916-honda-nc750x-do-not-ride-stator-crimp.jpg",
+    "research": "drafts/1916-honda-nc750x-do-not-ride-stator-crimp-research.md",
+    "story": "drafts/1916-honda-nc750x-do-not-ride-stator-crimp.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "2d62aa58",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 73.3,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 13.3,
+    "rhythm_variance": 8879.4,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 1206
+   },
+   "journalist": "Mia Crumplezone",
+   "kicker": "Investigation",
+   "note": "2026-12-27 10:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1916 (Honda 26V819/KV6, 1,634 NC750X do-not-ride ACG stator crimp gaps; production corrected Mar 24 2026, recall decision Dec 8 2026 = 259 days later, interim letters Feb 5 2027 = 59 days after decision, VIN lookup Dec 21; 1% defect estimate = about 16 bikes; zero US claims/fires; r0 avg 8.76, gates pass, hero JPEG visually verified). Queued SHIP_BLOCKED 2029-10-09. Publish-queue skipped: 1/day gate consumed by Publish #895 today; earliest due #896 on 2026-12-28.",
+   "number": 1916,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.9,
+    "research_rigor": 8.8,
+    "social_shareability": 8.7,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-10-09",
+   "slug": "1916-honda-nc750x-do-not-ride-stator-crimp",
+   "started": "2026-12-27T10:30:00-08:00",
+   "title": "Honda Fixed the Crimp in March. It Told 1,634 Riders Not to Ride in December, and Their Letters Come in February."
   }
  ]
 }
