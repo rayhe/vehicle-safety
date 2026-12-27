@@ -1,18 +1,10 @@
 {
- "current": {
-  "journalist": "Rex Driverton",
-  "number": 1915,
-  "phase": "CRITIQUE",
-  "round": 0,
-  "slug": "1915-xyber-class-2-label-35-mph-app",
-  "started": "2026-12-27T08:30:00-08:00",
-  "title": "A Class 2 Label Said Under 20 MPH, the App Unlocked 35, and a 16-Year-Old Died Between the Two"
- },
- "last_check_note": "2026-12-27 02:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1912 Arkansas vs New Mexico seat belt gap queued 2029-10-05; 1/day gate consumed by Publish #895, earliest due #896 on 2026-12-28, no publish.",
- "last_checked": "2026-12-27T02:30:00-08:00",
- "last_completed": "2026-12-27T06:30:00-08:00",
+ "current": null,
+ "last_check_note": "2026-12-27 08:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1915 Xyber Class 2 label vs 35 mph app queued 2029-10-08; 1/day gate consumed by Publish #895, earliest due #896 on 2026-12-28, no publish.",
+ "last_checked": "2026-12-27T08:30:00-08:00",
+ "last_completed": "2026-12-27T08:30:00-08:00",
  "last_completed_date": "2026-12-27",
- "last_journalist": "Axle McScatter",
+ "last_journalist": "Rex Driverton",
  "last_published": 895,
  "last_published_date": "2026-12-27",
  "last_published_slug": "895-ford-f150-fuel-tank-trilogy",
@@ -42739,6 +42731,49 @@
    "slug": "1914-unrestrained-deaths-half-decline-belt-use-flat",
    "started": "2026-12-27T06:30:00-08:00",
    "title": "Deaths Without a Belt or Helmet Supplied Half the Safety Gains. Belt Use Never Moved."
+  },
+  {
+   "avg_critic": 8.79,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1915-critic-panel-r0.md",
+    "hero": "drafts/1915-xyber-class-2-label-35-mph-app.jpg",
+    "research": "drafts/1915-xyber-class-2-label-35-mph-app-research.md",
+    "story": "drafts/1915-xyber-class-2-label-35-mph-app.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "ba63723e",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 69.6,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 13.0,
+    "rhythm_variance": 4162.6,
+    "style_css": true,
+    "the_starters_pct": 2.3,
+    "word_count": 1318
+   },
+   "journalist": "Rex Driverton",
+   "kicker": "Investigation",
+   "note": "2026-12-27 08:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1915 (NTSB HIR-26-10 Las Vegas Segway Xyber fatality: Class 2 label under 20 mph vs app 35-mph mode, above Nevada 28-mph e-bike and 30-mph moped caps, federal CPSC/NHTSA gap, NJ counter-model; r0 avg 8.79, gates pass, hero JPEG verified). Queued SHIP_BLOCKED 2029-10-08. Publish-queue skipped: 1/day gate consumed by Publish #895 today; earliest due #896 on 2026-12-28.",
+   "number": 1915,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.6,
+    "ethics_reviewer": 9.0,
+    "general_editor": 8.7,
+    "legal_accuracy": 9.0,
+    "research_rigor": 8.8,
+    "social_shareability": 8.8,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-10-08",
+   "slug": "1915-xyber-class-2-label-35-mph-app",
+   "started": "2026-12-27T08:30:00-08:00",
+   "title": "A Class 2 Label Said Under 20 MPH, the App Unlocked 35, and a 16-Year-Old Died Between the Two"
   }
  ]
 }
