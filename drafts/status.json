@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-27 22:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1922 Polaris Park holding failure, second stop-ride in 30 days, queued 2029-10-15; 1/day gate consumed by Publish #895, earliest due #896 on 2026-12-28, no publish.",
- "last_checked": "2026-12-27T22:30:00-08:00",
- "last_completed": "2026-12-27T22:30:00-08:00",
- "last_completed_date": "2026-12-27",
- "last_journalist": "Mia Crumplezone",
+ "last_check_note": "2026-12-28 00:30 run: Publish #896 school-bus stop-arm shipped + QA live-verified; RESEARCH/DRAFT/CRITIQUE/SHIP #1923 Nebraska helmet course repeal, queued 2029-10-16; 1/day gate consumed by #896, earliest due #901 on 2026-12-29.",
+ "last_checked": "2026-12-28T00:30:00-08:00",
+ "last_completed": "2026-12-28T00:30:00-08:00",
+ "last_completed_date": "2026-12-28",
+ "last_journalist": "Clara Rollover",
  "last_published": 896,
  "last_published_date": "2026-12-28",
  "last_published_slug": "896-school-bus-stop-arm-violations",
- "last_qa_date": "2026-12-27",
- "last_qa_note": "Publish #895 QA live-verified 2026-12-27: story 200 (9478B), hero JPEG 200 369502B image/jpeg 1920x1280, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
- "last_worker_run": "2026-12-27T22:30:00-08:00",
- "next": 1923,
+ "last_qa_date": "2026-12-28",
+ "last_qa_note": "Publish #896 QA live-verified 2026-12-28: story 200 (8989B, clean-URL redirect), hero JPEG 200 421094B image/jpeg 1920x1280, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
+ "last_worker_run": "2026-12-28T00:30:00-08:00",
+ "next": 1924,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -43079,6 +43079,52 @@
    "slug": "1922-polaris-park-may-not-hold-two-stop-rides",
    "started": "2026-12-27T22:30:00-08:00",
    "title": "Polaris Parked Its Newest RZRs Twice in 30 Days. This Time Park Itself May Not Hold."
+  },
+  {
+   "avg_critic": 8.69,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1923-critic-panel-r0.md",
+    "draft": "drafts/1923-nebraska-helmet-course-84-to-20.html",
+    "hero": "drafts/1923-nebraska-helmet-course-84-to-20.jpg",
+    "research": "drafts/1923-nebraska-helmet-course-84-to-20-research.md",
+    "story": "drafts/1923-nebraska-helmet-course-84-to-20.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "e81123cb",
+    "hero_jpeg": true,
+    "rhythm": {
+     "long_pct": 39.3,
+     "passed": true,
+     "short_pct": 14.3,
+     "variance": 668.0
+    },
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Clara Rollover",
+   "kicker": "The Gap",
+   "note": "2026-12-28 00:30 run: RESEARCH/DRAFT/CRITIQUE r0 avg 8.69, 7/7 >=8.5, all hard gates pass, hero JPEG visually verified. Nebraska LB138 course-conditioned helmet repeal Jan 1 2024; JACS Dec 2026 cohort 467 crash patients, helmet use 84.2% to 20.4%, unhelmeted share 5.04x, implied unhelmeted count about 38 to 180, neurosurgery adjusted OR 3.10 (1.03-9.35), cost ratio 0.68 fenced per authors; scene deaths excluded, state fatalities 22/32/21/20-so-far noisy. Publish-queue: Publish #896 shipped today and QA live-verified, 1/day gate consumed.",
+   "number": 1923,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "average": 8.69,
+    "data_presentation": 8.6,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.7,
+    "social_shareability": 8.6,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-10-16",
+   "slug": "1923-nebraska-helmet-course-84-to-20",
+   "started": "2026-12-28T00:30:00-08:00",
+   "title": "Nebraska Made Riders Take a Course to Ditch the Helmet. Helmet Use Still Fell From 84 Percent to 20."
   }
  ]
 }
