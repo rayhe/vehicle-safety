@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-28 10:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1928 Vermont drunk vs impaired deaths, queued 2029-10-21; publish-queue skipped, 1/day Dec 28 consumed by #896; earliest due #901 on 2026-12-29.",
- "last_checked": "2026-12-28T10:30:00-08:00",
- "last_completed": "2026-12-28T10:30:00-08:00",
+ "last_check_note": "2026-12-28 12:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1929 Nissan Rogue 26V823 loose cross-member bolts (13 cars, yard audit 139/609=22.8%, 93 days discovery to decision, 12-min fix), queued 2029-10-22; publish-queue skipped, 1/day Dec 28 consumed by #896; earliest due #901 on 2026-12-29.",
+ "last_checked": "2026-12-28T12:30:00-08:00",
+ "last_completed": "2026-12-28T12:30:00-08:00",
  "last_completed_date": "2026-12-28",
- "last_journalist": "Dale Impactor III",
+ "last_journalist": "Mia Crumplezone",
  "last_published": 896,
  "last_published_date": "2026-12-28",
  "last_published_slug": "896-school-bus-stop-arm-violations",
  "last_qa_date": "2026-12-28",
  "last_qa_note": "Publish #896 QA live-verified 2026-12-28: story 200 (8989B, clean-URL redirect), hero JPEG 200 421094B image/jpeg 1920x1280, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
- "last_worker_run": "2026-12-28T10:30:00-08:00",
- "next": 1929,
+ "last_worker_run": "2026-12-28T12:30:00-08:00",
+ "next": 1930,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -43315,6 +43315,44 @@
    "ship_date": "2029-10-21",
    "slug": "1928-vermont-drunk-deaths-halved-impaired-barely-moved",
    "title": "Vermont Cut Drunk-Driving Deaths by More Than Half. Impaired Deaths Barely Moved."
+  },
+  {
+   "avg_critic": 8.71,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1929-critic-panel-r0.md",
+    "hero": "drafts/1929-loose-screw-loose-bolts-13-rogues-12-minute-fix.jpg",
+    "research": "drafts/1929-loose-screw-loose-bolts-13-rogues-12-minute-fix-research.md",
+    "story": "drafts/1929-loose-screw-loose-bolts-13-rogues-12-minute-fix.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "ae118da1",
+    "hero_jpeg": true,
+    "rhythm_pass": true,
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Mia Crumplezone",
+   "kicker": "Investigation",
+   "note": "2026-12-28 12:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1929 Nissan Rogue 26V823 loose cross-member bolts (13 cars, yard audit 139/609=22.8%, 93 days discovery to decision, 12-min fix), queued 2029-10-22; publish-queue skipped, 1/day Dec 28 consumed by #896; earliest due #901 on 2026-12-29.",
+   "number": 1929,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.5,
+    "ethics_reviewer": 9.0,
+    "general_editor": 8.5,
+    "legal_accuracy": 9.0,
+    "research_rigor": 8.5,
+    "social_shareability": 9.0,
+    "voice_coach": 8.5
+   },
+   "ship_date": "2029-10-22",
+   "slug": "1929-loose-screw-loose-bolts-13-rogues-12-minute-fix",
+   "title": "A Loose Screw Loosened Two Bolts in 13 Rogues. Nissan Spent 93 Days Deciding on a 12-Minute Fix."
   }
  ]
 }
