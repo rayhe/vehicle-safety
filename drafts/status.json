@@ -1,25 +1,17 @@
 {
- "current": {
-  "journalist": "Axle McScatter",
-  "number": 1924,
-  "phase": "CRITIQUE",
-  "round": 0,
-  "slug": "1924-lane-keeping-rear-ended-27-percent",
-  "started": "2026-12-28T02:30:00-08:00",
-  "title": "Lane Keeping Looked 35 Percent Better at Preventing Fatal Run-Off-Road Crashes. It Also Looked 27 Percent Better at Not Getting Rear-Ended."
- },
- "last_check_note": "2026-12-28 00:30 run: Publish #896 school-bus stop-arm shipped + QA live-verified; RESEARCH/DRAFT/CRITIQUE/SHIP #1923 Nebraska helmet course repeal, queued 2029-10-16; 1/day gate consumed by #896, earliest due #901 on 2026-12-29.",
- "last_checked": "2026-12-28T00:30:00-08:00",
- "last_completed": "2026-12-28T00:30:00-08:00",
+ "current": null,
+ "last_check_note": "2026-12-28 02:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1924 lane-keeping placebo test, queued 2029-10-17; publish-queue skipped, 1/day Dec 28 consumed by #896; earliest due #901 on 2026-12-29.",
+ "last_checked": "2026-12-28T02:30:00-08:00",
+ "last_completed": "2026-12-28T02:30:00-08:00",
  "last_completed_date": "2026-12-28",
- "last_journalist": "Clara Rollover",
+ "last_journalist": "Axle McScatter",
  "last_published": 896,
  "last_published_date": "2026-12-28",
  "last_published_slug": "896-school-bus-stop-arm-violations",
  "last_qa_date": "2026-12-28",
  "last_qa_note": "Publish #896 QA live-verified 2026-12-28: story 200 (8989B, clean-URL redirect), hero JPEG 200 421094B image/jpeg 1920x1280, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
  "last_worker_run": "2026-12-28T02:30:00-08:00",
- "next": 1924,
+ "next": 1925,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -43133,6 +43125,43 @@
    "slug": "1923-nebraska-helmet-course-84-to-20",
    "started": "2026-12-28T00:30:00-08:00",
    "title": "Nebraska Made Riders Take a Course to Ditch the Helmet. Helmet Use Still Fell From 84 Percent to 20."
+  },
+  {
+   "avg_critic": 8.77,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1924-critic-panel-r0.md",
+    "hero": "drafts/1924-lane-keeping-rear-ended-27-percent.jpg",
+    "research": "drafts/1924-lane-keeping-rear-ended-27-percent-research.md",
+    "story": "drafts/1924-lane-keeping-rear-ended-27-percent.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "9a0ca9ba",
+    "hero_jpeg": true,
+    "rhythm_pass": true,
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Axle McScatter",
+   "note": "2026-12-28 02:30 run: research+draft+critique r0 avg 8.77, hero JPEG ready; queued SHIP_BLOCKED 2029-10-17 (day after latest blocked). Publish-queue: 1/day Dec 28 consumed by #896, skipped; earliest due #901 on 2026-12-29.",
+   "number": 1924,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.9,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.9,
+    "social_shareability": 8.7,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-10-17",
+   "slug": "1924-lane-keeping-rear-ended-27-percent",
+   "title": "Lane Keeping Looked 35 Percent Better at Preventing Fatal Run-Off-Road Crashes. It Also Looked 27 Percent Better at Not Getting Rear-Ended."
   }
  ]
 }
