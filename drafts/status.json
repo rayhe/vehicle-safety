@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-28 08:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1927 four loose screws ELFA 3.1 inverter, queued 2029-10-20; publish-queue skipped, 1/day Dec 28 consumed by #896; earliest due #901 on 2026-12-29.",
- "last_checked": "2026-12-28T08:30:00-08:00",
- "last_completed": "2026-12-28T08:30:00-08:00",
+ "last_check_note": "2026-12-28 10:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1928 Vermont drunk vs impaired deaths, queued 2029-10-21; publish-queue skipped, 1/day Dec 28 consumed by #896; earliest due #901 on 2026-12-29.",
+ "last_checked": "2026-12-28T10:30:00-08:00",
+ "last_completed": "2026-12-28T10:30:00-08:00",
  "last_completed_date": "2026-12-28",
- "last_journalist": "Mia Crumplezone",
+ "last_journalist": "Dale Impactor III",
  "last_published": 896,
  "last_published_date": "2026-12-28",
  "last_published_slug": "896-school-bus-stop-arm-violations",
  "last_qa_date": "2026-12-28",
  "last_qa_note": "Publish #896 QA live-verified 2026-12-28: story 200 (8989B, clean-URL redirect), hero JPEG 200 421094B image/jpeg 1920x1280, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
- "last_worker_run": "2026-12-28T08:30:00-08:00",
- "next": 1928,
+ "last_worker_run": "2026-12-28T10:30:00-08:00",
+ "next": 1929,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -43278,6 +43278,43 @@
    "ship_date": "2029-10-20",
    "slug": "1927-four-loose-screws-parked-trucks-school-buses-wait",
    "title": "Four Loose Screws Parked 13 Electric Trucks. 217 School Buses With the Same Inverter Are Still Waiting for a Fix."
+  },
+  {
+   "avg_critic": 8.69,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1928-critic-panel-r0.md",
+    "hero": "drafts/1928-vermont-drunk-deaths-halved-impaired-barely-moved.jpg",
+    "research": "drafts/1928-vermont-drunk-deaths-halved-impaired-barely-moved-research.md",
+    "story": "drafts/1928-vermont-drunk-deaths-halved-impaired-barely-moved.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "1920x1080",
+    "hero_hash": "a50357b4",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Dale Impactor III",
+   "kicker": "Sobriety Report",
+   "note": "2026-12-28 10:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP round 0, avg 8.69, all gates pass (em 0, banned 0, The 0.0%, rhythm pass, hero JPEG 1920x1080). Queued SHIP_BLOCKED 2029-10-21 (max blocked +1). Publish-queue skipped: 1/day Dec 28 consumed by #896; earliest due #901 on 2026-12-29.",
+   "number": 1928,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.6,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.7,
+    "research_rigor": 8.9,
+    "social_shareability": 8.5,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-10-21",
+   "slug": "1928-vermont-drunk-deaths-halved-impaired-barely-moved",
+   "title": "Vermont Cut Drunk-Driving Deaths by More Than Half. Impaired Deaths Barely Moved."
   }
  ]
 }
