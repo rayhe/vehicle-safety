@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-27 14:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1918 Mercedes EQB battery count round trip queued 2029-10-11; 1/day gate consumed by Publish #895, earliest due #896 on 2026-12-28, no publish.",
- "last_checked": "2026-12-27T14:30:00-08:00",
- "last_completed": "2026-12-27T14:30:00-08:00",
+ "last_check_note": "2026-12-27 16:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1919 Cyprus deaths 36 vs 44, preventable 12, queued 2029-10-12; 1/day gate consumed by Publish #895, earliest due #896 on 2026-12-28, no publish.",
+ "last_checked": "2026-12-27T16:30:00-08:00",
+ "last_completed": "2026-12-27T16:30:00-08:00",
  "last_completed_date": "2026-12-27",
- "last_journalist": "Vin Wreckage",
+ "last_journalist": "Axle McScatter",
  "last_published": 895,
  "last_published_date": "2026-12-27",
  "last_published_slug": "895-ford-f150-fuel-tank-trilogy",
  "last_qa_date": "2026-12-27",
  "last_qa_note": "Publish #895 QA live-verified 2026-12-27: story 200 (9478B), hero JPEG 200 369502B image/jpeg 1920x1280, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
- "last_worker_run": "2026-12-27T14:30:00-08:00",
- "next": 1919,
+ "last_worker_run": "2026-12-27T16:30:00-08:00",
+ "next": 1920,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -42897,6 +42897,51 @@
    "slug": "1918-eqb-battery-count-round-trip",
    "started": "2026-12-27T14:30:00-08:00",
    "title": "Mercedes Cut 341 EQBs From a Fire Recall, Then Put Exactly 341 Back"
+  },
+  {
+   "avg_critic": 8.71,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1919-critic-panel-r0.md",
+    "draft": "drafts/1919-cyprus-deaths-down-helmet-belt-12.html",
+    "hero": "drafts/1919-cyprus-deaths-down-helmet-belt-12.jpg",
+    "research": "drafts/1919-cyprus-deaths-down-helmet-belt-12-research.md"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "f0841eb9",
+    "hero_jpeg": true,
+    "rhythm": {
+     "long_pct": 66.7,
+     "passed": true,
+     "short_pct": 5.6,
+     "variance": 5960.6
+    },
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Axle McScatter",
+   "kicker": "By The Numbers",
+   "note": "2026-12-27 16:30 run: RESEARCH/DRAFT/CRITIQUE r0 avg 8.71, 7/7 >=8.5, all hard gates pass, hero JPEG visually verified. Cyprus deaths 36 through Dec 27 vs 44 (second-lowest since 2013); police estimate 12 might have survived belted/helmeted = 1.5x net 8-death improvement; vulnerable 24/36=66.7%, powered two-wheel 44.4%; pedestrian drop 9->4 supplies ~62.5% of net gain; serious injuries -24.4%; camera violations 965,319 since 2023. Small-number/regression caveat explicit. Killed duplicates: Ford 26V781, Mustang 26V814, Mazda 26V809, Toyota 26V816, Tesla DP23-002, Range Rover 26V830, CA AB435, Honduras, Togo. Publish-queue: 1/day gate consumed by Publish #895 today; earliest due #896 on 2026-12-28, no publish.",
+   "number": 1919,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "average": 8.71,
+    "data_presentation": 8.8,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.7,
+    "research_rigor": 8.5,
+    "social_shareability": 8.6,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-10-12",
+   "slug": "1919-cyprus-deaths-down-helmet-belt-12",
+   "started": "2026-12-27T16:30:00-08:00",
+   "title": "Cyprus Cut Road Deaths to 36. Police Say 12 of the Dead Might Have Lived With a Belt or Helmet."
   }
  ]
 }
