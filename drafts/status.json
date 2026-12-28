@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-27 18:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1920 Waymo perfect 150 FIA, Autoliv five stars two days later, queued 2029-10-13; 1/day gate consumed by Publish #895, earliest due #896 on 2026-12-28, no publish.",
- "last_checked": "2026-12-27T18:30:00-08:00",
- "last_completed": "2026-12-27T20:30:00-08:00",
+ "last_check_note": "2026-12-27 22:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1922 Polaris Park holding failure, second stop-ride in 30 days, queued 2029-10-15; 1/day gate consumed by Publish #895, earliest due #896 on 2026-12-28, no publish.",
+ "last_checked": "2026-12-27T22:30:00-08:00",
+ "last_completed": "2026-12-27T22:30:00-08:00",
  "last_completed_date": "2026-12-27",
- "last_journalist": "Dale Impactor III",
+ "last_journalist": "Mia Crumplezone",
  "last_published": 895,
  "last_published_date": "2026-12-27",
  "last_published_slug": "895-ford-f150-fuel-tank-trilogy",
  "last_qa_date": "2026-12-27",
  "last_qa_note": "Publish #895 QA live-verified 2026-12-27: story 200 (9478B), hero JPEG 200 369502B image/jpeg 1920x1280, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
- "last_worker_run": "2026-12-27T20:30:00-08:00",
- "next": 1921,
+ "last_worker_run": "2026-12-27T22:30:00-08:00",
+ "next": 1923,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -43033,6 +43033,52 @@
    "slug": "1921-unbelted-deaths-27-times-canada-32-dollar-fine",
    "started": "2026-12-27T20:30:00-08:00",
    "title": "America Dies Unbelted at 27 Times Canada's Rate. The Average Fine Is $32."
+  },
+  {
+   "avg_critic": 8.7,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1922-critic-panel-r0.md",
+    "draft": "drafts/1922-polaris-park-may-not-hold-two-stop-rides.html",
+    "hero": "drafts/1922-polaris-park-may-not-hold-two-stop-rides.jpg",
+    "research": "drafts/1922-polaris-park-may-not-hold-two-stop-rides-research.md",
+    "story": "drafts/1922-polaris-park-may-not-hold-two-stop-rides.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "873b0ede",
+    "hero_jpeg": true,
+    "rhythm": {
+     "long_pct": 59.1,
+     "passed": true,
+     "short_pct": 13.6,
+     "variance": 6121.5
+    },
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Mia Crumplezone",
+   "kicker": "Trend Watch",
+   "note": "2026-12-27 22:30 run: RESEARCH/DRAFT/CRITIQUE r0 avg 8.70, 7/7 >=8.5, all hard gates pass, hero JPEG visually verified. Polaris Dec 18 stop-ride ~1,970 RZR XP/XPEDITION, heat-treatment defect can kill drive and Park, 7 pinion reports, no injuries, ~10 service transmissions 1337269; 30 days after Nov 18 Pro R Boost coolant stop-ride ~1,090, combined 3,060; 7/1970=0.36% reports not a failure rate; four campaigns since Aug with decal units separated; CPSC notice unposted as of Dec 25. Killed duplicates: Ford CO, Ram spindle, Palisade, Range Rover toe, Honda, Mustang, EQB, Euro NCAP, IIHS 48,352, Seltos, Explorer burns. Publish-queue: Publish #895 already today, earliest due #896 on 2026-12-28, no publish.",
+   "number": 1922,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "average": 8.7,
+    "data_presentation": 8.6,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.7,
+    "social_shareability": 8.7,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-10-15",
+   "slug": "1922-polaris-park-may-not-hold-two-stop-rides",
+   "started": "2026-12-27T22:30:00-08:00",
+   "title": "Polaris Parked Its Newest RZRs Twice in 30 Days. This Time Park Itself May Not Hold."
   }
  ]
 }
