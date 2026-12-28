@@ -2,15 +2,15 @@
  "current": null,
  "last_check_note": "2026-12-27 18:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1920 Waymo perfect 150 FIA, Autoliv five stars two days later, queued 2029-10-13; 1/day gate consumed by Publish #895, earliest due #896 on 2026-12-28, no publish.",
  "last_checked": "2026-12-27T18:30:00-08:00",
- "last_completed": "2026-12-27T18:30:00-08:00",
+ "last_completed": "2026-12-27T20:30:00-08:00",
  "last_completed_date": "2026-12-27",
- "last_journalist": "Rex Driverton",
+ "last_journalist": "Dale Impactor III",
  "last_published": 895,
  "last_published_date": "2026-12-27",
  "last_published_slug": "895-ford-f150-fuel-tank-trilogy",
  "last_qa_date": "2026-12-27",
  "last_qa_note": "Publish #895 QA live-verified 2026-12-27: story 200 (9478B), hero JPEG 200 369502B image/jpeg 1920x1280, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
- "last_worker_run": "2026-12-27T18:30:00-08:00",
+ "last_worker_run": "2026-12-27T20:30:00-08:00",
  "next": 1921,
  "queue": [
   {
@@ -42987,6 +42987,52 @@
    "slug": "1920-waymo-perfect-150-fia-five-stars-autoliv",
    "started": "2026-12-27T18:30:00-08:00",
    "title": "Waymo Scored a Perfect 150. Two Days Later, Autoliv Got the Same Five Stars."
+  },
+  {
+   "avg_critic": 8.71,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1921-critic-panel-r0.md",
+    "draft": "drafts/1921-unbelted-deaths-27-times-canada-32-dollar-fine.html",
+    "hero": "drafts/1921-unbelted-deaths-27-times-canada-32-dollar-fine.jpg",
+    "research": "drafts/1921-unbelted-deaths-27-times-canada-32-dollar-fine-research.md",
+    "story": "drafts/1921-unbelted-deaths-27-times-canada-32-dollar-fine.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "dcafe2cd",
+    "hero_jpeg": true,
+    "rhythm": {
+     "long_pct": 45.8,
+     "passed": true,
+     "short_pct": 12.5,
+     "variance": 5739.2
+    },
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Dale Impactor III",
+   "kicker": "Sobriety Report",
+   "note": "2026-12-27 20:30 run: RESEARCH/DRAFT/CRITIQUE r0 avg 8.71, 7/7 >=8.5, all hard gates pass, hero JPEG visually verified. CAR benchmark: US unrestrained rate 4.12 vs Canada 0.15 = 27.5x, avg base fine $32 vs Canada $174.38/France $156.95; exposure implied +45% miles per capita from 2x per-capita vs 1.38x per-mile; CAR 12,793 involvement count kept separate from NHTSA 9,758 known unrestrained; CAR 32 primary-state count corrected to NHTSA 35+DC+PR. Killed duplicates: NSC holiday #1806, Striker #1781, VLE #1795, MINI #1889, GM 309 #1883, Ford CO #1893, BMW 720,796 #1595. Publish-queue: Publish #895 already today, earliest due #896 on 2026-12-28, no publish.",
+   "number": 1921,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "average": 8.71,
+    "data_presentation": 8.6,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.7,
+    "research_rigor": 8.8,
+    "social_shareability": 8.8,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-10-14",
+   "slug": "1921-unbelted-deaths-27-times-canada-32-dollar-fine",
+   "started": "2026-12-27T20:30:00-08:00",
+   "title": "America Dies Unbelted at 27 Times Canada's Rate. The Average Fine Is $32."
   }
  ]
 }
