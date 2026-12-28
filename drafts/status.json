@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-28 12:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1929 Nissan Rogue 26V823 loose cross-member bolts (13 cars, yard audit 139/609=22.8%, 93 days discovery to decision, 12-min fix), queued 2029-10-22; publish-queue skipped, 1/day Dec 28 consumed by #896; earliest due #901 on 2026-12-29.",
- "last_checked": "2026-12-28T12:30:00-08:00",
- "last_completed": "2026-12-28T12:30:00-08:00",
+ "last_check_note": "2026-12-28 14:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1930 Volvo Trucks 26V828 wet-battery remedy (2 VNRE, 5 suspect packs in recertification records, 2 in customer trucks), queued 2029-10-23; publish-queue skipped, 1/day Dec 28 consumed by #896; earliest due #901 on 2026-12-29.",
+ "last_checked": "2026-12-28T14:30:00-08:00",
+ "last_completed": "2026-12-28T14:30:00-08:00",
  "last_completed_date": "2026-12-28",
- "last_journalist": "Mia Crumplezone",
+ "last_journalist": "Rex Driverton",
  "last_published": 896,
  "last_published_date": "2026-12-28",
  "last_published_slug": "896-school-bus-stop-arm-violations",
  "last_qa_date": "2026-12-28",
  "last_qa_note": "Publish #896 QA live-verified 2026-12-28: story 200 (8989B, clean-URL redirect), hero JPEG 200 421094B image/jpeg 1920x1280, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
- "last_worker_run": "2026-12-28T12:30:00-08:00",
- "next": 1930,
+ "last_worker_run": "2026-12-28T14:30:00-08:00",
+ "next": 1931,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -43353,6 +43353,49 @@
    "ship_date": "2029-10-22",
    "slug": "1929-loose-screw-loose-bolts-13-rogues-12-minute-fix",
    "title": "A Loose Screw Loosened Two Bolts in 13 Rogues. Nissan Spent 93 Days Deciding on a 12-Minute Fix."
+  },
+  {
+   "avg_critic": 8.7,
+   "critic_avg": 8.7,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1930-critic-panel-r0.md",
+    "hero": "drafts/1930-two-electric-trucks-wet-battery-remedy.jpg",
+    "research": "drafts/1930-two-electric-trucks-wet-battery-remedy-research.md",
+    "story": "drafts/1930-two-electric-trucks-wet-battery-remedy.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "e59e63f4",
+    "hero_jpeg": true,
+    "jpeg_valid": true,
+    "rhythm_body_only_pass": true,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 699
+   },
+   "journalist": "Rex Driverton",
+   "kicker": "Investigation",
+   "note": "2026-12-28 14:30 run: RESEARCH+DRAFT+CRITIQUE r0 avg 8.70, all hard gates pass, hero JPEG 2048x1152 visually verified; queued SHIP_BLOCKED 2029-10-23 (day after latest blocked 2029-10-22). Volvo Trucks 26V828: 2 VNRE electric tractors with BorgWarner Akasol Gen 3 packs showing liquid residue, suspect parts installed as previous 23V280 recall remedy; May 6 2026 parked thermal event led to Oct record review finding 5 suspect packs, Nov borescope video confirmation, 3 controlled, 2 in customer trucks; no accidents/injuries; owner letters and VIN search Feb 12 2027, dealer list Dec 18 2026. Publish-queue: 1/day Dec 28 consumed by Publish #896, skipped; earliest due #901 on 2026-12-29.",
+   "number": 1930,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "average": 8.7,
+    "data_presentation": 8.6,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.8,
+    "social_shareability": 8.6,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-10-23",
+   "slug": "1930-two-electric-trucks-wet-battery-remedy",
+   "started": "2026-12-28T14:30:00-08:00",
+   "title": "The Fix Installed the Suspect Batteries. Two Electric Trucks Are Being Recalled for the Recall."
   }
  ]
 }
