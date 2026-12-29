@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "Queued #1938 SHIP_BLOCKED 2029-10-31; publish skipped, #901 already published 2026-12-29 (1/day slot), earliest due #902 on 2026-12-30.",
- "last_checked": "2026-12-29T06:30:00-08:00",
- "last_completed": "2026-12-29T06:30:00-08:00",
+ "last_check_note": "Queued #1939 SHIP_BLOCKED 2029-11-01; publish skipped, #901 already published 2026-12-29 (1/day slot), earliest due #902 on 2026-12-30.",
+ "last_checked": "2026-12-29T08:30:00-08:00",
+ "last_completed": "2026-12-29T08:30:00-08:00",
  "last_completed_date": "2026-12-29",
- "last_journalist": "Axle McScatter",
+ "last_journalist": "Dale Impactor III",
  "last_published": 901,
  "last_published_date": "2026-12-29",
  "last_published_slug": "901-bike-funding-cuts-foushee-letter",
  "last_qa_date": "2026-12-29",
  "last_qa_note": "Publish #901 QA live-verified 2026-12-29: story 200 (11007B), hero JPEG 200 571612B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1. Commit 8b25941b.",
- "last_worker_run": "2026-12-29T06:30:00-08:00",
- "next": 1939,
+ "last_worker_run": "2026-12-29T08:30:00-08:00",
+ "next": 1940,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -43740,6 +43740,50 @@
    "started": "2026-12-29T06:30:00-08:00",
    "title": "34 Complaints Just Put 3.7 Million Teslas Under Investigation. 29 Say Someone Was Trapped Inside.",
    "word_count": 870
+  },
+  {
+   "avg_critic": 8.83,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1939-critic-panel-r0.md",
+    "hero": "drafts/1939-south-africa-pedestrian-deaths-fell.jpg",
+    "research": "drafts/1939-south-africa-pedestrian-deaths-fell-research.md",
+    "story": "drafts/1939-south-africa-pedestrian-deaths-fell.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "fb7aa906",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 60.9,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 8.7,
+    "rhythm_variance": 1366.4,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 850
+   },
+   "journalist": "Dale Impactor III",
+   "kicker": "Sobriety Report",
+   "note": "2026-12-29 08:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1939 (South Africa festive toll Dec 1-27: 970 deaths, pedestrian deaths fell 72 while total fell 55, so non-pedestrian deaths rose 585 to 602; Limpopo +43 offset 78% of national net gain; 42% of crashes 16:00-23:00; Dale Impactor III, r0 avg 8.83, queued 2029-11-01). Publish-queue skipped: #901 already published 2026-12-29, 1/day slot consumed; earliest due #902 on 2026-12-30.",
+   "number": 1939,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.9,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.9,
+    "social_shareability": 8.8,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-11-01",
+   "slug": "1939-south-africa-pedestrian-deaths-fell",
+   "started": "2026-12-29T08:30:00-08:00",
+   "title": "South Africa Saved 72 Pedestrians and Still Only Cut Road Deaths by 55. Everyone Else Got Deadlier.",
+   "word_count": 850
   }
  ]
 }
