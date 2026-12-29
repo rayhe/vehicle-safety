@@ -1,7 +1,13 @@
 {
- "current": null,
+ "current": {
+  "journalist": "Mia Crumplezone",
+  "number": 1942,
+  "phase": "DRAFT",
+  "slug": "1942-gm-309-arc-inflators-333-day-wait",
+  "started": "2026-12-29T14:30:00-08:00"
+ },
  "last_check_note": "Queued #1941 SHIP_BLOCKED 2029-11-03; publish skipped, #901 already published 2026-12-29 (1/day slot), earliest due #902 on 2026-12-30.",
- "last_checked": "2026-12-29T12:30:00-08:00",
+ "last_checked": "2026-12-29T14:30:00-08:00",
  "last_completed": "2026-12-29T12:30:00-08:00",
  "last_completed_date": "2026-12-29",
  "last_journalist": "Rex Driverton",
@@ -10,7 +16,7 @@
  "last_published_slug": "901-bike-funding-cuts-foushee-letter",
  "last_qa_date": "2026-12-29",
  "last_qa_note": "Publish #901 QA live-verified 2026-12-29: story 200 (11007B), hero JPEG 200 571612B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1. Commit 8b25941b.",
- "last_worker_run": "2026-12-29T12:30:00-08:00",
+ "last_worker_run": "2026-12-29T14:30:00-08:00",
  "next": 1942,
  "queue": [
   {
