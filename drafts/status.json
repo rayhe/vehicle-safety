@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "2026-12-28 14:30 run: RESEARCH/DRAFT/CRITIQUE/SHIP #1930 Volvo Trucks 26V828 wet-battery remedy (2 VNRE, 5 suspect packs in recertification records, 2 in customer trucks), queued 2029-10-23; publish-queue skipped, 1/day Dec 28 consumed by #896; earliest due #901 on 2026-12-29.",
- "last_checked": "2026-12-28T14:30:00-08:00",
- "last_completed": "2026-12-28T14:30:00-08:00",
+ "last_check_note": "Publish-queue skipped Dec 28: 1/day consumed by Publish #896; earliest due #901 on 2026-12-29. Queued #1931 SHIP_BLOCKED 2029-10-24.",
+ "last_checked": "2026-12-28T16:30:00-08:00",
+ "last_completed": "2026-12-28T16:30:00-08:00",
  "last_completed_date": "2026-12-28",
- "last_journalist": "Rex Driverton",
+ "last_journalist": "Axle McScatter",
  "last_published": 896,
  "last_published_date": "2026-12-28",
  "last_published_slug": "896-school-bus-stop-arm-violations",
  "last_qa_date": "2026-12-28",
  "last_qa_note": "Publish #896 QA live-verified 2026-12-28: story 200 (8989B, clean-URL redirect), hero JPEG 200 421094B image/jpeg 1920x1280, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
- "last_worker_run": "2026-12-28T14:30:00-08:00",
- "next": 1931,
+ "last_worker_run": "2026-12-28T16:30:00-08:00",
+ "next": 1932,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -43396,6 +43396,49 @@
    "slug": "1930-two-electric-trucks-wet-battery-remedy",
    "started": "2026-12-28T14:30:00-08:00",
    "title": "The Fix Installed the Suspect Batteries. Two Electric Trucks Are Being Recalled for the Recall."
+  },
+  {
+   "avg_critic": 8.7,
+   "critic_avg": 8.7,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1931-critic-panel-r0.md",
+    "hero": "drafts/1931-nhtsa-investigations-tripled-370-days.jpg",
+    "research": "drafts/1931-nhtsa-investigations-tripled-370-days-research.md",
+    "story": "drafts/1931-nhtsa-investigations-tripled-370-days.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "56f1f4bc",
+    "hero_jpeg": true,
+    "jpeg_valid": true,
+    "rhythm_body_only_pass": true,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 650
+   },
+   "journalist": "Axle McScatter",
+   "kicker": "Investigation",
+   "note": "2026-12-28 16:30 run: RESEARCH+DRAFT+CRITIQUE r0 avg 8.70, all hard gates pass, hero JPEG 2048x1152 visually verified; queued SHIP_BLOCKED 2029-10-24 (day after latest blocked 2029-10-23). NHTSA investigations file Dec 24 2026: PE median 370d 2015-2024 vs 126d 2005-2014 (2.94x), EA 1,131 vs 376 (3.01x), PE openings 206 vs 516 (60% fewer), combined PE+EA median 1,774d, only 33% PE and 25% EA inside loosened 8/18-month goals, 80 open. Publish-queue: 1/day Dec 28 consumed by Publish #896, skipped; earliest due #901 on 2026-12-29.",
+   "number": 1931,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "average": 8.7,
+    "data_presentation": 8.6,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.8,
+    "social_shareability": 8.6,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-10-24",
+   "slug": "1931-nhtsa-investigations-tripled-370-days",
+   "started": "2026-12-28T16:30:00-08:00",
+   "title": "NHTSA Investigations Now Take Three Times as Long. It Opens 60 Percent Fewer of Them."
   }
  ]
 }
