@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "Queued #1940 SHIP_BLOCKED 2029-11-02; publish skipped, #901 already published 2026-12-29 (1/day slot), earliest due #902 on 2026-12-30.",
- "last_checked": "2026-12-29T10:30:00-08:00",
- "last_completed": "2026-12-29T10:30:00-08:00",
+ "last_check_note": "Queued #1941 SHIP_BLOCKED 2029-11-03; publish skipped, #901 already published 2026-12-29 (1/day slot), earliest due #902 on 2026-12-30.",
+ "last_checked": "2026-12-29T12:30:00-08:00",
+ "last_completed": "2026-12-29T12:30:00-08:00",
  "last_completed_date": "2026-12-29",
- "last_journalist": "Clara Rollover",
+ "last_journalist": "Rex Driverton",
  "last_published": 901,
  "last_published_date": "2026-12-29",
  "last_published_slug": "901-bike-funding-cuts-foushee-letter",
  "last_qa_date": "2026-12-29",
  "last_qa_note": "Publish #901 QA live-verified 2026-12-29: story 200 (11007B), hero JPEG 200 571612B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1. Commit 8b25941b.",
- "last_worker_run": "2026-12-29T10:30:00-08:00",
- "next": 1941,
+ "last_worker_run": "2026-12-29T12:30:00-08:00",
+ "next": 1942,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -43821,6 +43821,50 @@
    "ship_date": "2029-11-02",
    "slug": "1940-california-five-step-seat-belt-test",
    "title": "California's New Seat Belt Law Does Not Ask How Old Your Kid Is. It Asks Where the Belt Lands, and It Asks Adults Too."
+  },
+  {
+   "avg_critic": 8.81,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1941-critic-panel-r0.md",
+    "hero": "drafts/1941-virginia-wait-until-21-loophole.jpg",
+    "research": "drafts/1941-virginia-wait-until-21-loophole-research.md",
+    "story": "drafts/1941-virginia-wait-until-21-loophole.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "4185a442",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 75.0,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 10.0,
+    "rhythm_variance": 2975.9,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 937
+   },
+   "journalist": "Rex Driverton",
+   "kicker": "Investigation",
+   "note": "2026-12-29 12:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1941 (Virginia HB 1224 effective 2027-01-01: never-licensed 18-20 need 90-day permit AND approved driver ed, verified in DMV FAQ primary text; 21+ keeps either/or, so mandatory wait falls from 90 days to possible zero at the 21st birthday; JAMA strong-GDL 18yo fatal incidence 46.2/100k vs 28.2 at 16; Rex Driverton, r0 avg 8.81, queued 2029-11-03). Publish-queue skipped: #901 already published 2026-12-29, 1/day slot consumed; earliest due #902 on 2026-12-30.",
+   "number": 1941,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.8,
+    "legal_accuracy": 9.0,
+    "research_rigor": 8.8,
+    "social_shareability": 8.8,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-11-03",
+   "slug": "1941-virginia-wait-until-21-loophole",
+   "started": "2026-12-29T12:30:00-08:00",
+   "title": "Virginia Just Closed the Wait-Until-18 Loophole. Wait Until 21 and It Reopens.",
+   "word_count": 937
   }
  ]
 }
