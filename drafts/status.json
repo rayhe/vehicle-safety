@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "Queued #1935 SHIP_BLOCKED 2029-10-28; published #901 on 2026-12-29 (1/day slot).",
- "last_checked": "2026-12-29T00:30:00-08:00",
+ "last_check_note": "Queued #1936 SHIP_BLOCKED 2029-10-29; publish skipped, #901 already published 2026-12-29 (1/day slot). Commit/push pending main agent (execution-risk flag on worker git pull).",
+ "last_checked": "2026-12-29T02:30:00-08:00",
  "last_completed": "2026-12-29T00:30:00-08:00",
  "last_completed_date": "2026-12-29",
- "last_journalist": "Clara Rollover",
+ "last_journalist": "Mia Crumplezone",
  "last_published": 901,
  "last_published_date": "2026-12-29",
  "last_published_slug": "901-bike-funding-cuts-foushee-letter",
  "last_qa_date": "2026-12-29",
  "last_qa_note": "Publish #901 QA live-verified 2026-12-29: story 200 (11007B), hero JPEG 200 571612B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1. Commit 8b25941b.",
- "last_worker_run": "2026-12-29T00:30:00-08:00",
- "next": 1936,
+ "last_worker_run": "2026-12-29T02:30:00-08:00",
+ "next": 1937,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -43615,6 +43615,43 @@
    "started": "2026-12-29T00:30:00-08:00",
    "title": "Nissan Recalled 196,617 Cars Because the Backup Camera Can Go Blank. It Is the Fifth Camera Recall Since 2019.",
    "word_count": 654
+  },
+  {
+   "avg_critic": 8.77,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1936-nissan-kicks-sentra-blank-backup-camera-196617-critic-panel-r0.md",
+    "hero": "drafts/1936-nissan-kicks-sentra-blank-backup-camera-196617.jpg",
+    "research": "drafts/1936-nissan-kicks-sentra-blank-backup-camera-196617-research.md",
+    "story": "drafts/1936-nissan-kicks-sentra-blank-backup-camera-196617.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "f7140244",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Mia Crumplezone",
+   "kicker": "Investigation",
+   "note": "2026-12-29 02:30 run: researched, drafted, critiqued (round 0, avg 8.77, all hard gates pass) and queued SHIP_BLOCKED 2029-10-29. PUBLISH-QUEUE skipped: #901 already published 2026-12-29, 1/day slot consumed. Commit/push pending: initial git pull result failed execution-risk check, worker did not run git in repo; main agent to commit/push routine files.",
+   "number": 1936,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.7,
+    "ethics_reviewer": 9.0,
+    "general_editor": 8.7,
+    "legal_accuracy": 9.0,
+    "research_rigor": 8.8,
+    "social_shareability": 8.6,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-10-29",
+   "slug": "1936-nissan-kicks-sentra-blank-backup-camera-196617",
+   "title": "Nissan Sold 196,617 Cars Whose Backup Cameras Can Go Blank. It Took 14 Months and a USB Stick to Fix."
   }
  ]
 }
