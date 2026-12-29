@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "Publish-queue skipped Dec 28: 1/day consumed by Publish #896; earliest due #901 on 2026-12-29. Queued #1931 SHIP_BLOCKED 2029-10-24.",
- "last_checked": "2026-12-28T16:30:00-08:00",
- "last_completed": "2026-12-28T16:30:00-08:00",
+ "last_check_note": "Publish-queue skipped Dec 28: 1/day consumed by Publish #896; earliest due #901 on 2026-12-29. Queued #1932 SHIP_BLOCKED 2029-10-25.",
+ "last_checked": "2026-12-28T18:30:00-08:00",
+ "last_completed": "2026-12-28T18:30:00-08:00",
  "last_completed_date": "2026-12-28",
- "last_journalist": "Axle McScatter",
+ "last_journalist": "Clara Rollover",
  "last_published": 896,
  "last_published_date": "2026-12-28",
  "last_published_slug": "896-school-bus-stop-arm-violations",
  "last_qa_date": "2026-12-28",
  "last_qa_note": "Publish #896 QA live-verified 2026-12-28: story 200 (8989B, clean-URL redirect), hero JPEG 200 421094B image/jpeg 1920x1280, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
- "last_worker_run": "2026-12-28T16:30:00-08:00",
- "next": 1932,
+ "last_worker_run": "2026-12-28T18:30:00-08:00",
+ "next": 1933,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -43439,6 +43439,48 @@
    "slug": "1931-nhtsa-investigations-tripled-370-days",
    "started": "2026-12-28T16:30:00-08:00",
    "title": "NHTSA Investigations Now Take Three Times as Long. It Opens 60 Percent Fewer of Them."
+  },
+  {
+   "avg_critic": 8.69,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1932-critic-panel-r0.md",
+    "hero": "drafts/1932-california-glass-shops-adas-calibration-notice.jpg",
+    "research": "drafts/1932-california-glass-shops-adas-calibration-notice-research.md",
+    "story": "drafts/1932-california-glass-shops-adas-calibration-notice.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "347c053a",
+    "hero_jpeg": true,
+    "jpeg_valid": true,
+    "rhythm_body_only_pass": true,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 857
+   },
+   "journalist": "Clara Rollover",
+   "kicker": "The Gap",
+   "note": "2026-12-28 18:30 run: RESEARCH+DRAFT+CRITIQUE r0 avg 8.69, all hard gates pass, hero JPEG 2048x1152 visually verified; queued SHIP_BLOCKED 2029-10-25 (day after latest blocked 2029-10-24). California SB 988 Motor Vehicle Glass Act (Ch. 666, signed Sep 27 2026, effective Jan 1 2027): pre-service ADAS/calibration disclosure, written success/failure notice, claim-number precondition, anti-steering and inducement bans, penalties $500/$2,000 (about 1.4x AAA $360 calibration average and 1.4x $1,439.78 whole windshield job); IIHS survey about 2/3 windshield-related ADAS repair owners reported post-repair issues, 70% independent vs 46% dealer for front crash prevention. Publish-queue: 1/day Dec 28 consumed by Publish #896, skipped; earliest due #901 on 2026-12-29.",
+   "number": 1932,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "average": 8.69,
+    "data_presentation": 8.6,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.7,
+    "social_shareability": 8.6,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-10-25",
+   "slug": "1932-california-glass-shops-adas-calibration-notice",
+   "started": "2026-12-28T18:30:00-08:00",
+   "title": "California Glass Shops Must Now Say Whether Your Safety Camera Was Recalibrated. Two in Three Owners Reported Problems After Windshield Work."
   }
  ]
 }
