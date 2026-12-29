@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "Publish-queue skipped Dec 28: 1/day consumed by Publish #896; earliest due #901 on 2026-12-29. Queued #1933 SHIP_BLOCKED 2029-10-26.",
- "last_checked": "2026-12-28T20:30:00-08:00",
- "last_completed": "2026-12-28T20:30:00-08:00",
+ "last_check_note": "Publish-queue skipped Dec 28: 1/day consumed by Publish #896; earliest due #901 on 2026-12-29. Queued #1934 SHIP_BLOCKED 2029-10-27.",
+ "last_checked": "2026-12-28T22:30:00-08:00",
+ "last_completed": "2026-12-28T22:30:00-08:00",
  "last_completed_date": "2026-12-28",
- "last_journalist": "Vin Wreckage",
+ "last_journalist": "Mia Crumplezone",
  "last_published": 896,
  "last_published_date": "2026-12-28",
  "last_published_slug": "896-school-bus-stop-arm-violations",
  "last_qa_date": "2026-12-28",
  "last_qa_note": "Publish #896 QA live-verified 2026-12-28: story 200 (8989B, clean-URL redirect), hero JPEG 200 421094B image/jpeg 1920x1280, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
  "last_worker_run": "2026-12-28T20:30:00-08:00",
- "next": 1934,
+ "next": 1935,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -43527,6 +43527,53 @@
    "slug": "1933-hawaii-police-pursuit-listed-offenses",
    "started": "2026-12-28T20:30:00-08:00",
    "title": "Hawaii Bans Police Chases for Traffic Stops Starting January 1. Nationally, 83 Percent of Studied Pursuit Deaths Started With Something Minor."
+  },
+  {
+   "avg_critic": 8.71,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1934-critic-panel-r0.md",
+    "draft": "drafts/1934-work-zone-barrier-deadline-occupants.html",
+    "hero": "drafts/1934-work-zone-barrier-deadline-occupants.jpg",
+    "research": "drafts/1934-work-zone-barrier-deadline-occupants-research.md"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "9f09aa4b",
+    "hero_jpeg": true,
+    "sentence_rhythm": {
+     "long_pct": 43.5,
+     "passed": true,
+     "short_pct": 13.0,
+     "variance": 7355.4
+    },
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 982
+   },
+   "journalist": "Mia Crumplezone",
+   "kicker": "The Gap",
+   "note": "2026-12-28 22:30 run: RESEARCH+DRAFT+CRITIQUE r0 avg 8.71, all hard gates pass, hero JPEG 2048x1152 visually verified; queued SHIP_BLOCKED 2029-10-27 (day after latest blocked 2029-10-26). FHWA positive-protection implementation deadline Dec 31, 2026; 673/850 work-zone deaths in 2024 were occupants (79.2%) vs 169 pedestrians/pedalcyclists incl workers; speeding fatal crashes rose 242 to 262 while total fatal crashes fell 824 to 763. Publish-queue: 1/day Dec 28 consumed by Publish #896, skipped; earliest due #901 on 2026-12-29.",
+   "number": 1934,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "average": 8.71,
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.7,
+    "social_shareability": 8.7,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-10-27",
+   "slug": "1934-work-zone-barrier-deadline-occupants",
+   "started": "2026-12-28T22:30:00-08:00",
+   "title": "States Must Put Barriers Between Workers and Traffic by Thursday. Four in Five Work-Zone Dead Were Inside Cars.",
+   "word_count": 982
   }
  ]
 }
