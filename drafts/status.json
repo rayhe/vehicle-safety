@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "Publish-queue skipped Dec 28: 1/day consumed by Publish #896; earliest due #901 on 2026-12-29. Queued #1934 SHIP_BLOCKED 2029-10-27.",
- "last_checked": "2026-12-28T22:30:00-08:00",
- "last_completed": "2026-12-28T22:30:00-08:00",
- "last_completed_date": "2026-12-28",
- "last_journalist": "Mia Crumplezone",
- "last_published": 896,
- "last_published_date": "2026-12-28",
- "last_published_slug": "896-school-bus-stop-arm-violations",
+ "last_check_note": "Queued #1935 SHIP_BLOCKED 2029-10-28; published #901 on 2026-12-29 (1/day slot).",
+ "last_checked": "2026-12-29T00:30:00-08:00",
+ "last_completed": "2026-12-29T00:30:00-08:00",
+ "last_completed_date": "2026-12-29",
+ "last_journalist": "Clara Rollover",
+ "last_published": 901,
+ "last_published_date": "2026-12-29",
+ "last_published_slug": "901-bike-funding-cuts-foushee-letter",
  "last_qa_date": "2026-12-28",
  "last_qa_note": "Publish #896 QA live-verified 2026-12-28: story 200 (8989B, clean-URL redirect), hero JPEG 200 421094B image/jpeg 1920x1280, og:title/og:description/og:image present, index refs x2, sitemap entry x1.",
- "last_worker_run": "2026-12-28T20:30:00-08:00",
- "next": 1935,
+ "last_worker_run": "2026-12-29T00:30:00-08:00",
+ "next": 1936,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -3724,9 +3724,9 @@
    },
    "journalist": "Rex Driverton",
    "kicker": "Investigation",
-   "note": "Round-0 pass 8.88 avg; 7/7 critics >= 8.5; all hard gates. News peg: Sep 10, 2026 Foushee/Thompson letter opposing FHWA bike-safety resource removals + BUILD grant bike-lane funding restrictions, against 1,148 cyclist deaths in 2025 (near 40-year high, +87% since 2010) while Q1 2026 logged the safest start in a decade (7,770 deaths, 0.99 rate). Novel: 62%-of-deaths-on-40+mph-roads x grant-mechanism causal chain; NHTSA NCAP pedestrian proposal excludes bicyclists.",
+   "note": "Round-0 pass 8.88 avg; 7/7 critics >= 8.5; all hard gates. News peg: Sep 10, 2026 Foushee/Thompson letter opposing FHWA bike-safety resource removals + BUILD grant bike-lane funding restrictions, against 1,148 cyclist deaths in 2025 (near 40-year high, +87% since 2010) while Q1 2026 logged the safest start in a decade (7,770 deaths, 0.99 rate). Novel: 62%-of-deaths-on-40+mph-roads x grant-mechanism causal chain; NHTSA NCAP pedestrian proposal excludes bicyclists. | 2026-12-29 00:30 run: published as #901 (earliest due, ship_date 2026-12-29, 0 prior publishes today); dateline updated to December 29, 2026, og:image absolutized, twitter:image added, hero JPEG verified.",
    "number": 901,
-   "phase": "SHIP_BLOCKED",
+   "phase": "PUBLISHED",
    "scores": {
     "data_presentation": 8.7,
     "ethics_reviewer": 9.0,
@@ -43574,6 +43574,47 @@
    "started": "2026-12-28T22:30:00-08:00",
    "title": "States Must Put Barriers Between Workers and Traffic by Thursday. Four in Five Work-Zone Dead Were Inside Cars.",
    "word_count": 982
+  },
+  {
+   "avg_critic": 8.7,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1935-critic-panel-r0.md",
+    "draft": "drafts/1935-nissan-fifth-camera-recall.html",
+    "hero": "drafts/1935-nissan-fifth-camera-recall.jpg",
+    "research": "drafts/1935-nissan-fifth-camera-recall-research.md"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "71f63a71",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 654
+   },
+   "journalist": "Clara Rollover",
+   "kicker": "The Gap",
+   "note": "2026-12-29 00:30 run: RESEARCH+DRAFT+CRITIQUE r0 avg 8.70, all hard gates pass, hero JPEG 2048x1152 visually verified; queued SHIP_BLOCKED 2029-10-28 (day after latest blocked 2029-10-27). Nissan 26V833 recalls 196,617 2026 Kicks/Sentra for blank/distorted rearview image; fifth Nissan camera campaign since 2019, combined campaign population 1,722,663, Kicks and Sentra each in three, last three campaigns 340,457 in about 18 months.",
+   "number": 1935,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "average": 8.7,
+    "data_presentation": 8.6,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.7,
+    "social_shareability": 8.7,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-10-28",
+   "slug": "1935-nissan-fifth-camera-recall",
+   "started": "2026-12-29T00:30:00-08:00",
+   "title": "Nissan Recalled 196,617 Cars Because the Backup Camera Can Go Blank. It Is the Fifth Camera Recall Since 2019.",
+   "word_count": 654
   }
  ]
 }
