@@ -1,24 +1,17 @@
 {
- "current": {
-  "journalist": "Mia Crumplezone",
-  "number": 1942,
-  "phase": "CRITIQUE",
-  "round": 0,
-  "slug": "1942-gm-309-arc-inflators-333-day-wait",
-  "started": "2026-12-29T14:30:00-08:00"
- },
- "last_check_note": "Queued #1941 SHIP_BLOCKED 2029-11-03; publish skipped, #901 already published 2026-12-29 (1/day slot), earliest due #902 on 2026-12-30.",
+ "current": null,
+ "last_check_note": "Queued #1942 SHIP_BLOCKED 2029-11-04; publish skipped, #901 already published 2026-12-29 (1/day slot), earliest due #902 on 2026-12-30.",
  "last_checked": "2026-12-29T14:30:00-08:00",
- "last_completed": "2026-12-29T12:30:00-08:00",
+ "last_completed": "2026-12-29T14:30:00-08:00",
  "last_completed_date": "2026-12-29",
- "last_journalist": "Rex Driverton",
+ "last_journalist": "Mia Crumplezone",
  "last_published": 901,
  "last_published_date": "2026-12-29",
  "last_published_slug": "901-bike-funding-cuts-foushee-letter",
  "last_qa_date": "2026-12-29",
  "last_qa_note": "Publish #901 QA live-verified 2026-12-29: story 200 (11007B), hero JPEG 200 571612B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1. Commit 8b25941b.",
  "last_worker_run": "2026-12-29T14:30:00-08:00",
- "next": 1942,
+ "next": 1943,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -43872,6 +43865,43 @@
    "started": "2026-12-29T12:30:00-08:00",
    "title": "Virginia Just Closed the Wait-Until-18 Loophole. Wait Until 21 and It Reopens.",
    "word_count": 937
+  },
+  {
+   "avg_critic": 8.86,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1942-critic-panel-r0.md",
+    "hero": "drafts/1942-gm-309-arc-inflators-333-day-wait.jpg",
+    "research": "drafts/1942-gm-309-arc-inflators-333-day-wait-research.md",
+    "story": "drafts/1942-gm-309-arc-inflators-333-day-wait.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "fc0bcac5",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Mia Crumplezone",
+   "kicker": "Investigation",
+   "note": "2026-12-29 14:30 run: research, draft, hero (JPEG 2048x1152 fc0bcac5, visually verified), critique r0 avg 8.86 all gates pass. Queued SHIP_BLOCKED 2029-11-04. Publish skipped, #901 already published 2026-12-29 (1/day slot), earliest due #902 on 2026-12-30.",
+   "number": 1942,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 9.0,
+    "ethics_reviewer": 9.0,
+    "general_editor": 8.5,
+    "legal_accuracy": 9.0,
+    "research_rigor": 9.0,
+    "social_shareability": 8.5,
+    "voice_coach": 8.5
+   },
+   "ship_date": "2029-11-04",
+   "slug": "1942-gm-309-arc-inflators-333-day-wait",
+   "title": "GM Found 309 Airbags That Sat Unfinished for Over a Month. Owners Wait 333 Days for Parts."
   }
  ]
 }
