@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "Queued #1936 SHIP_BLOCKED 2029-10-29; publish skipped, #901 already published 2026-12-29 (1/day slot). Commit/push pending main agent (execution-risk flag on worker git pull).",
- "last_checked": "2026-12-29T02:30:00-08:00",
- "last_completed": "2026-12-29T00:30:00-08:00",
+ "last_check_note": "Queued #1937 SHIP_BLOCKED 2029-10-30; publish skipped, #901 already published 2026-12-29 (1/day slot), earliest due #902 on 2026-12-30.",
+ "last_checked": "2026-12-29T04:30:00-08:00",
+ "last_completed": "2026-12-29T04:30:00-08:00",
  "last_completed_date": "2026-12-29",
- "last_journalist": "Mia Crumplezone",
+ "last_journalist": "Rex Driverton",
  "last_published": 901,
  "last_published_date": "2026-12-29",
  "last_published_slug": "901-bike-funding-cuts-foushee-letter",
  "last_qa_date": "2026-12-29",
  "last_qa_note": "Publish #901 QA live-verified 2026-12-29: story 200 (11007B), hero JPEG 200 571612B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1. Commit 8b25941b.",
- "last_worker_run": "2026-12-29T02:30:00-08:00",
- "next": 1937,
+ "last_worker_run": "2026-12-29T04:30:00-08:00",
+ "next": 1938,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -43652,6 +43652,50 @@
    "ship_date": "2029-10-29",
    "slug": "1936-nissan-kicks-sentra-blank-backup-camera-196617",
    "title": "Nissan Sold 196,617 Cars Whose Backup Cameras Can Go Blank. It Took 14 Months and a USB Stick to Fix."
+  },
+  {
+   "avg_critic": 8.77,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1937-critic-panel-r0.md",
+    "hero": "drafts/1937-swanton-toll-plaza-1099-lane-changes.jpg",
+    "research": "drafts/1937-swanton-toll-plaza-1099-lane-changes-research.md",
+    "story": "drafts/1937-swanton-toll-plaza-1099-lane-changes.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "55849470",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 50.0,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 6.7,
+    "rhythm_variance": 341.6,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 836
+   },
+   "journalist": "Rex Driverton",
+   "kicker": "Investigation",
+   "note": "2026-12-29 04:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1937 (NTSB HIR-26-08 Swanton toll plaza: 1,099 gore crossings in 21 days = 52/day, annualized ~19,100; 55 mph closing differential = 80 ft/s; pay-online sign 1.3 miles past plaza; Florida hybrid-to-electronic -24% crashes; Rex Driverton, r0 avg 8.77, queued 2029-10-30). Publish-queue skipped: #901 already published 2026-12-29, 1/day slot consumed; earliest due #902 on 2026-12-30.",
+   "number": 1937,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.8,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.6,
+    "research_rigor": 8.8,
+    "social_shareability": 8.9,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-10-30",
+   "slug": "1937-swanton-toll-plaza-1099-lane-changes",
+   "started": "2026-12-29T04:30:00-08:00",
+   "title": "Drivers Cut Across One Ohio Toll Plaza 52 Times a Day. The Sign Saying They Did Not Have To Stood 1.3 Miles Past It.",
+   "word_count": 836
   }
  ]
 }
