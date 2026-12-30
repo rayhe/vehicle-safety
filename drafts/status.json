@@ -1,5 +1,11 @@
 {
- "current": null,
+ "current": {
+  "journalist": "Clara Rollover",
+  "number": 1950,
+  "phase": "DRAFT",
+  "slug": "1950-outlander-backup-hood-latch-179240",
+  "started": "2026-12-30T06:30:00-08:00"
+ },
  "last_check_note": "Queued #1949 SHIP_BLOCKED 2029-11-11; Publish #902 consumed 2026-12-30 1/day slot; next due publish #903 on 2026-12-31.",
  "last_checked": "2026-12-30T04:30:00-08:00",
  "last_completed": "2026-12-30T00:30:00-08:00",
@@ -10,7 +16,7 @@
  "last_published_slug": "902-dummy-wrong-body",
  "last_qa_date": "2026-12-30",
  "last_qa_note": "Publish #902 QA live-verified 2026-12-30: story 308 to clean URL then 200 (10520B), hero JPEG 200 452230B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1. Commit 900fbe4c.",
- "last_worker_run": "2026-12-30T04:30:00-08:00",
+ "last_worker_run": "2026-12-30T06:30:00-08:00",
  "next": 1950,
  "queue": [
   {
