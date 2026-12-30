@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "Published #902 on 2026-12-30 (1/day slot); next due #903 on 2026-12-31. New article #1947 in progress this run.",
+ "last_check_note": "Published #902 on 2026-12-30 (1/day slot) QA live; queued #1947 SHIP_BLOCKED 2029-11-09; next due publish #903 on 2026-12-31.",
  "last_checked": "2026-12-30T00:30:00-08:00",
- "last_completed": "2026-12-29T22:30:00-08:00",
- "last_completed_date": "2026-12-29",
- "last_journalist": "Dale Impactor III",
+ "last_completed": "2026-12-30T00:30:00-08:00",
+ "last_completed_date": "2026-12-30",
+ "last_journalist": "Clara Rollover",
  "last_published": 902,
  "last_published_date": "2026-12-30",
  "last_published_slug": "902-dummy-wrong-body",
- "last_qa_date": "2026-12-29",
- "last_qa_note": "Publish #901 QA live-verified 2026-12-29: story 200 (11007B), hero JPEG 200 571612B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1. Commit 8b25941b.",
+ "last_qa_date": "2026-12-30",
+ "last_qa_note": "Publish #902 QA live-verified 2026-12-30: story 308 to clean URL then 200 (10520B), hero JPEG 200 452230B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1. Commit 900fbe4c.",
  "last_worker_run": "2026-12-30T00:30:00-08:00",
- "next": 1947,
+ "next": 1948,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -44055,6 +44055,45 @@
    "ship_date": "2029-11-08",
    "slug": "1946-hyundai-palisade-rear-arm-crack-loaner",
    "title": "Hyundai Recalled 14,801 Cars for a Rear Arm That Can Snap. The Fix Is Not Ready, So Dealers Were Told to Offer Loaners."
+  },
+  {
+   "avg_critic": 8.77,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1947-critic-panel-r0.md",
+    "hero": "drafts/1947-kia-second-blank-dash-92940.jpg",
+    "research": "drafts/1947-kia-second-blank-dash-92940-research.md",
+    "story": "drafts/1947-kia-second-blank-dash-92940.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "65f0a494",
+    "hero_jpeg": true,
+    "rhythm_pass": true,
+    "style_css": true,
+    "the_starters_pct": 2.6,
+    "word_count": 806
+   },
+   "journalist": "Clara Rollover",
+   "kicker": "The Gap",
+   "note": "2026-12-30 00:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.77 SHIP)+SHIP queued 2029-11-09. Reuters Dec 30: Kia recalls 92,940 for instrument panel display failure hiding speed; January 26V046/SC361 recalled 42,677 for blank clusters (overheat-protection false trigger from power-circuit signal noise, FMVSS 101/138). Ratio 2.18x, combined upper bound 135,617, 338 days apart; December models/campaign/cause not yet announced, overlap unknown, stated in article. Same run published #902 (900fbe4c) and QA-verified live.",
+   "number": 1947,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.9,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.7,
+    "research_rigor": 8.8,
+    "social_shareability": 8.6,
+    "voice_coach": 8.8
+   },
+   "ship_date": "2029-11-09",
+   "slug": "1947-kia-second-blank-dash-92940",
+   "title": "Kia Recalled 42,677 Cars for Blank Dashboards in January. On December 30 It Recalled 92,940 for a Blank Dashboard Again."
   }
  ]
 }
