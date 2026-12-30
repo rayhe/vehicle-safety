@@ -1,24 +1,17 @@
 {
- "current": {
-  "journalist": "Mia Crumplezone",
-  "number": 1952,
-  "phase": "CRITIQUE",
-  "round": 0,
-  "slug": "1952-mini-blank-cluster-vin-february",
-  "started": "2026-12-30T10:30:00-08:00"
- },
- "last_check_note": "Queued #1951 SHIP_BLOCKED 2029-11-13; Publish #902 consumed 2026-12-30 1/day slot; next due publish #903 on 2026-12-31.",
+ "current": null,
+ "last_check_note": "Queued #1952 SHIP_BLOCKED 2029-11-14; Publish #902 consumed 2026-12-30 1/day slot; next due publish #903 on 2026-12-31.",
  "last_checked": "2026-12-30T10:30:00-08:00",
  "last_completed": "2026-12-30T00:30:00-08:00",
  "last_completed_date": "2026-12-30",
- "last_journalist": "Vin Wreckage",
+ "last_journalist": "Mia Crumplezone",
  "last_published": 902,
  "last_published_date": "2026-12-30",
  "last_published_slug": "902-dummy-wrong-body",
  "last_qa_date": "2026-12-30",
  "last_qa_note": "Publish #902 QA live-verified 2026-12-30: story 308 to clean URL then 200 (10520B), hero JPEG 200 452230B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1. Commit 900fbe4c.",
  "last_worker_run": "2026-12-30T10:30:00-08:00",
- "next": 1952,
+ "next": 1953,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -44251,6 +44244,43 @@
    "slug": "1951-long-beach-pch-two-cameras-eight-miles",
    "started": "2026-12-30T08:30:00-08:00",
    "title": "Long Beach's Deadliest Eight Miles Were Banned From Speed Cameras. California Just Allowed Two."
+  },
+  {
+   "avg_critic": 8.79,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1952-critic-panel-r0.md",
+    "hero": "drafts/1952-mini-blank-cluster-vin-february.jpg",
+    "research": "drafts/1952-mini-blank-cluster-vin-february-research.md",
+    "story": "drafts/1952-mini-blank-cluster-vin-february.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "881f43d4",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 3.2
+   },
+   "journalist": "Mia Crumplezone",
+   "kicker": "The Gap",
+   "note": "2026-12-30 10:30 run: RESEARCH+DRAFT+CRITIQUE r0 avg 8.79, all hard gates pass, hero JPEG 2048x1152 visually verified; queued SHIP_BLOCKED 2029-11-14 (day after latest blocked 2029-11-13). BMW 26V821 recalls 106,405 MINIs for blank cluster, 0.7% defect estimate (~745 cars, 143:1), VINs unsearchable until 2027-02-05, NHTSA ordered amended 573, KATRI rejected warranty offer. Publish-queue: 1/day slot already consumed by Publish #902 today; next due #903 on 2026-12-31.",
+   "number": 1952,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.7,
+    "legal_accuracy": 9.0,
+    "research_rigor": 8.8,
+    "social_shareability": 8.8,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-11-14",
+   "slug": "1952-mini-blank-cluster-vin-february",
+   "title": "BMW Recalled 106,405 MINIs for a Blank Dashboard. You Cannot Check Your VIN Until February."
   }
  ]
 }
