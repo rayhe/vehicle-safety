@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "Queued #1948 SHIP_BLOCKED 2029-11-10; Publish #902 consumed 2026-12-30 1/day slot; next due publish #903 on 2026-12-31.",
- "last_checked": "2026-12-30T02:30:00-08:00",
+ "last_check_note": "Queued #1949 SHIP_BLOCKED 2029-11-11; Publish #902 consumed 2026-12-30 1/day slot; next due publish #903 on 2026-12-31.",
+ "last_checked": "2026-12-30T04:30:00-08:00",
  "last_completed": "2026-12-30T00:30:00-08:00",
  "last_completed_date": "2026-12-30",
- "last_journalist": "Rex Driverton",
+ "last_journalist": "Axle McScatter",
  "last_published": 902,
  "last_published_date": "2026-12-30",
  "last_published_slug": "902-dummy-wrong-body",
  "last_qa_date": "2026-12-30",
  "last_qa_note": "Publish #902 QA live-verified 2026-12-30: story 308 to clean URL then 200 (10520B), hero JPEG 200 452230B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1. Commit 900fbe4c.",
- "last_worker_run": "2026-12-30T02:30:00-08:00",
- "next": 1949,
+ "last_worker_run": "2026-12-30T04:30:00-08:00",
+ "next": 1950,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -44131,6 +44131,42 @@
    "ship_date": "2029-11-10",
    "slug": "1948-california-sideshow-law-license-2029",
    "title": "California's Sideshow Law Starts Friday. License Suspensions Wait Until 2029."
+  },
+  {
+   "avg_critic": 8.67,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1949-critic-panel-r0.md",
+    "hero": "drafts/1949-california-sidewalk-10-mph-no-speedometer.jpg",
+    "research": "drafts/1949-california-sidewalk-10-mph-no-speedometer-research.md",
+    "story": "drafts/1949-california-sidewalk-10-mph-no-speedometer.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_hash": "527ff431",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Axle McScatter",
+   "kicker": "By The Numbers",
+   "note": "2026-12-30 04:30 run: RESEARCH+DRAFT+CRITIQUE r0 SHIP (avg 8.67, rhythm pass after fragment merges, hero JPEG visually verified). AB 2346: 10 mph sidewalk limit Jan 1 2027, class 2 speedometer/lamps Jan 1 2029 (731-day gap); energy cuts 75% from 20 mph, 87% from 28 mph. Duplicate screen killed IIHS TSP+ Dec 17 round (already #1891 et al.) and Explorer airbag burns (#1590/#1690). Publish-queue: 1/day gate consumed by Publish #902 today; next due #903 on 2026-12-31.",
+   "number": 1949,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.5,
+    "research_rigor": 8.8,
+    "social_shareability": 8.6,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-11-11",
+   "slug": "1949-california-sidewalk-10-mph-no-speedometer",
+   "title": "California Set a 10 MPH Sidewalk Speed Limit. Speedometers Are Not Required Until 2029."
   }
  ]
 }
