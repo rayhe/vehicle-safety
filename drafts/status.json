@@ -2,7 +2,7 @@
  "current": null,
  "last_check_note": "Queued #1945 SHIP_BLOCKED 2029-11-07; publish skipped, #901 already published 2026-12-29 (1/day slot), earliest due #902 on 2026-12-30.",
  "last_checked": "2026-12-29T20:30:00-08:00",
- "last_completed": "2026-12-29T20:30:00-08:00",
+ "last_completed": "2026-12-29T22:30:00-08:00",
  "last_completed_date": "2026-12-29",
  "last_journalist": "Dale Impactor III",
  "last_published": 901,
@@ -10,7 +10,7 @@
  "last_published_slug": "901-bike-funding-cuts-foushee-letter",
  "last_qa_date": "2026-12-29",
  "last_qa_note": "Publish #901 QA live-verified 2026-12-29: story 200 (11007B), hero JPEG 200 571612B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1. Commit 8b25941b.",
- "last_worker_run": "2026-12-29T20:30:00-08:00",
+ "last_worker_run": "2026-12-29T22:30:00-08:00",
  "next": 1946,
  "queue": [
   {
@@ -44015,6 +44015,44 @@
    "ship_date": "2029-11-07",
    "slug": "1945-cannabis-5000-deaths-becomes-1787",
    "title": "Cannabis Was Blamed for 5,000 Traffic Deaths a Year. Fixing Two Errors and Removing Drunk Drivers Leaves 1,787."
+  },
+  {
+   "avg_critic": 8.71,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1946-critic-panel-r0.md",
+    "hero": "drafts/1946-hyundai-palisade-rear-arm-crack-loaner.jpg",
+    "research": "drafts/1946-hyundai-palisade-rear-arm-crack-loaner-research.md",
+    "story": "drafts/1946-hyundai-palisade-rear-arm-crack-loaner.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "f64f88d4",
+    "hero_jpeg": true,
+    "rhythm_pass": true,
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Mia Crumplezone",
+   "kicker": "Investigation",
+   "note": "2026-12-29 22:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP r0 avg 8.71; NHTSA 26V825 Hyundai Palisade rear arm fracture, 14,801 vehicles, remedy unavailable, loaner script. Publish-queue skipped: Publish already today 2026-12-29 (1/day gate), earliest due #902 on 2026-12-30.",
+   "number": 1946,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.7,
+    "social_shareability": 8.6,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-11-08",
+   "slug": "1946-hyundai-palisade-rear-arm-crack-loaner",
+   "title": "Hyundai Recalled 14,801 Cars for a Rear Arm That Can Snap. The Fix Is Not Ready, So Dealers Were Told to Offer Loaners."
   }
  ]
 }
