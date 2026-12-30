@@ -1,24 +1,17 @@
 {
- "current": {
-  "journalist": "Vin Wreckage",
-  "number": 1951,
-  "phase": "CRITIQUE",
-  "round": 0,
-  "slug": "1951-long-beach-pch-two-cameras-eight-miles",
-  "started": "2026-12-30T08:30:00-08:00"
- },
- "last_check_note": "Queued #1950 SHIP_BLOCKED 2029-11-12; Publish #902 consumed 2026-12-30 1/day slot; next due publish #903 on 2026-12-31.",
+ "current": null,
+ "last_check_note": "Queued #1951 SHIP_BLOCKED 2029-11-13; Publish #902 consumed 2026-12-30 1/day slot; next due publish #903 on 2026-12-31.",
  "last_checked": "2026-12-30T08:30:00-08:00",
  "last_completed": "2026-12-30T00:30:00-08:00",
  "last_completed_date": "2026-12-30",
- "last_journalist": "Clara Rollover",
+ "last_journalist": "Vin Wreckage",
  "last_published": 902,
  "last_published_date": "2026-12-30",
  "last_published_slug": "902-dummy-wrong-body",
  "last_qa_date": "2026-12-30",
  "last_qa_note": "Publish #902 QA live-verified 2026-12-30: story 308 to clean URL then 200 (10520B), hero JPEG 200 452230B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1. Commit 900fbe4c.",
  "last_worker_run": "2026-12-30T08:30:00-08:00",
- "next": 1951,
+ "next": 1952,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -44212,6 +44205,45 @@
    "ship_date": "2029-11-12",
    "slug": "1950-outlander-backup-hood-latch-179240",
    "title": "Mitsubishi Recalled 179,240 Outlanders Because the Backup Hood Latch May Not Back Anything Up"
+  },
+  {
+   "avg_critic": 8.79,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1951-critic-panel-r0.md",
+    "hero": "drafts/1951-long-beach-pch-two-cameras-eight-miles.jpg",
+    "research": "drafts/1951-long-beach-pch-two-cameras-eight-miles-research.md",
+    "story": "drafts/1951-long-beach-pch-two-cameras-eight-miles.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "46249642",
+    "hero_jpeg": true,
+    "rhythm": "PASS var=1412.9 short=13.6% long=72.7%",
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Vin Wreckage",
+   "kicker": "Existential Dread",
+   "note": "2026-12-30 08:30 run: full pipeline RESEARCH+DRAFT+CRITIQUE+SHIP in one run. SB 1279 effective 2027-01-01 allows 2 speed cameras on Long Beach PCH (8 miles, 39 of 192 crash deaths since 2020, excluded from AB 645 pilot by state-route ban); original 6.7x deaths/mile and 6.6x fatal crashes/VMT ratios; r0 avg 8.79, all hard gates pass, hero JPEG visually verified. Queued SHIP_BLOCKED 2029-11-13. PUBLISH-QUEUE: 2026-12-30 1/day slot already consumed by Publish #902; next due #903 on 2026-12-31.",
+   "number": 1951,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.7,
+    "ethics_reviewer": 9.0,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.9,
+    "social_shareability": 8.6,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-11-13",
+   "slug": "1951-long-beach-pch-two-cameras-eight-miles",
+   "started": "2026-12-30T08:30:00-08:00",
+   "title": "Long Beach's Deadliest Eight Miles Were Banned From Speed Cameras. California Just Allowed Two."
   }
  ]
 }
