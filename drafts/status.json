@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "Published #902 on 2026-12-30 (1/day slot) QA live; queued #1947 SHIP_BLOCKED 2029-11-09; next due publish #903 on 2026-12-31.",
- "last_checked": "2026-12-30T00:30:00-08:00",
+ "last_check_note": "Queued #1948 SHIP_BLOCKED 2029-11-10; Publish #902 consumed 2026-12-30 1/day slot; next due publish #903 on 2026-12-31.",
+ "last_checked": "2026-12-30T02:30:00-08:00",
  "last_completed": "2026-12-30T00:30:00-08:00",
  "last_completed_date": "2026-12-30",
- "last_journalist": "Clara Rollover",
+ "last_journalist": "Rex Driverton",
  "last_published": 902,
  "last_published_date": "2026-12-30",
  "last_published_slug": "902-dummy-wrong-body",
  "last_qa_date": "2026-12-30",
  "last_qa_note": "Publish #902 QA live-verified 2026-12-30: story 308 to clean URL then 200 (10520B), hero JPEG 200 452230B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1. Commit 900fbe4c.",
- "last_worker_run": "2026-12-30T00:30:00-08:00",
- "next": 1948,
+ "last_worker_run": "2026-12-30T02:30:00-08:00",
+ "next": 1949,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -44094,6 +44094,43 @@
    "ship_date": "2029-11-09",
    "slug": "1947-kia-second-blank-dash-92940",
    "title": "Kia Recalled 42,677 Cars for Blank Dashboards in January. On December 30 It Recalled 92,940 for a Blank Dashboard Again."
+  },
+  {
+   "avg_critic": 8.73,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1948-critic-panel-r0.md",
+    "hero": "drafts/1948-california-sideshow-law-license-2029.jpg",
+    "research": "drafts/1948-california-sideshow-law-license-2029-research.md",
+    "story": "drafts/1948-california-sideshow-law-license-2029.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "c6822250",
+    "hero_jpeg": true,
+    "rhythm_pass": true,
+    "style_css": true,
+    "the_starters_pct": 2.1
+   },
+   "journalist": "Rex Driverton",
+   "note": "2026-12-30 02:30 run: RESEARCH+DRAFT+CRITIQUE r0 avg 8.73 SHIP; queued SHIP_BLOCKED 2029-11-10 (day after latest blocked 2029-11-09). AB 1588 sideshow penalties Jan 1 2027, license suspension Jan 1 2029 (731-day gap), $355 floor about $1,468 with assessments. Publish-queue: 1/day gate consumed by Publish #902 today, skipped; next due #903 on 2026-12-31.",
+   "number": 1948,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.7,
+    "research_rigor": 8.8,
+    "social_shareability": 8.6,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-11-10",
+   "slug": "1948-california-sideshow-law-license-2029",
+   "title": "California's Sideshow Law Starts Friday. License Suspensions Wait Until 2029."
   }
  ]
 }
