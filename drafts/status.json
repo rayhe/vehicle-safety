@@ -1,25 +1,17 @@
 {
- "current": {
-  "journalist": "Clara Rollover",
-  "number": 1955,
-  "phase": "CRITIQUE",
-  "round": 0,
-  "slug": "1955-tesla-door-handle-probe-37-million",
-  "started": "2026-12-30T16:30:00-08:00",
-  "title": "Four Parents Broke a Window to Reach Their Kids. NHTSA Just Put 3.7 Million Teslas Under Investigation."
- },
- "last_check_note": "Research #1955 Tesla door handle probe EA26008; Publish #902 consumed 2026-12-30 1/day slot; next due publish #903 on 2026-12-31.",
+ "current": null,
+ "last_check_note": "Queued #1955 SHIP_BLOCKED 2029-11-17; Publish #902 consumed 2026-12-30 1/day slot; no queue entry due today; next due publish #903 on 2026-12-31.",
  "last_checked": "2026-12-30T16:30:00-08:00",
  "last_completed": "2026-12-30T00:30:00-08:00",
  "last_completed_date": "2026-12-30",
- "last_journalist": "Rex Driverton",
+ "last_journalist": "Clara Rollover",
  "last_published": 902,
  "last_published_date": "2026-12-30",
  "last_published_slug": "902-dummy-wrong-body",
  "last_qa_date": "2026-12-30",
  "last_qa_note": "Publish #902 QA live-verified 2026-12-30: story 308 to clean URL then 200 (10520B), hero JPEG 200 452230B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1. Commit 900fbe4c.",
  "last_worker_run": "2026-12-30T16:30:00-08:00",
- "next": 1955,
+ "next": 1956,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -44365,6 +44357,45 @@
    "slug": "1954-hawaii-plate-cover-thousand-a-day",
    "started": "2026-12-30T14:30:00-08:00",
    "title": "Hawaii Will Fine a Clear License Plate Cover $1,000 a Day. Louisiana Prices an Obscuring One at $75."
+  },
+  {
+   "avg_critic": 8.77,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1955-critic-panel-r0.md",
+    "hero": "drafts/1955-tesla-door-handle-probe-37-million.jpg",
+    "research": "drafts/1955-tesla-door-handle-probe-37-million-research.md",
+    "story": "drafts/1955-tesla-door-handle-probe-37-million.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "ee490a82",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 998
+   },
+   "journalist": "Clara Rollover",
+   "kicker": "Investigation",
+   "note": "2026-12-30 16:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP. NHTSA EA26008 opened Dec 28 expanded Tesla door handle probe from 174,290 2021 Model Ys (PE25010, 23 complaints, 22 entrapment alleged) to 3,702,444 cars across five lines (21.2x, +3,528,154); 34 ODI complaints, 29 entrapment alleged (85%), 1 injury, 0 crashes/fires/fatalities, Tesla count CONF; Reuters: four complaints involved parents breaking windows, China Aug 2026 recall 2.98M Teslas of 4.3M total, flush-handle ban from 2027, labels plus window-lowering remedy; Tesla manual: not all Model Ys have a rear manual release. r0 avg 8.77, gates pass. PUBLISH-QUEUE: 1/day gate consumed today (Publish #902); earliest-due #903 (2026-12-31) held to next publish-eligible run.",
+   "number": 1955,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.7,
+    "research_rigor": 8.8,
+    "social_shareability": 8.8,
+    "voice_coach": 8.8
+   },
+   "ship_date": "2029-11-17",
+   "slug": "1955-tesla-door-handle-probe-37-million",
+   "started": "2026-12-30T16:30:00-08:00",
+   "title": "Four Parents Broke a Window to Reach Their Kids. NHTSA Just Put 3.7 Million Teslas Under Investigation."
   }
  ]
 }

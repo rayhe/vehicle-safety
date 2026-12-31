@@ -1,0 +1,13 @@
+# Critic Panel #1955 r0: Tesla door handle probe, 3.7 million cars
+
+Hard gates (regex/source of truth): em dashes 0, banned phrases 0, The-starters 0.0% (0/46), class="story" yes, ../style.css yes, hero JPEG 2048x1152 visually verified (parent at flush retracted handle, windows closed, child seat visible through glass, no readable text or logos; first render had an open front window and was edited closed), sentence rhythm PASS (variance 1160.6, short 13.2%, long 47.4%), body ~998 words lede to references.
+
+1. General Editor 8.7: Dated hook (EA opened Dec 28) with a parent-first lede and a clear escalation structure: failure, growth, China, counterargument, hidden count, drill. Longer than recent pieces at ~998 words; the China and CONF paragraphs both earn their place, so length is tolerated, not praised.
+2. Voice Coach 8.8: Clara direct and angry on behalf of parents, distinct from Rex deadpan and Axle tables. Short punches ("No override. Say it plainly.", "Not all of them have one.") land between long builds. "Seat belts were rare and catastrophic once too" is the weakest line, glib but brief.
+3. Ethics Reviewer 8.9: Child-entrapment framing is grounded in the complaint record, not gore or speculation about deaths; ODI tally of zero fatalities stated in both body and counterargument. Counterargument at full strength: tiny reported rate, interior releases exist, investigation is not a defect finding.
+4. Social/Shareability 8.8: Headline pairs broken windows with 3.7 million; pull stat 21.2x is screenshot-ready; "a sticker cannot pull a latch" is the quotable line.
+5. Legal Accuracy 8.7: Investigation versus recall distinction repeated three times; entrapment always "alleged"; CONF column described as a confidentiality request, not concealment of a known count; China figures attributed to Reuters rather than the Chinese regulator. Manual link is the 2020-2024 Model Y manual and is labeled as such.
+6. Research Rigor 8.8: Four sources, three primary (EA26008 resume, PE25010 closing resume, Tesla manual) plus Reuters. Original math shown with inputs: 21.2x expansion, 3,528,154 added, 85% entrapment share, 0.92 per 100,000 in scope with an explicit not-an-annual-rate caveat, 24% US versus China Tesla population. Limitations in disclaimer: allegations not verified failures, Tesla count not public, population is an estimate.
+7. Data Presentation 8.7: Pull stat carries the expansion; every percentage ships with its counts (29/34, 22/23). No chart needed; a per-model table would have helped but NHTSA published no per-model split, and the article does not invent one.
+
+Average 8.77. All critics >= 8.5, all hard gates pass. Verdict: SHIP to queue.
