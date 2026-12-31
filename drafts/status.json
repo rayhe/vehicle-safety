@@ -1,24 +1,17 @@
 {
- "current": {
-  "journalist": "Rex Driverton",
-  "number": 1963,
-  "phase": "CRITIQUE",
-  "round": 0,
-  "slug": "1963-ford-transit-seatback-weld-debris-49597",
-  "started": "2026-12-31T12:30:00-08:00"
- },
+ "current": null,
  "last_check_note": "Queued #1962 SHIP_BLOCKED 2029-11-24; Publish #903 consumed 2026-12-31 1/day slot; next due publish #904 on 2027-01-01.",
  "last_checked": "2026-12-31T10:30:00-08:00",
- "last_completed": "2026-12-31T02:30:00-08:00",
+ "last_completed": "2026-12-31T12:30:00-08:00",
  "last_completed_date": "2026-12-31",
- "last_journalist": "Vin Wreckage",
+ "last_journalist": "Rex Driverton",
  "last_published": 903,
  "last_published_date": "2026-12-31",
  "last_published_slug": "903-ford-three-tiny-recalls-quality-machines",
  "last_qa_date": "2026-12-31",
  "last_qa_note": "Publish #903 QA live-verified 2026-12-31: story 200 (10003B), hero JPEG 200 492698B image/jpeg, og:image present, index refs x2, sitemap entry x1. Commit 0cf39f2f.",
  "last_worker_run": "2026-12-31T12:30:00-08:00",
- "next": 1963,
+ "next": 1964,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -44688,6 +44681,50 @@
    "started": "2026-12-31T10:30:00-08:00",
    "title": "Kentucky Will Notice Your Missing Insurance in Seven Days. Half Your Time to Fix It Will Already Be Gone.",
    "word_count": 1089
+  },
+  {
+   "avg_critic": 8.7,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1963-critic-panel-r0.md",
+    "hero": "drafts/1963-ford-transit-seatback-weld-debris-49597.jpg",
+    "research": "drafts/1963-ford-transit-seatback-weld-debris-49597-research.md",
+    "story": "drafts/1963-ford-transit-seatback-weld-debris-49597.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "8c098e14",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 63.6,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 9.1,
+    "rhythm_variance": 2644.6,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 1098
+   },
+   "journalist": "Rex Driverton",
+   "kicker": "Investigation",
+   "note": "2026-12-31 12:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.70 SHIP)/SHIP complete for #1963 (Ford Transit 26V838: 49,597 vans, 1% defect estimate = about 496 expected bad, 100 inspected per expected defective; weld debris in manual recliner, one of two recliners per seat, one-sided lean tell; plant push-pull detection Oct 2, approval Dec 18 = 77 days, VIN searchable Jan 22 2027; FMVSS 207 3,300 in-lb floor vs 5,790 effective; Rex Driverton). Duplicate screen killed JLR toe links, Nissan camera, Hyundai arms (already queued). Gates: em 0, banned 0, rhythm PASS variance 2644.6, hero JPEG 2048x1152 ?v=8c098e14 visually verified. Ship date 2029-11-25 (latest queue 2029-11-24 + 1 day). PUBLISH-QUEUE skipped: #903 already published 2026-12-31, 1/day slot consumed; earliest due #904 on 2027-01-01. Pre-existing dirty working-tree files left untouched, only pipeline files staged.",
+   "number": 1963,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.7,
+    "research_rigor": 8.8,
+    "social_shareability": 8.6,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-11-25",
+   "slug": "1963-ford-transit-seatback-weld-debris-49597",
+   "started": "2026-12-31T12:30:00-08:00",
+   "title": "Ford Recalled 49,597 Transits to Find About 496 Bad Seat Recliners. Weld Debris Did the Hiding.",
+   "word_count": 1098
   }
  ]
 }
