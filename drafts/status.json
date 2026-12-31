@@ -1,5 +1,11 @@
 {
- "current": null,
+ "current": {
+  "journalist": "Axle McScatter",
+  "number": 1959,
+  "phase": "DRAFT",
+  "slug": "1959-twenty-nameplates-half-the-deaths",
+  "started": "2026-12-31T00:30:00-08:00"
+ },
  "last_check_note": "Publish #903 consumed 2026-12-31 1/day slot; next due publish #904 on 2027-01-01. Researching #1959.",
  "last_checked": "2026-12-31T00:30:00-08:00",
  "last_completed": "2026-12-30T00:30:00-08:00",
@@ -8,8 +14,8 @@
  "last_published": 903,
  "last_published_date": "2026-12-31",
  "last_published_slug": "903-ford-three-tiny-recalls-quality-machines",
- "last_qa_date": "2026-12-30",
- "last_qa_note": "Publish #902 QA live-verified 2026-12-30: story 308 to clean URL then 200 (10520B), hero JPEG 200 452230B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1. Commit 900fbe4c.",
+ "last_qa_date": "2026-12-31",
+ "last_qa_note": "Publish #903 QA live-verified 2026-12-31: story 200 (10003B), hero JPEG 200 492698B image/jpeg, og:image present, index refs x2, sitemap entry x1. Commit 0cf39f2f.",
  "last_worker_run": "2026-12-31T00:30:00-08:00",
  "next": 1959,
  "queue": [
