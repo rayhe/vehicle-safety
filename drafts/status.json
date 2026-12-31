@@ -1,24 +1,17 @@
 {
- "current": {
-  "journalist": "Axle McScatter",
-  "number": 1959,
-  "phase": "CRITIQUE",
-  "round": 0,
-  "slug": "1959-twenty-nameplates-half-the-deaths",
-  "started": "2026-12-31T00:30:00-08:00"
- },
- "last_check_note": "Publish #903 consumed 2026-12-31 1/day slot; next due publish #904 on 2027-01-01. Researching #1959.",
+ "current": null,
+ "last_check_note": "Queued #1959 SHIP_BLOCKED 2029-11-21; Publish #903 consumed 2026-12-31 1/day slot and QA live-verified; next due publish #904 on 2027-01-01.",
  "last_checked": "2026-12-31T00:30:00-08:00",
- "last_completed": "2026-12-30T00:30:00-08:00",
- "last_completed_date": "2026-12-30",
- "last_journalist": "Rex Driverton",
+ "last_completed": "2026-12-31T00:30:00-08:00",
+ "last_completed_date": "2026-12-31",
+ "last_journalist": "Axle McScatter",
  "last_published": 903,
  "last_published_date": "2026-12-31",
  "last_published_slug": "903-ford-three-tiny-recalls-quality-machines",
  "last_qa_date": "2026-12-31",
  "last_qa_note": "Publish #903 QA live-verified 2026-12-31: story 200 (10003B), hero JPEG 200 492698B image/jpeg, og:image present, index refs x2, sitemap entry x1. Commit 0cf39f2f.",
  "last_worker_run": "2026-12-31T00:30:00-08:00",
- "next": 1959,
+ "next": 1960,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -44517,6 +44510,46 @@
    "slug": "1958-hyundai-kia-blank-clusters-fix-2024",
    "started": "2026-12-30T22:30:00-08:00",
    "title": "Hyundai and Kia Fixed the Blank Dashboard in July 2024. They Recalled 126,349 Cars in December 2026."
+  },
+  {
+   "avg_critic": 8.76,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1959-critic-panel-r0.md",
+    "hero": "drafts/1959-twenty-nameplates-half-the-deaths.jpg",
+    "research": "drafts/1959-twenty-nameplates-half-the-deaths-research.md",
+    "story": "drafts/1959-twenty-nameplates-half-the-deaths.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "3b9653d0",
+    "hero_jpeg": true,
+    "rhythm_variance": 830.6,
+    "style_css": true,
+    "the_starters_pct": 4.3,
+    "word_count": 676
+   },
+   "journalist": "Axle McScatter",
+   "kicker": "By The Numbers",
+   "note": "2026-12-31 00:30 run: RESEARCH+DRAFT+CRITIQUE r0 SHIP avg 8.76, gates pass, hero JPEG 2048x1152 ?v=3b9653d0 visually verified. Concentration curve computed from fars_output.js FARS 2014-2023: top 20 of 337 models hold 46.3% of dataset occupant deaths (88,481/191,193) on 25.2% of VMT; top 50 69.1%; bottom 168 combined 5.8%; 10% cut in top 20 = 8,848/decade, exceeding all vans or sports cars. Publish-queue: Publish #903 consumed 2026-12-31 1/day slot and QA live-verified; next due #904 on 2027-01-01.",
+   "number": 1959,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.6,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.7,
+    "research_rigor": 8.9,
+    "social_shareability": 8.8,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-11-21",
+   "slug": "1959-twenty-nameplates-half-the-deaths",
+   "started": "2026-12-31T00:30:00-08:00",
+   "title": "Twenty Nameplates Account for 46 Percent of Occupant Deaths. The Other 317 Split the Rest."
   }
  ]
 }
