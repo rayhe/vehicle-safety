@@ -1,24 +1,17 @@
 {
- "current": {
-  "journalist": "Dale Impactor III",
-  "number": 1960,
-  "phase": "CRITIQUE",
-  "round": 0,
-  "slug": "1960-one-in-ten-drove-thinking-over-limit",
-  "started": "2026-12-31T02:30:00-08:00"
- },
+ "current": null,
  "last_check_note": "Queued #1959 SHIP_BLOCKED 2029-11-21; Publish #903 consumed 2026-12-31 1/day slot and QA live-verified; next due publish #904 on 2027-01-01.",
  "last_checked": "2026-12-31T00:30:00-08:00",
- "last_completed": "2026-12-31T00:30:00-08:00",
+ "last_completed": "2026-12-31T02:30:00-08:00",
  "last_completed_date": "2026-12-31",
- "last_journalist": "Axle McScatter",
+ "last_journalist": "Dale Impactor III",
  "last_published": 903,
  "last_published_date": "2026-12-31",
  "last_published_slug": "903-ford-three-tiny-recalls-quality-machines",
  "last_qa_date": "2026-12-31",
  "last_qa_note": "Publish #903 QA live-verified 2026-12-31: story 200 (10003B), hero JPEG 200 492698B image/jpeg, og:image present, index refs x2, sitemap entry x1. Commit 0cf39f2f.",
  "last_worker_run": "2026-12-31T02:30:00-08:00",
- "next": 1960,
+ "next": 1961,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -44557,6 +44550,49 @@
    "slug": "1959-twenty-nameplates-half-the-deaths",
    "started": "2026-12-31T00:30:00-08:00",
    "title": "Twenty Nameplates Account for 46 Percent of Occupant Deaths. The Other 317 Split the Rest."
+  },
+  {
+   "avg_critic": 8.77,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1960-critic-panel-r0.md",
+    "hero": "drafts/1960-one-in-ten-drove-thinking-over-limit.jpg",
+    "research": "drafts/1960-one-in-ten-drove-thinking-over-limit-research.md",
+    "story": "drafts/1960-one-in-ten-drove-thinking-over-limit.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "3ed9eaa1",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 53.3,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 10.0,
+    "rhythm_variance": 875.8,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 956
+   },
+   "journalist": "Dale Impactor III",
+   "kicker": "Sobriety Report",
+   "note": "2026-12-31 02:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP. AAA Foundation Dec 14 2026: 9.7% drove past year thinking they might be over limit, 31.1% ever; conditional recurrence 31.2%. Dec 2024 alcohol-impaired deaths 934 = 7.8% of 11,904 annual, below 992 average month. 68% of deaths at BAC .15+ (8,097). Utah .05 IIHS: alcohol crashes -9% over 4 years. r0 avg 8.77, gates pass incl rhythm. PUBLISH-QUEUE: 1/day gate consumed today (Publish #903); next due #904 on 2027-01-01.",
+   "number": 1960,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.8,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.6,
+    "research_rigor": 8.9,
+    "social_shareability": 8.8,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-11-22",
+   "slug": "1960-one-in-ten-drove-thinking-over-limit",
+   "started": "2026-12-31T02:30:00-08:00",
+   "title": "One in Ten Drivers Drove While Thinking They Might Be Over the Limit. A Third of Them Keep Doing It."
   }
  ]
 }
