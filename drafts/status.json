@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "Queued #1957 SHIP_BLOCKED 2029-11-19; Publish #902 consumed 2026-12-30 1/day slot; no queue entry due today; next due publish #903 on 2026-12-31.",
- "last_checked": "2026-12-30T20:30:00-08:00",
+ "last_check_note": "Queued #1958 SHIP_BLOCKED 2029-11-20; Publish #902 consumed 2026-12-30 1/day slot; no queue entry due today; next due publish #903 on 2026-12-31.",
+ "last_checked": "2026-12-30T22:30:00-08:00",
  "last_completed": "2026-12-30T00:30:00-08:00",
  "last_completed_date": "2026-12-30",
- "last_journalist": "Clara Rollover",
+ "last_journalist": "Rex Driverton",
  "last_published": 902,
  "last_published_date": "2026-12-30",
  "last_published_slug": "902-dummy-wrong-body",
  "last_qa_date": "2026-12-30",
  "last_qa_note": "Publish #902 QA live-verified 2026-12-30: story 308 to clean URL then 200 (10520B), hero JPEG 200 452230B image/jpeg, og:title/og:description/og:image present, index refs x2, sitemap entry x1. Commit 900fbe4c.",
- "last_worker_run": "2026-12-30T20:30:00-08:00",
- "next": 1958,
+ "last_worker_run": "2026-12-30T22:30:00-08:00",
+ "next": 1959,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -44471,6 +44471,45 @@
    "ship_date": "2029-11-19",
    "slug": "1957-california-seat-belt-fit-test-knees",
    "title": "California Retires the Birthday Test. From Friday, Your Kid's Knees Decide the Booster Seat."
+  },
+  {
+   "avg_critic": 8.76,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1958-critic-panel-r0.md",
+    "hero": "drafts/1958-hyundai-kia-blank-clusters-fix-2024.jpg",
+    "research": "drafts/1958-hyundai-kia-blank-clusters-fix-2024-research.md",
+    "story": "drafts/1958-hyundai-kia-blank-clusters-fix-2024.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "1ae2559c",
+    "hero_jpeg": true,
+    "rhythm_variance": 2884.6,
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Rex Driverton",
+   "kicker": "Investigation",
+   "note": "2026-12-30 22:30 run: RESEARCH+DRAFT+CRITIQUE r0 SHIP avg 8.76, gates pass, hero labeled diagram JPEG 2048x1152 ?v=1ae2559c visually verified (image generator overloaded). Hyundai 26V841 (33,409 Venue) + Kia 26V844 (92,940 Telluride/Soul) filed Dec 23, same supplier Tianyouwei, combined 126,349, expected defective about 2,861 (1 per 44), production fix Jul 2024 vs recall decisions Dec 17-18 2026 = about 29 months, neither reproduced fault. Publish-queue: Publish #902 consumed 2026-12-30 1/day slot; next due #903 on 2026-12-31.",
+   "number": 1958,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.6,
+    "ethics_reviewer": 9.0,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.6,
+    "research_rigor": 8.8,
+    "social_shareability": 8.8,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-11-20",
+   "slug": "1958-hyundai-kia-blank-clusters-fix-2024",
+   "started": "2026-12-30T22:30:00-08:00",
+   "title": "Hyundai and Kia Fixed the Blank Dashboard in July 2024. They Recalled 126,349 Cars in December 2026."
   }
  ]
 }
