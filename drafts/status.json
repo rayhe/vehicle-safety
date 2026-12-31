@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "Queued #1959 SHIP_BLOCKED 2029-11-21; Publish #903 consumed 2026-12-31 1/day slot and QA live-verified; next due publish #904 on 2027-01-01.",
- "last_checked": "2026-12-31T00:30:00-08:00",
+ "last_check_note": "Queued #1961 SHIP_BLOCKED 2029-11-23; Publish #903 consumed 2026-12-31 1/day slot; next due publish #904 on 2027-01-01.",
+ "last_checked": "2026-12-31T08:30:00-08:00",
  "last_completed": "2026-12-31T02:30:00-08:00",
  "last_completed_date": "2026-12-31",
- "last_journalist": "Dale Impactor III",
+ "last_journalist": "Mia Crumplezone",
  "last_published": 903,
  "last_published_date": "2026-12-31",
  "last_published_slug": "903-ford-three-tiny-recalls-quality-machines",
  "last_qa_date": "2026-12-31",
  "last_qa_note": "Publish #903 QA live-verified 2026-12-31: story 200 (10003B), hero JPEG 200 492698B image/jpeg, og:image present, index refs x2, sitemap entry x1. Commit 0cf39f2f.",
- "last_worker_run": "2026-12-31T02:30:00-08:00",
- "next": 1961,
+ "last_worker_run": "2026-12-31T08:30:00-08:00",
+ "next": 1962,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -44593,6 +44593,50 @@
    "slug": "1960-one-in-ten-drove-thinking-over-limit",
    "started": "2026-12-31T02:30:00-08:00",
    "title": "One in Ten Drivers Drove While Thinking They Might Be Over the Limit. A Third of Them Keep Doing It."
+  },
+  {
+   "avg_critic": 8.81,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1961-critic-panel-r0.md",
+    "hero": "drafts/1961-same-crash-deprived-zip-older-car.jpg",
+    "research": "drafts/1961-same-crash-deprived-zip-older-car-research.md",
+    "story": "drafts/1961-same-crash-deprived-zip-older-car.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "1af505de",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 45.2,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 14.3,
+    "rhythm_variance": 447.6,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 923
+   },
+   "journalist": "Mia Crumplezone",
+   "kicker": "The Gap",
+   "note": "2026-12-31 08:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1961 (PLOS One Dec 30 2026 within-crash deprivation gradient OR 1.130, vehicle 0.86y older, attenuation 38.8% CRSS / 38.7% FARS calc; Mia Crumplezone, r0 avg 8.81, queued 2029-11-23). Publish-queue skipped: #903 already published 2026-12-31, 1/day slot consumed; earliest due #904 on 2027-01-01.",
+   "number": 1961,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.9,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.8,
+    "legal_accuracy": 8.8,
+    "research_rigor": 9.0,
+    "social_shareability": 8.6,
+    "voice_coach": 8.7
+   },
+   "ship_date": "2029-11-23",
+   "slug": "1961-same-crash-deprived-zip-older-car",
+   "started": "2026-12-31T08:30:00-08:00",
+   "title": "In the Same Crash, the Driver From the More Deprived ZIP Code Was More Likely to Be Seriously Hurt. Their Car Averaged 0.86 Years Older.",
+   "word_count": 923
   }
  ]
 }
