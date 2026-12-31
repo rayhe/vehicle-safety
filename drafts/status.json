@@ -1,25 +1,17 @@
 {
- "current": {
-  "journalist": "Vin Wreckage",
-  "number": 1962,
-  "phase": "CRITIQUE",
-  "round": 0,
-  "slug": "1962-kentucky-insurance-clock-seven-days",
-  "started": "2026-12-31T10:30:00-08:00",
-  "title": "Kentucky Will Notice Your Missing Insurance in Seven Days. Half Your Time to Fix It Will Already Be Gone."
- },
- "last_check_note": "Queued #1961 SHIP_BLOCKED 2029-11-23; Publish #903 consumed 2026-12-31 1/day slot; next due publish #904 on 2027-01-01.",
- "last_checked": "2026-12-31T08:30:00-08:00",
+ "current": null,
+ "last_check_note": "Queued #1962 SHIP_BLOCKED 2029-11-24; Publish #903 consumed 2026-12-31 1/day slot; next due publish #904 on 2027-01-01.",
+ "last_checked": "2026-12-31T10:30:00-08:00",
  "last_completed": "2026-12-31T02:30:00-08:00",
  "last_completed_date": "2026-12-31",
- "last_journalist": "Mia Crumplezone",
+ "last_journalist": "Vin Wreckage",
  "last_published": 903,
  "last_published_date": "2026-12-31",
  "last_published_slug": "903-ford-three-tiny-recalls-quality-machines",
  "last_qa_date": "2026-12-31",
  "last_qa_note": "Publish #903 QA live-verified 2026-12-31: story 200 (10003B), hero JPEG 200 492698B image/jpeg, og:image present, index refs x2, sitemap entry x1. Commit 0cf39f2f.",
- "last_worker_run": "2026-12-31T08:30:00-08:00",
- "next": 1962,
+ "last_worker_run": "2026-12-31T10:30:00-08:00",
+ "next": 1963,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -44645,6 +44637,50 @@
    "started": "2026-12-31T08:30:00-08:00",
    "title": "In the Same Crash, the Driver From the More Deprived ZIP Code Was More Likely to Be Seriously Hurt. Their Car Averaged 0.86 Years Older.",
    "word_count": 923
+  },
+  {
+   "avg_critic": 8.76,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1962-critic-panel-r0.md",
+    "hero": "drafts/1962-kentucky-insurance-clock-seven-days.jpg",
+    "research": "drafts/1962-kentucky-insurance-clock-seven-days-research.md",
+    "story": "drafts/1962-kentucky-insurance-clock-seven-days.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "3cf3a99f",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 48.6,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 11.4,
+    "rhythm_variance": 1230.9,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 1089
+   },
+   "journalist": "Vin Wreckage",
+   "kicker": "Existential Dread",
+   "note": "2026-12-31 10:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP #1962 (KentuckyIVS Jan 1 2027: 7-day missing-VIN trigger consumes half of 14-day cure window counted from lapse; card grace 45 to 7 days; cure 30 to 14; IRC Kentucky uninsured 14.1% 2023 rank 20 vs 15.4% national; reinstatement break-even 60,000/yr at cabinet $20 half vs $1.2M annual cost; Vin Wreckage, r0 avg 8.76, gates pass incl rhythm, hero JPEG 2048x1152 ?v=3cf3a99f visually verified, queued 2029-11-24). Publish-queue skipped: #903 already published 2026-12-31, 1/day slot consumed; earliest due #904 on 2027-01-01. Note: status.json briefly reformatted indent=2 in research commit, restored indent=1 sorted keys next commit, net diff clean. Pre-existing dirty working-tree files (webp deletions, story edits) left untouched, only pipeline files staged.",
+   "number": 1962,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.9,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.7,
+    "research_rigor": 8.8,
+    "social_shareability": 8.6,
+    "voice_coach": 8.8
+   },
+   "ship_date": "2029-11-24",
+   "slug": "1962-kentucky-insurance-clock-seven-days",
+   "started": "2026-12-31T10:30:00-08:00",
+   "title": "Kentucky Will Notice Your Missing Insurance in Seven Days. Half Your Time to Fix It Will Already Be Gone.",
+   "word_count": 1089
   }
  ]
 }
