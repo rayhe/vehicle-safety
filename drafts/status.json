@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "Queued #1965 SHIP_BLOCKED 2029-11-27; Publish #903 consumed 2026-12-31 1/day slot; next due publish #904 on 2027-01-01.",
- "last_checked": "2026-12-31T16:30:00-08:00",
- "last_completed": "2026-12-31T16:30:00-08:00",
+ "last_check_note": "Queued #1966 SHIP_BLOCKED 2029-11-28; Publish #903 consumed 2026-12-31 1/day slot; next due publish #904 on 2027-01-01.",
+ "last_checked": "2026-12-31T18:30:00-08:00",
+ "last_completed": "2026-12-31T18:30:00-08:00",
  "last_completed_date": "2026-12-31",
- "last_journalist": "Vin Wreckage",
+ "last_journalist": "Clara Rollover",
  "last_published": 903,
  "last_published_date": "2026-12-31",
  "last_published_slug": "903-ford-three-tiny-recalls-quality-machines",
  "last_qa_date": "2026-12-31",
  "last_qa_note": "Publish #903 QA live-verified 2026-12-31: story 200 (10003B), hero JPEG 200 492698B image/jpeg, og:image present, index refs x2, sitemap entry x1. Commit 0cf39f2f.",
- "last_worker_run": "2026-12-31T16:30:00-08:00",
- "next": 1966,
+ "last_worker_run": "2026-12-31T18:30:00-08:00",
+ "next": 1967,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -44813,6 +44813,50 @@
    "started": "2026-12-31T16:30:00-08:00",
    "title": "Louisiana Had the Eighth-Deadliest Roads in America. Tomorrow It Trades the Brake Tag for a $6 QR Code Nobody Inspects.",
    "word_count": 1625
+  },
+  {
+   "avg_critic": 8.7,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1966-critic-panel-r0.md",
+    "draft": "drafts/1966-hyundai-kia-80-million-32-per-car.html",
+    "hero": "drafts/1966-hyundai-kia-80-million-32-per-car.jpg",
+    "research": "drafts/1966-hyundai-kia-80-million-32-per-car-research.md"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "f160eb62",
+    "hero_jpeg": true,
+    "rhythm_long_pct": 60.0,
+    "rhythm_pass": true,
+    "rhythm_short_pct": 10.0,
+    "rhythm_variance": 5939.5,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 1267
+   },
+   "journalist": "Clara Rollover",
+   "kicker": "Investigation",
+   "note": "2026-12-31 18:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.70 SHIP)/SHIP complete for #1966 (Dec 29 Hyundai/Kia $80M 51-AG engine-fire settlement; under $32 state penalty per recalled vehicle across 9 recalls and more than 2.5M vehicles, $6M restitution floor about $2.40 scale; Hyundai 2012 to 2015 and Kia 2013 to 2017 lags; teardown-before-maintenance-records and no KSDS-install denial as owner-facing remedy; no admission, court approval pending; Clara Rollover). Duplicate screen killed GM ARC 309 (#1883/#1942), MINI cluster (#1952), Hyundai/Kia clusters (#1958), NJ pedestrian (#1706), Queensland (#1858). Gates: em 0, banned 0, The 0.0%, rhythm PASS variance 5939.5, hero JPEG 2048x1152 ?v=f160eb62 visually verified. Ship date 2029-11-28 (latest queue 2029-11-27 + 1 day). PUBLISH-QUEUE skipped: #903 already published 2026-12-31, 1/day slot consumed; earliest due #904 on 2027-01-01. Pre-existing dirty working-tree files left untouched, only pipeline files staged.",
+   "number": 1966,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.7,
+    "research_rigor": 8.8,
+    "social_shareability": 8.6,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-11-28",
+   "slug": "1966-hyundai-kia-80-million-32-per-car",
+   "started": "2026-12-31T18:30:00-08:00",
+   "title": "Hyundai and Kia Will Pay $80 Million for Engines That Caught Fire. Divided by the Recalled Cars, That Is Under $32 Each.",
+   "word_count": 1267
   }
  ]
 }
