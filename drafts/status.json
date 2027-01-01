@@ -1,17 +1,17 @@
 {
   "current": null,
-  "last_check_note": "Publish #904 consumed 2027-01-01 1/day slot; next due #905 on 2027-01-02; #1973 queued SHIP_BLOCKED 2029-12-05.",
-  "last_checked": "2027-01-01T12:30:00-08:00",
+  "last_check_note": "Publish #904 consumed 2027-01-01 1/day slot; next due #905 on 2027-01-02; #1974 queued SHIP_BLOCKED 2029-12-06.",
+  "last_checked": "2027-01-01T14:30:00-08:00",
   "last_completed": "2026-12-31T22:30:00-08:00",
   "last_completed_date": "2026-12-31",
-  "last_journalist": "Vin Wreckage",
+  "last_journalist": "Clara Rollover",
   "last_published": 904,
   "last_published_date": "2027-01-01",
   "last_published_slug": "904-whose-funeral-fatal-crash-lethality",
   "last_qa_date": "2026-12-31",
   "last_qa_note": "Publish #903 QA live-verified 2026-12-31: story 200 (10003B), hero JPEG 200 492698B image/jpeg, og:image present, index refs x2, sitemap entry x1. Commit 0cf39f2f.",
-  "last_worker_run": "2027-01-01T12:30:00-08:00",
-  "next": 1974,
+  "last_worker_run": "2027-01-01T14:30:00-08:00",
+  "next": 1975,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -45122,6 +45122,44 @@
       "ship_date": "2029-12-05",
       "slug": "1973-australia-1300-six-fewer-target-570",
       "title": "Australia Saved Six Lives in 2026. Its 2030 Target Requires Saving 730 More."
+    },
+    {
+      "number": 1974,
+      "slug": "1974-austria-366-tyrol-16-of-37",
+      "title": "Austria Cut Road Deaths by 37 in 2026. Tyrol Supplied 16 of Them, and Salzburg Gave Back Eight.",
+      "journalist": "Clara Rollover",
+      "kicker": "The Gap",
+      "phase": "SHIP_BLOCKED",
+      "ship_date": "2029-12-06",
+      "critique_round": 0,
+      "avg_critic": 8.83,
+      "scores": {
+        "general_editor": 8.8,
+        "voice_coach": 8.7,
+        "ethics_reviewer": 9.0,
+        "social_shareability": 8.6,
+        "legal_accuracy": 8.7,
+        "research_rigor": 9.0,
+        "data_presentation": 9.0
+      },
+      "hard_gates": {
+        "em_dashes": 0,
+        "banned_phrases": 0,
+        "the_starters_pct": 1.9,
+        "css_class": true,
+        "style_css": true,
+        "hero_jpeg": true,
+        "hero_dim": "2048x1152",
+        "hero_hash": "2c1df8e8",
+        "sentence_rhythm_pass": true
+      },
+      "files": {
+        "research": "drafts/1974-austria-366-tyrol-16-of-37-research.md",
+        "story": "drafts/1974-austria-366-tyrol-16-of-37.html",
+        "hero": "drafts/1974-austria-366-tyrol-16-of-37.jpg",
+        "critic_panel": "drafts/1974-critic-panel-r0.md"
+      },
+      "note": "2027-01-01 14:30 run: RESEARCH+DRAFT+CRITIQUE r0 SHIP (avg 8.83, gates pass). Queued SHIP_BLOCKED 2029-12-06. Publish-queue: 1/day slot already consumed by Publish #904 today; next due #905 on 2027-01-02."
     }
   ]
 }
