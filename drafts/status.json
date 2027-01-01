@@ -1,24 +1,17 @@
 {
-  "current": {
-    "journalist": "Axle McScatter",
-    "number": 1972,
-    "phase": "CRITIQUE",
-    "round": 0,
-    "slug": "1972-north-macedonia-cameras-92-double-digit",
-    "started": "2027-01-01T10:30:00-08:00"
-  },
-  "last_check_note": "Publish #904 consumed 2027-01-01 1/day slot; next due #905 on 2027-01-02; #1971 queued SHIP_BLOCKED 2029-12-03.",
-  "last_checked": "2027-01-01T08:30:00-08:00",
+  "current": null,
+  "last_check_note": "Publish #904 consumed 2027-01-01 1/day slot; next due #905 on 2027-01-02; #1972 queued SHIP_BLOCKED 2029-12-04.",
+  "last_checked": "2027-01-01T10:30:00-08:00",
   "last_completed": "2026-12-31T22:30:00-08:00",
   "last_completed_date": "2026-12-31",
-  "last_journalist": "Mia Crumplezone",
+  "last_journalist": "Axle McScatter",
   "last_published": 904,
   "last_published_date": "2027-01-01",
   "last_published_slug": "904-whose-funeral-fatal-crash-lethality",
   "last_qa_date": "2026-12-31",
   "last_qa_note": "Publish #903 QA live-verified 2026-12-31: story 200 (10003B), hero JPEG 200 492698B image/jpeg, og:image present, index refs x2, sitemap entry x1. Commit 0cf39f2f.",
   "last_worker_run": "2027-01-01T10:30:00-08:00",
-  "next": 1972,
+  "next": 1973,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -45053,6 +45046,44 @@
       "ship_date": "2029-12-03",
       "slug": "1971-new-zealand-gave-back-40-of-100",
       "title": "New Zealand Spent Three Years Cutting Road Deaths by 100. It Gave Back 40 in One."
+    },
+    {
+      "avg_critic": 8.79,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1972-critic-panel-r0.md",
+        "hero": "drafts/1972-north-macedonia-cameras-92-double-digit.jpg",
+        "research": "drafts/1972-north-macedonia-cameras-92-double-digit-research.md",
+        "story": "drafts/1972-north-macedonia-cameras-92-double-digit.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "2048x1152",
+        "hero_hash": "2895ddf1",
+        "hero_jpeg": true,
+        "rhythm_pass": true,
+        "style_css": true,
+        "the_starters_pct": 1.9
+      },
+      "journalist": "Axle McScatter",
+      "kicker": "By The Numbers",
+      "note": "2027-01-01 10:30 run: researched, drafted, critiqued round 0 (avg 8.79, all gates pass incl. rhythm), queued SHIP_BLOCKED 2029-12-04. Publish slot for 2027-01-01 already consumed by #904, so no publish this run; next due #905 on 2027-01-02.",
+      "number": 1972,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.7,
+        "ethics_reviewer": 8.8,
+        "general_editor": 8.8,
+        "legal_accuracy": 8.9,
+        "research_rigor": 9.0,
+        "social_shareability": 8.6,
+        "voice_coach": 8.7
+      },
+      "ship_date": "2029-12-04",
+      "slug": "1972-north-macedonia-cameras-92-double-digit",
+      "title": "North Macedonia Turned On the Cameras and Road Deaths Fell to 92. The Minister's 40 Percent Is Really 30."
     }
   ]
 }
