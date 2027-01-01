@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "Publish #904 consumed 2027-01-01 1/day slot; next due #905 on 2027-01-02; #1968 queued SHIP_BLOCKED 2029-11-30.",
- "last_checked": "2027-01-01T02:30:00-08:00",
+ "last_check_note": "Publish #904 consumed 2027-01-01 1/day slot; next due #905 on 2027-01-02; #1969 queued SHIP_BLOCKED 2029-12-01.",
+ "last_checked": "2027-01-01T04:30:00-08:00",
  "last_completed": "2026-12-31T22:30:00-08:00",
  "last_completed_date": "2026-12-31",
- "last_journalist": "Clara Rollover",
+ "last_journalist": "Dale Impactor III",
  "last_published": 904,
  "last_published_date": "2027-01-01",
  "last_published_slug": "904-whose-funeral-fatal-crash-lethality",
  "last_qa_date": "2026-12-31",
  "last_qa_note": "Publish #903 QA live-verified 2026-12-31: story 200 (10003B), hero JPEG 200 492698B image/jpeg, og:image present, index refs x2, sitemap entry x1. Commit 0cf39f2f.",
- "last_worker_run": "2027-01-01T02:30:00-08:00",
- "next": 1969,
+ "last_worker_run": "2027-01-01T04:30:00-08:00",
+ "next": 1970,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -44934,6 +44934,43 @@
    "ship_date": "2029-11-30",
    "slug": "1968-oregon-fourteen-twenty-mph-helmet-optional-16",
    "title": "Oregon Let 14-Year-Olds Ride E-Scooters Today, Raised the Limit to 20 mph, and Made Helmets Optional at 16"
+  },
+  {
+   "avg_critic": 8.73,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1969-critic-panel-r0.md",
+    "hero": "drafts/1969-california-hit-and-run-prior-dui-extra-year.jpg",
+    "research": "drafts/1969-california-hit-and-run-prior-dui-extra-year-research.md",
+    "story": "drafts/1969-california-hit-and-run-prior-dui-extra-year.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "d78713a3",
+    "hero_jpeg": true,
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Dale Impactor III",
+   "kicker": "Sobriety Report",
+   "note": "2027-01-01 04:30 run: SB 907 operative today; prison rungs +1 year with qualifying DUI prior, county-jail alternative retained despite DMV mandatory framing; Braun's Law advisement extended to plea-downs. Round-0 panel SHIP avg 8.73. Publish-queue skipped: #904 already consumed 2027-01-01 1/day slot; next due #905 on 2027-01-02.",
+   "number": 1969,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.9,
+    "research_rigor": 8.8,
+    "social_shareability": 8.6,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-12-01",
+   "slug": "1969-california-hit-and-run-prior-dui-extra-year",
+   "title": "California Added a Year to Every Prison Rung for Fleeing a Fatal Crash With a Prior DUI. County Jail Is Still on the Menu."
   }
  ]
 }
