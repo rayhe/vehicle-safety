@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "Publish #904 consumed 2027-01-01 1/day slot; next due #905 on 2027-01-02; #1969 queued SHIP_BLOCKED 2029-12-01.",
- "last_checked": "2027-01-01T04:30:00-08:00",
+ "last_check_note": "Publish #904 consumed 2027-01-01 1/day slot; next due #905 on 2027-01-02; #1970 queued SHIP_BLOCKED 2029-12-02.",
+ "last_checked": "2027-01-01T06:30:00-08:00",
  "last_completed": "2026-12-31T22:30:00-08:00",
  "last_completed_date": "2026-12-31",
- "last_journalist": "Dale Impactor III",
+ "last_journalist": "Rex Driverton",
  "last_published": 904,
  "last_published_date": "2027-01-01",
  "last_published_slug": "904-whose-funeral-fatal-crash-lethality",
  "last_qa_date": "2026-12-31",
  "last_qa_note": "Publish #903 QA live-verified 2026-12-31: story 200 (10003B), hero JPEG 200 492698B image/jpeg, og:image present, index refs x2, sitemap entry x1. Commit 0cf39f2f.",
- "last_worker_run": "2027-01-01T04:30:00-08:00",
- "next": 1970,
+ "last_worker_run": "2027-01-01T06:30:00-08:00",
+ "next": 1971,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -44971,6 +44971,44 @@
    "ship_date": "2029-12-01",
    "slug": "1969-california-hit-and-run-prior-dui-extra-year",
    "title": "California Added a Year to Every Prison Rung for Fleeing a Fatal Crash With a Prior DUI. County Jail Is Still on the Menu."
+  },
+  {
+   "avg_critic": 8.71,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1970-critic-panel-r0.md",
+    "hero": "drafts/1970-ireland-saved-10-needs-100-more.jpg",
+    "research": "drafts/1970-ireland-saved-10-needs-100-more-research.md",
+    "story": "drafts/1970-ireland-saved-10-needs-100-more.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_dim": "2048x1152",
+    "hero_hash": "ee2dbba8",
+    "hero_jpeg": true,
+    "rhythm_variance": 923.6,
+    "style_css": true,
+    "the_starters_pct": 0.0
+   },
+   "journalist": "Rex Driverton",
+   "kicker": "By The Numbers",
+   "note": "2027-01-01 06:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.71 SHIP)/SHIP complete for #1970 (Ireland 172 public-road deaths in 2026, down 10 = 5.5%; 2030 target 72 requires 100 fewer in 4 years, 19.6%/yr compounded; cyclists 15 highest since 2007; weekend 66 deaths, 1.56x weekday rate; ages 16-25 24%). Duplicate screen killed AB 435, sideshow, NH laws, Tundra hybrid, IIHS eight, Tesla DP23002 (all already queued). Publish-queue skipped: #904 already consumed 2027-01-01 1/day slot; next due #905 on 2027-01-02.",
+   "number": 1970,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.7,
+    "ethics_reviewer": 8.8,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.8,
+    "social_shareability": 8.6,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-12-02",
+   "slug": "1970-ireland-saved-10-needs-100-more",
+   "title": "Ireland Cut Road Deaths by 10 in 2026. Hitting Its 2030 Target Now Requires Cutting 100 More in Four Years."
   }
  ]
 }
