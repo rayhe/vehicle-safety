@@ -1,17 +1,17 @@
 {
  "current": null,
- "last_check_note": "Queued #1966 SHIP_BLOCKED 2029-11-28; Publish #903 consumed 2026-12-31 1/day slot; next due publish #904 on 2027-01-01.",
- "last_checked": "2026-12-31T18:30:00-08:00",
- "last_completed": "2026-12-31T18:30:00-08:00",
+ "last_check_note": "Queued #1967 SHIP_BLOCKED 2029-11-29; Publish #903 consumed 2026-12-31 1/day slot; next due publish #904 on 2027-01-01.",
+ "last_checked": "2026-12-31T22:30:00-08:00",
+ "last_completed": "2026-12-31T22:30:00-08:00",
  "last_completed_date": "2026-12-31",
- "last_journalist": "Clara Rollover",
+ "last_journalist": "Axle McScatter",
  "last_published": 903,
  "last_published_date": "2026-12-31",
  "last_published_slug": "903-ford-three-tiny-recalls-quality-machines",
  "last_qa_date": "2026-12-31",
  "last_qa_note": "Publish #903 QA live-verified 2026-12-31: story 200 (10003B), hero JPEG 200 492698B image/jpeg, og:image present, index refs x2, sitemap entry x1. Commit 0cf39f2f.",
- "last_worker_run": "2026-12-31T18:30:00-08:00",
- "next": 1967,
+ "last_worker_run": "2026-12-31T22:30:00-08:00",
+ "next": 1968,
  "queue": [
   {
    "journalist": "Rex Driverton",
@@ -44857,6 +44857,46 @@
    "started": "2026-12-31T18:30:00-08:00",
    "title": "Hyundai and Kia Will Pay $80 Million for Engines That Caught Fire. Divided by the Recalled Cars, That Is Under $32 Each.",
    "word_count": 1267
+  },
+  {
+   "avg_critic": 8.76,
+   "critique_round": 0,
+   "files": {
+    "critic_panel": "drafts/1967-critic-panel-r0.md",
+    "hero": "drafts/1967-victoria-regional-saved-25-metro-gave-back-9.jpg",
+    "research": "drafts/1967-victoria-regional-saved-25-metro-gave-back-9-research.md",
+    "story": "drafts/1967-victoria-regional-saved-25-metro-gave-back-9.html"
+   },
+   "hard_gates": {
+    "banned_phrases": 0,
+    "css_class": true,
+    "em_dashes": 0,
+    "hero_hash": "6596ce1d",
+    "hero_jpeg": true,
+    "rhythm_variance": 3051.6,
+    "style_css": true,
+    "the_starters_pct": 0.0,
+    "word_count": 1407
+   },
+   "journalist": "Axle McScatter",
+   "kicker": "By The Numbers",
+   "note": "2026-12-31 22:30 run: RESEARCH+DRAFT+CRITIQUE(r0 avg 8.76 SHIP)/SHIP complete for #1967 (Victoria provisional 2026 toll 275 vs 291, net -16; regional 157 to 132 = -25, metropolitan 134 to 143 = +9, majority flipped to metro 52%; motorcyclist deaths 59 to 41 = -18 exceeding net gain so non-motorcyclist deaths rose 232 to 234; drivers 121 to 125; multiple-fatality deaths 38 to 43 in 20 collisions; Dec 37 + Sep 36 = 26.5% of year; Axle McScatter). Duplicate screen killed South Africa festive (#1939), Queensland (#1858), Range Rover toe links (#1878), Nissan camera (#1936). Gates: em 0, banned 0, The 0.0%, rhythm PASS variance 3051.6, hero JPEG 2048x1152 ?v=6596ce1d visually verified. Ship date 2029-11-29 (latest queue 2029-11-28 + 1 day). PUBLISH-QUEUE skipped: #903 already published 2026-12-31, 1/day slot consumed; earliest due #904 on 2027-01-01. Pre-existing dirty working-tree files left untouched, only pipeline files staged.",
+   "number": 1967,
+   "phase": "SHIP_BLOCKED",
+   "scores": {
+    "data_presentation": 8.9,
+    "ethics_reviewer": 8.9,
+    "general_editor": 8.7,
+    "legal_accuracy": 8.8,
+    "research_rigor": 8.8,
+    "social_shareability": 8.6,
+    "voice_coach": 8.6
+   },
+   "ship_date": "2029-11-29",
+   "slug": "1967-victoria-regional-saved-25-metro-gave-back-9",
+   "started": "2026-12-31T22:30:00-08:00",
+   "title": "Victoria Cut Road Deaths by 16 in 2026. Regional Roads Saved 25 People and the City Gave Back 9.",
+   "word_count": 1407
   }
  ]
 }
