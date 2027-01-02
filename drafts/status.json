@@ -4,14 +4,14 @@
   "last_checked": "2027-01-01T22:30:00-08:00",
   "last_completed": "2026-12-31T22:30:00-08:00",
   "last_completed_date": "2026-12-31",
-  "last_journalist": "Axle McScatter",
+  "last_journalist": "Clara Rollover",
   "last_published": 904,
   "last_published_date": "2027-01-01",
   "last_published_slug": "904-whose-funeral-fatal-crash-lethality",
   "last_qa_date": "2026-12-31",
   "last_qa_note": "Publish #903 QA live-verified 2026-12-31: story 200 (10003B), hero JPEG 200 492698B image/jpeg, og:image present, index refs x2, sitemap entry x1. Commit 0cf39f2f.",
-  "last_worker_run": "2027-01-01T22:30:00-08:00",
-  "next": 1979,
+  "last_worker_run": "2027-01-02T00:30:00-08:00",
+  "next": 1980,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -45315,6 +45315,50 @@
       "ship_date": "2029-12-10",
       "slug": "1978-czechia-second-lowest-deaths-rose",
       "title": "Czechia Had Its Second-Safest Year Since 1961. Deaths, Crashes, and Injuries All Rose Anyway."
+    },
+    {
+      "avg_critic": 8.67,
+      "created": "2027-01-02",
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1979-critic-panel-r0.md",
+        "hero": "drafts/1979-bangladesh-two-counts-4192-deaths.jpg",
+        "research": "drafts/1979-bangladesh-two-counts-4192-deaths-research.md",
+        "story": "drafts/1979-bangladesh-two-counts-4192-deaths.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "2048x1152",
+        "hero_hash": "b2deec5c",
+        "hero_jpeg": true,
+        "rhythm_long_pct": 64.0,
+        "rhythm_pass": true,
+        "rhythm_short_pct": 8.0,
+        "rhythm_variance": 1382.5,
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 888
+      },
+      "journalist": "Clara Rollover",
+      "kicker": "Investigation",
+      "note": "2027-01-02 00:30 run: RESEARCH+DRAFT+CRITIQUE+SHIP in one run. BPWA annual report Jan 2: 9,262 road deaths in 6,963 crashes in 2026; RSF Jan-Nov: 5,070 in 5,534. Reconciliation needs December to supply 4,192 deaths in 1,429 crashes (2.93/crash, 9.9x November). Motorcycles 29.8% of deaths, head-on+pedestrian+ditch 92.04% of crashes. R0 panel avg 8.67. Queued SHIP_BLOCKED 2029-12-11 (day after latest).",
+      "number": 1979,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "average": 8.67,
+        "data_presentation": 8.7,
+        "ethics_reviewer": 8.8,
+        "general_editor": 8.7,
+        "legal_accuracy": 8.6,
+        "research_rigor": 8.8,
+        "social_shareability": 8.5,
+        "voice_coach": 8.6
+      },
+      "ship_date": "2029-12-11",
+      "slug": "1979-bangladesh-two-counts-4192-deaths",
+      "title": "Bangladesh Counted 9,262 Road Deaths. Another Count Needs December to Kill 4,192 People."
     }
   ]
 }
