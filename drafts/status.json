@@ -1,17 +1,17 @@
 {
   "current": null,
-  "last_check_note": "Publish #904 consumed 2027-01-01 1/day slot; next due #905 on 2027-01-02; #1974 queued SHIP_BLOCKED 2029-12-06.",
-  "last_checked": "2027-01-01T14:30:00-08:00",
+  "last_check_note": "Publish #904 consumed 2027-01-01 1/day slot; next due #905 on 2027-01-02; #1975 queued SHIP_BLOCKED 2029-12-07.",
+  "last_checked": "2027-01-01T16:30:00-08:00",
   "last_completed": "2026-12-31T22:30:00-08:00",
   "last_completed_date": "2026-12-31",
-  "last_journalist": "Clara Rollover",
+  "last_journalist": "Rex Driverton",
   "last_published": 904,
   "last_published_date": "2027-01-01",
   "last_published_slug": "904-whose-funeral-fatal-crash-lethality",
   "last_qa_date": "2026-12-31",
   "last_qa_note": "Publish #903 QA live-verified 2026-12-31: story 200 (10003B), hero JPEG 200 492698B image/jpeg, og:image present, index refs x2, sitemap entry x1. Commit 0cf39f2f.",
-  "last_worker_run": "2027-01-01T14:30:00-08:00",
-  "next": 1975,
+  "last_worker_run": "2027-01-01T16:30:00-08:00",
+  "next": 1976,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -45160,6 +45160,44 @@
         "critic_panel": "drafts/1974-critic-panel-r0.md"
       },
       "note": "2027-01-01 14:30 run: RESEARCH+DRAFT+CRITIQUE r0 SHIP (avg 8.83, gates pass). Queued SHIP_BLOCKED 2029-12-06. Publish-queue: 1/day slot already consumed by Publish #904 today; next due #905 on 2027-01-02."
+    },
+    {
+      "number": 1975,
+      "slug": "1975-norway-109-car-deaths-up-13",
+      "title": "Norway's Road Deaths Rose by Three. Car Deaths Rose by Thirteen.",
+      "journalist": "Rex Driverton",
+      "kicker": "By The Numbers",
+      "phase": "SHIP_BLOCKED",
+      "ship_date": "2029-12-07",
+      "critique_round": 0,
+      "avg_critic": 8.8,
+      "scores": {
+        "general_editor": 8.8,
+        "voice_coach": 8.7,
+        "ethics_reviewer": 8.9,
+        "social_shareability": 8.6,
+        "legal_accuracy": 8.8,
+        "research_rigor": 9.0,
+        "data_presentation": 8.8
+      },
+      "hard_gates": {
+        "em_dashes": 0,
+        "banned_phrases": 0,
+        "the_starters_pct": 0.0,
+        "css_class": true,
+        "style_css": true,
+        "hero_jpeg": true,
+        "hero_dim": "2048x1152",
+        "hero_hash": "9d5af9d0",
+        "sentence_rhythm_pass": true
+      },
+      "files": {
+        "research": "drafts/1975-norway-109-car-deaths-up-13-research.md",
+        "story": "drafts/1975-norway-109-car-deaths-up-13.html",
+        "hero": "drafts/1975-norway-109-car-deaths-up-13.jpg",
+        "critic_panel": "drafts/1975-critic-panel-r0.md"
+      },
+      "note": "2027-01-01 16:30 run: RESEARCH+DRAFT+CRITIQUE r0 SHIP (avg 8.80, gates pass incl. rhythm). Norway 109 deaths in 2026 vs 106; car deaths 40 to 53 (+13), pedestrians 15 decade high all in dark months, Akershus+Trondelag +15 vs Nordland/Troms -14, 2030 ceiling of 50 fatalities needs 17.7%/yr cuts. Queued SHIP_BLOCKED 2029-12-07. Publish-queue: 1/day slot already consumed by Publish #904 today; next due #905 on 2027-01-02."
     }
   ]
 }
