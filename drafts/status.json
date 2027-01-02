@@ -1,17 +1,17 @@
 {
   "current": null,
-  "last_check_note": "Publish #904 consumed 2027-01-01 1/day slot; next due #905 on 2027-01-02; #1977 queued SHIP_BLOCKED 2029-12-09, commit/push pending main agent.",
-  "last_checked": "2027-01-01T20:30:00-08:00",
+  "last_check_note": "Publish #904 consumed 2027-01-01 1/day slot; next due #905 on 2027-01-02; #1978 queued SHIP_BLOCKED 2029-12-10.",
+  "last_checked": "2027-01-01T22:30:00-08:00",
   "last_completed": "2026-12-31T22:30:00-08:00",
   "last_completed_date": "2026-12-31",
-  "last_journalist": "Clara Rollover",
+  "last_journalist": "Axle McScatter",
   "last_published": 904,
   "last_published_date": "2027-01-01",
   "last_published_slug": "904-whose-funeral-fatal-crash-lethality",
   "last_qa_date": "2026-12-31",
   "last_qa_note": "Publish #903 QA live-verified 2026-12-31: story 200 (10003B), hero JPEG 200 492698B image/jpeg, og:image present, index refs x2, sitemap entry x1. Commit 0cf39f2f.",
-  "last_worker_run": "2027-01-01T20:30:00-08:00",
-  "next": 1978,
+  "last_worker_run": "2027-01-01T22:30:00-08:00",
+  "next": 1979,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -45275,6 +45275,46 @@
       "ship_date": "2029-12-09",
       "slug": "1977-screens-go-blank-429371-recalls",
       "title": "Your Speedometer Is Software Now. It Just Went Blank 429,371 Times."
+    },
+    {
+      "avg_critic": 8.69,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1978-critic-panel-r0.md",
+        "hero": "drafts/1978-czechia-second-lowest-deaths-rose.jpg",
+        "research": "drafts/1978-czechia-second-lowest-deaths-rose-research.md",
+        "story": "drafts/1978-czechia-second-lowest-deaths-rose.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_bytes": 681691,
+        "hero_dim": "2048x1152",
+        "hero_hash": "7e9bfa17",
+        "hero_jpeg": true,
+        "sentence_rhythm_pass": true,
+        "style_css": true,
+        "the_starters_pct": 0.0,
+        "word_count": 776
+      },
+      "journalist": "Axle McScatter",
+      "kicker": "By The Numbers",
+      "note": "2027-01-01 22:30 run: RESEARCH+DRAFT+CRITIQUE r0 SHIP (avg 8.69, gates pass incl. rhythm). Czechia preliminary 429 deaths in 2026 (+8), second-lowest since 1961, crashes +4,000 to just under 89,400, per-crash lethality down 2.6%, Aug+Sep at least 23.8% of deaths. Queued SHIP_BLOCKED 2029-12-10. Publish-queue: 1/day slot already consumed by Publish #904 today; next due #905 on 2027-01-02.",
+      "number": 1978,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.7,
+        "ethics_reviewer": 8.8,
+        "general_editor": 8.7,
+        "legal_accuracy": 8.7,
+        "research_rigor": 8.8,
+        "social_shareability": 8.5,
+        "voice_coach": 8.6
+      },
+      "ship_date": "2029-12-10",
+      "slug": "1978-czechia-second-lowest-deaths-rose",
+      "title": "Czechia Had Its Second-Safest Year Since 1961. Deaths, Crashes, and Injuries All Rose Anyway."
     }
   ]
 }
