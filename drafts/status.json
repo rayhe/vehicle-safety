@@ -1,24 +1,17 @@
 {
-  "current": {
-    "journalist": "Mia Crumplezone",
-    "number": 1976,
-    "phase": "CRITIQUE",
-    "round": 0,
-    "slug": "1976-poland-safest-year-three-months",
-    "started": "2027-01-01T18:30:00-08:00"
-  },
-  "last_check_note": "Publish #904 consumed 2027-01-01 1/day slot; next due #905 on 2027-01-02; researching #1976 Poland safest year.",
+  "current": null,
+  "last_check_note": "Publish #904 consumed 2027-01-01 1/day slot; next due #905 on 2027-01-02; #1976 queued SHIP_BLOCKED 2029-12-08.",
   "last_checked": "2027-01-01T18:30:00-08:00",
   "last_completed": "2026-12-31T22:30:00-08:00",
   "last_completed_date": "2026-12-31",
-  "last_journalist": "Rex Driverton",
+  "last_journalist": "Mia Crumplezone",
   "last_published": 904,
   "last_published_date": "2027-01-01",
   "last_published_slug": "904-whose-funeral-fatal-crash-lethality",
   "last_qa_date": "2026-12-31",
   "last_qa_note": "Publish #903 QA live-verified 2026-12-31: story 200 (10003B), hero JPEG 200 492698B image/jpeg, og:image present, index refs x2, sitemap entry x1. Commit 0cf39f2f.",
   "last_worker_run": "2027-01-01T18:30:00-08:00",
-  "next": 1976,
+  "next": 1977,
   "queue": [
     {
       "journalist": "Rex Driverton",
@@ -45205,6 +45198,44 @@
       "ship_date": "2029-12-07",
       "slug": "1975-norway-109-car-deaths-up-13",
       "title": "Norway's Road Deaths Rose by Three. Car Deaths Rose by Thirteen."
+    },
+    {
+      "avg_critic": 8.79,
+      "critique_round": 0,
+      "files": {
+        "critic_panel": "drafts/1976-critic-panel-r0.md",
+        "hero": "drafts/1976-poland-safest-year-three-months.jpg",
+        "research": "drafts/1976-poland-safest-year-three-months-research.md",
+        "story": "drafts/1976-poland-safest-year-three-months.html"
+      },
+      "hard_gates": {
+        "banned_phrases": 0,
+        "css_class": true,
+        "em_dashes": 0,
+        "hero_dim": "2048x1152",
+        "hero_hash": "b092fa3f",
+        "hero_jpeg": true,
+        "sentence_rhythm_pass": true,
+        "style_css": true,
+        "the_starters_pct": 2.1
+      },
+      "journalist": "Mia Crumplezone",
+      "kicker": "Trend Watch",
+      "note": "2027-01-01 18:30 run: RESEARCH+DRAFT+CRITIQUE r0 SHIP (avg 8.79, gates pass incl. rhythm). Poland preliminary 1,331 deaths in 2026 vs 1,425 same daily series 2025 (-94); Jan+Aug+Dec supplied 89 of 94 net improvement, Apr+Oct gave back 37; final 30-day count estimated near 1,550 via 2025 correction ratio (1,425 to 1,660); 2030 cap 1,455 still about 95 away. Queued SHIP_BLOCKED 2029-12-08. Publish-queue: 1/day slot already consumed by Publish #904 today; next due #905 on 2027-01-02.",
+      "number": 1976,
+      "phase": "SHIP_BLOCKED",
+      "scores": {
+        "data_presentation": 8.8,
+        "ethics_reviewer": 8.8,
+        "general_editor": 8.8,
+        "legal_accuracy": 8.8,
+        "research_rigor": 8.9,
+        "social_shareability": 8.7,
+        "voice_coach": 8.7
+      },
+      "ship_date": "2029-12-08",
+      "slug": "1976-poland-safest-year-three-months",
+      "title": "Poland Had Its Safest Year on Record. Three Months Supplied 89 of the 94 Lives Saved."
     }
   ]
 }
